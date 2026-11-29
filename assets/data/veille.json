@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-11-28T20:59:45+00:00",
+ "genere_le": "2026-11-29T02:12:38+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 200,
   "ia": 53,
-  "kev": 44,
+  "kev": 42,
   "kev_ia": 0
  },
  "sources": [
@@ -104,7 +104,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 44,
+   "nb": 42,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -1311,6 +1311,19 @@
    "cve": []
   },
   {
+   "titre": "What Chasing the Holy Grail of Hacking Was Like",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-11-24T23:30:19+00:00",
+   "resume": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "tags": [
+    "ia"
+   ],
+   "cve": []
+  },
+  {
    "titre": "Satellites Have a Ground-Level Cybersecurity Problem",
    "lien": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
    "source": "Dark Reading",
@@ -2497,19 +2510,6 @@
    "cve": []
   },
   {
-   "titre": "Chinese AI Project Scouts Spies in Taiwan Chip Industry",
-   "lien": "https://www.darkreading.com/threat-intelligence/chinese-ai-project-scouts-spies-taiwan-chip-industry",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-12T01:00:00+00:00",
-   "resume": "The CCP built a Big Data system to scrape reams of information and learn about individuals abroad, to potentially target and exploit them. Think Alice Huang Lite.",
-   "tags": [
-    "ia"
-   ],
-   "cve": []
-  },
-  {
    "titre": "Scality devient autorité de numérotation CVE sous l’égide de l’ENISA",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/scality-devient-autorite-de-numerotation-cve-sous-",
    "source": "Le Monde Informatique",
@@ -3075,30 +3075,6 @@
    "rancongiciel": false,
    "ia": false,
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
-  },
-  {
-   "cve": "CVE-2026-118527",
-   "editeur": "Ivanti",
-   "produit": "Connect Secure",
-   "nom": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "date": "2026-10-30T00:00:00+00:00",
-   "echeance": "2026-11-13",
-   "description": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527"
-  },
-  {
-   "cve": "CVE-2026-111357",
-   "editeur": "Ivanti",
-   "produit": "Connect Secure",
-   "nom": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "date": "2026-10-30T00:00:00+00:00",
-   "echeance": "2026-11-02",
-   "description": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357"
   }
  ]
 }
