@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-11-29T19:22:51+00:00",
+ "genere_le": "2026-11-30T01:58:51+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 200,
-  "ia": 52,
+  "articles": 201,
+  "ia": 53,
   "kev": 42,
   "kev_ia": 0
  },
@@ -74,7 +74,7 @@
    "site": "https://simonwillison.net/tags/prompt-injection/",
    "cat": "ia",
    "ok": true,
-   "nb": 0,
+   "nb": 1,
    "erreur": "",
    "url": "https://simonwillison.net/tags/prompt-injection.atom"
   },
@@ -110,6 +110,19 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "lien": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison (prompt injection)",
+   "source_id": "willison",
+   "langue": "en",
+   "date": "2026-11-29T23:58:09+00:00",
+   "resume": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past…",
+   "tags": [
+    "ia"
+   ],
+   "cve": []
+  },
   {
    "titre": "New Balance Japan suffers breach exposing 3.7 million customer records",
    "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
