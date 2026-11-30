@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-11-30T01:58:51+00:00",
+ "genere_le": "2026-11-30T11:47:07+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 201,
-  "ia": 53,
+  "articles": 203,
+  "ia": 54,
   "kev": 42,
   "kev_ia": 0
  },
@@ -54,7 +54,7 @@
    "site": "https://www.lemondeinformatique.fr",
    "cat": "actu",
    "ok": true,
-   "nb": 32,
+   "nb": 34,
    "erreur": "",
    "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml"
   },
@@ -110,6 +110,124 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Com group leader gets 14.5 years for blackmailing young girls",
+   "lien": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-11-30T11:24:10+00:00",
+   "resume": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "lien": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-11-30T10:43:14+00:00",
+   "resume": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "RuneScape dev discloses breach, warns players to change passwords",
+   "lien": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-11-30T10:10:14+00:00",
+   "resume": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Boston Scientific Data Breach Exposes 177,000 People",
+   "lien": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-11-30T10:02:45+00:00",
+   "resume": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "easyDNS data breach exposes customer personal info, AWS keys",
+   "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-11-30T08:53:56+00:00",
+   "resume": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "lien": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-11-30T08:51:11+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an…",
+   "tags": [
+    "ia"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "lien": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-11-30T08:22:53+00:00",
+   "resume": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-11-30T08:00:00+00:00",
+   "resume": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des restrictions sur les infrastructures…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-11-30T07:30:00+00:00",
+   "resume": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de…",
+   "tags": [
+    "ia"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-11-30T05:46:07+00:00",
+   "resume": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-124286"
+   ]
+  },
   {
    "titre": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
    "lien": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -398,17 +516,6 @@
    "cve": []
   },
   {
-   "titre": "SAP confirms security incident after suspicious GitHub activity",
-   "lien": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-11-27T09:56:36+00:00",
-   "resume": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-   "tags": [],
-   "cve": []
-  },
-  {
    "titre": "100,000 Potentially Impacted by Colorado Data Breach",
    "lien": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
    "source": "SecurityWeek",
@@ -427,17 +534,6 @@
    "langue": "en",
    "date": "2026-11-27T09:29:30+00:00",
    "resume": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-11-27T09:08:16+00:00",
-   "resume": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
    "tags": [],
    "cve": []
   },
@@ -462,21 +558,6 @@
    "resume": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses clients pour consulter et télécharger ses contenus. Des solutions de secours ont été…",
    "tags": [],
    "cve": []
-  },
-  {
-   "titre": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-11-27T08:06:58+00:00",
-   "resume": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-99362"
-   ]
   },
   {
    "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
@@ -806,28 +887,6 @@
    "langue": "fr",
    "date": "2026-11-26T10:28:36+00:00",
    "resume": "Le gestionnaire de mots de passe a subi une compromission de ses systèmes internes à la suite du piratage d'un compte GitHub d'entreprise. Si les coffres-forts chiffrés n'ont pas été affectés, des informations personnelles et des données techniques ont été exfiltrées, exposant les utilisateurs à…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-   "lien": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-11-26T09:12:26+00:00",
-   "resume": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "1Password Breach Exposes Customer Data, Internal Source Code",
-   "lien": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-11-26T08:32:10+00:00",
-   "resume": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .",
    "tags": [],
    "cve": []
   },
@@ -1945,17 +2004,6 @@
    "cve": []
   },
   {
-   "titre": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-21T08:49:13+00:00",
-   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. The vulnerabilities are listed…",
-   "tags": [],
-   "cve": []
-  },
-  {
    "titre": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
    "lien": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
    "source": "Dark Reading",
@@ -2004,21 +2052,6 @@
    "cve": []
   },
   {
-   "titre": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-   "lien": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-20T17:57:20+00:00",
-   "resume": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-23871"
-   ]
-  },
-  {
    "titre": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
    "lien": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
    "source": "Dark Reading",
@@ -2026,19 +2059,6 @@
    "langue": "en",
    "date": "2026-11-20T17:04:04+00:00",
    "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
-   "tags": [
-    "ia"
-   ],
-   "cve": []
-  },
-  {
-   "titre": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-   "lien": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-20T16:58:16+00:00",
-   "resume": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October…",
    "tags": [
     "ia"
    ],
