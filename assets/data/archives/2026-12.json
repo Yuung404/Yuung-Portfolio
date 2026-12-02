@@ -1,0 +1,516 @@
+{
+ "mois": "2026-12",
+ "articles": [
+  {
+   "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T20:35:25+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "UK probes suspected AI-powered cyberattack on pensions department",
+   "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T19:59:41+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Canada says AI-driven attack breached its export permit system",
+   "lien": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T18:07:57+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T17:50:15+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "lien": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T16:50:26+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T16:31:45+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-97631"
+   ],
+   "resume": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "lien": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T16:10:33+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+   "lien": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-01T15:42:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "lien": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T15:40:23+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Why the Service Desk Must Rethink Identity Verification",
+   "lien": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T15:01:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Japan's largest power company JERA hacked, operations unaffected",
+   "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T14:18:36+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "easyDNS Data Breach Impacts Customer Information",
+   "lien": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T13:37:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "lien": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T13:27:50+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "lien": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T13:17:08+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T13:08:08+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "lien": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T12:36:27+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T11:56:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "lien": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T11:33:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "lien": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T11:22:16+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "lien": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T11:11:46+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack,…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "lien": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T10:59:57+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "CISA warns of hackers using AI tools to target federal agencies",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T10:47:28+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-01T10:39:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "lien": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T10:23:27+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-01T09:49:16+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "lien": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T09:37:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "lien": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T09:01:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T07:38:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-01T07:30:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T07:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+   "lien": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-01T06:56:20+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "lien": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T06:26:48+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T06:20:22+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-125812"
+   ],
+   "resume": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "lien": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T05:27:31+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T05:10:24+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-61500"
+   ],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-01T02:29:47+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-01T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-01T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-01T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Samba (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-01T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-01T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique…",
+   "archive_le": "2026-12-01T21:24:19+00:00"
+  }
+ ],
+ "kev": []
+}

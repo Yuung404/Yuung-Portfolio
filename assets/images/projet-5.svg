@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
     <style>
-      .bg         { fill: #020d02; }
-      .grid-line  { stroke: #003a0a; stroke-width: 0.5; }
-      .title-text { font-family: 'Share Tech Mono', monospace; fill: #00cc44; font-size: 13px; letter-spacing: 2px; }
-      .label-text { font-family: 'Share Tech Mono', monospace; fill: #00cc44; font-size: 11px; letter-spacing: 1px; }
-      .small-text { font-family: 'Share Tech Mono', monospace; fill: #00aa33; font-size: 9px; letter-spacing: 1px; }
-      .dim-text   { font-family: 'Share Tech Mono', monospace; fill: #00801f; font-size: 9px; letter-spacing: 0.5px; }
-      .box        { fill: rgba(0,180,60,0.06); stroke: #00aa33; stroke-width: 1.2; }
-      .box-main   { fill: rgba(0,200,80,0.16); stroke: #00ee55; stroke-width: 1.8; }
-      .box-alone  { fill: none; stroke: #00801f; stroke-width: 1; stroke-dasharray: 4,3; }
-      .fk         { stroke: #00aa33; stroke-width: 1.1; fill: none; }
-      .panel      { fill: rgba(0,60,15,0.35); stroke: #005c10; stroke-width: 1; }
-      .ok         { font-family: 'Share Tech Mono', monospace; fill: #33ff77; font-size: 10px; letter-spacing: 1px; }
-      .cmd        { font-family: 'Share Tech Mono', monospace; fill: #00aa33; font-size: 10px; letter-spacing: 1px; }
+      .bg         { fill: #040b04; }
+      .grid-line  { stroke: #102a14; stroke-width: 0.5; }
+      .title-text { font-family: 'Share Tech Mono', monospace; fill: #4bbb70; font-size: 13px; letter-spacing: 2px; }
+      .label-text { font-family: 'Share Tech Mono', monospace; fill: #4bbb70; font-size: 11px; letter-spacing: 1px; }
+      .small-text { font-family: 'Share Tech Mono', monospace; fill: #3a9a57; font-size: 9px; letter-spacing: 1px; }
+      .dim-text   { font-family: 'Share Tech Mono', monospace; fill: #2a6e3a; font-size: 9px; letter-spacing: 0.5px; }
+      .box        { fill: rgba(0,180,60,0.06); stroke: #3a9a57; stroke-width: 1.2; }
+      .box-main   { fill: rgba(0,200,80,0.16); stroke: #6ec88f; stroke-width: 1.8; }
+      .box-alone  { fill: none; stroke: #2a6e3a; stroke-width: 1; stroke-dasharray: 4,3; }
+      .fk         { stroke: #3a9a57; stroke-width: 1.1; fill: none; }
+      .panel      { fill: rgba(0,60,15,0.35); stroke: #1b4823; stroke-width: 1; }
+      .ok         { font-family: 'Share Tech Mono', monospace; fill: #b5e3c4; font-size: 10px; letter-spacing: 1px; }
+      .cmd        { font-family: 'Share Tech Mono', monospace; fill: #3a9a57; font-size: 10px; letter-spacing: 1px; }
     </style>
     <filter id="glow">
       <feGaussianBlur stdDeviation="2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0L10 5L0 10z" fill="#00aa33"/>
+      <path d="M0 0L10 5L0 10z" fill="#3a9a57"/>
     </marker>
   </defs>
 
@@ -41,17 +41,17 @@
   </g>
 
   <!-- Barre de titre -->
-  <rect x="0" y="0" width="800" height="32" fill="#003a0a" opacity="0.6"/>
+  <rect x="0" y="0" width="800" height="32" fill="#102a14" opacity="0.6"/>
   <text class="title-text" x="20" y="21" filter="url(#glow)">JO 2028 — SITE WEB &amp; BACK-OFFICE PHP</text>
   <text class="dim-text" x="640" y="21">PHP 8.3 · PDO · MySQL</text>
 
   <!-- Anneaux olympiques stylisés -->
   <g fill="none" stroke-width="1.6" filter="url(#glow)">
-    <circle cx="40" cy="64" r="11" stroke="#00cc44"/>
-    <circle cx="66" cy="64" r="11" stroke="#00cc44"/>
-    <circle cx="92" cy="64" r="11" stroke="#00cc44"/>
-    <circle cx="53" cy="76" r="11" stroke="#00aa33"/>
-    <circle cx="79" cy="76" r="11" stroke="#00aa33"/>
+    <circle cx="40" cy="64" r="11" stroke="#4bbb70"/>
+    <circle cx="66" cy="64" r="11" stroke="#4bbb70"/>
+    <circle cx="92" cy="64" r="11" stroke="#4bbb70"/>
+    <circle cx="53" cy="76" r="11" stroke="#3a9a57"/>
+    <circle cx="79" cy="76" r="11" stroke="#3a9a57"/>
   </g>
   <text class="small-text" x="118" y="68">LOS ANGELES 2028 · MODÈLE RELATIONNEL (8 TABLES)</text>
 
@@ -115,7 +115,7 @@
   <text class="ok" x="594" y="400">[OK] InfinityFree</text>
 
   <!-- Pied -->
-  <rect x="0" y="468" width="800" height="32" fill="#003a0a" opacity="0.6"/>
+  <rect x="0" y="468" width="800" height="32" fill="#102a14" opacity="0.6"/>
   <text class="small-text" x="20" y="488">BTS SIO SLAM · ÉPREUVE E6 · PROJET DE FIN D'ÉTUDES 2026</text>
   <text class="dim-text" x="600" y="488">github.com/Yuung404</text>
 </svg>

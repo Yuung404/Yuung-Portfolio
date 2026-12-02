@@ -36,8 +36,16 @@
     <span class="sec-tag">// 04 — TECH INTELLIGENCE</span>
     <h2 class="sec-title">TECH WATCH</h2>
     <div class="sec-line"></div>
-    <p class="sec-desc">My watch focuses on artificial intelligence in cybersecurity: AI-powered attacks, flaws in AI tools (prompt injection, agents, MCP) and actively exploited vulnerabilities. The live feed aggregates The Hacker News, BleepingComputer, Dark Reading, SecurityWeek, Le Monde Informatique, Embrace The Red, Simon Willison, CERT-FR and the CISA KEV catalog, refreshed every hour.</p>
+    <p class="sec-desc">My watch focuses on artificial intelligence in cybersecurity: AI-powered attacks, flaws in AI tools (prompt injection, agents, MCP) and actively exploited vulnerabilities. The live feed aggregates The Hacker News, BleepingComputer, Dark Reading, SecurityWeek, Le Monde Informatique, Embrace The Red, Simon Willison, CERT-FR and the CISA KEV catalog, refreshed every hour.
+          My method combines <b>push</b> (information comes to me) and <b>pull</b> (I go and look for it); every source,
+          its frequency, my watch sessions and the full history are shown below.</p>
   </div>
+
+      <!-- MY WATCH METHOD — dynamic, filled by assets/js/veille-methode.js from assets/data/methode-veille.json -->
+      <div class="vlv-wrap rv">
+        <h3 class="vlv-h3">// MY METHOD — HOW I STAY INFORMED AND HOW OFTEN</h3>
+        <div id="veille-methode"><p class="vlv-empty">// LOADING…</p></div>
+      </div>
 
   <!-- ══════════════════════════════════════════════════════
        LIVE WATCH — AI and cybersecurity
@@ -48,6 +56,18 @@
     <h3 class="vlv-h3">// LIVE WATCH — AI IN CYBERSECURITY</h3>
     <div id="veille-live"><p class="vlv-empty">// LOADING FEEDS…</p></div>
   </div>
+
+      <!-- Log of my watch sessions -->
+      <div class="vlv-wrap rv">
+        <h3 class="vlv-h3">// WATCH LOG — MY SESSIONS</h3>
+        <div id="veille-journal"><p class="vlv-empty">// LOADING…</p></div>
+      </div>
+
+      <!-- History: everything the robot collected, month by month, and changes to my method -->
+      <div class="vlv-wrap rv">
+        <h3 class="vlv-h3">// WATCH HISTORY</h3>
+        <div id="veille-historique"><p class="vlv-empty">// LOADING…</p></div>
+      </div>
 
   <h3 class="vlv-h3 rv">// ANALYSED ARTICLES</h3>
 
@@ -117,5 +137,7 @@
 </div><!-- /.page-wrap -->
 <script src="../assets/js/script.js"></script>
   <script src="../assets/js/veille.js"></script>
+  <script src="../assets/js/veille-commun.js"></script>
+  <script src="../assets/js/veille-methode.js"></script>
 </body>
 </html>

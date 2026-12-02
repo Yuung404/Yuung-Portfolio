@@ -9,7 +9,10 @@ Ce que fait ce script, à chaque exécution (toutes les heures, par GitHub Actio
   4. il écrit trois fichiers dans assets/data/ :
        - veille.json         : tout le contenu, lu par la page Veille du portfolio ;
        - veille-ia-cyber.xml : un flux RSS des articles « IA et cybersécurité », à ajouter dans un lecteur RSS ;
-       - veille-sources.opml : la liste des sources, à importer dans Feedly, Inoreader, NetNewsWire…
+       - veille-sources.opml : la liste des sources, à importer dans Feedly, Inoreader, NetNewsWire… ;
+  5. il archive tout ce qu'il a vu dans assets/data/archives/ (un fichier par mois, AAAA-MM.json),
+     plus un index.json avec les compteurs par jour et par mois : c'est l'HISTORIQUE de la veille,
+     qui ne s'efface jamais, contrairement à veille.json qui ne garde que les 30 derniers jours.
 
 Il n'utilise que la bibliothèque standard de Python : rien à installer.
 Une source en panne n'arrête pas le script : elle est simplement signalée dans veille.json.
@@ -146,6 +149,105 @@ def parle_ia(*textes):
     return bool(SIGLES_IA.search(t) or MOTS_IA.search(t))
 
 
+def _lire_json(chemin, defaut):
+    try:
+        with open(chemin, encoding='utf-8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return defaut
+
+
+def _ecrire_json(chemin, donnees):
+    """Écrit le fichier seulement si son contenu change (évite des enregistrements inutiles dans Git)."""
+    nouveau = json.dumps(donnees, ensure_ascii=False, indent=1)
+    try:
+        with open(chemin, encoding='utf-8') as f:
+            if f.read() == nouveau:
+                return False
+    except OSError:
+        pass
+    with open(chemin, 'w', encoding='utf-8') as f:
+        f.write(nouveau)
+    return True
+
+
+def archiver(donnees, dossier, maintenant):
+    """Ajoute les articles et failles de cette collecte aux archives mensuelles, sans jamais rien effacer.
+
+    - un article est reconnu par son lien (sans les paramètres après « ? ») ou son titre, une faille par son numéro CVE ;
+    - un élément déjà archivé n'est pas dupliqué ;
+    - index.json résume chaque mois et chaque jour (nombre d'articles, dont IA, failles exploitées)
+      et garde la trace des passages du robot (combien de fois par jour, combien de sources en ligne).
+    Renvoie la liste des mois modifiés.
+    """
+    os.makedirs(dossier, exist_ok=True)
+    par_mois = {}
+    for a in donnees['articles']:
+        par_mois.setdefault(a['date'][:7], {'articles': [], 'kev': []})['articles'].append({
+            'titre': a['titre'], 'lien': a['lien'], 'source': a['source'], 'langue': a.get('langue', ''),
+            'date': a['date'], 'tags': a.get('tags', []), 'cve': a.get('cve', []), 'resume': nettoyer(a.get('resume', ''), 180)})
+    for k in donnees['kev']:
+        par_mois.setdefault(k['date'][:7], {'articles': [], 'kev': []})['kev'].append({
+            'cve': k['cve'], 'editeur': k['editeur'], 'produit': k['produit'], 'nom': k['nom'], 'date': k['date'],
+            'ia': k['ia'], 'rancongiciel': k['rancongiciel'], 'lien': k['lien']})
+
+    modifies = []
+    for mois, neuf in par_mois.items():
+        chemin = os.path.join(dossier, f'{mois}.json')
+        arch = _lire_json(chemin, {'mois': mois, 'articles': [], 'kev': []})
+        cles = {a['lien'].split('?')[0].rstrip('/') for a in arch['articles']} | {a['titre'].lower() for a in arch['articles']}
+        for a in neuf['articles']:
+            c = (a['lien'].split('?')[0].rstrip('/'), a['titre'].lower())
+            if c[0] not in cles and c[1] not in cles:
+                cles.update(c)
+                a['archive_le'] = maintenant.isoformat(timespec='seconds')
+                arch['articles'].append(a)
+        cves = {k['cve'] for k in arch['kev']}
+        for k in neuf['kev']:
+            if k['cve'] not in cves:
+                cves.add(k['cve'])
+                arch['kev'].append(k)
+        arch['articles'].sort(key=lambda a: a['date'], reverse=True)
+        arch['kev'].sort(key=lambda k: k['date'], reverse=True)
+        if _ecrire_json(chemin, arch):
+            modifies.append(mois)
+
+    # --- Index : compteurs recalculés à partir de toutes les archives
+    index = _lire_json(os.path.join(dossier, 'index.json'), {})
+    mois_liste, jours = [], {}
+    for nom in sorted(os.listdir(dossier), reverse=True):
+        if not re.fullmatch(r'\d{4}-\d{2}\.json', nom):
+            continue
+        arch = _lire_json(os.path.join(dossier, nom), {'articles': [], 'kev': []})
+        mois_liste.append({'mois': nom[:7], 'articles': len(arch['articles']),
+                           'ia': sum('ia' in a['tags'] for a in arch['articles']),
+                           'kev': len(arch['kev']), 'kev_ia': sum(bool(k.get('ia')) for k in arch['kev'])})
+        for a in arch['articles']:
+            j = jours.setdefault(a['date'][:10], {'articles': 0, 'ia': 0, 'kev': 0})
+            j['articles'] += 1
+            j['ia'] += 'ia' in a['tags']
+        for k in arch['kev']:
+            jours.setdefault(k['date'][:10], {'articles': 0, 'ia': 0, 'kev': 0})['kev'] += 1
+
+    # Passages du robot : un compteur par jour, gardé 365 jours
+    passages = index.get('passages', {})
+    jour = maintenant.date().isoformat()
+    p = passages.get(jour, {'nb': 0})
+    p.update(nb=p['nb'] + 1, dernier=maintenant.isoformat(timespec='seconds'),
+             sources_ok=sum(1 for s in donnees['sources'] if s['ok']), sources=len(donnees['sources']))
+    passages[jour] = p
+    passages = dict(sorted(passages.items(), reverse=True)[:365])
+
+    _ecrire_json(os.path.join(dossier, 'index.json'), {
+        'maj': maintenant.isoformat(timespec='seconds'),
+        'depuis': min(jours) if jours else jour,
+        'mois': mois_liste,
+        'jours': dict(sorted(jours.items(), reverse=True)),
+        'passages': passages,
+    })
+    return modifies
+
+
 def main():
     maintenant = dt.datetime.now(dt.timezone.utc)
     limite = maintenant - dt.timedelta(days=JOURS)
@@ -262,6 +364,11 @@ def main():
                   xmlUrl='https://yuung404.github.io/Yuung-Portfolio/assets/data/veille-ia-cyber.xml',
                   htmlUrl='https://yuung404.github.io/Yuung-Portfolio/fr/veille.html')
     ET.ElementTree(opml).write(os.path.join(SORTIE, 'veille-sources.opml'), encoding='utf-8', xml_declaration=True)
+
+    # --- Historique : archives mensuelles + index (jamais effacés)
+    mois = archiver(donnees, os.path.join(SORTIE, 'archives'), maintenant)
+    if mois:
+        print('Archives mises à jour : ' + ', '.join(sorted(mois)))
 
     print(f"\n{len(uniques)} articles dont {donnees['compteurs']['ia']} sur l'IA, {len(kev)} failles exploitées "
           f"dont {donnees['compteurs']['kev_ia']} liées à l'IA. Fichiers écrits dans assets/data/.")

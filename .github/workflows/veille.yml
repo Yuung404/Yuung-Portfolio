@@ -1,5 +1,6 @@
 # Met à jour la veille « IA et cybersécurité » du portfolio toutes les heures.
-# GitHub lance outils/veille.py, puis enregistre les fichiers produits (assets/data/) s'ils ont changé.
+# GitHub lance outils/veille.py, puis enregistre les fichiers produits (assets/data/, dont l'historique
+# assets/data/archives/) s'ils ont changé.
 name: Veille IA et cybersécurité
 
 on:
@@ -10,6 +11,7 @@ on:
     branches: [main]
     paths:
       - 'outils/veille.py'
+      - 'outils/test_veille.py'
       - '.github/workflows/veille.yml'
 
 permissions:
@@ -28,7 +30,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Récupérer les flux
+      - name: Tester l'archivage (historique)
+        run: python -m unittest outils/test_veille.py -v
+      - name: Récupérer les flux et archiver
         run: python outils/veille.py
       - name: Enregistrer si quelque chose a changé
         run: |

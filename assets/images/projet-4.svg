@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
     <style>
-      .bg         { fill: #020d02; }
-      .grid-line  { stroke: #003a0a; stroke-width: 0.5; }
-      .title-text { font-family: 'Share Tech Mono', monospace; fill: #00cc44; font-size: 13px; letter-spacing: 2px; }
-      .label-text { font-family: 'Share Tech Mono', monospace; fill: #00aa33; font-size: 11px; letter-spacing: 1px; }
-      .small-text { font-family: 'Share Tech Mono', monospace; fill: #008020; font-size: 9px; letter-spacing: 1px; }
-      .tag-text   { font-family: 'Share Tech Mono', monospace; fill: #33bb55; font-size: 10px; letter-spacing: 1px; }
-      .dim-text   { font-family: 'Share Tech Mono', monospace; fill: #005c10; font-size: 9px; }
-      .line-data  { stroke: #00cc44; stroke-width: 1.4; fill: none; }
-      .line-dashed{ stroke: #008020; stroke-width: 0.9; fill: none; stroke-dasharray: 4,2; }
-      .glass-line { stroke: #00cc44; stroke-width: 1.6; fill: none; }
+      .bg         { fill: #040b04; }
+      .grid-line  { stroke: #102a14; stroke-width: 0.5; }
+      .title-text { font-family: 'Share Tech Mono', monospace; fill: #4bbb70; font-size: 13px; letter-spacing: 2px; }
+      .label-text { font-family: 'Share Tech Mono', monospace; fill: #3a9a57; font-size: 11px; letter-spacing: 1px; }
+      .small-text { font-family: 'Share Tech Mono', monospace; fill: #2a6e3b; font-size: 9px; letter-spacing: 1px; }
+      .tag-text   { font-family: 'Share Tech Mono', monospace; fill: #6ec885; font-size: 10px; letter-spacing: 1px; }
+      .dim-text   { font-family: 'Share Tech Mono', monospace; fill: #1b4823; font-size: 9px; }
+      .line-data  { stroke: #4bbb70; stroke-width: 1.4; fill: none; }
+      .line-dashed{ stroke: #2a6e3b; stroke-width: 0.9; fill: none; stroke-dasharray: 4,2; }
+      .glass-line { stroke: #4bbb70; stroke-width: 1.6; fill: none; }
       .glass-fill { fill: rgba(0,180,60,0.08); }
       .liquid     { fill: rgba(0,200,80,0.18); }
     </style>
@@ -48,7 +48,7 @@
   </g>
 
   <!-- Title bar -->
-  <rect x="0" y="0" width="800" height="32" fill="#003a0a" opacity="0.6"/>
+  <rect x="0" y="0" width="800" height="32" fill="#102a14" opacity="0.6"/>
   <text class="title-text" x="20" y="21" filter="url(#glow)">BARGUIDE v3 — APPLICATION WEB PERSONNELLE</text>
   <text class="dim-text" x="660" y="21">React + Vite + Claude AI</text>
 
@@ -69,11 +69,11 @@
     <!-- trait liquide -->
     <line class="line-dashed" x1="180" y1="130" x2="300" y2="130"/>
     <!-- olive déco -->
-    <circle cx="280" cy="115" r="7" fill="none" stroke="#00cc44" stroke-width="1.2"/>
+    <circle cx="280" cy="115" r="7" fill="none" stroke="#4bbb70" stroke-width="1.2"/>
     <line class="glass-line" x1="287" y1="100" x2="290" y2="118"/>
     <!-- reflets -->
-    <line stroke="#33bb55" stroke-width="0.7" opacity="0.5" x1="195" y1="140" x2="205" y2="240"/>
-    <line stroke="#33bb55" stroke-width="0.4" opacity="0.3" x1="205" y1="140" x2="213" y2="240"/>
+    <line stroke="#6ec885" stroke-width="0.7" opacity="0.5" x1="195" y1="140" x2="205" y2="240"/>
+    <line stroke="#6ec885" stroke-width="0.4" opacity="0.3" x1="205" y1="140" x2="213" y2="240"/>
   </g>
 
   <!-- Label verre -->
@@ -81,8 +81,8 @@
   <text class="small-text" x="155" y="346" text-anchor="middle">16 types SVG disponibles</text>
 
   <!-- ── PANEL BASE DE DONNÉES COCKTAILS (centre) ── -->
-  <rect x="350" y="55" width="240" height="230" rx="3" fill="#020d02" stroke="#005c10" stroke-width="1"/>
-  <rect x="350" y="55" width="240" height="22" rx="3" fill="#003a0a" opacity="0.8"/>
+  <rect x="350" y="55" width="240" height="230" rx="3" fill="#040b04" stroke="#1b4823" stroke-width="1"/>
+  <rect x="350" y="55" width="240" height="22" rx="3" fill="#102a14" opacity="0.8"/>
   <text class="title-text" x="360" y="70" font-size="10">COCKTAILS DATABASE</text>
 
   <!-- lignes de données -->
@@ -102,8 +102,8 @@
   <text class="small-text" x="360" y="274">Mesures improvisées · Animations</text>
 
   <!-- ── PANEL API CLAUDE (droite) ── -->
-  <rect x="615" y="55" width="170" height="140" rx="3" fill="#020d02" stroke="#005c10" stroke-width="1"/>
-  <rect x="615" y="55" width="170" height="22" rx="3" fill="#003a0a" opacity="0.8"/>
+  <rect x="615" y="55" width="170" height="140" rx="3" fill="#040b04" stroke="#1b4823" stroke-width="1"/>
+  <rect x="615" y="55" width="170" height="22" rx="3" fill="#102a14" opacity="0.8"/>
   <text class="title-text" x="625" y="70" font-size="10">ANTHROPIC API</text>
   <text class="small-text" x="625" y="88">claude-haiku-4-5</text>
   <text class="small-text" x="625" y="102">Recette générée IA</text>
@@ -116,11 +116,11 @@
 
   <!-- flèche API → App -->
   <line class="line-data" x1="590" y1="120" x2="615" y2="120" filter="url(#glow)"/>
-  <polygon points="611,116 619,120 611,124" fill="#00cc44" filter="url(#glow)"/>
+  <polygon points="611,116 619,120 611,124" fill="#4bbb70" filter="url(#glow)"/>
 
   <!-- ── STACK TECH (bas centre) ── -->
-  <rect x="350" y="305" width="435" height="95" rx="3" fill="#020d02" stroke="#005c10" stroke-width="1"/>
-  <rect x="350" y="305" width="435" height="22" rx="3" fill="#003a0a" opacity="0.8"/>
+  <rect x="350" y="305" width="435" height="95" rx="3" fill="#040b04" stroke="#1b4823" stroke-width="1"/>
+  <rect x="350" y="305" width="435" height="22" rx="3" fill="#102a14" opacity="0.8"/>
   <text class="title-text" x="360" y="320" font-size="10">STACK TECHNIQUE</text>
 
   <text class="label-text" x="370" y="345" font-size="10">React 18</text>
@@ -139,8 +139,8 @@
   <text class="small-text" x="625" y="380">Proxy backend</text>
 
   <!-- ── MODES (bas gauche) ── -->
-  <rect x="20" y="365" width="300" height="90" rx="3" fill="#020d02" stroke="#005c10" stroke-width="1"/>
-  <rect x="20" y="365" width="300" height="22" rx="3" fill="#003a0a" opacity="0.8"/>
+  <rect x="20" y="365" width="300" height="90" rx="3" fill="#040b04" stroke="#1b4823" stroke-width="1"/>
+  <rect x="20" y="365" width="300" height="22" rx="3" fill="#102a14" opacity="0.8"/>
   <text class="title-text" x="30" y="380" font-size="10">MODES MATÉRIEL</text>
   <text class="label-text" x="30" y="400" font-size="10">✓  IDÉAL      — kit complet barman</text>
   <text class="label-text" x="30" y="415" font-size="10">✓  DÉBROUILLE — alternatives auto</text>
@@ -149,10 +149,10 @@
 
   <!-- ── CONNEXION verre → BDD ── -->
   <line class="line-data" x1="330" y1="180" x2="350" y2="180" filter="url(#glow)"/>
-  <polygon points="346,176 354,180 346,184" fill="#00cc44" filter="url(#glow)"/>
+  <polygon points="346,176 354,180 346,184" fill="#4bbb70" filter="url(#glow)"/>
 
   <!-- status bar -->
-  <rect x="0" y="470" width="800" height="30" fill="#003a0a" opacity="0.6"/>
+  <rect x="0" y="470" width="800" height="30" fill="#102a14" opacity="0.6"/>
   <text class="small-text" x="20" y="489">STATUS::DEPLOYED</text>
   <text class="small-text" x="180" y="489">GitHub Pages · Vercel</text>
   <text class="small-text" x="380" y="489">github.com/Yuung404/barguide</text>

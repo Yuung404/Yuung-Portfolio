@@ -47,7 +47,19 @@
         <p class="sec-desc">Ma veille porte sur l'intelligence artificielle dans la cybersécurité : attaques qui utilisent l'IA,
           failles des outils d'IA (injection de prompt, agents, MCP) et failles activement exploitées. Le fil en direct agrège
           The Hacker News, BleepingComputer, Dark Reading, SecurityWeek, Le Monde Informatique, Embrace The Red, Simon Willison,
-          le CERT-FR et le catalogue KEV de la CISA, mis à jour toutes les heures.</p>
+          le CERT-FR et le catalogue KEV de la CISA, mis à jour toutes les heures.
+          Ma méthode combine le <b>push</b> (l'information vient à moi) et le <b>pull</b> (je vais la chercher) ; chaque source,
+          sa fréquence, mes sessions de veille et l'historique complet sont visibles ci-dessous.</p>
+      </div>
+
+      <!-- ══════════════════════════════════════════════════════
+       MA MÉTHODE DE VEILLE — partie dynamique
+       Rempli par assets/js/veille-methode.js à partir de assets/data/methode-veille.json.
+       Pour modifier tes sources, fréquences et sessions : ouvre veille-gestion.html.
+  ══════════════════════════════════════════════════════ -->
+      <div class="vlv-wrap rv">
+        <h3 class="vlv-h3">// MA MÉTHODE — COMMENT JE M'INFORME ET À QUELLE FRÉQUENCE</h3>
+        <div id="veille-methode"><p class="vlv-empty">// CHARGEMENT…</p></div>
       </div>
 
       <!-- ══════════════════════════════════════════════════════
@@ -59,6 +71,19 @@
       <div class="vlv-wrap rv">
         <h3 class="vlv-h3">// VEILLE EN DIRECT — L'IA DANS LA CYBERSÉCURITÉ</h3>
         <div id="veille-live"><p class="vlv-empty">// CHARGEMENT DES FLUX…</p></div>
+      </div>
+
+      <!-- Journal de mes sessions de veille (assets/data/methode-veille.json → sessions) -->
+      <div class="vlv-wrap rv">
+        <h3 class="vlv-h3">// JOURNAL DE VEILLE — MES SESSIONS</h3>
+        <div id="veille-journal"><p class="vlv-empty">// CHARGEMENT…</p></div>
+      </div>
+
+      <!-- Historique : tout ce que le robot a collecté, mois par mois (assets/data/archives/),
+           et la liste des modifications de ma méthode -->
+      <div class="vlv-wrap rv">
+        <h3 class="vlv-h3">// HISTORIQUE DE MA VEILLE</h3>
+        <div id="veille-historique"><p class="vlv-empty">// CHARGEMENT…</p></div>
       </div>
 
       <h3 class="vlv-h3 rv">// ARTICLES ANALYSÉS</h3>
@@ -154,6 +179,8 @@
   </div><!-- /.page-wrap -->
   <script src="../assets/js/script.js"></script>
   <script src="../assets/js/veille.js"></script>
+  <script src="../assets/js/veille-commun.js"></script>
+  <script src="../assets/js/veille-methode.js"></script>
 </body>
 
 </html>

@@ -17,21 +17,21 @@
   // Caractères mélangés : katakana + latin + symboles
   const CH = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnop#@$%{}[]|<>\\!/';
   const FS = 15;
-  // Palette plus lumineuse que l'ancienne version
-  const COLS = ['#002d08','#004810','#006018','#008822','#00aa33','#00bb38','#00cc44','#33bb55'];
+  // Palette adoucie : verts désaturés, pour une pluie présente mais reposante pour les yeux
+  const COLS = ['#16301f','#1d3d29','#254d34','#2f5f41','#3a704f','#4a8360','#5c9572'];
   let drops = Array.from({length: Math.floor(cnv.width / FS)}, () => -(Math.random() * 28 | 0));
   let sc = 0;
 
   const draw = () => {
     // Traînée plus légère = fond plus visible entre les colonnes
-    ctx.fillStyle = 'rgba(2,21,2, 0.038)';
+    ctx.fillStyle = 'rgba(10,18,13, 0.05)';
     ctx.fillRect(0, 0, cnv.width, cnv.height);
     ctx.font = `${FS}px 'Share Tech Mono',monospace`;
     drops.forEach((y, i) => {
       const ch = CH[Math.random() * CH.length | 0];
-      // Tête de colonne = blanc-vert très brillant
+      // Tête de colonne = vert clair doux (plus de blanc éblouissant)
       const isHead = Math.random() > .91;
-      ctx.fillStyle = isHead ? '#99ddbb' : COLS[Math.random() * COLS.length | 0];
+      ctx.fillStyle = isHead ? '#8fbf9f' : COLS[Math.random() * COLS.length | 0];
       if (y >= 0) ctx.fillText(ch, i * FS, y * FS);
       if (y * FS > cnv.height && Math.random() > .97) drops[i] = -(Math.random() * 22 | 0);
       drops[i]++;
@@ -134,7 +134,8 @@
     const a = document.createElement('a');
     a.href = p.href;
     a.textContent = p.label;
-    if (curFile === p.href) a.classList.add('active');
+    // la page de gestion de la veille allume aussi l'onglet VEILLE
+    if (curFile === p.href || (p.href === 'veille.html' && curFile === 'veille-gestion.html')) a.classList.add('active');
     ul.appendChild(a);
   });
 
@@ -144,6 +145,7 @@
     'competences.html':    'skills.html',
     'projets.html':        'projects.html',
     'veille.html':         'watch.html',
+    'veille-gestion.html': 'watch.html',
     'certifications.html': 'certifications.html',
     'contact.html':        'contact.html',
     'projet-detail.html':  'project-detail.html',
@@ -362,7 +364,7 @@ function runProgress(start, lang) {
       if (t)  t.textContent = p + '%';
       if (b)  b.textContent = p + '%';
       if (lb) lb.textContent = l;
-      if (p === 100 && hs) { hs.textContent = 'READY'; hs.style.color = '#00ff41'; }
+      if (p === 100 && hs) { hs.textContent = 'READY'; hs.style.color = '#9fdcb3'; }
     }, d));
     const last = S.at(-1).d + 700;
     setTimeout(() => {

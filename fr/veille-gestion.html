@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr" translate="no">
+
+<head>
+  <meta charset="UTF-8"><meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page de travail : on ne veut pas qu'elle apparaisse dans Google -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gérer ma veille — Portfolio BTS SIO</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="vg-page">
+  <div id="cur-ring"></div>
+  <div id="cur-dot"></div>
+  <canvas id="mx-canvas"></canvas>
+  <div id="mx-vignette"></div>
+  <div id="mx-grid"></div>
+  <div class="hud tl">SYS::FR<br><span class="hb">GESTION</span></div>
+  <div class="hud tr"><span id="hud-clock">00:00:00</span><br><span class="hb">ONLINE</span></div>
+  <div class="hud bl">NANTERRE::92</div>
+  <div class="hud br"><span id="hud-scan">SCAN::0000</span></div>
+  <nav id="main-nav"></nav>
+
+  <div class="page-content page-wrap">
+    <div class="wrap vg" style="padding-bottom:80px;">
+
+      <div class="sec-hd" style="margin-top:30px;margin-bottom:30px;">
+        <span class="sec-tag">// 04 — VEILLE · ESPACE DE GESTION</span>
+        <h2 class="sec-title">GÉRER MA VEILLE</h2>
+        <div class="sec-line"></div>
+        <p class="sec-desc">Ici je renseigne comment je m'informe : mes sources, si l'information vient à moi
+          (<b>push</b>) ou si je vais la chercher (<b>pull</b>), à quelle fréquence, et mes sessions de veille.
+          Chaque enregistrement est publié sur la page <a href="veille.html">Veille</a> du portfolio en une minute environ,
+          et gardé dans l'historique.</p>
+      </div>
+
+      <!-- ══ 1. CONNEXION À GITHUB ═══════════════════════════════
+           Pour écrire dans le dépôt, la page a besoin d'un jeton GitHub (voir l'aide).
+           Le jeton reste dans CE navigateur ; il n'est jamais envoyé ailleurs qu'à api.github.com. -->
+      <section class="card vg-box" id="vg-connexion">
+        <h3 class="vlv-h3">// 1 — CONNEXION À GITHUB</h3>
+        <div class="vg-etat" id="vg-etat">Non connecté : tu peux tout consulter, mais pas enregistrer.</div>
+        <div class="vg-row">
+          <input type="password" id="vg-jeton" class="vg-in" placeholder="Colle ici ton jeton GitHub (github_pat_…)" autocomplete="off" spellcheck="false">
+          <label class="vg-check"><input type="checkbox" id="vg-souvenir" checked> Se souvenir sur cet ordinateur</label>
+          <button class="btn btn-p btn-sm" id="vg-connecter">SE CONNECTER</button>
+          <button class="btn btn-g btn-sm" id="vg-deconnecter" hidden>SE DÉCONNECTER</button>
+        </div>
+        <details class="vg-aide">
+          <summary>Comment créer mon jeton (une seule fois, 2 minutes)</summary>
+          <ol>
+            <li>Sur GitHub, ouvre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Settings › Developer settings › Fine-grained tokens › Generate new token</a>.</li>
+            <li>Nom : <code>veille-portfolio</code>. Expiration : la date de ton examen, par exemple.</li>
+            <li><b>Repository access</b> : <i>Only select repositories</i>, puis choisis <code>Yuung-Portfolio</code> (et rien d'autre).</li>
+            <li><b>Permissions › Repository permissions › Contents</b> : <i>Read and write</i>. Ne coche rien d'autre.</li>
+            <li>Clique sur <i>Generate token</i>, copie le jeton et colle-le ci-dessus.</li>
+          </ol>
+          <p>Ce jeton ne peut toucher qu'au dépôt du portfolio. Ne le partage jamais et ne le mets pas dans un fichier du site.
+            Si tu l'as perdu ou si tu as un doute, supprime-le sur GitHub et crée-en un autre.</p>
+        </details>
+      </section>
+
+      <!-- ══ 2. MES SOURCES ═══════════════════════════════════════ -->
+      <section class="card vg-box">
+        <h3 class="vlv-h3">// 2 — MES SOURCES : COMMENT ET À QUELLE FRÉQUENCE</h3>
+        <form id="vg-form-source" class="vg-form" autocomplete="off">
+          <input type="hidden" name="id">
+          <div class="vg-grid">
+            <label>Nom de la source<input name="nom" class="vg-in" required maxlength="90" placeholder="ex. : Newsletter ZATAZ"></label>
+            <label>Adresse (lien)<input name="url" class="vg-in" type="url" placeholder="https://…"></label>
+          </div>
+          <div class="vg-modes">
+            <label class="vg-mode"><input type="radio" name="mode" value="push" checked>
+              <span><b>PUSH</b> — l'info vient à moi<small>flux RSS, newsletter, alerte, notification</small></span></label>
+            <label class="vg-mode"><input type="radio" name="mode" value="pull">
+              <span><b>PULL</b> — je vais la chercher<small>site, moteur de recherche, rapport, base de failles</small></span></label>
+          </div>
+          <div class="vg-grid vg-grid3">
+            <label>Outil utilisé<select name="outil" class="vg-in"></select></label>
+            <label>Fréquence<select name="frequence" class="vg-in"></select></label>
+            <label>Catégorie<select name="categorie" class="vg-in"></select></label>
+          </div>
+          <div class="vg-grid">
+            <label>Langue<select name="langue" class="vg-in"><option value="fr">Français</option><option value="en">Anglais</option><option value="">Autre</option></select></label>
+            <label class="vg-check vg-actif"><input type="checkbox" name="actif" checked> Source active (je la suis en ce moment)</label>
+          </div>
+          <label>Note (pourquoi cette source, ce que j'y trouve)<textarea name="note" class="vg-in" rows="2" maxlength="300"></textarea></label>
+          <div class="vg-row">
+            <button class="btn btn-p btn-sm" type="submit" id="vg-src-ok">＋ AJOUTER LA SOURCE</button>
+            <button class="btn btn-g btn-sm" type="button" id="vg-src-annuler" hidden>ANNULER LA MODIFICATION</button>
+          </div>
+        </form>
+        <div id="vg-sources"></div>
+      </section>
+
+      <!-- ══ 3. SESSIONS DE VEILLE ═══════════════════════════════ -->
+      <section class="card vg-box">
+        <h3 class="vlv-h3">// 3 — NOTER UNE SESSION DE VEILLE</h3>
+        <form id="vg-form-session" class="vg-form" autocomplete="off">
+          <input type="hidden" name="id">
+          <div class="vg-grid vg-grid3">
+            <label>Date<input name="date" type="date" class="vg-in" required></label>
+            <label>Mode<select name="mode" class="vg-in"><option value="pull">PULL — j'ai cherché</option><option value="push">PUSH — j'ai lu ce que j'ai reçu</option></select></label>
+            <label>Durée (minutes)<input name="duree" type="number" min="0" max="600" step="5" class="vg-in" value="30"></label>
+          </div>
+          <label>Ce que j'ai cherché / le sujet<input name="sujet" class="vg-in" required maxlength="160" placeholder="ex. : injection de prompt dans les agents IA"></label>
+          <label>Ce que j'ai retenu<textarea name="retenu" class="vg-in" rows="3" maxlength="800"></textarea></label>
+          <label>Lien vers l'article principal (facultatif)<input name="lien" type="url" class="vg-in" placeholder="https://…"></label>
+          <fieldset class="vg-srcs"><legend>Sources utilisées</legend><div id="vg-srcs-choix"></div></fieldset>
+          <div class="vg-row">
+            <button class="btn btn-p btn-sm" type="submit" id="vg-ses-ok">＋ ENREGISTRER LA SESSION</button>
+            <button class="btn btn-g btn-sm" type="button" id="vg-ses-annuler" hidden>ANNULER LA MODIFICATION</button>
+          </div>
+        </form>
+        <div id="vg-sessions"></div>
+      </section>
+
+      <!-- ══ 4. HISTORIQUE ET SAUVEGARDE ═════════════════════════ -->
+      <section class="card vg-box">
+        <h3 class="vlv-h3">// 4 — HISTORIQUE DES MODIFICATIONS</h3>
+        <div id="vg-historique"></div>
+        <div class="vg-row" style="margin-top:14px;">
+          <button class="btn btn-g btn-sm" id="vg-telecharger">⇩ TÉLÉCHARGER UNE COPIE (JSON)</button>
+          <a class="btn btn-g btn-sm" href="https://github.com/Yuung404/Yuung-Portfolio/commits/main/assets/data/methode-veille.json" target="_blank" rel="noopener noreferrer">↗ HISTORIQUE COMPLET SUR GITHUB</a>
+          <a class="btn btn-g btn-sm" href="veille.html">← VOIR LA PAGE VEILLE</a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Message en bas de l'écran après chaque enregistrement -->
+    <div id="vg-toast" role="status" aria-live="polite"></div>
+
+    <footer>
+      <div class="f-brand">YK_PORTFOLIO</div>
+      <div class="f-copy">© 2025 BTS SIO</div>
+      <div class="f-live"><div class="ldot"></div>DISPONIBLE</div>
+    </footer>
+  </div>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/veille-commun.js"></script>
+  <script src="../assets/js/veille-gestion.js"></script>
+</body>
+
+</html>
