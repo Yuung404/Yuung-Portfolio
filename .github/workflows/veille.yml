@@ -1,6 +1,7 @@
 # Met à jour la veille « IA et cybersécurité » du portfolio toutes les heures.
-# GitHub lance outils/veille.py, puis enregistre les fichiers produits (assets/data/, dont l'historique
-# assets/data/archives/) s'ils ont changé.
+# GitHub lance outils/veille.py (récupération des flux et historique assets/data/archives/), puis
+# outils/synthese.py (une fiche « L'essentiel » en français et en anglais pour chaque nouvel article,
+# rédigée par un modèle de GitHub Models), et enregistre les fichiers produits (assets/data/) s'ils ont changé.
 name: Veille IA et cybersécurité
 
 on:
@@ -12,10 +13,12 @@ on:
     paths:
       - 'outils/veille.py'
       - 'outils/test_veille.py'
+      - 'outils/synthese.py'
       - '.github/workflows/veille.yml'
 
 permissions:
   contents: write              # nécessaire pour enregistrer les nouveaux fichiers dans le dépôt
+  models: read                 # autorise le jeton automatique à appeler GitHub Models (aucune clé à créer)
 
 concurrency:
   group: veille
@@ -24,7 +27,7 @@ concurrency:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,6 +37,11 @@ jobs:
         run: python -m unittest outils/test_veille.py -v
       - name: Récupérer les flux et archiver
         run: python outils/veille.py
+      - name: Résumer les nouveaux articles (GitHub Models)
+        run: python outils/synthese.py
+        continue-on-error: true    # si le modèle ne répond pas, la veille est publiée quand même
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Enregistrer si quelque chose a changé
         run: |
           git config user.name  "veille-bot"
