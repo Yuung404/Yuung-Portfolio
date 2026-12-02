@@ -19,7 +19,7 @@
 
   const T = EN ? {
     err: '// DATA UNAVAILABLE FOR NOW — try again later.', none: 'Nothing here yet.',
-    actives: 'active sources', sessions: 'logged sessions', depuis: 'history since', freq: 'Frequency', tool: 'Tool',
+    actives: 'active sources', sessions: n => n > 1 ? 'logged sessions' : 'logged session', depuis: 'history since', freq: 'Frequency', tool: 'Tool',
     rythme: 'MY RHYTHM', note: 'Note', visiter: 'open', ajout: 'added',
     filtreTous: 'ALL', min: 'min', srcUsed: 'Sources', kept: 'What I kept', searched: 'What I looked for',
     tabs: { collecte: 'COLLECTED BY MONTH', modifs: 'CHANGES TO MY METHOD' },
@@ -30,7 +30,7 @@
     art: 'articles', ia: 'on AI', kev: 'exploited flaws',
   } : {
     err: '// DONNÉES INDISPONIBLES POUR LE MOMENT — réessaie plus tard.', none: 'Rien pour le moment.',
-    actives: 'sources actives', sessions: 'sessions notées', depuis: 'historique depuis le', freq: 'Fréquence', tool: 'Outil',
+    actives: 'sources actives', sessions: n => n > 1 ? 'sessions notées' : 'session notée', depuis: 'historique depuis le', freq: 'Fréquence', tool: 'Outil',
     rythme: 'MON RYTHME', note: 'Note', visiter: 'ouvrir', ajout: 'ajoutée le',
     filtreTous: 'TOUTES', min: 'min', srcUsed: 'Sources', kept: "Ce que j'ai retenu", searched: "Ce que j'ai cherché",
     tabs: { collecte: 'COLLECTE PAR MOIS', modifs: 'MODIFICATIONS DE MA MÉTHODE' },
@@ -81,7 +81,7 @@
         <span><b>${actives.length}</b> ${T.actives}</span>
         <span><b>${parMode('push').length}</b> push</span>
         <span><b>${parMode('pull').length}</b> pull</span>
-        <span><b>${(M.sessions || []).length}</b> ${T.sessions}</span>
+        <span><b>${(M.sessions || []).length}</b> ${T.sessions((M.sessions || []).length)}</span>
         ${IDX ? `<span>${T.depuis} <b>${esc(fmt(IDX.depuis))}</b></span>` : ''}
       </div>
       <div class="vm-cols">${colonne('push')}${colonne('pull')}</div>

@@ -244,7 +244,7 @@
 
   function rendreSessions() {
     const l = [...data.sessions].sort((a, b) => b.date.localeCompare(a.date));
-    $('#vg-sessions').innerHTML = `<div class="vlv-count">${l.length} sessions notées</div><div class="vg-table">${l.map(s => `
+    $('#vg-sessions').innerHTML = `<div class="vlv-count">${l.length} session${l.length > 1 ? 's notées' : ' notée'}</div><div class="vg-table">${l.map(s => `
       <div class="vg-li">
         <span class="vm-mode ${esc(s.mode)}">${esc((s.mode || '').toUpperCase())}</span>
         <span class="vg-li-nom">${esc(s.sujet)}<small>${esc(fmt(s.date))}${s.duree ? ` · ${+s.duree} min` : ''} · ${(s.sources || []).length} source(s)</small></span>
