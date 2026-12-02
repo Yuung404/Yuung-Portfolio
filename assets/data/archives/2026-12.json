@@ -2,6 +2,285 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-02T14:57:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited,…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+   "lien": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T14:40:38+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Mint Security Emerges From Stealth With $35 Million in Funding",
+   "lien": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T14:24:38+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "2026 CISO Salary Report: Company Size Matters More Than AI",
+   "lien": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T14:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "lien": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T13:59:24+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-02T13:30:23+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-124827"
+   ],
+   "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "lien": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T13:11:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "lien": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T13:05:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+   "lien": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T11:50:57+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+   "lien": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T11:33:56+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "HPE warns of hardcoded credentials in Networking COP platform",
+   "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T11:31:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-02T11:30:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "lien": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T10:55:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+   "lien": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T10:47:13+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "FBI warns of scammers impersonating European venture capitalists",
+   "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T10:16:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "lien": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-02T09:26:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Google upgrades Android security and scam protection features",
+   "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T08:54:02+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "lien": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-02T08:15:56+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-02T07:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-02T06:22:12+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-01T21:59:05+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to…",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Canada Spots AI Threats to Government Networks",
+   "lien": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-01T21:33:10+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-01T21:09:18+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
    "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
    "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
    "source": "BleepingComputer",
