@@ -1,11 +1,12 @@
 {
- "genere_le": "2026-12-02T15:29:41+00:00",
+ "genere_le": "2026-12-02T15:33:33+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 210,
   "ia": 75,
   "kev": 44,
-  "kev_ia": 0
+  "kev_ia": 0,
+  "syntheses": 0
  },
  "sources": [
   {
@@ -3238,5 +3239,6 @@
    "ia": false,
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
   }
- ]
+ ],
+ "syntheses_modele": "openai/gpt-4o-mini"
 }
