@@ -2,6 +2,41 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T17:18:56+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence…",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "pCloud confirms hackers accessed encrypted password vaults",
+   "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T16:06:23+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-02T15:30:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.…",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
    "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
    "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
    "source": "The Hacker News",
@@ -253,6 +288,112 @@
    "cve": [],
    "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native…",
    "archive_le": "2026-12-02T15:29:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   "source": "CERT-FR — Alertes",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-133275"
+   ],
+   "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité…",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à…",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "archive_le": "2026-12-02T17:32:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-02T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une…",
+   "archive_le": "2026-12-02T17:32:41+00:00"
   },
   {
    "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
