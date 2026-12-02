@@ -189,16 +189,27 @@ def demander(lot):
         'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'})
     try:
         with urllib.request.urlopen(req, timeout=90) as r:
-            reponse = json.load(r)
+            brut = r.read().decode('utf-8', 'replace')
+            statut, type_ = r.status, r.headers.get('Content-Type', '')
     except urllib.error.HTTPError as e:
-        detail = e.read(300).decode('utf-8', 'replace')
+        detail = e.read(400).decode('utf-8', 'replace')
         if e.code in (429, 403):
             raise Quota(f'HTTP {e.code} : {detail}')
         raise RuntimeError(f'HTTP {e.code} : {detail}')
-    texte = reponse['choices'][0]['message']['content']
-    texte = re.sub(r'^```(?:json)?\s*|\s*```$', '', texte.strip())
+    try:
+        reponse = json.loads(brut)
+    except ValueError:
+        raise RuntimeError(f'réponse illisible (HTTP {statut}, {type_}, {len(brut)} octets) : {brut[:300]!r}')
+    if 'choices' not in reponse:
+        raise RuntimeError(f'réponse sans « choices » : {brut[:300]!r}')
+    texte = reponse['choices'][0]['message'].get('content') or ''
+    debut, fin = texte.find('{'), texte.rfind('}')            # le JSON, même entouré de texte ou de ```json
+    try:
+        objet = json.loads(texte[debut:fin + 1])
+    except ValueError:
+        raise RuntimeError(f'contenu non JSON (fin : {reponse["choices"][0].get("finish_reason")}) : {texte[:300]!r}')
     resultats = {}
-    for f in json.loads(texte).get('syntheses', []):
+    for f in objet.get('syntheses', []):
         if isinstance(f, dict) and f.get('id') in dict(lot):
             v = valider(f)
             if v:
@@ -209,6 +220,7 @@ def demander(lot):
 # ───────────────────────── programme ─────────────────────────
 
 def main():
+    sys.stdout.reconfigure(line_buffering=True)               # journal lisible en direct dans GitHub Actions
     veille = lire_json(VEILLE, None)
     if not veille:
         print('veille.json introuvable : rien à faire.')
@@ -227,7 +239,7 @@ def main():
     if a_faire and not JETON:
         print('Pas de GITHUB_TOKEN : on ne fait que recopier les synthèses déjà connues.')
     elif a_faire:
-        requetes = 0
+        requetes, pannes = 0, 0
         for debut in range(0, len(a_faire), PAR_LOT):
             if requetes >= MAX_REQUETES:
                 print(f'Limite de {MAX_REQUETES} requêtes atteinte : la suite à la prochaine exécution.')
@@ -243,8 +255,15 @@ def main():
                 print(f'Quota GitHub Models atteint, arrêt propre ({e}).')
                 break
             except Exception as e:
-                print(f'Lot ignoré : {type(e).__name__}: {str(e)[:200]}')
-                obtenu = {}
+                # Erreur sur tout le lot (réponse illisible, panne) : ce n'est pas la faute des articles,
+                # on ne compte pas d'échec contre eux ; après deux lots en panne de suite, on s'arrête.
+                print(f'Lot {requetes} ignoré : {type(e).__name__}: {str(e)[:400]}')
+                pannes += 1
+                if pannes >= 2:
+                    print('Deux lots en panne de suite : arrêt, nouvel essai à la prochaine exécution.')
+                    break
+                continue
+            pannes = 0
             date = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
             for c, _ in lot:
                 if c in obtenu:
