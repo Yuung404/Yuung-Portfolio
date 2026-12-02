@@ -41,16 +41,18 @@ jobs:
       - name: Récupérer le modèle d'IA depuis le cache
         uses: actions/cache@v4
         with:
-          path: ~/ollama
-          key: ollama-gemma3-4b-v1
+          path: ~/ollama-modeles
+          key: ollama-gemma3-4b-v2
       - name: Démarrer le modèle d'IA (Ollama)
         continue-on-error: true    # si le modèle ne démarre pas, la veille est publiée quand même
         run: |
-          mkdir -p ~/ollama
-          docker run -d --name ollama -p 127.0.0.1:11434:11434 -v ~/ollama:/root/.ollama ollama/ollama:0.6.8
+          mkdir -p ~/ollama-modeles
+          # Seuls les modèles sont gardés en cache (pas la clé d'identité qu'Ollama crée au démarrage).
+          # Image « latest » : le registre d'Ollama refuse les modèles récents aux anciennes versions.
+          docker run -d --name ollama -p 127.0.0.1:11434:11434 -v ~/ollama-modeles:/root/.ollama/models ollama/ollama:latest
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/version && break; sleep 2; done
           docker exec ollama ollama pull gemma3:4b
-          sudo chmod -R a+rX ~/ollama  # pour que le cache puisse relire les fichiers écrits par le conteneur
+          sudo chmod -R a+rX ~/ollama-modeles  # pour que le cache puisse relire les fichiers écrits par le conteneur
       - name: Résumer les nouveaux articles
         run: python outils/synthese.py
         continue-on-error: true
