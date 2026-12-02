@@ -6,7 +6,8 @@
    Bilingue : la langue vient de <html lang="fr|en">.
    Chaque carte affiche « L'essentiel » : la synthèse de l'article
    (titre traduit, l'info en bref, points clés, pourquoi c'est important)
-   produite par outils/synthese.py avec GitHub Models.
+   produite par outils/synthese.py (modèle d'IA libre lancé dans GitHub Actions).
+   Les fiches sont en français : la page anglaise garde l'extrait d'origine.
    ══════════════════════════════════════════════════════════════ */
 (function () {
   const box = document.getElementById('veille-live');
@@ -20,8 +21,8 @@
     due: 'Patch deadline (US federal)', ransom: 'USED BY RANSOMWARE', ai: 'AI', flaw: 'VULN',
     sources: 'Sources', ok: 'online', ko: 'unreachable', more: 'Show more', subscribe: 'Subscribe',
     rss: 'My AI & cyber RSS feed', opml: 'All sources (OPML, for Feedly / Inoreader)',
-    ess: 'KEY POINTS', why: 'Why it matters:', orig: 'Original title', pending: 'Summary in progress — original excerpt:',
-    note: 'Summaries are AI-generated (GitHub Models) from each article, in French and English — always check the original source.',
+    ess: 'KEY POINTS', why: 'Why it matters:', orig: 'Original title', pending: '',
+    note: '',
     count: (n, w) => `${n} items · last ${w} days`, ago: m => m < 60 ? `${m} min ago` : `${Math.round(m / 60)} h ago`,
   } : {
     tabs: { ia: 'IA & CYBERSÉCURITÉ', kev: 'FAILLES EXPLOITÉES (CISA KEV)', all: 'TOUTE L\'ACTU' },
@@ -31,7 +32,7 @@
     sources: 'Sources', ok: 'en ligne', ko: 'injoignable', more: 'Afficher plus', subscribe: 'S\'abonner',
     rss: 'Mon flux RSS IA & cyber', opml: 'Toutes les sources (OPML, pour Feedly / Inoreader)',
     ess: 'L\'ESSENTIEL', why: 'Pourquoi c\'est important :', orig: 'Titre d\'origine', pending: 'Synthèse en préparation — extrait d\'origine :',
-    note: 'Les synthèses sont rédigées par IA (GitHub Models) à partir de chaque article, en français et en anglais — la source d\'origine fait foi.',
+    note: 'Fiches « L\'essentiel » rédigées automatiquement par un modèle d\'IA libre (Qwen 2.5) à partir de chaque article — la source d\'origine fait foi. Les articles les plus récents reçoivent leur fiche dans l\'heure.',
     count: (n, w) => `${n} éléments · ${w} derniers jours`, ago: m => m < 60 ? `il y a ${m} min` : `il y a ${Math.round(m / 60)} h`,
   };
 
@@ -81,7 +82,7 @@
       <div class="vl-src">// ${esc(a.source)}${a.langue === 'fr' ? ' · FR' : ' · EN'}</div>
       ${s && etrangere && titre !== a.titre ? `<div class="vlv-orig" title="${T.orig}">« ${esc(a.titre)} »</div>` : ''}
       ${s ? blocEssentiel(s)
-          : a.resume ? `${etrangere ? `<div class="vlv-pending">${T.pending}</div>` : ''}<p class="vl-txt">${esc(a.resume)}</p>` : ''}
+          : a.resume ? `${etrangere && T.pending ? `<div class="vlv-pending">${T.pending}</div>` : ''}<p class="vl-txt">${esc(a.resume)}</p>` : ''}
       ${cves ? `<div class="vlv-cves">${cves}</div>` : ''}
     </a>`;
   }
@@ -128,7 +129,7 @@
       </div>
       <input class="vlv-search" type="search" placeholder="${T.search}" value="${esc(filtre)}" aria-label="${T.search}">
       <div class="vlv-count">${T.count(items.length, data.fenetre_jours)}</div>
-      ${data.compteurs.syntheses ? `<div class="vlv-note">✦ ${T.note}</div>` : ''}
+      ${data.compteurs.syntheses && T.note ? `<div class="vlv-note">✦ ${T.note}</div>` : ''}
       <div class="vl-grid vlv-grid">
         ${items.length ? items.slice(0, limite).map(i => i.k ? carteKev(i.k) : carteArticle(i.a)).join('') : `<p class="vlv-empty">${T.none}</p>`}
       </div>
