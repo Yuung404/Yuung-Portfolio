@@ -26,7 +26,7 @@ concurrency:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,27 +36,27 @@ jobs:
         run: python -m unittest outils/test_veille.py -v
       - name: Récupérer les flux et archiver
         run: python outils/veille.py
-      # Modèle d'IA libre (Qwen 2.5, 3 milliards de paramètres) servi par Ollama dans un conteneur Docker.
-      # Le modèle (environ 2 Go) est gardé en cache entre deux exécutions pour ne pas le retélécharger.
+      # Modèle d'IA libre (Gemma 3 de Google, 4 milliards de paramètres) servi par Ollama dans un conteneur Docker.
+      # Le modèle (environ 3 Go) est gardé en cache entre deux exécutions pour ne pas le retélécharger.
       - name: Récupérer le modèle d'IA depuis le cache
         uses: actions/cache@v4
         with:
           path: ~/ollama
-          key: ollama-qwen2.5-3b-v1
+          key: ollama-gemma3-4b-v1
       - name: Démarrer le modèle d'IA (Ollama)
         continue-on-error: true    # si le modèle ne démarre pas, la veille est publiée quand même
         run: |
           mkdir -p ~/ollama
           docker run -d --name ollama -p 127.0.0.1:11434:11434 -v ~/ollama:/root/.ollama ollama/ollama:0.6.8
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/version && break; sleep 2; done
-          docker exec ollama ollama pull qwen2.5:3b
+          docker exec ollama ollama pull gemma3:4b
           sudo chmod -R a+rX ~/ollama  # pour que le cache puisse relire les fichiers écrits par le conteneur
       - name: Résumer les nouveaux articles
         run: python outils/synthese.py
         continue-on-error: true
         env:
-          VEILLE_MODELE: qwen2.5:3b
-          VEILLE_BUDGET: '900'       # 15 minutes de résumés au plus ; la suite à l'heure suivante
+          VEILLE_MODELE: gemma3:4b
+          VEILLE_BUDGET: '1500'      # 25 minutes de résumés au plus ; la suite à l'heure suivante
       - name: Enregistrer si quelque chose a changé
         run: |
           git config user.name  "veille-bot"

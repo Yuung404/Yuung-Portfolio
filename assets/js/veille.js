@@ -32,7 +32,7 @@
     sources: 'Sources', ok: 'en ligne', ko: 'injoignable', more: 'Afficher plus', subscribe: 'S\'abonner',
     rss: 'Mon flux RSS IA & cyber', opml: 'Toutes les sources (OPML, pour Feedly / Inoreader)',
     ess: 'L\'ESSENTIEL', why: 'Pourquoi c\'est important :', orig: 'Titre d\'origine', pending: 'Synthèse en préparation — extrait d\'origine :',
-    note: 'Fiches « L\'essentiel » rédigées automatiquement par un modèle d\'IA libre (Qwen 2.5) à partir de chaque article — la source d\'origine fait foi. Les articles les plus récents reçoivent leur fiche dans l\'heure.',
+    note: 'Fiches « L\'essentiel » rédigées automatiquement par un modèle d\'IA libre (Gemma 3) à partir de chaque article — la source d\'origine fait foi. Les articles les plus récents reçoivent leur fiche dans l\'heure.',
     count: (n, w) => `${n} éléments · ${w} derniers jours`, ago: m => m < 60 ? `il y a ${m} min` : `il y a ${Math.round(m / 60)} h`,
   };
 
