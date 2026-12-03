@@ -2,6 +2,571 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T19:21:39+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T17:43:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "lien": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T17:24:41+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T17:04:49+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-03T16:52:52+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique.…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "lien": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T16:51:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "lien": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T16:04:12+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "lien": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T14:14:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "lien": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T14:13:09+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "lien": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T13:51:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T13:30:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-03T13:17:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T12:34:55+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "lien": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T12:23:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "lien": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T12:13:50+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Patches Take Weeks, Here's What to Do Until Then",
+   "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T12:03:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T12:01:49+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "UK announces ransomware payment ban for public sector orgs",
+   "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T11:33:14+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "lien": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T10:54:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "lien": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T10:32:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities,…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T10:20:08+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T09:33:45+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-137330"
+   ],
+   "resume": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "lien": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-03T09:29:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T09:08:34+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-03T09:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T08:56:46+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-03T07:25:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T07:03:36+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T06:44:42+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-136858"
+   ],
+   "resume": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-03T05:44:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T22:32:39+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "lien": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-02T21:57:23+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T21:06:22+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "New TZRat Android malware silently livestreams victims’ screens",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T20:57:23+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-02T20:53:15+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T19:30:57+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells.…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titre": "Foxconn confirms security breach after hackers demand $15 million",
+   "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-02T19:28:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15…",
+   "archive_le": "2026-12-03T19:36:11+00:00"
+  },
+  {
    "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
    "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
    "source": "BleepingComputer",

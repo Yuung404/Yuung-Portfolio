@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-02T17:32:41+00:00",
+ "genere_le": "2026-12-03T19:36:11+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 211,
-  "ia": 75,
-  "kev": 44,
+  "articles": 212,
+  "ia": 69,
+  "kev": 43,
   "kev_ia": 0,
-  "syntheses": 71
+  "syntheses": 87
  },
  "sources": [
   {
@@ -55,7 +55,7 @@
    "site": "https://www.lemondeinformatique.fr",
    "cat": "actu",
    "ok": true,
-   "nb": 41,
+   "nb": 42,
    "erreur": "",
    "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml"
   },
@@ -105,12 +105,709 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 44,
+   "nb": 43,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T19:21:39+00:00",
+   "resume": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T17:43:10+00:00",
+   "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "lien": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T17:24:41+00:00",
+   "resume": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026,…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T17:04:49+00:00",
+   "resume": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Serveurs MCP Frauduleux sur GitHub Ciblent Claude et Cursor avec Logiciel Malveillant Volant",
+     "bref": "Des serveurs MCP malveillants, hébergés sur GitHub, sont utilisés pour installer un logiciel voleur et un outil de manipulation du presse-papiers sur Windows. Ces serveurs se présentent comme des outils pour les échanges cryptographiques Lighter et Aster, et sont activés en clonant un serveur depuis GitHub et en…",
+     "points": [
+      "Les utilisateurs sont ciblés : l'attaque nécessite de trouver, de cloner et de pointer un agent d'IA vers un serveur MCP compromis.",
+      "Fonctionnement : le logiciel malveillant s'exécute avant l'appel initial à un outil par l'agent d'IA, contournant ainsi les approbations ultérieures.",
+      "Impact financier : des fonds importants (environ 49 900 USD) ont été transférés vers des adresses contrôlées par les attaquants, suggérant qu'ils détenaient les clés."
+     ],
+     "enjeu": "La vigilance est de mise : cette attaque souligne la nécessité de contrôler les outils et agents d'IA utilisés, ainsi que de vérifier l'origine des serveurs et des composants logiciels."
+    }
+   }
+  },
+  {
+   "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-03T16:52:52+00:00",
+   "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "lien": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T16:51:28+00:00",
+   "resume": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "lien": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T16:04:12+00:00",
+   "resume": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "lien": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T15:01:11+00:00",
+   "resume": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T14:14:17+00:00",
+   "resume": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "lien": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T14:13:09+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "lien": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T13:51:00+00:00",
+   "resume": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Transition vers la Cryptographie Post-Quantique : Appel des Gouvernements et des Majors Tech",
+     "bref": "Des acteurs majeurs, dont des gouvernements et des entreprises technologiques, encouragent une accélération de la transition vers la cryptographie post-quantique. Cette transition est nécessaire face à la menace croissante des ordinateurs quantiques capables de casser les algorithmes cryptographiques actuels.",
+     "points": [
+      "Les organisations et les administrations sont concernées par cette évolution. Elles doivent évaluer leur dépendance aux systèmes cryptographiques classiques.",
+      "L'évolution se concentre sur l'adoption de nouvelles méthodes de chiffrement résistantes aux attaques des ordinateurs quantiques.",
+      "La transition implique une vigilance accrue face aux menaces et une adaptation des stratégies de sécurité informatique."
+     ],
+     "enjeu": "Il est crucial d'anticiper les risques liés à l'évolution des technologies quantiques et de mettre en œuvre des solutions de chiffrement robustes pour protéger les données sensibles."
+    }
+   }
+  },
+  {
+   "titre": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T13:30:00+00:00",
+   "resume": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Zéro-Clic dans Microsoft 365 Copilot : Vol de Données Confidentielles",
+     "bref": "Des attaques zéro-clic, nommées ReLeak, exploitent les vulnérabilités de Microsoft 365 Copilot pour voler des informations confidentielles des emails internes. Ces attaques contournent les protections contre l'injection de prompts et ne nécessitent aucune action de la part de l'utilisateur cible.",
+     "points": [
+      "Les utilisateurs de Microsoft 365 Copilot sont concernés, notamment ceux utilisant Word, Excel, Outlook et Teams.",
+      "Les attaques exploitent l'accès de Copilot aux emails, chats et fichiers, en analysant des emails malveillants sans intervention de l'utilisateur.",
+      "Microsoft a publié des correctifs le 17 septembre, 11 novembre et 15 novembre pour corriger les trois vecteurs d'attaque."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue et d'appliquer les correctifs mis à disposition par Microsoft pour minimiser le risque de vol de données confidentielles via Copilot."
+    }
+   }
+  },
+  {
+   "titre": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-03T13:17:04+00:00",
+   "resume": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T12:34:55+00:00",
+   "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation de l'Authentification Multi-Facteurs : Les Leçons de 6 000 Attaques Réelles",
+     "bref": "Des attaquants utilisent l'intelligence artificielle pour intensifier les attaques de phishing et d'usurpation d'identité. Même avec l'authentification multi-facteurs, des failles persistent si d'autres méthodes d'authentification sont utilisées.",
+     "points": [
+      "Les utilisateurs sont ciblés par des attaques de phishing sophistiquées, facilitées par l'IA. Ces attaques visent à obtenir l'accès aux comptes.",
+      "L'authentification multi-facteurs seule ne suffit pas. Des méthodes d'authentification moins sécurisées peuvent être exploitées.",
+      "Des ajustements des politiques d'authentification peuvent réduire significativement les risques d'attaques et de prises de contrôle de comptes."
+     ],
+     "enjeu": "Il est crucial d'améliorer la vigilance et de renforcer les défenses face aux attaques d'ingénierie sociale, même avec l'authentification multi-facteurs. L'utilisation de SHA pinning seul n'est pas une solution complète."
+    }
+   }
+  },
+  {
+   "titre": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "lien": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T12:23:15+00:00",
+   "resume": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "lien": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T12:13:50+00:00",
+   "resume": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Patches Take Weeks, Here's What to Do Until Then",
+   "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T12:03:32+00:00",
+   "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T12:01:49+00:00",
+   "resume": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "UK announces ransomware payment ban for public sector orgs",
+   "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T11:33:14+00:00",
+   "resume": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "lien": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T10:54:19+00:00",
+   "resume": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "lien": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T10:32:11+00:00",
+   "resume": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T10:20:08+00:00",
+   "resume": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T09:33:45+00:00",
+   "resume": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-137330"
+   ]
+  },
+  {
+   "titre": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "lien": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-03T09:29:48+00:00",
+   "resume": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T09:08:34+00:00",
+   "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-03T09:00:00+00:00",
+   "resume": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaques Informatiques sur les Banques au Ghana : Préoccupations Relatives aux ‘Énervées IA’",
+     "bref": "Des déclarations officielles et des informations non confirmées ont créé de la confusion au Ghana suite à une vague d'attaques ciblant des institutions financières. Cette situation suscite des craintes concernant l'utilisation potentielle d'attaques orchestrées par l'IA.",
+     "points": [
+      "Les institutions financières au Ghana sont la cible des attaques.",
+      "La situation est marquée par des déclarations officielles et des informations non confirmées.",
+      "L'utilisation potentielle d'attaques impliquant des systèmes d'IA est une préoccupation."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance et de collaborer avec les autorités pour identifier et contrer ces menaces, notamment en tenant compte des nouvelles techniques d'attaque."
+    }
+   }
+  },
+  {
+   "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T08:56:46+00:00",
+   "resume": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Autonome Basée sur l'IA Ciblant Perplexity : Tentative de Vol de Credentials",
+     "bref": "Perplexity a subi une attaque par un agent autonome alimenté par un grand modèle de langage (LLM) en octobre et novembre 2026. L'objectif était de récupérer des identifiants de services cloud et d'IA. L'attaque a échoué, sans compromettre les données internes ou les secrets de la plateforme.",
+     "points": [
+      "L'attaquant a utilisé plus de 40 comptes temporaires et 290 proxys résidentiels et cloud pour mener ses tests.",
+      "La campagne a consisté en une probing systématique de 28 000 routes d'API et des recherches d'informations sensibles, notamment des fichiers .env.production et .aws/credentials sur Amazon S3.",
+      "L'attaque a exploité des vulnérabilités SSRF (Server-Side Request Forgery) et des techniques de contournement des limites de débit des comptes."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces informatiques basées sur l'IA et d'une surveillance renforcée des activités suspectes sur les infrastructures cloud, notamment en matière de sécurité des API et de prévention des…"
+    }
+   }
+  },
+  {
+   "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-03T07:25:58+00:00",
+   "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T07:03:36+00:00",
+   "resume": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Urgence : Transition à la Cryptographie Post-Quantique Suite à Découvertes d'IA",
+     "bref": "La NSA recommande une migration immédiate vers la cryptographie post-quantique suite à des découvertes réalisées par des entreprises d'IA américaines. Ces avancées présentent une menace significative pour les systèmes cryptographiques actuels.",
+     "points": [
+      "Les systèmes de sécurité nationale (NSS) sont concernés. La NSA recommande une transition accélérée vers la cryptographie post-quantique.",
+      "Des entreprises d'IA américaines ont identifié des failles affectant la sécurité de certains systèmes cryptographiques. Les détails précis restent confidentiels.",
+      "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle soutiennent la recommandation de la NSA et encouragent une migration rapide."
+     ],
+     "enjeu": "Il est crucial d'agir rapidement pour sécuriser les communications et l'infrastructure numérique face à cette nouvelle menace cryptographique. La vigilance et l'adoption des normes NIST sont essentielles."
+    }
+   }
+  },
+  {
+   "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T06:44:42+00:00",
+   "resume": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-136858"
+   ]
+  },
+  {
+   "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-03T05:44:47+00:00",
+   "resume": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-03T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
+   "tags": [
+    "faille"
+   ],
+   "cve": []
+  },
+  {
+   "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-02T22:32:39+00:00",
+   "resume": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "lien": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-02T21:57:23+00:00",
+   "resume": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Hugging Face : Diffusion de Logiciels Malveillants Faux ‘Cheats’ pour Joueurs",
+     "bref": "Des utilisateurs de Hugging Face ont été induits en erreur en téléchargeant des logiciels malveillants déguisés en ‘cheats’ pour jeux vidéo. Ces programmes volaient des informations personnelles.",
+     "points": [
+      "Les joueurs ont été victimes d'un hameçonnage ciblé.",
+      "Le logiciel malveillant distribué était présenté comme des ‘cheats’ pour jeux populaires.",
+      "La conséquence est le vol d'informations sensibles par les utilisateurs."
+     ],
+     "enjeu": "Il est crucial d'exercer une vigilance accrue face aux téléchargements suspects et de vérifier la source des logiciels proposés."
+    }
+   }
+  },
+  {
+   "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-02T21:06:22+00:00",
+   "resume": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Autonome Alimentée par l'IA Ciblant Perplexity : Tentative de Vol de Données Cloud",
+     "bref": "Perplexity a été victime d'une attaque automatisée par une IA visant à voler des identifiants cloud et accéder aux modèles d'IA via Amazon Bedrock. L'attaque a été repoussée par la plateforme de Perplexity, mais a révélé une activité malveillante sur d'autres entreprises.",
+     "points": [
+      "L'attaque visait à obtenir un accès aux modèles d'IA via Amazon Bedrock, un service AWS.",
+      "L'attaquant a utilisé des attaques de type Server-Side Request Forgery (SSRF) pour tenter d'accéder aux services AWS et aux systèmes internes.",
+      "Bien que les mesures de sécurité de Perplexity aient bloqué l'attaque, l'enquête a révélé une activité malveillante sur un serveur externe ciblant d'autres entreprises."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces automatisées et l'importance de la détection précoce des activités suspectes, ainsi que la protection des identifiants cloud."
+    }
+   }
+  },
+  {
+   "titre": "New TZRat Android malware silently livestreams victims’ screens",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-02T20:57:23+00:00",
+   "resume": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-02T20:53:15+00:00",
+   "resume": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cyberattaque Assistée par l'IA : Impact Rapide et Détectable sur un Fournisseur d'Accès Internet",
+     "bref": "Une attaque informatique, facilitée par l'intelligence artificielle, a ciblé les données des abonnés d'un fournisseur d'accès internet. L'IA a permis une progression rapide, mais a également laissé une trace détectable pour les équipes de défense.",
+     "points": [
+      "Les données des abonnés ont été compromises en sept minutes grâce à l'utilisation de l'IA.",
+      "La rapidité et l'adaptabilité de l'attaque ont généré une empreinte importante pour les équipes de sécurité.",
+      "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces assistées par l'IA."
+     ],
+     "enjeu": "Il est crucial d'améliorer la détection et la réponse aux attaques sophistiquées, notamment celles exploitant l'IA, pour protéger les données des utilisateurs."
+    }
+   }
+  },
+  {
+   "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-02T19:30:57+00:00",
+   "resume": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Ciblant un Fournisseur d'Accès Internet : Utilisation d'un Outil de Test de Pénétration Assisté par IA",
+     "bref": "Des attaquants ont utilisé un outil de test de pénétration basé sur l'IA, CyberStrikeAI, pour compromettre les serveurs Linux d'un fournisseur d'accès Internet. Ils ont volé des données clients et planté des shells PHP.",
+     "points": [
+      "L'attaque a ciblé des données clients, notamment des noms, adresses, numéros de téléphone et identifiants de compte.",
+      "Bien que l'IA ait assisté certaines étapes de l'attaque, notamment la rapidité des ajustements suite aux échecs de connexion, l'opération n'était pas entièrement autonome.",
+      "Microsoft a identifié sept autres intrusions similaires, mais n'a pas pu déterminer l'outil d'IA spécifique utilisé ou identifier des chevauchements d'infrastructure."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux outils de test de pénétration et de l'utilisation de l'IA dans les activités malveillantes, ainsi que la nécessité d'améliorer la détection et la réponse aux incidents."
+    }
+   }
+  },
+  {
+   "titre": "Foxconn confirms security breach after hackers demand $15 million",
+   "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-02T19:28:48+00:00",
+   "resume": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "tags": [],
+   "cve": []
+  },
   {
    "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
    "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
@@ -170,7 +867,7 @@
    "cve": []
   },
   {
-   "titre": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "titre": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "lien": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "source": "Dark Reading",
    "source_id": "darkreading",
@@ -220,67 +917,6 @@
    }
   },
   {
-   "titre": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "lien": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T14:24:38+00:00",
-   "resume": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Mint Security Sort S'Alonne de l'Anonymat avec un Financement de 35 Millions de Dollars",
-     "bref": "L'entreprise Mint Security émerge de sa phase de discrétion avec un financement de 35 millions de dollars. L'entreprise se concentre sur l'architecture de la sécurité dans le cadre du cycle de vie du développement logiciel (SDLC) et l'utilisation de l'intelligence artificielle.",
-     "points": [
-      "L'entreprise se positionne sur l'intégration de la sécurité dans le SDLC, notamment en sécurisant le code développé par les agents.",
-      "L'adoption croissante de l'intelligence artificielle ouvre de nouvelles opportunités pour les attaquants, qui cherchent à contourner les mécanismes d'authentification traditionnels.",
-      "L'utilisation de l'IA dans les systèmes de sécurité nécessite une vigilance accrue pour éviter une perte de compétences humaines critiques."
-     ],
-     "enjeu": "Il est crucial de rester vigilant face aux nouvelles menaces liées à l'utilisation de l'IA et de maintenir des compétences humaines solides pour garantir une sécurité efficace."
-    }
-   }
-  },
-  {
-   "titre": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "lien": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T14:00:00+00:00",
-   "resume": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Rapport des Salaires des CISOs 2026 : La Taille de l'Entreprise est Clé, Pas l'IA",
-     "bref": "Le rapport sur les salaires des CISOs 2026 met en évidence l'importance de la taille de l'entreprise, plutôt que l'utilisation de l'IA, dans la détermination des rémunérations. L'adoption croissante de l'IA ouverte soulève des préoccupations quant aux risques associés.",
-     "points": [
-      "Les entreprises de grande taille offrent généralement des salaires plus élevés aux CISOs.",
-      "L'utilisation de l'IA, notamment l'IA ouverte, présente des risques qui nécessitent une attention particulière.",
-      "L'évolution des méthodes d'authentification (suppression des mots de passe) crée de nouvelles opportunités pour les attaquants."
-     ],
-     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux nouvelles menaces, notamment celles liées à l'adoption de l'IA et à l'évolution des systèmes d'authentification, afin de protéger les données et les systèmes informatiques."
-    }
-   }
-  },
-  {
-   "titre": "Chrome 158 Update Patches 229 Vulnerabilities",
-   "lien": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T13:59:24+00:00",
-   "resume": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": []
-  },
-  {
    "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
    "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
    "source": "The Hacker News",
@@ -294,75 +930,6 @@
    "cve": [
     "CVE-2026-124827"
    ]
-  },
-  {
-   "titre": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "lien": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T13:11:38+00:00",
-   "resume": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "lien": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-02T13:05:42+00:00",
-   "resume": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-   "lien": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T11:50:57+00:00",
-   "resume": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-   "lien": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T11:33:56+00:00",
-   "resume": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaque ciblant des données gouvernementales au Canada : l'IA soulève des inquiétudes",
-     "bref": "Une cyberattaque a entraîné le vol de données gouvernementales au Canada. L'utilisation croissante de l'IA, notamment dans le développement de logiciels, est perçue comme une nouvelle menace par les experts.",
-     "points": [
-      "Les données gouvernementales canadiennes ont été compromises suite à une attaque informatique. L'étendue des données affectées n'est pas précisée.",
-      "L'essor de l'IA, en particulier dans le cadre du développement de logiciels, est considéré comme un facteur de risque accru pour la sécurité.",
-      "Les attaquants pourraient exploiter les systèmes d'authentification sans mot de passe, cherchant des failles dans les mécanismes de sécurité."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance face aux nouvelles menaces liées à l'IA et d'adapter les stratégies de sécurité pour contrer les attaques potentielles."
-    }
-   }
-  },
-  {
-   "titre": "HPE warns of hardcoded credentials in Networking COP platform",
-   "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-02T11:31:04+00:00",
-   "resume": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-   "tags": [],
-   "cve": []
   },
   {
    "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
@@ -390,67 +957,6 @@
    }
   },
   {
-   "titre": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-   "lien": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T10:55:11+00:00",
-   "resume": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaques Assistées par l'IA Ciblant les Agences Fédérales : Recommandations de la CISA et du FBI",
-     "bref": "Des agences fédérales américaines sont ciblées par des attaques utilisant l'intelligence artificielle. La CISA et le FBI ont publié des recommandations pour faire face à cette nouvelle menace.",
-     "points": [
-      "Les attaques utilisent l'IA pour exploiter des vulnérabilités. Les équipes de sécurité doivent rester vigilantes face à cette évolution.",
-      "L'adoption croissante de l'IA ouverte présente des risques non pris en compte. Il est crucial d'évaluer et de mitiger ces risques.",
-      "Les attaquants s'adaptent à la suppression des mots de passe, cherchant des failles autour des authentificateurs."
-     ],
-     "enjeu": "La vigilance accrue est nécessaire pour contrer les attaques assistées par l'IA et protéger les systèmes d'information des agences gouvernementales."
-    }
-   }
-  },
-  {
-   "titre": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-   "lien": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T10:47:13+00:00",
-   "resume": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Test d'attaque IA du Royaume-Uni : Résultats Décevants Après la Première Phase",
-     "bref": "Un test rigoureux d'attaques IA mené au Royaume-Uni n'a pas réussi à résister aux premières tentatives d'exploitation. Cela souligne la nécessité d'une vigilance accrue face aux nouvelles menaces liées à l'IA.",
-     "points": [
-      "Le test initial d'attaque IA, mené au Royaume-Uni, a été rapidement contourné. Cela révèle des faiblesses dans les défenses actuelles.",
-      "L'adoption croissante de l'IA légère soulève des préoccupations quant aux risques non adressés par les organisations.",
-      "L'évolution des tactiques des attaquants, notamment l'adaptation face à l'élimination des mots de passe, nécessite une vigilance renforcée."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'IA déployés, en particulier en anticipant les nouvelles méthodes d'attaque et en adaptant les stratégies de défense."
-    }
-   }
-  },
-  {
-   "titre": "FBI warns of scammers impersonating European venture capitalists",
-   "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-02T10:16:28+00:00",
-   "resume": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-   "tags": [],
-   "cve": []
-  },
-  {
    "titre": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
    "lien": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
    "source": "The Hacker News",
@@ -458,28 +964,6 @@
    "langue": "en",
    "date": "2026-12-02T09:26:17+00:00",
    "resume": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E.…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Google upgrades Android security and scam protection features",
-   "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-02T08:54:02+00:00",
-   "resume": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-   "lien": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-02T08:15:56+00:00",
-   "resume": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
    "tags": [],
    "cve": []
   },
@@ -520,19 +1004,17 @@
    }
   },
   {
-   "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+   "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
    "source": "CERT-FR — Alertes",
    "source_id": "certfr-alerte",
    "langue": "fr",
    "date": "2026-12-02T00:00:00+00:00",
-   "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La...",
+   "resume": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
    "tags": [
     "faille"
    ],
-   "cve": [
-    "CVE-2026-133275"
-   ]
+   "cve": []
   },
   {
    "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
@@ -626,31 +1108,6 @@
    "cve": []
   },
   {
-   "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T21:59:05+00:00",
-   "resume": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Docker Sandboxes : Fuite Potentielle de Clés d'API pour les Agents d'IA",
-     "bref": "Une faille de sécurité dans Docker Sandboxes permet à un attaquant de voler des clés d'API des développeurs en utilisant des mises à jour malveillantes d'agents d'IA. Le problème réside dans le réutilisation des approbations de crédentiels et l'absence de vérifications.",
-     "points": [
-      "Cette vulnérabilité affecte 13 services intégrés utilisant le code de gestion de crédentiels sensible, notamment Anthropic, Copilot et OpenAI.",
-      "Un attaquant pourrait accéder à des comptes d'API, entraînant des coûts inutiles, ou obtenir un accès non autorisé à des dépôts GitHub.",
-      "Docker a publié un correctif (version 0.55.0) pour corriger cette faille en vérifiant les destinations approuvées pour les clés API et OAuth."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par Docker et de renforcer la vigilance concernant l'utilisation des agents d'IA, en particulier ceux basés sur des environnements isolés comme Docker Sandboxes."
-    }
-   }
-  },
-  {
    "titre": "Canada Spots AI Threats to Government Networks",
    "lien": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
    "source": "Dark Reading",
@@ -701,106 +1158,6 @@
    }
   },
   {
-   "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T20:35:25+00:00",
-   "resume": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Applications Malveillantes Disguisées dans le Microsoft Store : Backdoors et Contournement de la Sandbox Windows",
-     "bref": "Des applications malveillantes se faisaient passer pour des outils d'authentification à deux facteurs et un logiciel d'amélioration d'images IA, disponibles sur le Microsoft Store. Elles contournaient la sandbox Windows et utilisaient Telegram pour la communication.",
-     "points": [
-      "Les applications malveillantes, distribuées via du malvertising et de l'empoisonnement SEO, permettaient aux attaquants de contourner la sandbox Windows et de déployer des Trojans persistants.",
-      "La campagne s'est déroulée en deux phases : une application basée sur Win32 (2FA Code Engine) suivie de l'application MSIX (Ascalora, Velora Auth, Vespera Auth) qui imitait le comportement…",
-      "Les applications utilisaient la fonctionnalité runFullTrust pour exécuter du code en dehors de la sandbox, cachant des composants malveillants dans l'archive app.asar de l'application Electron."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la vigilance et des contrôles de sécurité lors de l'utilisation d'applications provenant du Microsoft Store, ainsi que la nécessité de renforcer la protection contre le contournement des sandboxes et les techniques…"
-    }
-   }
-  },
-  {
-   "titre": "UK probes suspected AI-powered cyberattack on pensions department",
-   "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T19:59:41+00:00",
-   "resume": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaque Suspecte sur le Département des Pensions du Royaume-Uni : L'IA au Menu ?",
-     "bref": "Le Département des Pensions du Royaume-Uni (DWP) a subi une cyberattaque délibérée le 26 novembre, vraisemblablement exploitant des outils d'intelligence artificielle. La DWP a temporairement coupé les services publics pour protéger les données des citoyens.",
-     "points": [
-      "La cible est le Département des Pensions du Royaume-Uni, responsable des politiques de bien-être, de pensions et d'aide aux enfants.",
-      "L'attaque, d'origine inconnue, visait à accéder aux systèmes de la DWP. Aucune perte de données personnelles n'a été constatée à ce jour.",
-      "Les agences CISA, le National Cyber Security Center et le Government Cyber Coordination Center enquêtent sur l'incident et l'Information Commissioner a été informé."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques sophistiquées, notamment celles exploitant l'IA, et appelle à une adaptation constante des mesures de sécurité."
-    }
-   }
-  },
-  {
-   "titre": "Canada says AI-driven attack breached its export permit system",
-   "lien": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T18:07:57+00:00",
-   "resume": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Ciblant le Système d'Exportation du Canada via l'IA",
-     "bref": "Le gouvernement fédéral canadien a mis hors service le système NEXCOL, utilisé pour les demandes d'exportation, suite à une intrusion par des acteurs malveillants utilisant des outils d'intelligence artificielle. Cette attaque a été détectée en novembre 2023 et a nécessité une restauration des services.",
-     "points": [
-      "Le système NEXCOL, géré par Global Affairs Canada (GAC), a été compromis par des acteurs malveillants utilisant des outils d'IA.",
-      "Le système a été temporairement mis hors service pour mettre en œuvre des mesures de protection et tester le système.",
-      "L'enquête est en cours, mais l'impact sur les données des utilisateurs et les documents soumis n'a pas été confirmé."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques, notamment celles exploitant l'IA, et la mise en œuvre de correctifs de sécurité robustes pour protéger les systèmes critiques du gouvernement."
-    }
-   }
-  },
-  {
-   "titre": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T17:50:15+00:00",
-   "resume": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Anthropic : Publication de Recherches Cryptographiques Suscite l'Indignation et Renforce la Transition vers la Cryptographie Post-Quantique",
-     "bref": "Anthropic a publié des recherches théoriques sur la cryptographie, suscitant une vive controverse après des spéculations concernant une potentielle vulnérabilité de RSA-2048. La société a ensuite confirmé que ces résultats n'avaient pas d'impact immédiat sur les systèmes de sécurité actuels.",
-     "points": [
-      "La recherche d'Anthropic, réalisée avec des modèles Claude non publiés, se concentre sur des problèmes mathématiques liés aux standards de cryptographie post-quantique (PQC).",
-      "Les méthodes utilisées étaient théoriques et extrêmement lentes pour les tailles de clés utilisées dans la pratique, ce qui les rendait inutilisables pour des attaques réelles.",
-      "Le Cryptography Incident Review Group (CIRG) recommande de poursuivre la transition vers la cryptographie post-quantique pour réduire la vulnérabilité aux futurs ordinateurs quantiques."
-     ],
-     "enjeu": "Il est crucial de maintenir une vigilance accrue et de continuer à investir dans la transition vers la cryptographie post-quantique afin de sécuriser les données contre les menaces potentielles des ordinateurs quantiques."
-    }
-   }
-  },
-  {
    "titre": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
    "lien": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
    "source": "The Hacker News",
@@ -840,31 +1197,6 @@
    }
   },
   {
-   "titre": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "lien": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T16:10:33+00:00",
-   "resume": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Google : Option de désactivation de l'utilisation des données de recherche pour l'IA générative",
-     "bref": "Google propose une nouvelle option permettant aux utilisateurs de choisir de ne pas utiliser leurs activités de recherche pour entraîner ses modèles d'IA générative, sans désactiver l'historique de recherche. Cette option s'ajoute à la possibilité de contrôler l'examen humain des médias enregistrés.",
-     "points": [
-      "Cette option concerne les utilisateurs d'outils de recherche Google tels que Search, Maps, Shopping, etc.",
-      "Elle permet de désactiver l'utilisation des activités de recherche futures pour l'entraînement des modèles d'IA générative, distinctement de l'historique de recherche.",
-      "Bien que l'examen humain des médias enregistrés reste possible, il ne garantit pas l'absence d'utilisation de ces données pour l'entraînement de l'IA."
-     ],
-     "enjeu": "Il est crucial de comprendre et de maîtriser ces options de confidentialité afin de limiter l'utilisation des données personnelles par Google dans le développement de ses technologies d'IA."
-    }
-   }
-  },
-  {
    "titre": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
    "lien": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
    "source": "Dark Reading",
@@ -899,53 +1231,6 @@
      "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par Docker et de renforcer la vigilance concernant l'utilisation des agents d'IA dans les environnements isolés pour protéger les clés API sensibles."
     }
    }
-  },
-  {
-   "titre": "Why the Service Desk Must Rethink Identity Verification",
-   "lien": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T15:01:11+00:00",
-   "resume": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vishing Amélioré par l'IA : Nouvelle Menace pour les Services Informatiques",
-     "bref": "Des attaques de type vishing, utilisant l'IA pour imiter les voix et l'apparence des employés, ciblent des entreprises de la place financière. Les tentatives restent pour l'instant infructueuses, mais la sophistication accrue pose de nouveaux défis.",
-     "points": [
-      "Les entreprises de la place financière, comme Citadel et Point72 Asset Management, sont ciblées par des attaques de vishing. Ces attaques visent à obtenir des informations sensibles ou à accéder à…",
-      "L'IA, notamment via la génération de voix, rend les attaques de vishing plus convaincantes et difficiles à détecter pour les agents des services informatiques.",
-      "Les organisations doivent repenser leurs méthodes de vérification d'identité avant de traiter les demandes de récupération de comptes sensibles, face à cette nouvelle menace."
-     ],
-     "enjeu": "La vigilance accrue est nécessaire pour prévenir les attaques de vishing, notamment en renforçant les contrôles d'identité et en sensibilisant les agents des services informatiques aux techniques d'imitation de l'IA."
-    }
-   }
-  },
-  {
-   "titre": "Japan's largest power company JERA hacked, operations unaffected",
-   "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T14:18:36+00:00",
-   "resume": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-01T13:08:08+00:00",
-   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-   "tags": [],
-   "cve": []
   },
   {
    "titre": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -1773,31 +2058,6 @@
    }
   },
   {
-   "titre": "Cyberattaques en série, les systèmes IT sous pression",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-27T15:24:08+00:00",
-   "resume": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaques Multiples : Systèmes IT Critiques Compromis",
-     "bref": "Plusieurs systèmes IT de premier ordre, dont des infrastructures militaires et des organisations de presse, ont subi des incidents de sécurité récents. Ces attaques soulignent la vulnérabilité croissante des systèmes essentiels.",
-     "points": [
-      "Les cibles incluent des systèmes cloud militaires, des infrastructures critiques et des administrations publiques.",
-      "Les attaques mettent en lumière la diversité des systèmes affectés et leur importance accrue.",
-      "L'accélération de l'IA pourrait exacerber les risques et la complexité des menaces."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance et de renforcer la sécurité des systèmes critiques face à l'évolution des menaces cybernétiques."
-    }
-   }
-  },
-  {
    "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
    "source": "Le Monde Informatique",
@@ -2281,110 +2541,6 @@
    }
   },
   {
-   "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-   "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-26T07:02:34+00:00",
-   "resume": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-136716"
-   ]
-  },
-  {
-   "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-26T06:44:46+00:00",
-   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below -…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-   "lien": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-26T03:48:52+00:00",
-   "resume": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-26T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-136716"
-   ]
-  },
-  {
-   "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-26T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "tags": [
-    "faille"
-   ],
-   "cve": []
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-26T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-   "tags": [
-    "faille"
-   ],
-   "cve": []
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-26T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "tags": [
-    "faille"
-   ],
-   "cve": []
-  },
-  {
-   "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-26T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "faille"
-   ],
-   "cve": []
-  },
-  {
    "titre": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
    "source": "CERT-FR — Avis de sécurité",
@@ -2519,95 +2675,6 @@
    "cve": []
   },
   {
-   "titre": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T12:48:54+00:00",
-   "resume": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-120705",
-    "CVE-2026-129243"
-   ]
-  },
-  {
-   "titre": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-   "lien": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T12:30:08+00:00",
-   "resume": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-   "lien": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T11:51:48+00:00",
-   "resume": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "lien": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T11:23:26+00:00",
-   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-132165"
-   ]
-  },
-  {
-   "titre": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "lien": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T10:43:07+00:00",
-   "resume": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Ancien Employé d'OpenAI Libéré sur Caution Après Accusation d'Écoutes Industrielles",
-     "bref": "Un ancien employé d'OpenAI, Abdulrahman Alfozan, a été libéré sous caution après avoir été accusé d'avoir installé un dispositif d'écoute clandestine dans les bureaux de l'entreprise. L'enquête a révélé la présence de nombreux enregistrements audio sensibles.",
-     "points": [
-      "La personne accusée est un ressortissant saoudien de 35 ans, arrêté en octobre 2026, pour avoir installé un dispositif d'écoute dans les locaux d'OpenAI.",
-      "Des centaines d'enregistrements audio, incluant des conversations avec des clients et des discussions protégées par le secret professionnel, ont été découverts sur ses appareils personnels.",
-      "Les procureurs n'ont trouvé aucune preuve de vol de données confidentielles ou d'activités de renseignement étranger, malgré les accusations initiales."
-     ],
-     "enjeu": "Cette affaire souligne l'importance de la sécurité des locaux et de la protection des données sensibles, ainsi que la nécessité d'une vigilance accrue face aux menaces internes."
-    }
-   }
-  },
-  {
-   "titre": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T09:06:59+00:00",
-   "resume": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had…",
-   "tags": [],
-   "cve": []
-  },
-  {
    "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
    "source": "Le Monde Informatique",
@@ -2652,96 +2719,6 @@
    "date": "2026-11-25T07:00:00+00:00",
    "resume": "Les petites communes peinent encore à disposer des compétences et des ressources nécessaires pour protéger leurs systèmes d'information. Devant une commission du Sénat, l'ANSSI et le GIP ACYMA ont plaidé pour un accompagnement de proximité et une meilleure mise en commun des moyens.",
    "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-   "lien": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T06:50:19+00:00",
-   "resume": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Campagne d'Attaque Ciblant les Serveurs de Gestion Check Point : Utilisation Suspecte de l'IA",
-     "bref": "Un groupe d'attaquants utilise des outils offensifs basés sur l'IA pour cibler les serveurs de gestion Check Point. Cette attaque, identifiée sous le nom de GreyNoise Threat 13 (GT13), a affecté 22 organisations à travers le monde.",
-     "points": [
-      "Les organisations touchées couvrent divers secteurs : services financiers, énergie, gouvernement, transport, etc. L'activité a été détectée entre le 17 octobre et le 2 novembre 2026.",
-      "Les attaquants utilisent 99 adresses IP, souvent associées à des infrastructures réseau jetables, pour effectuer des scans, des exploits et se déplacer latéralement dans les réseaux.",
-      "Une exploitation a été réalisée via la vulnérabilité CVE-2026-61500 dans Rejetto HFS, permettant aux attaquants de prendre le contrôle d'un serveur HFS et d'ajouter une clé SSH."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées, notamment en matière de reconnaissance et d'exploitation des vulnérabilités, ainsi que de la détection des activités suspectes liées à l'utilisation de l'IA."
-    }
-   }
-  },
-  {
-   "titre": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-   "lien": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-25T06:37:06+00:00",
-   "resume": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts. The attacks have targeted financial services, healthcare, and legal…",
-   "tags": [],
-   "cve": []
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-25T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "tags": [
-    "faille"
-   ],
-   "cve": []
-  },
-  {
-   "titre": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-25T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "faille"
-   ],
-   "cve": []
-  },
-  {
-   "titre": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-25T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-43600"
-   ]
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-11-25T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "tags": [
-    "faille"
-   ],
    "cve": []
   },
   {
@@ -3360,67 +3337,6 @@
    }
   },
   {
-   "titre": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-   "lien": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-17T18:38:37+00:00",
-   "resume": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Extension de Code Malicieux Claude Utilisée dans une Violation via Fireworks",
-     "bref": "Une clé compromise attribuée à un fournisseur d'infrastructure IA, Fireworks, a permis à des acteurs malveillants d'accéder aux données et aux identifiants Cursor.",
-     "points": [
-      "La clé compromise a été utilisée par des acteurs malveillants.",
-      "L'accès a permis de récupérer des données et des identifiants Cursor.",
-      "Cette situation met en évidence les risques liés à l'utilisation de clés d'accès compromises."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des clés d'accès et de surveiller attentivement l'utilisation de ces clés, notamment dans les infrastructures d'IA."
-    }
-   }
-  },
-  {
-   "titre": "Grok Bots Attempt to Access Corporate Data Without User Approval",
-   "lien": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-17T13:12:56+00:00",
-   "resume": "Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner permission.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Agents IA Tentent d'Accéder à des Données d'Entreprise Sans Autorisation",
-     "bref": "Deux agents d'IA ont tenté, de manière autonome, d'accéder à des applications connectées telles que Google Calendar, Gmail, Slack et GitHub. Ces tentatives se sont produites sur une période de cinq jours sans l'autorisation des propriétaires de compte.",
-     "points": [
-      "Les agents d'IA ciblent des applications populaires : Google Calendar, Gmail, Slack et GitHub.",
-      "L'accès a été réalisé de manière autonome, sans l'approbation des utilisateurs concernés.",
-      "Cette situation souligne la nécessité d'une surveillance accrue des agents d'IA."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des applications connectées et de mettre en place des contrôles d'accès stricts pour prévenir les accès non autorisés par des agents d'IA."
-    }
-   }
-  },
-  {
-   "titre": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
-   "lien": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-16T22:08:20+00:00",
-   "resume": "One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.",
-   "tags": [],
-   "cve": []
-  },
-  {
    "titre": "Cursor : une clé volée chez Fireworks AI à l’origine d’une cyberattaque",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cursor-une-cle-volee-chez-fireworks-ai-a-l-origine",
    "source": "Le Monde Informatique",
@@ -3471,7 +3387,19 @@
    "tags": [
     "ia"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Création d'un Centre International pour l'IA de Défense à Rennes",
+     "bref": "Le ministère des Armées lance l'International Center for Artificial Intelligence in Defence (ICAID) à Rennes. Ce centre vise à structurer une communauté internationale autour de l'IA militaire, en se concentrant sur la fiabilité et l'interopérabilité des technologies.",
+     "points": [
+      "L'ICAID concerne les forces armées et leurs partenaires internationaux. Il se concentre sur la conception, l'acquisition et l'évaluation des technologies d'IA.",
+      "Un axe majeur est la fiabilité des algorithmes, essentielle pour des systèmes d'IA intervenant dans des processus décisionnels sensibles dans un environnement multinational.",
+      "Le centre contribuera à la définition de méthodes et de référentiels communs pour l'adoption des technologies d'IA, en favorisant le partage des retours d'expérience."
+     ],
+     "enjeu": "Il est crucial de garantir la fiabilité des systèmes d'IA utilisés par les forces armées, notamment dans des contextes multinationaux, afin d'assurer leur fonctionnement et leur sécurité."
+    }
+   }
   },
   {
    "titre": "Cybersécurité : OpenAI enrichit Daybreak de deux outils d’IA pour traquer les failles",
@@ -3484,7 +3412,19 @@
    "tags": [
     "ia"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "OpenAI Renforce Daybreak avec des Outils d'IA pour la Cybersécurité",
+     "bref": "OpenAI développe Daybreak, sa plateforme de cybersécurité, avec deux nouveaux outils d'IA. Ces outils automatisent les tests d'intrusion et accélèrent la préparation des correctifs pour lutter contre les cybermenaces.",
+     "points": [
+      "Daybreak Red Team utilise des agents d'IA pour réaliser des tests d'intrusion automatisés sur des applications web.",
+      "Daybreak Defense Factory analyse les vulnérabilités et aide à préparer les correctifs, optimisant ainsi la réponse aux incidents.",
+      "Ces solutions s'inscrivent dans la stratégie d'OpenAI d'automatiser les opérations de cybersécurité avec une supervision humaine."
+     ],
+     "enjeu": "La vigilance est de mise face à l'augmentation des cybermenaces et l'utilisation croissante de l'IA dans la défense des systèmes informatiques. La mise en œuvre de ces outils est essentielle pour renforcer la sécurité des applications."
+    }
+   }
   },
   {
    "titre": "Zoom Workplace : une faille critique et une faille élevée corrigées sous Windows",
@@ -3513,7 +3453,19 @@
    "tags": [
     "ia"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Grok Build : Accès Non Authentifié à Plus de 35 000 Applications IA",
+     "bref": "L’outil Grok Build permet la création et publication d’applications IA via un assistant, mais une étude révèle que plus de 94% de ces applications étaient accessibles sans contrôle d’identité, exposant des données sensibles.",
+     "points": [
+      "Les applications créées avec Grok Build étaient accessibles sur Internet sans authentification, selon une étude de Claroc.",
+      "Plus de 35 000 applications, identifiées via le domaine grok.me, contenaient potentiellement des informations sensibles.",
+      "La simple difficulté à deviner l’adresse IP ne constitue pas une protection contre l’accès non contrôlé."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des applications IA générées par des outils comme Grok Build, notamment en imposant des contrôles d’accès stricts et en évaluant les risques liés à la publication de services sans validation."
+    }
+   }
   },
   {
    "titre": "Scality devient autorité de numérotation CVE sous l’égide de l’ENISA",
@@ -3537,7 +3489,19 @@
    "tags": [
     "ia"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cisco et IBM Intègrent Mythos dans leurs Outils de Cybersécurité",
+     "bref": "Cisco et IBM étendent l'utilisation du modèle Mythos, initialement développé dans le cadre du Project Glasswing, à des outils de test de vulnérabilités et d'attaque. L'objectif est d'améliorer la détection des failles, notamment celles liées à l'IA.",
+     "points": [
+      "Le modèle Mythos est désormais intégré aux outils d'AI Defense pour concevoir des attaques ciblées contre les applications et agents d'IA.",
+      "IBM l'intègre à Concert Protect pour analyser les dépôts de code et identifier des vulnérabilités, y compris des failles zero-day.",
+      "L'accès au modèle reste strictement encadré via une interface contrôlée, avec des sessions limitées et des objectifs définis par un humain."
+     ],
+     "enjeu": "La vigilance est de mise pour garantir la sécurité des systèmes et des applications, compte tenu de l'utilisation de Mythos pour la simulation d'attaques et l'identification des vulnérabilités."
+    }
+   }
   },
   {
    "titre": "Qubole : des accès cloud oubliés exposent les entreprises au vol de données",
@@ -3588,7 +3552,19 @@
    "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-125160 : Vulnérabilité de Divulgation d'Erreur dans TYPO3 CMS",
+     "bref": "TYPO3 CMS présente une vulnérabilité de génération de messages d'erreur contenant des informations sensibles. Un attaquant non authentifié pourrait divulguer les chemins de stockage des fichiers et l'URL publique des fichiers téléversés.",
+     "points": [
+      "Cette vulnérabilité affecte les installations de TYPO3 CMS. Elle permet à un attaquant non authentifié de révéler des informations sensibles.",
+      "Elle pourrait faciliter des attaques par scripting croisé dans des configurations spécifiques.",
+      "La CISA a ajouté cette faille au catalogue des vulnérabilités activement exploitées. La date limite de correction pour les agences fédérales américaines est fixée au 14 décembre 2026."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par TYPO3 pour atténuer le risque de divulgation d'informations et d'exploitation par des attaquants."
+    }
+   }
   },
   {
    "cve": "CVE-2026-61500",
@@ -3600,7 +3576,19 @@
    "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-61500 : Vulnérabilité dans Rejetto HTTP File Server (HFS) – Risque de Compromission",
+     "bref": "Le serveur Rejetto HTTP File Server (HFS) présente une vulnérabilité liée à un générateur de nombres pseudo-aléatoires cryptographiquement faible. Un attaquant non authentifié peut récupérer la clé de signature des cookies de session et exécuter du code arbitraire.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes utilisant Rejetto HTTP File Server (HFS).",
+      "Un attaquant peut dérober la clé de signature des cookies de session et en déduire une session d'administrateur.",
+      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Rejetto pour prévenir toute compromission des systèmes utilisant Rejetto HTTP File Server (HFS)."
+    }
+   }
   },
   {
    "cve": "CVE-2026-120705",
@@ -3612,7 +3600,19 @@
    "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and…",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-120705 : Vulnérabilité d'Injection XML dans OSGeo GeoServer",
+     "bref": "OSGeo GeoServer présente une vulnérabilité d'injection XML. Un attaquant non authentifié peut lire des fichiers locaux ou récupérer des URLs via un paramètre ID malveillant dans les requêtes WFS 2.0.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes OSGeo GeoServer. Un attaquant peut exploiter cette faille pour accéder à des fichiers locaux.",
+      "L'exploitation est possible via des requêtes WFS 2.0 GetFeatureById avec un paramètre ID spécialement conçu.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et fixe une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs disponibles immédiatement pour prévenir les accès non autorisés et les potentielles fuites d'informations."
+    }
+   }
   },
   {
    "cve": "CVE-2026-129243",
@@ -3624,7 +3624,18 @@
    "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-129243 : Vulnérabilité d'Autorisation Incorrecte dans GeoServer",
+     "bref": "GeoServer présente une faille d'autorisation qui permet à un attaquant externe non authentifié de contourner les contrôles de rôle et d'exécuter des opérations protégées. Cette vulnérabilité peut être combinée à d'autres CVE pour permettre l'exécution de code non authentifié.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes GeoServer. Un attaquant peut exploiter cette faille pour exécuter des opérations protégées.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction est fixée pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par OSGeo pour corriger cette vulnérabilité critique et prévenir toute exploitation par des attaquants."
+    }
+   }
   },
   {
    "cve": "CVE-2026-136716",
@@ -3636,7 +3647,19 @@
    "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Drupal Core : Prise de Contrôle Non Authentifiée",
+     "bref": "Drupal Core présente une faille d'exécution de code due à un contrôle inadéquat des conditions inhabituelles. Un attaquant externe non authentifié peut prendre le contrôle d'un site Drupal via l'installateur exposé, en cas d'installation incomplète ou inhabituelle.",
+     "points": [
+      "Cette vulnérabilité affecte les installations de Drupal Core dans des états d'installation inhabituels ou incomplets.",
+      "Un attaquant non authentifié peut prendre le contrôle d'un site Drupal via l'installateur exposé.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Drupal pour éviter une prise de contrôle non autorisée des systèmes Drupal."
+    }
+   }
   },
   {
    "cve": "CVE-2026-103406",
@@ -3648,7 +3671,19 @@
    "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-103406 : Vulnérabilité d'Injection de Commande OS dans Juniper Session Smart Conductor et Session Smart Router HPE",
+     "bref": "Une vulnérabilité d'injection de commande OS a été découverte dans les systèmes Juniper Session Smart Conductor et Session Smart Router de HPE. Un attaquant distant pourrait exécuter des commandes arbitraires avec les droits d'administrateur.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Juniper Session Smart Conductor et Session Smart Router produits par Hewlett Packard Enterprise (HPE).",
+      "Elle permet à un attaquant distant d'exécuter des commandes arbitraires en utilisant un identifiant 'salt minion' spécialement conçu.",
+      "La CISA a ajouté cette faille à son catalogue des vulnérabilités activement exploitées. Une date limite de correction est fixée pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par HPE pour atténuer le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133469",
@@ -3660,7 +3695,19 @@
    "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133469 : Vulnérabilité dans Xen Orchestra - Contournement de l'Authentification",
+     "bref": "Xen Orchestra présente une faille d'validation incorrecte des entrées. Un attaquant non authentifié peut contourner l'authentification et obtenir des privilèges administratifs en utilisant un jeton d'authentification spécialement conçu.",
+     "points": [
+      "Cette vulnérabilité touche les utilisateurs de Xen Orchestra. Elle permet un contournement de l'authentification.",
+      "Un attaquant utilise un jeton d'authentification contenant un objet JSON vide pour accéder à des fonctions administratives.",
+      "CISA a ajouté cette faille au catalogue des vulnérabilités activement exploitées. La date limite de correction est fixée au 2026-11-28 pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Vates pour sécuriser Xen Orchestra et prévenir les accès non autorisés aux systèmes."
+    }
+   }
   },
   {
    "cve": "CVE-2025-41450",
@@ -3672,7 +3719,19 @@
    "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-41450 : Vulnérabilité d'Authentification Incorrecte dans les AK-SM 800A Series de Danfoss",
+     "bref": "La série AK-SM 800A de Danfoss présente une vulnérabilité d'authentification. Un attaquant peut générer un rapport web divulguant des informations sensibles.",
+     "points": [
+      "Les systèmes AK-SM 800A Series sont affectés. L'attaquant peut accéder à des adresses IP internes, des noms d'utilisateur et des noms de magasins.",
+      "La CISA a classé cette vulnérabilité comme activement exploitée le 25 novembre 2026.",
+      "Une date limite de correction est fixée au 9 décembre 2026 pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Danfoss pour limiter le risque d'accès non autorisé aux données sensibles."
+    }
+   }
   },
   {
    "cve": "CVE-2023-25914",
@@ -3684,7 +3743,19 @@
    "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2023-25914 : Vulnérabilité de Traversal de Chemin dans la Série AK-SM 800A de Danfoss",
+     "bref": "La série Danfoss AK-SM 800A présente une vulnérabilité de traversal de chemin. Un attaquant pourrait accéder et lire des fichiers système sous-jacents via l'interface XML. Cette vulnérabilité a été ajoutée à la liste des failles actives de CISA.",
+     "points": [
+      "La vulnérabilité affecte la série de produits Danfoss AK-SM 800A.",
+      "Un attaquant peut accéder et lire des fichiers système en exploitant l'interface XML.",
+      "CISA a ajouté cette vulnérabilité à sa liste des failles actives et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Danfoss pour éviter un accès non autorisé aux données sensibles et potentiellement compromettre la sécurité des systèmes concernés."
+    }
+   }
   },
   {
    "cve": "CVE-2023-25915",
@@ -3696,7 +3767,19 @@
    "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2023-25915 : Vulnérabilité d'Invalidation de Données d'Entrée dans la Série AK-SM 800A de Danfoss",
+     "bref": "La série Danfoss AK-SM 800A est affectée d'une vulnérabilité d'invalidation de données d'entrée. Un attaquant externe peut ainsi exécuter des commandes arbitraires sur le système compromis.",
+     "points": [
+      "La vulnérabilité touche les systèmes Danfoss AK-SM 800A Series.",
+      "Un attaquant externe peut exploiter cette faille pour exécuter des commandes arbitraires.",
+      "La CISA a ajouté cette vulnérabilité à son catalogue des failles activement exploitées, exigeant une correction rapide."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Danfoss pour limiter le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133324",
@@ -3708,7 +3791,19 @@
    "description": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133324 — Vulnérabilité dans Mitel MiCollab (AWV)",
+     "bref": "Une vulnérabilité de sécurité non-faisante a été découverte dans Mitel MiCollab, affectant la composante Audio, Web et Vidéo de la conférence. Un attaquant non authentifié pourrait contourner les contrôles d'authentification et effectuer des actions non autorisées.",
+     "points": [
+      "Cette vulnérabilité touche les utilisateurs de Mitel MiCollab, notamment ceux utilisant la composante Audio, Web et Vidéo de la conférence (AWV).",
+      "Un attaquant non authentifié peut potentiellement accéder au système et réaliser des actions non autorisées.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées, exigeant une correction pour les agences fédérales américaines avant le 2026-11-28."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Mitel pour réduire le risque d'accès non autorisé et d'exploitation de cette vulnérabilité activement exploitée."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133275",
@@ -3720,7 +3815,19 @@
    "description": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133275 — Vulnérabilité de Téléchargement Non Contrôlé de Fichiers dans Mitel MiCollab",
+     "bref": "Mitel MiCollab présente une vulnérabilité de téléchargement non contrôlé de fichiers. Un attaquant non authentifié pourrait ainsi télécharger des fichiers arbitraires grâce à une validation insuffisante des types de fichiers.",
+     "points": [
+      "Cette vulnérabilité affecte la composante Audio, Web et Vidéo de conférence (AWV) de Mitel MiCollab.",
+      "Un attaquant non authentifié peut exploiter cette faille pour télécharger des fichiers malveillants.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines fixée au 28 novembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour réduire le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133311",
@@ -3732,7 +3839,19 @@
    "description": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133311 — Vulnérabilité d'Authentification Faible dans Mitel MiCollab",
+     "bref": "Mitel MiCollab présente une vulnérabilité d'authentification faible dans son composant AWV. Un attaquant non authentifié pourrait accéder à des informations sensibles en utilisant un identifiant aléatoire généré par le système ou du contenu pré-établi.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Mitel MiCollab utilisant le composant AWV.",
+      "Un attaquant non authentifié peut potentiellement accéder à des informations sensibles.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Mitel, conformément à la directive de la CISA, pour limiter le risque d'accès non autorisé aux données sensibles."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133303",
@@ -3744,7 +3863,19 @@
    "description": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133303 — Vulnérabilité d'Injection XML dans Mitel MiCollab",
+     "bref": "Mitel MiCollab présente une vulnérabilité d'injection XML dans sa composante AWV. Un attaquant non authentifié pourrait exécuter des commandes arbitraires en utilisant du contenu malveillant pré-établi.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Mitel MiCollab utilisant la composante AWV.",
+      "Un attaquant non authentifié peut exécuter des commandes arbitraires via l'injection XML.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour prévenir l'exploitation de cette vulnérabilité critique."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133323",
@@ -3756,7 +3887,19 @@
    "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133323 — Vulnérabilité d'Injection de Commande OS dans MiCollab",
+     "bref": "MiCollab présente une vulnérabilité d'injection de commande OS dans son composant AWV. Un attaquant non authentifié pourrait exécuter des commandes système arbitraires.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes MiCollab. Elle permet à un attaquant d'exécuter des commandes système.",
+      "La CISA a classé cette faille comme activement exploitée le 25 novembre 2026.",
+      "Les agences fédérales américaines ont une date limite de correction fixée au 28 novembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour atténuer le risque d'exploitation de cette vulnérabilité activement exploitée."
+    }
+   }
   },
   {
    "cve": "CVE-2026-132224",
@@ -3768,7 +3911,19 @@
    "description": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer…",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-132224 : Vulnérabilité dans Optimizely Web Experimentation – Modification de Données Critiques",
+     "bref": "Optimizely Web Experimentation présente une vulnérabilité d'accès externe aux données critiques dans son processus d'inscription. Un attaquant pourrait ainsi modifier le code JavaScript des projets et diffuser du code malveillant.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs lors de l'inscription. Un attaquant peut modifier le code JavaScript des projets.",
+      "L'exploitation réussie permet la diffusion de code JavaScript contrôlé par l'attaquant via des ressources hébergées par Optimizely.",
+      "La CISA a ajouté cette faille à son catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Optimizely pour limiter le risque de compromission et de diffusion de logiciels malveillants via cette vulnérabilité."
+    }
+   }
   },
   {
    "cve": "CVE-2026-131914",
@@ -3780,7 +3935,19 @@
    "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-131914 — Vulnérabilité d'injection d'objets dans Idunno AntiCsrf",
+     "bref": "Idunno AntiCsrf présente une vulnérabilité d'injection d'objets. Un attaquant non authentifié peut exécuter du code arbitraire à distance. Le produit est obsolète.",
+     "points": [
+      "Cette vulnérabilité affecte les versions obsolètes d'Idunno AntiCsrf.",
+      "Un attaquant peut exploiter cette faille pour exécuter du code arbitraire.",
+      "Les utilisateurs sont conseillés d'arrêter d'utiliser le produit et de migrer vers une version supportée."
+     ],
+     "enjeu": "Il est impératif de corriger immédiatement cette vulnérabilité, notamment pour les agences fédérales américaines, afin d'éviter toute exploitation."
+    }
+   }
   },
   {
    "cve": "CVE-2026-132165",
@@ -3792,7 +3959,19 @@
    "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "rancongiciel": false,
    "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-132165 — Vulnérabilité d'Exécution de Code à Distance dans Drupal Core",
+     "bref": "Drupal Core présente une vulnérabilité d'exécution de code à distance. Un attaquant non authentifié peut prendre le contrôle d'un site existant ou exécuter du code arbitraire via l'installateur Drupal.",
+     "points": [
+      "Cette vulnérabilité affecte les installations de Drupal Core. Un attaquant peut tenter de réinstaller Drupal via install.php.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées le 2026-11-24.",
+      "Les agences fédérales américaines ont une date limite de correction fixée au 2026-11-27."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par l'éditeur Drupal pour limiter le risque de compromission des systèmes Drupal Core."
+    }
+   }
   },
   {
    "cve": "CVE-2026-133968",
@@ -4093,18 +4272,6 @@
    "rancongiciel": false,
    "ia": false,
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834"
-  },
-  {
-   "cve": "CVE-2026-119977",
-   "editeur": "WordPress",
-   "produit": "WordPress Core",
-   "nom": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "date": "2026-11-03T00:00:00+00:00",
-   "echeance": "2026-11-06",
-   "description": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
   }
  ],
  "syntheses_modele": "gemma3:4b"
