@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+
+<head>
+  <meta charset="UTF-8"><meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groupe Bayard Internship — Portfolio BTS SIO</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+  <div id="cur-ring"></div>
+  <div id="cur-dot"></div>
+  <canvas id="mx-canvas"></canvas>
+  <div id="mx-vignette"></div>
+  <div id="mx-grid"></div>
+  <div class="hud tl">SYS::EN<br><span class="hb">INTERNSHIP</span></div>
+  <div class="hud tr"><span id="hud-clock">00:00:00</span><br><span class="hb">ONLINE</span></div>
+  <div class="hud bl">NANTERRE::92</div>
+  <div class="hud br"><span id="hud-scan">SCAN::0000</span></div>
+  <nav id="main-nav"></nav>
+
+  <!-- Visionneur PDF -->
+  <div id="pdf-modal">
+    <div class="pdf-bar">
+      <span class="pdf-name" id="pdf-name">Document</span>
+      <button class="pdf-close" onclick="closePDF()">✕ CLOSE</button>
+    </div>
+    <iframe id="pdf-frame" title="PDF"></iframe>
+  </div>
+
+  <div class="page-content page-wrap">
+    <div class="wrap" style="padding-bottom:80px;">
+
+      <div
+        style="margin-top:24px;margin-bottom:36px;font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g7);">
+        <a href="experience.html" style="color:var(--g6);text-decoration:none;">← BACK TO CAREER</a>
+      </div>
+
+      <div class="sec-hd rv">
+        <span class="sec-tag">// BTS SIO YEAR 1 INTERNSHIP — CYBERSECURITY</span>
+        <h2 class="sec-title">GROUPE BAYARD</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="pj-section rv" style="margin-top:8px;">
+        <div class="pj-meta">
+          <div class="card pj-meta-item">
+            <span class="pj-meta-lbl">// STATUS</span>
+            <span class="pj-status st-success">✓ COMPLETED</span>
+          </div>
+
+          <div class="card pj-meta-item">
+            <span class="pj-meta-lbl">// DURATION</span>
+            <span class="pj-meta-val">June 15 — July 17, 2026</span>
+          </div>
+
+          <div class="card pj-meta-item">
+            <span class="pj-meta-lbl">// COMPANY</span>
+            <span class="pj-meta-val">Groupe Bayard — Cybersecurity Team, IT Department</span>
+          </div>
+
+          <div class="card pj-meta-item">
+            <span class="pj-meta-lbl">// ROLE</span>
+            <span class="pj-meta-val">Cybersecurity Technician</span>
+          </div>
+
+          <div class="card pj-meta-item">
+            <span class="pj-meta-lbl">// CONTEXT</span>
+            <span class="pj-meta-val">BTS SIO year 1 internship (5th largest press group in France, 200+ websites)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pj-section rv">
+        <h3>MISSIONS COMPLETED</h3>
+        <p style="line-height:2;">
+          ▸ Active Directory user account review: consolidation and normalization of about 740 accounts across roughly 70 groups, cross-group duplicate detection, automated diagnostics and a tracking dashboard<br>
+          ▸ Technical write-up on deploying a Fortinet ZTNA (Zero Trust Network Access) solution: installation methodology, role of each component and expected results<br>
+          ▸ Study of an administration bastion (PAM) architecture: privileged access management, session recording, environment separation<br>
+          ▸ Wrote an onboarding observations report and took part in cybersecurity awareness workshops (MFA, phishing, vishing)<br>
+          ▸ Watch on web vulnerabilities (IDOR, CSRF, CORS, JWT) and compliance topics (GDPR, DMARC/DKIM/SPF)
+        </p>
+      </div>
+
+      <div class="pj-section rv">
+        <h3>DOCUMENTS &amp; DELIVERABLES</h3>
+        <div class="doc-list">
+          <div class="card doc-item">
+            <span class="doc-icon">📄</span>
+            <span class="doc-name">Internship report</span>
+            <span class="doc-size">~350 Ko · 10 p.</span>
+            <button class="doc-link" onclick="openPDF('../assets/docs/stages/bayard/rapport-de-stage.pdf','Internship report — GROUPE BAYARD')" style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">📋</span>
+            <span class="doc-name">Internship certificate</span>
+            <span class="doc-size">—</span>
+            <span class="doc-link" style="opacity:.4;pointer-events:none;">COMING SOON</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:40px;" class="rv">
+        <a href="experience.html" class="btn btn-g">← BACK TO CAREER</a>
+      </div>
+
+    </div>
+
+    <footer>
+      <div class="f-brand">YK_PORTFOLIO</div>
+      <div class="f-copy">© 2025 BTS SIO</div>
+      <div class="f-live">
+        <div class="ldot"></div>AVAILABLE
+      </div>
+    </footer>
+  </div>
+  <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
