@@ -2,6 +2,300 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T19:18:19+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-136858"
+   ],
+   "resume": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T18:09:49+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-04T18:04:33+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Cyberattaques en série, les systèmes IT sous pression",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-04T16:31:15+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "November's Outages Are a Resilience Wake-up Call",
+   "lien": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-04T16:25:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-04T16:17:56+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "lien": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-04T16:16:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "lien": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-04T15:13:53+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-04T15:05:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région.…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T15:00:10+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Who's Responsible for the AI Agents Running in Your Network?",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-04T15:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-04T14:53:52+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T14:15:23+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-04T14:14:58+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "lien": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-04T13:18:36+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "OpenEMR healthcare software bugs exploited for credential theft",
+   "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T13:05:24+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-04T12:02:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "lien": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-04T11:50:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-04T11:36:14+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "lien": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-04T11:34:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-04T11:01:47+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "lien": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-04T10:51:24+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-136858"
+   ],
+   "resume": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Hackers now exploiting critical Veeam flaws patched in August",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T10:50:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "UK Advances Targeted Ransomware Payment Ban",
+   "lien": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-04T10:42:06+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
    "titre": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
    "source": "Le Monde Informatique",
@@ -13,6 +307,17 @@
    "cve": [],
    "resume": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des…",
    "archive_le": "2026-12-04T10:18:49+00:00"
+  },
+  {
+   "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-04T09:56:39+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web,…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
   },
   {
    "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -131,6 +436,164 @@
    "archive_le": "2026-12-04T10:18:49+00:00"
   },
   {
+   "titre": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-139934"
+   ],
+   "resume": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-04T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,…",
+   "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
    "titre": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
    "lien": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
    "source": "Dark Reading",
@@ -162,6 +625,19 @@
    "cve": [],
    "resume": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
    "archive_le": "2026-12-04T10:18:49+00:00"
+  },
+  {
+   "titre": "AWS Announces New Continuum Capabilities to Boost AI Security",
+   "lien": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-03T21:47:22+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+   "archive_le": "2026-12-04T19:46:17+00:00"
   },
   {
    "titre": "American Bar Association battles AI-powered cyberattack",
