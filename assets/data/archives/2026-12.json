@@ -2,6 +2,91 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Mixpanel discloses new security breach impacting customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-05T20:33:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.…",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-05T19:29:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "lien": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-05T18:48:22+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’…",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-05T18:12:30+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in…",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-05T17:28:53+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S.…",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "GL.iNet admits using reverse shells on routers during breach response",
+   "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-05T15:05:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had…",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-05T14:10:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "[...]",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
    "titre": "The State of Cybersecurity in the Age of AI",
    "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
    "source": "The Hacker News",
@@ -87,6 +172,32 @@
    ],
    "resume": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
    "archive_le": "2026-12-04T19:46:17+00:00"
+  },
+  {
+   "titre": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "lien": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-04T18:59:17+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "archive_le": "2026-12-05T20:38:42+00:00"
+  },
+  {
+   "titre": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "lien": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-04T18:15:04+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "archive_le": "2026-12-05T20:38:42+00:00"
   },
   {
    "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
