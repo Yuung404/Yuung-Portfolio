@@ -1763,20 +1763,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:37:17+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains": {
-   "fr": {
-    "titre": "Adaptation des Attaques ClickFix : Extension des Chaînes d'Intrusion",
-    "bref": "Les attaquants utilisent désormais ClickFix comme point d'entrée dans un réseau, en l'intégrant à des chaînes d'attaque plus complexes. Ils modifient les méthodes de distribution et les actions post-exécution.",
-    "points": [
-     "Les victimes sont celles qui exécutent initialement l'instruction ClickFix, souvent via des publicités malveillantes ou des sites web frauduleux.",
-     "Les attaquants utilisent ClickFix pour télécharger des outils de vol de mots de passe et d'accès à distance, en exploitant des failles de sécurité comme des CAPTCHAs frauduleux.",
-     "Des correctifs existent via des solutions de détection et de réponse aux menaces (EDR) comme ClickFix, permettant de bloquer les attaques en phase initiale."
-    ],
-    "enjeu": "La vigilance est nécessaire face aux attaques sophistiquées utilisant ClickFix, notamment via des techniques d'hameçonnage et des sites web compromis. La mise en place de solutions de sécurité robustes est primordiale."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:37:42+00:00"
-  },
   "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": {
    "fr": {
     "titre": "Lunex Stealer : Nouvelle Chaîne de Distribution Ciblant le Secteur Hôtelier Européen",
@@ -2364,6 +2350,496 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-04T20:12:21+00:00"
+  },
+  "kev:CVE-2026-139934": {
+   "fr": {
+    "titre": "CVE-2026-139934 : Vulnérabilité d'Autorisation Incorrecte dans Azure API Management",
+    "bref": "Une vulnérabilité d'autorisation incorrecte a été découverte dans Azure API Management. Un attaquant non authentifié peut envoyer des requêtes spécialement conçues et effectuer des opérations administratives non autorisées, y compris la gestion des secrets.",
+    "points": [
+     "Cette vulnérabilité touche les instances classiques d'Azure API Management. Elle permet à un attaquant non authentifié d'effectuer des opérations administratives.",
+     "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction est fixée pour les agences fédérales américaines.",
+     "La correction est nécessaire pour empêcher l’accès non autorisé aux secrets gérés par le service."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Microsoft pour atténuer le risque d'exploitation de cette vulnérabilité critique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:31:54+00:00"
+  },
+  "kev:CVE-2026-80325": {
+   "fr": {
+    "titre": "CVE-2026-80325 : Vulnérabilité dans PingIDM – Accès Arbitraire aux Scripts",
+    "bref": "PingIDM, produit de Ping Identity, présente une faille de permission incorrecte. Cette vulnérabilité permet à un utilisateur authentifié d'exécuter des scripts arbitraires sur le serveur IDM.",
+    "points": [
+     "Cette faille affecte les utilisateurs authentifiés utilisant PingIDM.",
+     "Un attaquant pourrait obtenir un contrôle non autorisé sur l'application via l'exécution de scripts.",
+     "La CISA a ajouté cette vulnérabilité au catalogue des failles actives. La date limite de correction est fixée au 2026-12-07 pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Ping Identity pour prévenir un accès non autorisé et potentiellement compromettre la sécurité de l'application."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:32:40+00:00"
+  },
+  "kev:CVE-2026-80326": {
+   "fr": {
+    "titre": "CVE-2026-80326 — Vulnérabilité d'Imprécision dans la Préservation des Permissions PingIDM (Ping Identity PingIDM)",
+    "bref": "PingIDM, produit de Ping Identity, présente une vulnérabilité d'imprécision dans la gestion des permissions. Cette faille permet à un utilisateur moins privilégié de contourner les contrôles d'accès au niveau des champs via la copie d'objets gérés.",
+    "points": [
+     "Cette vulnérabilité affecte les utilisateurs de PingIDM et peut permettre l'obtention de privilèges élevés ou un contrôle non autorisé de l'application.",
+     "La CISA a classé cette vulnérabilité comme activement exploitée au 2026-12-04.",
+     "Une date limite de correction a été fixée pour les agences fédérales américaines : 2026-12-07."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Ping Identity pour atténuer le risque de compromission des systèmes utilisant PingIDM."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:33:30+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads": {
+   "fr": {
+    "titre": "Attaque au Site Web G.SKILL : Distribution de Logiciels Malveillants",
+    "bref": "Le site web de G.SKILL a été piraté et les liens de téléchargement de logiciels ont été modifiés pour diffuser un logiciel malveillant agissant comme une porte dérobée sur les systèmes Windows. L'attaque a été confirmée par BleepingComputer.",
+    "points": [
+     "Les utilisateurs de G.SKILL, notamment les passionnés de PC et les joueurs, sont concernés par cette attaque.",
+     "Le logiciel malveillant, dissimulé derrière un faux logiciel de contrôle d'éclairage Trident Z Lighting Control, installe des fichiers dans un dossier nommé \"TechMaxliteTechSoft\" et se lance…",
+     "L'attaquant utilise un exécutable signé légitimement par Twake Desktop pour dissimuler son activité."
+    ],
+    "enjeu": "Il est crucial d'être vigilant face aux liens de téléchargement, notamment sur les sites web de fabricants réputés, et de vérifier l'intégrité des logiciels avant leur installation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:34:31+00:00"
+  },
+  "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs": {
+   "fr": {
+    "titre": "40 Nouvelles Vulnérabilités dans les PLCs : Risque Majeur pour l'Industrie",
+    "bref": "Des failles de sécurité ont été découvertes dans des contrôleurs logiques programmables (PLCs). Ces vulnérabilités pourraient permettre des attaques ciblant des équipements industriels critiques.",
+    "points": [
+     "Les PLCs sont des dispositifs essentiels dans de nombreuses industries, notamment celles liées à la sécurité.",
+     "La correction de ces failles est complexe et ne garantit pas une protection complète.",
+     "L'exploitation de ces vulnérabilités pourrait compromettre des machines et des systèmes critiques."
+    ],
+    "enjeu": "Une vigilance accrue est nécessaire pour minimiser les risques liés à ces failles et assurer la sécurité des installations industrielles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:34:57+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans le Noyau Linux de SUSE – Correctifs Urgents",
+    "bref": "CERT-FR signale la découverte de multiples vulnérabilités dans le noyau Linux de SUSE. Ces failles peuvent permettre une élévation de privilèges, une atteinte à la confidentialité et à l'intégrité des données. Des correctifs ont été publiés par SUSE.",
+    "points": [
+     "Plusieurs bulletins de sécurité SUSE-SU-2026 ont été publiés, corrigeant des vulnérabilités dans le noyau Linux de SUSE.",
+     "Les vulnérabilités concernent potentiellement l'élévation de privilèges, la compromission de la confidentialité et l'altération de l'intégrité des données.",
+     "Il est impératif d'appliquer les correctifs publiés par SUSE pour atténuer ces risques."
+    ],
+    "enjeu": "La mise en œuvre rapide de ces correctifs est essentielle pour protéger les systèmes SUSE contre des attaques exploitant ces vulnérabilités. La vigilance est de mise."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:36:04+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans le Noyau Linux de Red Hat – Intervention Urgente",
+    "bref": "Plusieurs vulnérabilités ont été identifiées dans le noyau Linux de Red Hat. Ces failles peuvent permettre une exécution de code à distance, une élévation de privilèges et un déni de service. Des correctifs ont été publiés par Red Hat.",
+    "points": [
+     "Les systèmes Red Hat Linux sont affectés. Les vulnérabilités permettent une exécution de code arbitraire, une élévation de privilèges et un déni de service à distance.",
+     "Red Hat a publié plusieurs bulletins de sécurité (RHSA-2026:102895, RHSA-2026:104088, RHSA-2026:104679, RHSA-2026:104737, RHSA-2026:104851, RHSA-2026:104958, RHSA-2026:105696, RHSA-2026:106423,…",
+     "Il est impératif d'appliquer les correctifs publiés par Red Hat pour pallier ces risques."
+    ],
+    "enjeu": "La mise en œuvre rapide de ces correctifs est essentielle pour réduire la surface d'attaque et prévenir des compromissions potentielles des systèmes Red Hat Linux."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:37:23+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans le Noyau Linux d'Ubuntu - Avis de Sécurité",
+    "bref": "Le CERT-FR signale la découverte de plusieurs failles de sécurité dans le noyau Linux utilisé par Ubuntu. Ces vulnérabilités incluent l'exécution de code à distance, l'élévation de privilèges et des atteintes à la confidentialité des données.",
+    "points": [
+     "Les systèmes Ubuntu utilisant le noyau Linux sont affectés. Les vulnérabilités permettent des actions malveillantes à distance.",
+     "Des failles d'exécution de code arbitraire et d'élévation de privilèges sont identifiées.",
+     "L'éditeur recommande l'application des correctifs disponibles dans son bulletin de sécurité."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour minimiser les risques liés à ces vulnérabilités critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:37:55+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans le Noyau Linux de Debian LTS",
+    "bref": "Le CERT-FR signale la découverte de plusieurs failles de sécurité dans le noyau Linux de Debian LTS. Ces vulnérabilités peuvent conduire à une élévation de privilèges, une violation de la confidentialité et un déni de service.",
+    "points": [
+     "Les vulnérabilités affectent le noyau Linux de Debian LTS.",
+     "Elles peuvent permettre à un attaquant d'obtenir des privilèges supérieurs.",
+     "Des atteintes à la confidentialité des données et des dénis de service sont possibles."
+    ],
+    "enjeu": "Il est impératif d'appliquer les correctifs fournis par l'éditeur pour renforcer la sécurité du système Debian LTS."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:38:24+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680": {
+   "fr": {
+    "titre": "Plusieurs Vulnérabilités dans les Produits IBM – Avis de Sécurité CERT-FR",
+    "bref": "Le CERT-FR signale la découverte de multiples vulnérabilités dans les produits IBM. Ces failles peuvent mener à l'exécution de code, une élévation de privilèges ou un déni de service.",
+    "points": [
+     "Les vulnérabilités affectent les produits IBM. Elles peuvent être exploitées par un attaquant.",
+     "Certaines vulnérabilités permettent l'exécution de code arbitraire à distance, l'élévation de privilèges et un déni de service à distance.",
+     "L'éditeur fournit des correctifs pour ces vulnérabilités. Consulter le bulletin de sécurité pour les détails."
+    ],
+    "enjeu": "Il est impératif d'appliquer rapidement les correctifs fournis par IBM, conformément aux recommandations de l'ANSSI, afin de limiter les risques liés à ces failles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:38:56+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans Tenable Enclave Security – Avis de Sécurité CERT-FR",
+    "bref": "CERT-FR signale la découverte de multiples vulnérabilités dans Tenable Enclave Security. Ces failles peuvent conduire à l'exécution de code arbitraire, à des atteintes à la confidentialité et à l'intégrité des données.",
+    "points": [
+     "Les systèmes utilisant Tenable Enclave Security sont susceptibles d'être compromis.",
+     "Les vulnérabilités découvertes incluent une possibilité d'exécution de code à distance.",
+     "L'éditeur fournit des correctifs via son bulletin de sécurité. Il est impératif de les appliquer."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour atténuer les risques associés à ces vulnérabilités critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:39:27+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans les Produits Shibboleth – CERT-FR",
+    "bref": "Le CERT-FR signale la découverte de plusieurs vulnérabilités dans les produits Shibboleth. Ces failles peuvent conduire à l'exécution de code arbitraire, à une atteinte à la confidentialité des données et au contournement des politiques de sécurité.",
+    "points": [
+     "Les produits Shibboleth sont affectés. Ces vulnérabilités peuvent être exploitées par un attaquant.",
+     "Les vulnérabilités identifiées incluent l'exécution de code arbitraire et un contournement des politiques de sécurité.",
+     "L'éditeur a publié des correctifs. Se référer au bulletin de sécurité secadv_20261202 et ses variantes."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour réduire le risque d'exploitation de ces vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:40:06+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665": {
+   "fr": {
+    "titre": "Vulnérabilité FreeBSD : Élévation de Privilèges",
+    "bref": "Une vulnérabilité a été identifiée dans FreeBSD, permettant à un attaquant d'obtenir des privilèges supérieurs à ceux initialement accordés. Cette situation nécessite une action immédiate.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes FreeBSD.",
+     "Elle permet une élévation de privilèges, augmentant le risque pour les systèmes.",
+     "L'éditeur recommande d'appliquer le correctif publié dans le bulletin de sécurité FreeBSD-SA-26:99."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par l'ANSSI pour atténuer le risque d'élévation de privilèges."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:40:35+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans les Produits HPE Aruba Networking – Exécution de Code Arbitraire à Distance",
+    "bref": "Une faille de sécurité a été identifiée dans les produits HPE Aruba Networking. Cette vulnérabilité permet à un attaquant d'exécuter du code malveillant sur un système affecté, à distance.",
+    "points": [
+     "Cette vulnérabilité touche les systèmes HPE Aruba Networking. Elle est d'origine technique, permettant une exécution de code arbitraire.",
+     "L'exploitation de cette faille nécessite une action de l'attaquant. Le correctif est disponible auprès de l'éditeur.",
+     "L'ANSSI recommande d'appliquer immédiatement les correctifs fournis par HPE Aruba Networking."
+    ],
+    "enjeu": "Il est impératif d'appliquer sans délai les correctifs mis à disposition par HPE Aruba Networking afin de réduire significativement le risque d'exploitation de cette vulnérabilité critique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:41:10+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667": {
+   "fr": {
+    "titre": "Redmine : Plusieurs Vulnérabilités Découvertes – Avis de Sécurité CERT-FR",
+    "bref": "Le CERT-FR a identifié plusieurs failles de sécurité dans Redmine. Ces vulnérabilités incluent des dénis de service, des atteintes à la confidentialité et des injections de code. L'éditeur fournit des correctifs.",
+    "points": [
+     "Les utilisateurs de Redmine sont affectés par ces failles. Un attaquant peut provoquer un déni de service, compromettre la confidentialité des données et injecter du code.",
+     "Les vulnérabilités découvertes concernent notamment des injections de code indirecte à distance (XSS).",
+     "L'éditeur fournit des correctifs via son bulletin de sécurité Redmine security_advisories du 03 décembre 2026."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par l'éditeur pour atténuer les risques liés à ces vulnérabilités critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:41:46+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans les Produits Mitel – Intervention Urgente Recommandée",
+    "bref": "Des vulnérabilités multiples ont été identifiées dans les produits Mitel MiCollab et MiVoice Business Solution Virtual Instance. L'éditeur indique que ces failles sont activement exploitées par des attaquants.",
+    "points": [
+     "Les produits MiCollab versions 10.3.x et MiVoice Business Solution Virtual Instance versions R2.1.0.9-2 et antérieures sont concernés.",
+     "Ces vulnérabilités permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+     "Mitel a publié un bulletin de sécurité pour l'obtention des correctifs. Une attente de publication est en cours."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Mitel pour réduire le risque d'exploitation de ces vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:42:22+00:00"
+  },
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
+   "fr": {
+    "titre": "Google corrige trois failles Android permettant l'exécution de code sans interaction utilisateur",
+    "bref": "Google a publié un correctif de sécurité pour trois vulnérabilités dans Android 17 QPR2. Ces failles permettaient à un attaquant d'exécuter du code sur un appareil sans intervention de l'utilisateur. Un patch est disponible pour les appareils utilisant Android 17 QPR2.",
+    "points": [
+     "Les vulnérabilités affectent le décodage vidéo MPEG-2 et le système IP Multimedia Subsystem (IMS).",
+     "Deux des failles peuvent être exploitées à distance, tandis que la troisième nécessite une présence locale de l'attaquant.",
+     "Un correctif est disponible (niveau de patch 2026-12-01 ou ultérieur) pour protéger les appareils utilisant Android 17 QPR2."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par Google pour réduire le risque d'exploitation de ces vulnérabilités et protéger les appareils Android."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:43:16+00:00"
+  },
+  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
+   "fr": {
+    "titre": "HPE Corrige Deux Vulnérabilités Critiques dans Networking Central On-Premises",
+    "bref": "HPE a publié des correctifs de sécurité pour deux failles de sécurité majeures dans Networking Central On-Premises (COP). Ces failles, si exploitées, pourraient permettre à un attaquant de prendre le contrôle des appareils affectés et d'accéder à des informations sensibles.",
+    "points": [
+     "Les vulnérabilités affectent les versions 2.5.8.12 et inférieures de Networking Central On-Premises (COP).",
+     "HPE recommande de patcher rapidement les instances, en raison de la complexité et de l'impact des failles.",
+     "Des mesures de sécurité sont suggérées : restriction des interfaces CLI et web, utilisation de VLANs/firewalls, et contrôle des activités utilisateur."
+    ],
+    "enjeu": "Il est crucial d'appliquer ces correctifs sans délai pour minimiser le risque d'exploitation de ces failles et protéger les données sensibles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:43:57+00:00"
+  },
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
+   "fr": {
+    "titre": "Vulnérabilité Django4Shell : Exécution de Code à Distance via GeoDjango",
+    "bref": "Une faille de sécurité, CVE-2026-124827, permet une exécution de code à distance dans Django via le module GeoDjango. Cette vulnérabilité découle d'un défaut non corrigé dans un patch précédent.",
+    "points": [
+     "Les applications Django utilisant GeoDjango sont concernées. L'attaquant peut exploiter une entrée utilisateur mal validée.",
+     "La vulnérabilité permet l'écriture de fichiers arbitraires et l'exécution de code à distance, via des payloads GDAL VRT.",
+     "La correction consiste à encapsuler les valeurs raster en GDALRaster avant utilisation dans les recherches spatiales, avec validation rigoureuse des entrées utilisateur."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par l'ANSSI et les éditeurs pour éviter les risques d'exécution de code à distance et de compromission des systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:44:49+00:00"
+  },
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": {
+   "fr": {
+    "titre": "Nouvelle Famille de Logiciels Malveillants TZRat : Hijinctions et Streaming d'Écrans sur Android",
+    "bref": "TZRat est un nouveau logiciel malveillant Android capable de prendre le contrôle des appareils infectés et de diffuser l'écran des victimes vers un serveur distant. Des campagnes de distribution ciblaient des utilisateurs d'appareils Android en Roumanie et aux Émirats Arabes Unis.",
+    "points": [
+     "Les utilisateurs d'appareils Android en Roumanie et aux Émirats Arabes Unis ont été ciblés par cette attaque.",
+     "TZRat utilise les services d'accessibilité d'Android pour prendre le contrôle des appareils et enregistrer l'écran des victimes.",
+     "Le logiciel permet l'exfiltration de données sensibles et affiche des superpositions d'écran trompeuses."
+    ],
+    "enjeu": "La vigilance est de mise, notamment en matière de permissions d'accessibilité accordées aux applications. L'ANSSI recommande de renforcer la sécurité des appareils mobiles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:45:37+00:00"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": {
+   "fr": {
+    "titre": "Failles de Sécurité API : Fraude Massive dans le Système de Sécurité Sociale en Afrique du Sud",
+    "bref": "Des fraudeurs ont exploité une vulnérabilité dans un processus d'accès API pour accéder à près de la moitié des comptes d'un programme de sécurité sociale ciblant les jeunes adultes. Cette action a conduit à une fraude massive.",
+    "points": [
+     "Le système de sécurité sociale cible les jeunes adultes, particulièrement vulnérables.",
+     "L'exploitation d'une faille de sécurité API a permis un accès non autorisé aux comptes.",
+     "La conséquence est une fraude à grande échelle, impactant un programme social important."
+    ],
+    "enjeu": "Cette situation souligne l'importance de sécuriser les processus d'accès API et de renforcer la vigilance face aux tentatives de fraude."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:46:03+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018": {
+   "fr": {
+    "titre": "Vulnérabilités Critiques dans Mitel MiCollab et MiVoice Business Solution Virtual Instance – Intervention Urgente",
+    "bref": "Mitel a identifié et publié un avis de sécurité concernant plusieurs vulnérabilités critiques dans MiCollab et MiVoice Business Solution Virtual Instance. Ces failles sont activement exploitées et nécessitent une action immédiate.",
+    "points": [
+     "Les systèmes Mitel MiCollab (versions 10.3.x) et MiVoice Business Solution Virtual Instance (versions R2.1.0.9-2 et antérieures) sont affectés.",
+     "Les vulnérabilités CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323 et CVE-2026-133324 permettent des attaques de téléversement, d'injection XML, de contournement d'authentification…",
+     "Le CERT-FR détecte des compromissions et recommande de surveiller les indicateurs de compromission. Une mise à jour corrective est en attente."
+    ],
+    "enjeu": "La rapidité d'application des correctifs est cruciale pour minimiser le risque de compromission des systèmes Mitel et protéger les données sensibles. La vigilance est de mise."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:47:07+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans les Produits Atlassian – Exécution de Code Arbitraire à Distance",
+    "bref": "Une faille de sécurité a été identifiée dans plusieurs produits Atlassian. Cette vulnérabilité permet à un attaquant d'exécuter du code à distance, posant un risque majeur pour la sécurité des systèmes.",
+    "points": [
+     "Cette vulnérabilité affecte les produits Atlassian. Elle permet une exécution de code arbitraire à distance.",
+     "L'éditeur Atlassian a publié un bulletin de sécurité (CVE-2026-114938) pour signaler et corriger cette faille.",
+     "Il est impératif d'appliquer les correctifs mis à disposition par l'éditeur afin de sécuriser les systèmes."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Atlassian pour éviter une exploitation de cette vulnérabilité et protéger les données sensibles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:47:45+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653": {
+   "fr": {
+    "titre": "Plusieurs Vulnérabilités Découvertes dans Google Chrome – Avis de Sécurité CERT-FR",
+    "bref": "Des failles de sécurité ont été identifiées dans Google Chrome. Ces vulnérabilités pourraient permettre à un attaquant de causer des problèmes de sécurité sans autorisation de l'éditeur.",
+    "points": [
+     "Les utilisateurs de Google Chrome sont concernés par ces vulnérabilités.",
+     "L'attaquant peut provoquer un problème de sécurité non spécifié par l'éditeur.",
+     "L'éditeur fournit des correctifs pour ces failles. Consulter le bulletin de sécurité pour les détails."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par l'éditeur pour minimiser le risque de compromission."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:48:14+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654": {
+   "fr": {
+    "titre": "Vulnérabilité dans OpenOffice : Atteinte à la Confidentialité des Données",
+    "bref": "Une vulnérabilité a été identifiée dans OpenOffice, permettant à un attaquant de compromettre la confidentialité des données. L'éditeur a publié un bulletin de sécurité pour corriger cette faille.",
+    "points": [
+     "Cette vulnérabilité affecte les utilisateurs d'OpenOffice.",
+     "Un attaquant peut provoquer une atteinte à la confidentialité des données.",
+     "L'éditeur propose un correctif (patch) via son bulletin de sécurité."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par l'éditeur pour minimiser le risque de compromission des données."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:48:43+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans OpenSSL : Avis de Sécurité CERT-FR",
+    "bref": "Le CERT-FR signale la découverte de plusieurs vulnérabilités critiques dans OpenSSL. Ces failles peuvent entraîner un déni de service, une atteinte à l'intégrité des données et un contournement des mesures de sécurité.",
+    "points": [
+     "Les systèmes utilisant OpenSSL sont potentiellement affectés par ces vulnérabilités.",
+     "Un attaquant pourrait exploiter ces failles pour provoquer un déni de service, compromettre l'intégrité des données ou contourner les politiques de sécurité.",
+     "L'éditeur d'OpenSSL fournit les correctifs nécessaires. Il est impératif de consulter le bulletin de sécurité pour obtenir les informations pertinentes."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur d'OpenSSL afin de réduire significativement le risque d'exploitation de ces vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:49:18+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657": {
+   "fr": {
+    "titre": "Plusieurs Vulnérabilités dans Mattermost Server – Correctifs Obligatoires",
+    "bref": "Le CERT-FR signale la découverte de multiples vulnérabilités dans Mattermost Server. Ces failles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. L'éditeur propose des correctifs via ses bulletins de sécurité.",
+    "points": [
+     "Mattermost Server est affecté. Les utilisateurs de ce logiciel sont concernés.",
+     "Un attaquant peut exploiter ces vulnérabilités pour causer un problème de sécurité non identifié.",
+     "L'éditeur propose des correctifs via les bulletins de sécurité MMSA-2026-00790 à MMSA-2026-00875. L'application des correctifs est essentielle."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Mattermost afin de réduire le risque d'exploitation de ces vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:50:17+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658": {
+   "fr": {
+    "titre": "Plusieurs Vulnérabilités dans Laravel – Avis de Sécurité CERT-FR",
+    "bref": "Plusieurs vulnérabilités ont été identifiées dans Laravel, permettant des attaques de déni de service, des atteintes à la confidentialité et à l'intégrité des données. Des correctifs sont disponibles auprès de l'éditeur.",
+    "points": [
+     "Les applications Laravel sont affectées par ces vulnérabilités.",
+     "Un attaquant peut exploiter ces failles pour provoquer un déni de service, compromettre des données confidentielles et altérer des données.",
+     "L'éditeur fournit des correctifs via ses bulletins de sécurité spécifiques à chaque version."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour minimiser les risques liés à ces vulnérabilités critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:50:54+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans les Produits Elastic – Avis de Sécurité CERT-FR",
+    "bref": "CERT-FR a identifié plusieurs failles de sécurité dans les produits Elastic. Ces vulnérabilités peuvent entraîner des dénis de service, des atteintes à la confidentialité et à l'intégrité des données.",
+    "points": [
+     "Les produits Elastic sont affectés. Ces vulnérabilités peuvent être exploitées par un attaquant.",
+     "Les vulnérabilités concernent des dénis de service, des atteintes à la confidentialité et à l'intégrité des données.",
+     "L'éditeur fournit des correctifs. Se référer au bulletin de sécurité pour obtenir les correctifs nécessaires."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour mitiger les risques associés à ces vulnérabilités critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:51:30+00:00"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
+   "fr": {
+    "titre": "WhatsApp Exige Mise à Jour iOS pour iPhone Face à des Attaques de Malware",
+    "bref": "WhatsApp a lancé une urgence auprès des utilisateurs iPhone, les incitant à mettre à jour leur iOS pour contrer une nouvelle menace de malware. Ces attaques exploitent une vulnérabilité dans les versions anciennes d'iOS, permettant à un simple visiteur de site web d'infecter l'appareil.",
+    "points": [
+     "Les utilisateurs d'iPhone exécutant des versions d'iOS vulnérables sont exposés à des attaques de malware. Ces attaques se produisent sans nécessiter d'action de l'utilisateur.",
+     "WhatsApp exige désormais la mise à jour de tous les appareils iOS vulnérables, même en l'absence de signes d'attaque. Les nouvelles inscriptions de comptes nécessitent également une version iOS…",
+     "Les menaces concernent probablement des kits d'exploitation iOS tels que Coruna et DarkSword, utilisés pour le vol d'informations et de portefeuilles cryptographiques."
+    ],
+    "enjeu": "Il est crucial de mettre à jour immédiatement votre iOS pour se protéger contre ces attaques et garantir la sécurité de vos données et de votre compte WhatsApp."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:52:28+00:00"
+  },
+  "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems": {
+   "fr": {
+    "titre": "CyberAv3ngers : Attaque aux Systèmes Industriels Américains - Plateforme Construite",
+    "bref": "CyberAv3ngers, un groupe affilié à l'Iran, a développé une plateforme d'attaque. Cette plateforme est utilisée pour prendre le contrôle de systèmes d'automatisation industrielle (SIOs).",
+    "points": [
+     "L'activité de CyberAv3ngers s'est déplacée de la modification d'écrans industriels vers le contrôle de SIOs.",
+     "Le groupe cible des systèmes d'automatisation utilisant des PLCs de différents fournisseurs.",
+     "Il n'y a pas d'information sur un correctif ou une solution à cette menace."
+    ],
+    "enjeu": "Cette évolution souligne la nécessité d'une vigilance accrue concernant les SIOs et la protection des infrastructures critiques américaines."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:52:59+00:00"
+  },
+  "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
+   "fr": {
+    "titre": "MSSP : Optimisation Opérationnelle et Rentabilité – Stratégies Clés",
+    "bref": "Les MSSP doivent équilibrer la croissance avec les coûts opérationnels. L'amélioration de l'efficacité des équipes et l'utilisation d'outils d'analyse permettent de réduire les dépenses et d'augmenter la rentabilité.",
+    "points": [
+     "Les MSSP sont confrontés à une pression croissante pour maintenir des standards de détection élevés et respecter les accords de niveau de service (SLA).",
+     "L'utilisation d'outils comme l'environnement sandbox interactif ANY.RUN permet de valider les menaces plus rapidement et d'éviter les investigations manuelles coûteuses.",
+     "L'analyse comportementale combinée à l'intelligence des menaces améliore la prise de décision et accélère la résolution des incidents."
+    ],
+    "enjeu": "La rapidité d'investigation et l'efficacité opérationnelle sont cruciales pour la conformité SLA et la compétitivité des MSSP."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:53:48+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi": {
+   "fr": {
+    "titre": "Deux Versions Compromises du Framework Agent-Framework de Microsoft sur PyPI",
+    "bref": "Deux versions malveillantes du framework Agent-Framework de Microsoft ont été publiées sur PyPI, permettant l'exécution d'un programme de vol d'identifiants. Microsoft a temporairement fermé le dépôt GitHub et retiré les versions compromises.",
+    "points": [
+     "Les versions 1.26.1 et 1.26.2 du framework Agent-Framework ont été publiées sur PyPI sans autorisation le 17 novembre 2026.",
+     "Le simple démarrage de Python dans un environnement contenant ces versions a déclenché l'exécution d'un programme de vol d'identifiants.",
+     "Microsoft a pris des mesures de précaution en fermant le dépôt GitHub et en retirant les versions compromises, tout en enquêtant."
+    ],
+    "enjeu": "Il est crucial d'être vigilant face aux paquets logiciels téléchargés, notamment sur PyPI, et de mettre en œuvre des mesures de sécurité renforcées pour prévenir les attaques ciblant les identifiants."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:54:46+00:00"
+  },
+  "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
+   "fr": {
+    "titre": "Nouvelle Espionnage Windows 'Protopterus' Ciblant les Familles de Prisonniers Politiques Azeris",
+    "bref": "Une nouvelle famille de logiciels malveillants, 'Protopterus', a été découverte. Elle cible les familles et collègues de dissidents politiques azerbaïdjanais via des attaques de spear-phishing.",
+    "points": [
+     "Les cibles incluent les conjoints de prisonniers politiques, comme Samira Gasimli, ainsi que le personnel du Khazar Research and Analysis Center (KharCenter).",
+     "Le malware est distribué via des attaques de spear-phishing, exploitant notamment les réseaux personnels des individus ciblés.",
+     "L'enquête suggère que cette attaque est liée à un acteur sponsorisé par le gouvernement azerbaïdjanais, soulignant la nécessité de renforcer la sécurité numérique de la société civile."
+    ],
+    "enjeu": "Cette opération met en évidence la vulnérabilité des organisations de la société civile et souligne l'importance de la vigilance face aux attaques de spear-phishing, ainsi que la nécessité de protéger les individus ciblés."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:55:36+00:00"
+  },
+  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
+   "fr": {
+    "titre": "Vulnérabilité USB2Shell : Accès Root Direct sur Linux sans Authentification",
+    "bref": "Une faille dans le noyau Linux, nommée USB2Shell, permet à un dispositif USB malveillant d'obtenir un accès root au système sans nécessiter d'authentification, de connexion ou d'interaction de l'utilisateur. Cette vulnérabilité exploite le scan automatique des périphériques USB par le noyau.",
+    "points": [
+     "La vulnérabilité touche les systèmes Linux non mis à jour avec le correctif CVE-2026-98232. Les systèmes exposés sont ceux utilisant le noyau Linux 6.5 ou supérieur.",
+     "L'attaque exploite le scan automatique des périphériques USB par le noyau, contournant les protections habituelles comme les écrans verrouillés ou les restrictions de montage de périphériques.",
+     "Un dispositif USB malveillant peut lire jusqu'à 64 octets de la mémoire du noyau et modifier un seul octet, permettant l'exécution de commandes avec les privilèges root."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs de sécurité fournis par l'ANSSI et les éditeurs de noyau pour se protéger contre cette vulnérabilité critique et limiter le risque d'accès non autorisé aux systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-05T02:56:35+00:00"
   }
  },
  "echecs": {},

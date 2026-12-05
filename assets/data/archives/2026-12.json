@@ -2,6 +2,28 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "G.SKILL website hacked to distribute malware in software downloads",
+   "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-04T21:56:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a…",
+   "archive_le": "2026-12-05T02:30:03+00:00"
+  },
+  {
+   "titre": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "lien": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-04T20:39:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "archive_le": "2026-12-05T02:30:03+00:00"
+  },
+  {
    "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
    "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
    "source": "BleepingComputer",
@@ -2223,6 +2245,36 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-139934",
+   "editeur": "Microsoft",
+   "produit": "Azure API Management (APIM)",
+   "nom": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "date": "2026-12-04T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "editeur": "Ping Identity",
+   "produit": "PingIDM",
+   "nom": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "date": "2026-12-04T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+  },
+  {
+   "cve": "CVE-2026-80326",
+   "editeur": "Ping Identity",
+   "produit": "PingIDM",
+   "nom": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "date": "2026-12-04T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+  },
   {
    "cve": "CVE-2026-87887",
    "editeur": "Acronis",
