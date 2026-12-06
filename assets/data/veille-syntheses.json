@@ -1413,20 +1413,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:29:47+00:00"
   },
-  "kev:CVE-2026-19868": {
-   "fr": {
-    "titre": "CVE-2026-19868 : Vulnérabilité d'Authentification Unique dans SonicWall SonicOS SSLVPN",
-    "bref": "Une vulnérabilité d'authentification unique a été découverte dans SonicWall SonicOS SSLVPN. Un attaquant pourrait contourner les contrôles d'authentification SAML, y compris l'authentification multi-facteur (MFA).",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes SonicWall SonicOS SSLVPN. Elle permet à un utilisateur disposant de crédentiels alternatifs de contourner l'authentification SAML.",
-     "L'exploitation réussie peut également permettre de passer outre l'authentification multi-facteur (MFA) imposée par SAML.",
-     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines : 2026-11-20."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par SonicWall pour sécuriser les systèmes SonicOS SSLVPN et prévenir les accès non autorisés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:30:08+00:00"
-  },
   "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads": {
    "fr": {
     "titre": "Meta : Mise en Cause par la Commission Européenne pour les Arnaques Publicitaires sur Instagram et Facebook",
@@ -3596,6 +3582,104 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-05T21:05:06+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016": {
+   "fr": {
+    "titre": "Vulnérabilité Java4Shell dans Oracle Java SE – CVE-2026-114938",
+    "bref": "Une vulnérabilité, nommée Java4Shell, a été identifiée dans Oracle Java SE. Elle permet à un attaquant d'exécuter du code arbitraire à distance via le décodeur Base64 d'OpenJDK, en utilisant des processeurs compatibles AVX-512 VBMI.",
+    "points": [
+     "Cette vulnérabilité affecte des produits utilisant OpenJDK, notamment Keycloak, Jira, Confluence et Artifactory. L'exploitation nécessite des données Base64 spécifiques.",
+     "La vulnérabilité peut être contournée temporairement en démarrant OpenJDK avec les options -XX:-UseBASE64Intrinsics ou -XX:UseAVX=2.",
+     "L'ANSSI recommande d'appliquer les correctifs de sécurité fournis par Oracle pour se protéger contre cette menace."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs de sécurité publiés par Oracle pour minimiser le risque d'exploitation de cette vulnérabilité critique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:27:01+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017": {
+   "fr": {
+    "titre": "Vulnérabilités dans NGINX Open Source et NGINX Plus – F5",
+    "bref": "F5 a publié deux avis de sécurité concernant des vulnérabilités dans NGINX Open Source et NGINX Plus. Ces failles permettent l'exécution de code à distance via HTTP/2.",
+    "points": [
+     "Les produits NGINX Open Source et NGINX Plus sont affectés. Un attaquant peut exécuter du code à distance.",
+     "Le CERT-FR recommande de désactiver HTTP/2 en attendant les correctifs de sécurité.",
+     "Un preuve de concept est disponible pour la vulnérabilité CVE-2026-123007. Les correctifs sont disponibles auprès de l'éditeur."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par F5 et de désactiver HTTP/2 pour limiter les risques d'exploitation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:27:38+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/postgresql-corrige-52-failles-dont-une-vieille-de-": {
+   "fr": {
+    "titre": "PostgreSQL : Correction de 52 Failles de Sécurité, y compris une vulnérabilité de 22 ans",
+    "bref": "PostgreSQL a publié une mise à jour majeure corrigeant 52 vulnérabilités et plus de 140 bugs. Une faille critique, CVE-2026-6460, remontant à 2004, a été identifiée et corrigée.",
+    "points": [
+     "La mise à jour affecte les versions 14.25 à 18.7 du système de gestion de bases de données relationnelles open source.",
+     "CVE-2026-6460 est une faille de confusion de types, permettant l'exécution de code arbitraire avec les droits du système, suite à une modification du code datant de 2004.",
+     "L'ANSSI et la CISA ont évalué ces failles, soulignant l'importance de l'application des correctifs pour minimiser les risques."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par PostgreSQL pour réduire la surface d'attaque et prévenir d'éventuelles exploitations de ces vulnérabilités critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:28:37+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/zoom-workplace-une-faille-critique-et-une-faille-e": {
+   "fr": {
+    "titre": "Zoom Workplace (Windows) : Corrections de Failles Critiques et Élevées",
+    "bref": "Zoom a publié deux correctifs pour corriger des failles de sécurité dans son application Workplace pour Windows. Ces failles, évaluées comme critiques et élevées, pouvaient permettre à un attaquant d'élever ses privilèges.",
+    "points": [
+     "Les versions de Workplace pour Windows entre 7.1.0 et 7.1.8 sont affectées. L'exploitation nécessitait une interaction de l'utilisateur.",
+     "La première faille (CVE-2026-108186) est classée critique (CVSS 9.6) et résulte d'une validation insuffisante des données en entrée.",
+     "La seconde faille (CVE-2026-108187) est classée élevée (CVSS 8.1) et est due à un défaut de validation d'origine."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Zoom, en coordination avec l'ANSSI, pour minimiser le risque d'exploitation de ces vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:29:32+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/scality-devient-autorite-de-numerotation-cve-sous-": {
+   "fr": {
+    "titre": "Scality obtient le statut d'Autorité de Numérotation CVE sous l'égide de l'ENISA",
+    "bref": "Scality a été désignée Autorité de Numérotation CVE (Common Vulnerabilities and Exposures) par l'ENISA. Cette reconnaissance permet à l'entreprise de gérer et de publier des informations sur les vulnérabilités affectant ses logiciels, notamment Scality RING, ARTESCA et ADI.",
+    "points": [
+     "L'ENISA, via le programme Root, supervise Scality en tant qu'Autorité de Numérotation CVE (CNA).",
+     "Scality valide les vulnérabilités signalées, attribue les identifiants CVE et publie des enregistrements détaillant les versions concernées et les recommandations de remédiation.",
+     "Ce statut répond aux besoins des clients opérant dans des environnements réglementés et s'inscrit dans le cadre du Cyber Resilience Act, notamment en matière de signalement des vulnérabilités."
+    ],
+    "enjeu": "La désignation de Scality en tant que CNA renforce la traçabilité des vulnérabilités et facilite la mise en œuvre des correctifs, conformément aux exigences du Cyber Resilience Act."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:30:24+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/qubole-des-acces-cloud-oublies-exposent-les-entrep": {
+   "fr": {
+    "titre": "Qubole : Compromission d'Identifiants AWS Conduit au Vol de Données Clients",
+    "bref": "Des attaquants ont exploité des identifiants compromis associés au compte AWS de Qubole pour accéder aux environnements cloud de plusieurs clients. Ils ont volé des secrets et des données sensibles stockées dans des compartiments S3.",
+    "points": [
+     "Les clients de Qubole ont été affectés, notamment via l'accès à leurs environnements cloud AWS.",
+     "Les attaquants ont utilisé des identifiants AWS compromis pour accéder aux données, en exploitant des rôles IAM et des autorisations toujours actives.",
+     "L'incident a été détecté grâce au signalement d'activités suspectes par Sentra, impliquant une utilisation de l'API sts et des identifiants IAM spécifiques."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la gestion rigoureuse des identités et des accès dans les environnements cloud, ainsi que la nécessité d'une vigilance accrue face aux menaces ciblant les identifiants compromis."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:31:15+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-loi-resilience-arrive-enfin-a-l-assemblee": {
+   "fr": {
+    "titre": "Transposition de la Directive NIS 2 : Le Projet de Loi Résilience Entame sa Phase Parlementaire",
+    "bref": "La France finalise la transposition de la directive européenne NIS 2, entrée en vigueur le 16 janvier 2023. Le projet de loi Résilience, examiné par les parlements, élargit le périmètre des secteurs et des organisations concernées.",
+    "points": [
+     "La directive NIS 2, applicable depuis le 16 janvier 2023, est maintenant transposable par la loi. Elle cible une augmentation du nombre de secteurs (18 au total) et d'organisations (15 000).",
+     "Le champ d'application s'étend au-delà des opérateurs d'importance vitale et des grands acteurs numériques, incluant notamment les secteurs de l'énergie, des transports, de la santé et des…",
+     "Une disposition relative à la protection des solutions de chiffrement contre l'installation de portes dérobées a été introduite par le Sénat, entraînant des blocages au sein de l'Assemblée Nationale."
+    ],
+    "enjeu": "La mise en œuvre de la loi Résilience est cruciale pour renforcer la cybersécurité et la résilience des infrastructures critiques françaises, conformément aux exigences de la directive européenne NIS 2. Une vigilance accrue est nécessaire pour s'assurer de la…"
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-06T02:32:16+00:00"
   }
  },
  "echecs": {},
