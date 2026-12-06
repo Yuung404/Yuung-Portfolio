@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-06T12:06:51+00:00",
+ "genere_le": "2026-12-06T20:39:45+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 218,
@@ -111,6 +111,77 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-06T18:36:49+00:00",
+   "resume": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Principal Financial Group : Incident de Sécurité Déclenche la Coupure des Systèmes",
+     "bref": "Principal Financial Group a subi une cyberattaque qui a forcé l'entreprise à mettre tous ses systèmes hors service, causant des perturbations de service pour les clients. L'entreprise a confirmé l'incident et travaille à la restauration des opérations.",
+     "points": [
+      "Principal, fournissant des services de retraite, d'assurance et de gestion d'investissements à 83 millions de clients, a subi une attaque. L'entreprise a mis tous ses systèmes hors service comme…",
+      "L'incident a affecté le site web, les portails clients en ligne, l'application mobile et les centres d'appel, empêchant l'accès aux comptes en ligne des clients.",
+      "L'enquête n'a révélé aucun impact sur les données des clients ou les comptes clients, mais la restauration des systèmes est en cours."
+     ],
+     "enjeu": "La vigilance est de mise face à cette attaque. Il est crucial de suivre les annonces de l'entreprise et de signaler toute activité suspecte pour minimiser les risques."
+    }
+   }
+  },
+  {
+   "titre": "FBI urges automated defenses against AI-powered cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-06T17:23:14+00:00",
+   "resume": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "L'FBI Alerte sur l'Utilisation de l'IA par les Cyberattaquants",
+     "bref": "L'FBI recommande d'automatiser les réponses aux incidents pour contrer les cyberattaques de plus en plus automatisées par l'IA. Les attaquants utilisent l'IA, notamment via le framework ARTEX, pour cibler des organisations gouvernementales et privées à l'échelle mondiale.",
+     "points": [
+      "Les attaques ciblent des organisations du secteur gouvernemental et des infrastructures critiques depuis octobre 2026.",
+      "Le framework ARTEX, utilisé pour automatiser les cyberattaques, est associé à des incidents de sécurité antérieurs, notamment l'attaque de la chaîne d'approvisionnement ConnectWise Cloud Backup.",
+      "L'FBI fournit une liste d'adresses IP et des indicateurs de comportement pour aider à détecter et à bloquer ces attaques, malgré les potentielles modifications des User-Agent strings par les…"
+     ],
+     "enjeu": "Il est crucial d'adopter une vigilance accrue et d'automatiser les mesures de défense pour suivre le rythme de ces nouvelles menaces basées sur l'IA et limiter les dommages potentiels."
+    }
+   }
+  },
+  {
+   "titre": "Monash IVF data breach exposes fertility, patient data",
+   "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-06T15:13:25+00:00",
+   "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données chez Monash IVF : données de santé et de fertilité compromises",
+     "bref": "Des hackers ont compromis le réseau de Monash IVF, une entreprise australienne de fertilité, et ont volé des informations sensibles sur des patients, notamment concernant leurs traitements de fertilité. L'attaque a exploité une vulnérabilité web et une technique de manipulation sociale.",
+     "points": [
+      "Les patients dont les données ont été compromises sont des clients de Monash IVF, un important prestataire de soins de fertilité en Australie.",
+      "L'attaquant a exploité une vulnérabilité d'un site web et utilisé une technique de manipulation sociale pour accéder aux systèmes de l'entreprise.",
+      "Monash IVF a notifié les autorités australiennes (Office de l'Information et de la Protection des Données, Australian Cyber Security Centre) et travaille avec des experts externes pour déterminer…"
+     ],
+     "enjeu": "Il est crucial de maintenir la vigilance face aux attaques ciblant les données sensibles des patients et de mettre en œuvre des mesures de sécurité robustes pour protéger les informations de santé."
+    }
+   }
+  },
   {
    "titre": "Mixpanel discloses new security breach impacting customers",
    "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -1178,29 +1249,6 @@
    }
   },
   {
-   "titre": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "lien": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T08:38:40+00:00",
-   "resume": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de Données chez Woolworths : Jusqu'à 14 Millions de Clients Australiens Concernés",
-     "bref": "Woolworths, la plus grande chaîne de supermarchés d'Australie et de Nouvelle-Zélande, a révélé qu'un attaquant avait accédé à une base de données client contenant les informations personnelles de jusqu'à 14 millions d'Australiens. L'incident n'a pas affecté les opérations de l'entreprise.",
-     "points": [
-      "Les données compromises incluent le prénom, le nom de famille, la date de naissance, l'adresse, l'adresse e-mail, le numéro de téléphone et le numéro de carte Everyday Rewards.",
-      "L'accès a été découvert sans que les informations bancaires, les coordonnées bancaires ou les mots de passe ne soient compromis. L'entreprise a temporairement restreint l'accès à son site web et à…",
-      "Woolworths a notifié la CISA et l'Office de l'Australian Information Commissioner et travaille avec des experts en cybersécurité pour évaluer l'étendue de la violation."
-     ],
-     "enjeu": "Il est crucial de rester vigilant face aux tentatives de phishing et de protéger ses informations personnelles, même en cas de violation de données, en ne partageant jamais de mots de passe ou de données sensibles."
-    }
-   }
-  },
-  {
    "titre": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "lien": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
    "source": "SecurityWeek",
@@ -1220,29 +1268,6 @@
       "Il n'y a pas d'information sur un correctif ou une solution immédiate à ce problème."
      ],
      "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité pour protéger les systèmes utilisant les plugins Acronis Backup. La mise à jour des logiciels est essentielle."
-    }
-   }
-  },
-  {
-   "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T07:37:14+00:00",
-   "resume": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation d'une Vulnérabilité dans Acronis Backup : Attaques en Cours",
-     "bref": "Des attaquants exploitent une faille de sécurité dans l'extension de sauvegarde Acronis pour cPanel, WHM et Plesk. Cette vulnérabilité, CVE-2026-87887, permet un accès non autorisé à des informations sensibles, entraînant des attaques ciblées.",
-     "points": [
-      "Les systèmes cPanel et WHM utilisant l'extension de sauvegarde Acronis sont concernés. Les attaquants exploitent activement cette faille.",
-      "Acronis a publié des correctifs (hotfixes) pour les versions 1.9.3 et 1.9.3.1031. Les utilisateurs doivent les appliquer immédiatement.",
-      "La CISA a ajouté cette vulnérabilité au catalogue des vulnérabilités exploitées et recommande une correction urgente pour tous les réseaux."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs mis à disposition par Acronis afin de limiter les risques d'exploitation et de protéger les systèmes contre les attaques en cours."
     }
    }
   },
@@ -1312,31 +1337,6 @@
       "Les agences du secteur civil fédéral (FCEB) sont tenues d'appliquer la correction avant le 17 décembre 2026."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement le correctif fourni par Acronis pour limiter les risques liés à cette exploitation active et à la seconde vulnérabilité CVE-2026-87886."
-    }
-   }
-  },
-  {
-   "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T01:08:48+00:00",
-   "resume": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "DoorDash : Violation des Données Causée par une Attaque Cyberalimentée par l'IA",
-     "bref": "DoorDash a révélé une violation des données suite à une attaque cyberalimentée par l'IA. Des acteurs malveillants ont exploité des vulnérabilités pour accéder aux systèmes de l'entreprise et voler des informations d'utilisateurs.",
-     "points": [
-      "Les données compromises incluent principalement des informations de contact : noms, adresses e-mail, numéros de téléphone, adresses de livraison et lieux de livraison.",
-      "Pour un sous-ensemble de conducteurs de livraison (Dashers), des informations supplémentaires ont pu être compromises, telles que le nombre de livraisons effectuées et des bonus de référence.",
-      "DoorDash a mis en œuvre des mesures correctives : isolation des attaquants, correction des systèmes affectés et collaboration avec des experts externes."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la vigilance face aux nouvelles menaces cybernétiques, notamment celles exploitant l'intelligence artificielle, et nécessite une adaptation constante des stratégies de défense."
     }
    }
   },
