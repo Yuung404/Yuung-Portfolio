@@ -1399,20 +1399,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:29:47+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads": {
-   "fr": {
-    "titre": "Meta : Mise en Cause par la Commission Européenne pour les Arnaques Publicitaires sur Instagram et Facebook",
-    "bref": "La Commission Européenne a averti Meta d'une amende potentielle de 6% de son chiffre d'affaires mondial annuel. L'enquête révèle un échec de Meta à protéger ses utilisateurs contre des millions d'annonces frauduleuses.",
-    "points": [
-     "Les utilisateurs d'Instagram et Facebook sont concernés par des annonces frauduleuses avec des milliards d'impressions.",
-     "Meta n'a pas bloqué ces annonces malgré leur identification et n'a pas détecté les comptes automatisés responsables.",
-     "La Commission exige des mesures correctives : identification des auteurs, outils de signalement facilités et collaboration avec le secteur bancaire."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des actions correctives pour protéger les utilisateurs contre les risques financiers liés à ces annonces frauduleuses."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:30:29+00:00"
-  },
   "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks": {
    "fr": {
     "titre": "Exploitation d'une Vulnérabilité Zero-Jour dans un Plugin Acronis Backup",
@@ -2042,20 +2028,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-04T20:05:29+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august": {
-   "fr": {
-    "titre": "Exploitation Actuelle de Vulnérabilités Critiques dans Veeam",
-    "bref": "Des failles de sécurité dans la Veeam Service Provider Console, corrigées en août, sont actuellement exploitées par des attaquants. Ces failles permettent l'exécution de code à distance et l'usurpation d'identité d'agents.",
-    "points": [
-     "Les vulnérabilités CVE-2026-58072 et CVE-2026-58073 affectent la Veeam Service Provider Console, utilisée par les MSPs.",
-     "Un attaquant disposant de privilèges limités peut exécuter du code arbitraire sur le serveur de gestion, tandis qu'un attaquant non authentifié peut usurper les identifiants d'un agent.",
-     "Veeam recommande de passer à la version 9.3.0.35057 pour corriger ces failles. La vigilance reste nécessaire compte tenu des menaces de rançongiciels."
-    ],
-    "enjeu": "Il est crucial de mettre à jour immédiatement les systèmes Veeam pour éviter l'exploitation de ces vulnérabilités et protéger les données sensibles contre les attaques de rançongiciels."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T20:06:28+00:00"
   },
   "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban": {
    "fr": {
@@ -3680,6 +3652,34 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-06T20:43:13+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers": {
+   "fr": {
+    "titre": "ArtexPot : Honeypot Exploite les Vulnérabilités d'ARTEX AI pour Contre-Attaques",
+    "bref": "Le honeypot open source ArtexPot exploite une faille dans le framework ARTEX AI pour mener des contre-attaques et compromettre l'environnement de l'attaquant. Il permet de réaliser une exécution de code à distance en moins de trois minutes.",
+    "points": [
+     "Le honeypot ArtexPot cible les versions 0.3.15 du framework ARTEX AI.",
+     "Il permet l'exécution de payloads avec des privilèges root pour compromettre l'environnement de l'attaquant.",
+     "Plusieurs acteurs, dont un groupe chinois, ont utilisé ARTEX pour attaquer des organisations dans des secteurs variés, nécessitant une vigilance accrue."
+    ],
+    "enjeu": "La prolifération d'ARTEX et son utilisation par des acteurs malveillants soulignent la nécessité d'une adaptation rapide des processus de réponse aux incidents, intégrant l'automatisation de l'IA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-07T02:40:24+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers": {
+   "fr": {
+    "titre": "Violation de données chez Liberty Mutual : Données clients compromises via un prestataire",
+    "bref": "Liberty Mutual enquête sur une violation de données suite à l'action d'un groupe de cybercriminels, Redwire, qui a divulgué des informations personnelles de clients. Les données incluaient des informations sur les biens, les sinistres et des photos des domiciles.",
+    "points": [
+     "Les clients de Liberty Mutual ayant soumis des photos pour des demandes d'assurance habitation sont concernés.",
+     "Les données compromises comprennent des noms, adresses, détails immobiliers, informations sur les sinistres et des photos des domiciles.",
+     "Liberty Mutual est en train d'enquêter sur l'incident, impliquant un prestataire utilisé pour la soumission de photos via l'application mobile."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité renforcées pour protéger les données sensibles des clients, notamment en contrôlant l'accès aux prestataires tiers."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-07T02:41:11+00:00"
   }
  },
  "echecs": {},
