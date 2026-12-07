@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-07T02:38:16+00:00",
+ "genere_le": "2026-12-07T13:43:22+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 218,
-  "ia": 79,
+  "articles": 219,
+  "ia": 77,
   "kev": 45,
   "kev_ia": 0,
-  "syntheses": 263
+  "syntheses": 264
  },
  "sources": [
   {
@@ -55,7 +55,7 @@
    "site": "https://www.lemondeinformatique.fr",
    "cat": "actu",
    "ok": true,
-   "nb": 49,
+   "nb": 50,
    "erreur": "",
    "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml"
   },
@@ -111,6 +111,564 @@
   }
  ],
  "articles": [
+  {
+   "titre": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "lien": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T13:25:47+00:00",
+   "resume": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Le Département Justice Établit les Critères d'Évaluation des Mesures de Sécurité IA des Entreprises",
+     "bref": "Le Ministère Public américain (DOJ) définit comment évaluer les protections mises en place par les entreprises concernant l'intelligence artificielle. L'utilisation excessive de l'IA pourrait compromettre les compétences des équipes de sécurité.",
+     "points": [
+      "Les entreprises sont désormais soumises à une évaluation des mesures de sécurité liées à l'utilisation de l'intelligence artificielle par le Ministère Public.",
+      "L'adoption croissante de l'IA ouverte présente des risques non pris en compte par de nombreuses organisations.",
+      "Le recours à l'IA autonome crée de nouvelles identités potentielles, augmentant la surface d'attaque."
+     ],
+     "enjeu": "Il est crucial d'intégrer une approche proactive en matière de sécurité, en particulier face à l'essor de l'IA, afin de minimiser les risques et de protéger les actifs numériques."
+    }
+   }
+  },
+  {
+   "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T13:18:58+00:00",
+   "resume": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les circonstances d'une fuite massive de données.…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cyberattaques Impactent LG Energy Solution et Ses Filiales en Asie",
+     "bref": "Une cyberattaque a paralysé les opérations de production de LG Energy Solution, fabricant de batteries pour Tesla, entraînant des perturbations dans les activités financières et industrielles en Asie. La situation est en cours d'évaluation par les autorités.",
+     "points": [
+      "L'attaque cible LG Energy Solution, fabricant de batteries pour Tesla, et a provoqué l'arrêt de la production dans ses usines à travers le monde.",
+      "Les systèmes informatiques ont été déconnectés pour limiter la propagation de l'incident, et sept usines américaines ont repris leurs activités après vérifications.",
+      "La nature exacte de l'attaque (probablement un ransomware) et l'étendue des dommages restent à déterminer, avec une implication de systèmes VDI utilisés par plusieurs filiales."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées, notamment en matière de protection des environnements VDI, face aux menaces cybernétiques."
+    }
+   }
+  },
+  {
+   "titre": "US Power Giant NRG Reveals Customer Data Theft",
+   "lien": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T12:49:10+00:00",
+   "resume": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de Données Client par NRG : Une Alerte pour les Entreprises Énergétiques",
+     "bref": "Le groupe énergétique NRG a subi une violation de données entraînant le vol de données clients. Cette situation souligne les risques liés à l'adoption croissante de l'IA et à l'évolution des méthodes d'attaque des cybercriminels.",
+     "points": [
+      "Les clients de NRG sont concernés par cette violation. L'attaque cible potentiellement les informations personnelles des utilisateurs.",
+      "Les attaquants exploitent l'évolution des méthodes d'authentification, en contournant les systèmes traditionnels de vérification d'identité.",
+      "L'utilisation de l'IA, bien que prometteuse, présente des risques nouveaux et nécessite une vigilance accrue des équipes de sécurité."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'authentification et de mettre en place une approche proactive face aux nouvelles menaces, notamment celles liées à l'utilisation de l'IA."
+    }
+   }
+  },
+  {
+   "titre": "TeamViewer urges customers to patch max severity RCE chain",
+   "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-07T12:21:42+00:00",
+   "resume": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "TeamViewer : Urgence de Correction pour une Chaîne de Vulnérabilités Critiques",
+     "bref": "TeamViewer a alerté ses clients sur une chaîne de vulnérabilités critiques (CVE-2026-125690) dans ses logiciels d'accès à distance. Cette faille permet l'exécution de code à distance sans interaction de l'utilisateur, et une correction immédiate est recommandée.",
+     "points": [
+      "Les logiciels TeamViewer Remote, Tensor et ONE sont concernés. Les attaquants peuvent exploiter cette faille avec une complexité faible.",
+      "TeamViewer a publié un correctif (patch) pour cette vulnérabilité. Une mesure de protection serveur a également été mise en place.",
+      "Les utilisateurs sont invités à mettre à jour leurs logiciels immédiatement. En cas d'impossibilité, il est conseillé d'arrêter l'utilisation des applications TeamViewer."
+     ],
+     "enjeu": "Il est crucial de déployer rapidement le correctif publié par TeamViewer pour limiter le risque d'exploitation de cette vulnérabilité critique par des acteurs malveillants."
+    }
+   }
+  },
+  {
+   "titre": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "lien": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T12:00:38+00:00",
+   "resume": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Resets de Credentials par Mixpanel Suite à une Cyberattaque",
+     "bref": "Mixpanel a procédé à un réinitialisation des identifiants suite à une cyberattaque. Les attaquants cherchent à contourner les mécanismes d'authentification traditionnels.",
+     "points": [
+      "L'attaque cible les systèmes d'authentification des utilisateurs. Les attaquants modifient les identifiants.",
+      "La stratégie des attaquants consiste à exploiter les opportunités autour des systèmes d'authentification, plutôt qu'à attaquer directement.",
+      "Cette situation souligne la nécessité de renforcer la sécurité des systèmes d'authentification et de surveiller les activités suspectes."
+     ],
+     "enjeu": "Cette évolution nécessite une vigilance accrue concernant les systèmes d'authentification et une adaptation des stratégies de sécurité face à des menaces de plus en plus sophistiquées."
+    }
+   }
+  },
+  {
+   "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "lien": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-07T11:39:40+00:00",
+   "resume": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "La Pologne Accuse NSO Group d'Accès Complet aux Données Collectées via Pegasus",
+     "bref": "Le Premier Ministre polonais, Donald Tusk, a révélé que NSO Group, fabricant du logiciel espion Pegasus, avait accès complet aux données collectées par le gouvernement précédent, notamment sur lui-même et sa famille. Cette révélation s'inscrit dans le cadre d'une enquête sur l'utilisation de Pegasus.",
+     "points": [
+      "L'affaire concerne l'utilisation de Pegasus par le gouvernement précédent (PiS) pour espionner l'opposition, incluant le Premier Ministre Tusk et ses proches.",
+      "NSO Group, l'entreprise israélienne à l'origine de Pegasus, a été accusée d'avoir eu un accès complet aux données collectées, ce qui contredit ses propres dénégations.",
+      "Une enquête est en cours et a conduit à l'interpellation de plusieurs responsables des services de sécurité polonais (CBA, ABW, SKW, Police) pour des accusations de crimes liés à l'utilisation de…"
+     ],
+     "enjeu": "Cette affaire souligne la nécessité d'une surveillance accrue des entreprises de cybersécurité et de leurs clients, ainsi que de garantir la protection des droits fondamentaux des citoyens face aux risques de surveillance illégale."
+    }
+   }
+  },
+  {
+   "titre": "NRG Energy discloses data breach exposing customer information",
+   "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-07T11:18:27+00:00",
+   "resume": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "NRG Energy : Fuite de Données Affectant des Informations Clients",
+     "bref": "NRG Energy a révélé une fuite de données suite à un vol d'informations personnelles concernant un nombre inconnu de clients. L'incident n'a pas touché les centrales électriques ou les services clientèle, et aucune donnée financière n'a été compromise.",
+     "points": [
+      "Les informations compromises incluent les noms, adresses et dates de naissance de clients actuels et potentiels.",
+      "NRG Energy a mis en œuvre ses protocoles de réponse à incident de cybersécurité et travaille avec des experts externes pour évaluer l'étendue de la fuite.",
+      "L'entreprise indique que d'autres informations sensibles, financières ou non, restent sécurisées et non compromises."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue et de renforcer les mesures de protection des données, notamment en assurant la sécurité des systèmes et en collaborant avec les autorités compétentes."
+    }
+   }
+  },
+  {
+   "titre": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "lien": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T11:03:36+00:00",
+   "resume": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-139934"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Exploité dans Azure API Management – CISA Ajoute à KEV",
+     "bref": "La CISA a ajouté une vulnérabilité exploitée dans Azure API Management à la liste des vulnérabilités critiques (KEV). Cette vulnérabilité représente un risque pour les systèmes utilisant ce service.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes utilisant Azure API Management. Elle est identifiée par une entité de correction (CVE) par l'ANSSI.",
+      "Les attaquants pourraient exploiter cette vulnérabilité pour compromettre les systèmes. Il est essentiel de mettre en œuvre des mesures de sécurité.",
+      "Des solutions de sécurité, telles que des correctifs ou des configurations appropriées, doivent être appliquées pour atténuer le risque."
+     ],
+     "enjeu": "Il est crucial de rester vigilant et de mettre à jour les systèmes pour prévenir toute exploitation de cette vulnérabilité. La vigilance est de mise face aux nouvelles menaces."
+    }
+   }
+  },
+  {
+   "titre": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "lien": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T10:49:47+00:00",
+   "resume": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation de Vulnérabilités dans PingIDM : Menace Croissante",
+     "bref": "Des vulnérabilités critiques dans PingIDM ont été exploitées par des attaquants. Cette situation souligne la nécessité d'une vigilance accrue face aux nouvelles menaces.",
+     "points": [
+      "Les vulnérabilités dans PingIDM ont été utilisées par des attaquants. Cela représente un risque pour les systèmes utilisant ce produit.",
+      "L'exploitation de ces failles s'inscrit dans une tendance plus large : l'adaptation des attaquants face à la suppression des mots de passe.",
+      "La dépendance excessive à l'IA pourrait affaiblir les compétences des équipes de sécurité et augmenter la surface d'attaque."
+     ],
+     "enjeu": "Il est crucial de mettre en œuvre des mesures de sécurité renforcées et de maintenir une vigilance constante face aux nouvelles techniques d'attaque, notamment celles exploitant l'IA."
+    }
+   }
+  },
+  {
+   "titre": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "lien": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T09:35:00+00:00",
+   "resume": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Cryptographiques dans les Navigateurs et les IA : Une Nouvelle Menace",
+     "bref": "Des failles cryptographiques ont été identifiées dans certains navigateurs, notamment en ce qui concerne l'utilisation de P-256. OpenAI et Anthropic ont confirmé ces problèmes, soulignant une nécessité de vigilance accrue face aux nouvelles menaces.",
+     "points": [
+      "Les navigateurs sont affectés par des vulnérabilités cryptographiques liées à l'utilisation de P-256, ce qui pourrait compromettre la sécurité des communications.",
+      "L'adoption croissante de l'IA ouverte soulève des préoccupations quant à la sécurité, notamment en raison d'une attention insuffisante aux risques associés.",
+      "Les attaquants pourraient exploiter les systèmes d'authentification sans mot de passe, cherchant des opportunités de contournement."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des navigateurs et de mettre en place des mesures de protection adaptées face aux nouvelles méthodes d'attaque, notamment celles exploitant les systèmes d'authentification sans mot de passe."
+    }
+   }
+  },
+  {
+   "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-07T09:34:17+00:00",
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-139934"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "CISA Alerte sur une Vulnérabilité Actuellement Exploité dans Microsoft Azure API Management",
+     "bref": "CISA a alerté les administrations publiques sur une faille dans Microsoft Azure API Management (CVE-2026-139934) utilisée pour voler des identifiants d'API. Microsoft a déjà mis en œuvre un correctif, mais des attaques sont en cours.",
+     "points": [
+      "Les administrations publiques sont concernées : CISA a ordonné la sécurisation des systèmes des agences fédérales.",
+      "L'exploitation se fait via des requêtes spécialement conçues, permettant l'accès à des opérations administratives et à la gestion des secrets.",
+      "Des identifiants compromis incluent des clés d'abonnement, des secrets associés à des fournisseurs d'identité et des tokens utilisés pour accéder aux API. Rotation des identifiants recommandée."
+     ],
+     "enjeu": "La vigilance est de mise : la correction du correctif ne suffit pas, une analyse des logs et une investigation des activités suspectes sont nécessaires pour limiter les dégâts."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T09:12:29+00:00",
+   "resume": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de navigation d’un utilisateur. En attendant…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145693"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Exchange : Exploitation Active d'une Faible Sécurité Zero-Day",
+     "bref": "Une faille zero-day critique dans Outlook Web Access (OWA) est activement exploitée par des cyberattaquants. Cette vulnérabilité de type cross-site scripting (XSS) permet l'exécution de code malveillant sans nécessiter d'identifiants.",
+     "points": [
+      "La vulnérabilité CVE-2026-145693 affecte Outlook Web Access (OWA) et est notée 9,3/10 selon Microsoft.",
+      "L'exploitation se fait via un e-mail contenant du code JavaScript, permettant l'exécution de code arbitraire dans la session de navigation de l'utilisateur.",
+      "Les conséquences potentielles incluent l'accès à des courriels confidentiels, la collecte d'informations sensibles et le lancement de campagnes de phishing."
+     ],
+     "enjeu": "Une vigilance accrue est nécessaire, notamment concernant les systèmes Microsoft Exchange hébergés sur site. L'ANSSI recommande de mettre en œuvre les correctifs dès leur disponibilité."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-07T08:30:41+00:00",
+   "resume": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Zero-Jour dans Exchange Server : Attaques XSS en Cours",
+     "bref": "Une vulnérabilité critique dans Exchange Server Subscription Edition (SE) a été exploitée via des attaques XSS ciblant les utilisateurs d'Outlook Web Access (OWA). Microsoft propose une mitigation temporaire via EEMS.",
+     "points": [
+      "Les systèmes Exchange Server SE sont affectés, ainsi que les versions antérieures non supportées.",
+      "L'attaquant envoie un email spécialement conçu, et l'ouverture de l'email dans OWA permet l'exécution de JavaScript arbitraire.",
+      "La mitigation proposée par Microsoft, EEMS, est active automatiquement sur les serveurs SE et offre une protection temporaire."
+     ],
+     "enjeu": "Il est crucial d'activer EEMS immédiatement sur les serveurs Exchange SE pour limiter les risques d'exploitation et de surveiller l'activité des instances Exchange exposées en ligne."
+    }
+   }
+  },
+  {
+   "titre": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "lien": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-07T08:28:10+00:00",
+   "resume": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Campagnes d'Espionnage par Patchwork : Utilisation de la Porte Dérobée BADNEWS contre des Organisations en Asie",
+     "bref": "Un groupe d'espionnage, Patchwork, cible des organisations en Pakistan, Chine et Sri Lanka avec des attaques de spear-phishing. L'attaquant utilise la porte dérobée BADNEWS pour installer un malware capable de vol d'informations et d'exécution de fichiers.",
+     "points": [
+      "Les cibles sont principalement des entités gouvernementales, des entreprises de télécommunications et des fournisseurs d'accès Internet au Pakistan. Les attaques utilisent des techniques de…",
+      "Le malware déployé est BADNEWS, une porte dérobée connue depuis 2015, capable d'exécuter des commandes arbitraires et de voler des données. Elle est utilisée par le groupe Patchwork.",
+      "Des outils complémentaires comme Quasar RAT et le framework Brute Ratel C4 sont également utilisés pour mener les attaques. La CISA et l'ANSSI sont informées de ces activités."
+     ],
+     "enjeu": "La vigilance est de mise face à ces attaques ciblées. Il est crucial de mettre en œuvre des mesures de sécurité robustes, notamment des solutions de détection et de prévention des intrusions, et de sensibiliser les utilisateurs aux risques de phishing."
+    }
+   }
+  },
+  {
+   "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T08:15:00+00:00",
+   "resume": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de certification utilisant des clés ECDSA…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Google et Mozilla Abandonnent P-256 Suite à l'Avertissement de la NSA",
+     "bref": "Google et Mozilla accélèrent leur démarche pour abandonner la courbe elliptique P-256, largement utilisée en cryptographie web. Cette décision est motivée par des alertes de la NSA concernant des faiblesses potentielles dans certains systèmes cryptographiques.",
+     "points": [
+      "Les sites web utilisant des certificats basés sur P-256 afficheront une page d'avertissement de sécurité. Cela concerne les connexions HTTPS.",
+      "Google a fixé une échéance au 15 mars 2027 pour la suppression de ces clés, tandis que Mozilla évalue des mesures transitoires.",
+      "L'adoption massive de P-256 rend la migration complexe, avec plus de la moitié des certificats numériques émis en novembre 2026 utilisant cette courbe."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des infrastructures PKI en migrant vers des courbes cryptographiques plus robustes, compte tenu des vulnérabilités potentielles identifiées."
+    }
+   }
+  },
+  {
+   "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T08:00:00+00:00",
+   "resume": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises renforcent leurs protections et avancent au…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Anthropic et OpenAI : Découvertes Cryptographiques Accélèrent la Transition Post-Quantique",
+     "bref": "Anthropic et OpenAI ont identifié des faiblesses dans des mécanismes cryptographiques utilisés sur Internet, confirmant ainsi les alertes de la NSA. Elles accélèrent la migration vers des algorithmes post-quantiques afin de sécuriser les communications.",
+     "points": [
+      "Les faiblesses concernent les fondements mathématiques de systèmes cryptographiques, mais ne représentent pas une menace immédiate pour le public.",
+      "Anthropic et OpenAI ont collaboré avec le gouvernement américain pour évaluer et communiquer ces découvertes.",
+      "Ces résultats justifient l'appel de la NSA à accélérer la transition vers la cryptographie post-quantique selon les standards du NIST."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des communications en adoptant rapidement des algorithmes post-quantiques pour contrer les menaces potentielles liées à l'évolution des techniques cryptographiques."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "lien": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-07T07:48:45+00:00",
+   "resume": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Alerte sur une Vulnérabilité Zéro-Jour Zero dans Exchange",
+     "bref": "Microsoft a signalé l'exploitation d'une vulnérabilité zéro-jour dans son produit Exchange. Cette vulnérabilité permettrait à un attaquant d'accéder à des systèmes compromis.",
+     "points": [
+      "La vulnérabilité affecte les systèmes Microsoft Exchange. Elle est exploitée par des attaquants.",
+      "L'exploitation se produit sans l'utilisation d'un correctif. Une action immédiate est nécessaire.",
+      "Les équipes de sécurité recommandent une vigilance accrue et une évaluation des risques."
+     ],
+     "enjeu": "Il est crucial de mettre en œuvre des mesures de sécurité renforcées et de suivre les recommandations de Microsoft pour limiter l'impact de cette attaque."
+    }
+   }
+  },
+  {
+   "titre": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T07:45:00+00:00",
+   "resume": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est engagé, l'établissement reste discret…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Standard Chartered : Suspension Temporaire de ses Services Numériques pour Renforcer la Cybersécurité",
+     "bref": "Standard Chartered a suspendu temporairement ses services bancaires en ligne et mobile dans plusieurs pays suite à des mesures de précaution. Cette décision a perturbé l'accès de ses clients aux services numériques pendant le week-end.",
+     "points": [
+      "Les clients de Standard Chartered ont été temporairement privés d'accès à ses services bancaires en ligne et mobile dans des pays spécifiques.",
+      "La banque a mis en place une remise en service progressive de ses plateformes, tout en offrant des alternatives telles que les centres de contact et les agences physiques.",
+      "L'autorité monétaire de Singapour (MAS) enquête sur les causes de ces perturbations et les établissements financiers renforcent leurs défenses face aux cybermenaces."
+     ],
+     "enjeu": "Cette suspension souligne l'importance de la vigilance et des mesures de sécurité renforcées par les institutions financières face aux menaces cybernétiques."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T07:30:00+00:00",
+   "resume": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de cette attaque : les pirates peuvent…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Campagne de Phishing Ciblant Microsoft 365 : 305 Organisations Compromises",
+     "bref": "Une campagne de phishing sophistiquée a affecté 305 organisations en novembre 2026. Les attaquants exploitent l'authentification par code d'appareil pour obtenir des jetons d'authentification et accéder aux applications Microsoft 365.",
+     "points": [
+      "Les organisations touchées sont compromises via une attaque de phishing ciblant l'authentification par code d'appareil.",
+      "Les attaquants récupèrent des jetons d'authentification, leur permettant d'accéder aux applications professionnelles sans connaître les mots de passe.",
+      "La campagne est active et complique les remédiations post-compromission, nécessitant une vigilance accrue."
+     ],
+     "enjeu": "Cette attaque souligne l'importance de renforcer la sensibilisation des utilisateurs aux tentatives de phishing et de mettre en œuvre des mesures de sécurité robustes autour de l'authentification multi-facteurs."
+    }
+   }
+  },
+  {
+   "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T07:20:00+00:00",
+   "resume": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement conçu pour les tests d'intrusion, cet…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Artex : Exploitation par des Acteurs Chinois de Systèmes de la CIA, du FBI et du Département de l'Agriculture",
+     "bref": "Des cyberattaques ciblant des systèmes de la CIA, du FBI et du département de l'Agriculture ont été attribuées à des acteurs chinois utilisant le framework d'intelligence artificielle Artex. Les intrusions se sont déroulées sur des environnements non classifiés et des bases de données sensibles.",
+     "points": [
+      "Les attaques visent des systèmes de la CIA (environnement non classifié d'analyse de renseignements ouverts) et du FBI (National Crime Information Center).",
+      "Un framework d'intelligence artificielle, Artex, est utilisé pour accélérer les attaques et cibler plusieurs organisations rapidement.",
+      "Le FBI a publié une alerte le 5 décembre 2026 concernant l'utilisation d'Artex et d'autres frameworks d'IA dans des cyberattaques."
+     ],
+     "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques, notamment celles impliquant des frameworks d'IA, et d'une collaboration renforcée entre les agences de sécurité nationale et les entreprises."
+    }
+   }
+  },
+  {
+   "titre": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-07T07:00:01+00:00",
+   "resume": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes liées aux progrès de…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Binance Investit 10 Millions $ pour la Résilience Quantique des Cryptomonnaies",
+     "bref": "Binance lance un programme de 10 millions de dollars pour préparer les cryptomonnaies, notamment Bitcoin et Ethereum, aux menaces liées à l'informatique quantique. Cette initiative s'inscrit dans une démarche proactive face aux alertes de l'NSA concernant l'IA et la cryptanalyse.",
+     "points": [
+      "Le programme cible les chercheurs en cryptographie et les développeurs open source, notamment ceux contribuant à Bitcoin Core et Ethereum.",
+      "Il finance la conception d'outils de migration, les tests de compatibilité et des audits de sécurité pour les blockchains.",
+      "Binance collabore avec l'Ethereum Foundation et met en place un comité indépendant pour gérer les financements et assurer la transparence du programme."
+     ],
+     "enjeu": "La préparation des cryptomonnaies aux risques quantiques est cruciale pour garantir la pérennité de leurs systèmes de signature numérique face à l'évolution des technologies de cryptanalyse."
+    }
+   }
+  },
+  {
+   "titre": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "lien": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-07T06:16:21+00:00",
+   "resume": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145693"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation d'une Vulnérabilité Zero-Jour dans Microsoft Exchange Server",
+     "bref": "Des attaquants exploitent une faille inconnue dans Outlook Web Access, l'interface webmail des serveurs Exchange sur site. L'exploitation se fait via un email spécialement conçu, permettant l'exécution de scripts malveillants dans la session webmail de l'utilisateur.",
+     "points": [
+      "La vulnérabilité CVE-2026-145693 affecte les versions d'Exchange Server Subscription Edition à tous niveaux de mise à jour. Exchange Online n'est pas concerné.",
+      "L'exploitation se fait via un cross-site scripting (XSS) ciblant la session webmail de l'utilisateur, sans nécessiter d'accès compte de l'attaquant.",
+      "Une protection temporaire, déjà déployée pour CVE-2026-42897, est activement utilisée. Une mise à jour permanente est prévue, mais n'a pas de date de sortie."
+     ],
+     "enjeu": "Il est crucial de vérifier l'état de chaque serveur Exchange et d'appliquer la protection temporaire via le service Exchange Emergency Mitigation (EM) pour limiter les risques d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-07T05:42:14+00:00",
+   "resume": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper…",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-129817"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Apache Submarine : Contournement des Restrictions d'API",
+     "bref": "Une faille de sécurité critique (CVE-2026-129817) a été découverte dans Apache Submarine, permettant de contourner les restrictions d'accès API. Aucune correction n'est prévue car le projet a été arrêté.",
+     "points": [
+      "La vulnérabilité affecte toutes les versions d'Apache Submarine et est classée CVSS 9.8, due à un problème d'authentification incorrect.",
+      "Elle permet à un attaquant de réaliser des opérations non autorisées en contournant les règles d'accès API.",
+      "Apache recommande de restreindre l'accès aux instances publiques et de surveiller les logs API, ou de migrer vers une alternative comme Kubeflow."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et des audits de sécurité, notamment pour les projets abandonnés, et nécessite une évaluation des risques liés aux outils IT."
+    }
+   }
+  },
   {
    "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
    "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
@@ -644,29 +1202,6 @@
    }
   },
   {
-   "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "lien": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T18:09:49+00:00",
-   "resume": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Chrome : Suppression de la confiance dans les certificats ECDSA P-256 – Transition vers la cryptographie post-quantique",
-     "bref": "Google prévoit de cesser de faire confiance aux certificats numériques utilisant la clé ECDSA P-256 en mars 2027, suite à des avertissements cryptographiques et pour se préparer à la cryptographie post-quantique. Cette décision impacte de nombreux sites web utilisant des certificats signés avec cette méthode.",
-     "points": [
-      "Les sites web utilisant des certificats signés avec ECDSA P-256 (secp256r1) sont concernés, notamment Google, Cloudflare, OpenAI et Anthropic.",
-      "Cette transition est motivée par des inquiétudes cryptographiques signalées par des entreprises et rapportées au gouvernement américain, liées à l'utilisation de l'intelligence artificielle.",
-      "Chrome affichera un avertissement de sécurité pour les utilisateurs visitant des sites utilisant ces certificats après le 15 mars 2027, nécessitant une mise à jour des certificats."
-     ],
-     "enjeu": "Il est crucial pour les opérateurs de sites web de se conformer à cette échéance pour maintenir la sécurité des connexions HTTPS et éviter les avertissements de sécurité pour leurs utilisateurs."
-    }
-   }
-  },
-  {
    "titre": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
    "source": "Le Monde Informatique",
@@ -836,31 +1371,6 @@
    }
   },
   {
-   "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T15:00:10+00:00",
-   "resume": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vibe Hacking : L'IA Facilite l'Accès et la Modification des Systèmes",
-     "bref": "L'utilisation de l'intelligence artificielle simplifie l'accès et la modification de systèmes informatiques. Les utilisateurs, même sans expertise technique, peuvent désormais décrire leurs objectifs et laisser l'IA trouver les solutions.",
-     "points": [
-      "Les utilisateurs, y compris des personnes sans compétences en informatique, peuvent désormais réaliser des actions qui nécessitaient auparavant une expertise. Cela inclut l'accès à des…",
-      "L'IA est utilisée pour identifier les modifications nécessaires et exécuter ces modifications en utilisant des outils de développement disponibles sur les appareils cibles. Cela évite le rootage ou…",
-      "Des exemples d'utilisation incluent l'amélioration d'appareils électroniques, des tests de systèmes avec autorisation et, potentiellement, des tentatives d'intrusion."
-     ],
-     "enjeu": "Cette évolution souligne la nécessité d'une vigilance accrue face aux accès non autorisés et nécessite une meilleure compréhension des risques liés à l'utilisation de l'IA dans le domaine de la cybersécurité."
-    }
-   }
-  },
-  {
    "titre": "Who's Responsible for the AI Agents Running in Your Network?",
    "lien": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
    "source": "Dark Reading",
@@ -905,29 +1415,6 @@
       "Cette exfiltration présente un risque d'hameçonnage, d'usurpation d'identité et de tentatives de chantage, ainsi qu'un risque économique et concurrentiel pour AstraZeneca."
      ],
      "enjeu": "Il est crucial d'accroître la vigilance face aux menaces cybercriminelles et de mettre en œuvre des mesures de sécurité renforcées pour protéger les données sensibles des patients et du patrimoine scientifique."
-    }
-   }
-  },
-  {
-   "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T14:15:23+00:00",
-   "resume": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Campagne de Malware Ciblant les Utilisateurs Roblox via YouTube",
-     "bref": "Des pirates informatiques ont diffusé des extensions Chrome malveillantes sur YouTube, incitant les utilisateurs Roblox à télécharger des logiciels malveillants collectant des données sensibles. La campagne a utilisé plus 800 vidéos sur 253 canaux.",
-     "points": [
-      "Les extensions ciblent les cookies de session, les comptes de messagerie, les données de messagerie, les comptes de réseaux sociaux, les comptes de services d'IA et les données saisies sur les…",
-      "Les vidéos trompaient les utilisateurs en leur faisant croire qu'elles offraient des outils pour gérer leurs comptes Roblox, ce qui les incitait à installer les extensions malveillantes.",
-      "L'entreprise Check Point a identifié des domaines malveillants et a mis à jour les liens YouTube pour diriger les utilisateurs vers de nouvelles adresses de téléchargement."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue des utilisateurs de Roblox et de l'importance de vérifier l'intégrité des liens et des extensions téléchargées, ainsi que de maintenir des correctifs de sécurité à jour."
     }
    }
   },
@@ -1007,29 +1494,6 @@
    }
   },
   {
-   "titre": "OpenEMR healthcare software bugs exploited for credential theft",
-   "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-04T13:05:24+00:00",
-   "resume": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation de Vulnérabilités OpenEMR : Vol de Données Médicales en Masse",
-     "bref": "Des attaquants ont exploité plusieurs failles de sécurité dans le logiciel OpenEMR, utilisé par des cabinets médicaux et hôpitaux, pour voler des identifiants. Plus de 1000 attaques ont été détectées en une semaine après la divulgation publique des vulnérabilités.",
-     "points": [
-      "Les victimes sont des cabinets médicaux, des hôpitaux et des prestataires de soins de santé utilisant OpenEMR.",
-      "Les attaquants ont utilisé des failles pour voler des identifiants et déployer des shells PHP, l'exploitation prenant moins de quatre minutes.",
-      "OpenEMR recommande de passer à la version 8.5.0 pour corriger les huit vulnérabilités exploitées, initialement identifiées en 8.3.0."
-     ],
-     "enjeu": "Il est crucial de mettre à jour immédiatement OpenEMR pour limiter les risques de vol de données sensibles et protéger les informations des patients."
-    }
-   }
-  },
-  {
    "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
    "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
    "source": "The Hacker News",
@@ -1049,31 +1513,6 @@
       "L'activité continue malgré la divulgation publique, avec une attaque récente contre le National Nutrition Council aux Philippines le 23 novembre 2026."
      ],
      "enjeu": "Cette découverte souligne la nécessité d'une vigilance accrue concernant l'utilisation des plateformes de développement comme GitHub et de mettre en œuvre des mesures de sécurité renforcées pour prévenir les accès non autorisés et les activités d'espionnage."
-    }
-   }
-  },
-  {
-   "titre": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "lien": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-04T11:50:11+00:00",
-   "resume": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Compromission de Données Utilisateurs DoorDash : Implications de l'IA",
-     "bref": "Une attaque utilisant l'IA a permis de compromettre des informations d'utilisateurs de DoorDash. Les attaquants exploitent la prolifération des agents IA autonomes pour contourner les systèmes d'authentification traditionnels.",
-     "points": [
-      "Les informations des utilisateurs de DoorDash ont été compromises via une attaque assistée par l'IA.",
-      "Les attaquants ciblent les agents IA autonomes déployés au sein des entreprises, considérés comme de nouvelles identités potentielles.",
-      "L'évolution des stratégies d'attaque des attaquants se concentre sur les systèmes d'authentification, en contournant les mots de passe."
-     ],
-     "enjeu": "La vigilance accrue est nécessaire face à l'utilisation croissante des agents IA autonomes et à l'adaptation des tactiques des attaquants. La sécurité des systèmes d'authentification doit être renforcée."
     }
    }
   },
@@ -1103,29 +1542,6 @@
    }
   },
   {
-   "titre": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "lien": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-04T11:34:01+00:00",
-   "resume": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données Acquia : Compromission des identifiants clients",
-     "bref": "Une violation de données affecte Acquia, mettant en danger les identifiants des clients. Les attaquants exploitent potentiellement les failles liées à l'adoption de l'IA et à la suppression des mots de passe.",
-     "points": [
-      "Les identifiants des clients d'Acquia sont potentiellement compromis, ce qui représente un risque pour leur sécurité.",
-      "Les attaquants pourraient cibler les systèmes d'authentification, notamment en raison de la réduction de l'utilisation des mots de passe.",
-      "L'utilisation croissante de l'IA, sans mesures de sécurité adéquates, crée de nouvelles opportunités pour les attaques."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'authentification et de surveiller attentivement l'impact des nouvelles technologies, comme l'IA, sur les vulnérabilités."
-    }
-   }
-  },
-  {
    "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
    "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
    "source": "The Hacker News",
@@ -1151,56 +1567,6 @@
    }
   },
   {
-   "titre": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-   "lien": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-04T10:51:24+00:00",
-   "resume": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-136858"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation Rapide d'une Vulnérabilité dans TeamCity de JetBrains",
-     "bref": "Une vulnérabilité critique dans TeamCity, un outil de CI/CD de JetBrains, a été exploitée peu après sa divulgation. Cela souligne la nécessité d'une vigilance accrue concernant les correctifs de sécurité.",
-     "points": [
-      "Les utilisateurs de TeamCity de JetBrains sont concernés. L'exploitation a eu lieu rapidement après la publication de la vulnérabilité.",
-      "Les attaquants pourraient potentiellement accéder aux systèmes et données des utilisateurs de TeamCity.",
-      "Il est impératif d'appliquer immédiatement les correctifs de sécurité fournis par JetBrains et d'évaluer les configurations de sécurité."
-     ],
-     "enjeu": "Cette situation met en évidence la nécessité d'une réaction rapide face aux nouvelles vulnérabilités et d'une application rigoureuse des correctifs de sécurité pour minimiser les risques."
-    }
-   }
-  },
-  {
-   "titre": "UK Advances Targeted Ransomware Payment Ban",
-   "lien": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-04T10:42:06+00:00",
-   "resume": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "L'UK Interdit les Paiements aux Groupes de Rançongiciels : Mesures de Sécurité Renforcées",
-     "bref": "Le Royaume-Uni a pris des mesures pour interdire les paiements effectués aux groupes de rançongiciels. Cette action vise à limiter les revenus de ces acteurs malveillants et à renforcer la lutte contre les attaques de rançongiciels.",
-     "points": [
-      "Cette interdiction cible spécifiquement les transactions financières menées par des groupes de rançongiciels. Elle vise à réduire leur capacité à financer leurs activités.",
-      "Les autorités se concentrent sur les méthodes d'attaque des rançongiciels, notamment en analysant les opportunités d'attaque autour des systèmes d'authentification.",
-      "L'évolution de la sécurité nécessite une vigilance accrue face aux nouvelles menaces, comme l'utilisation de l'IA par les attaquants, et une adaptation des stratégies de défense."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance face aux nouvelles techniques utilisées par les attaquants et de mettre en œuvre des mesures de sécurité adaptées pour protéger les systèmes et les données."
-    }
-   }
-  },
-  {
    "titre": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
    "source": "Le Monde Informatique",
@@ -1222,54 +1588,6 @@
       "Certains investisseurs ont privilégié des cryptoactifs avec des technologies jugées plus résistantes aux menaces quantiques."
      ],
      "enjeu": "Il est crucial de renforcer la vigilance et d'investir dans des solutions de cybersécurité robustes face aux nouvelles menaces potentielles liées à l'IA."
-    }
-   }
-  },
-  {
-   "titre": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "lien": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-04T08:54:17+00:00",
-   "resume": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "F5 Investit 700 Millions de Dollars dans la Sécurité des Agents d'IA avec l'Accord Zenity",
-     "bref": "F5 Networks alloue 700 millions de dollars pour renforcer la sécurité des agents d'IA, notamment via un partenariat avec Zenity. Cette initiative répond à l'essor de l'IA autonome et aux nouvelles menaces qu'elle représente.",
-     "points": [
-      "L'investissement concerne la sécurité des agents d'IA, une nouvelle surface d'attaque due à l'adoption croissante de l'IA autonome.",
-      "Les équipes de sécurité doivent s'adapter à l'évolution des tactiques des attaquants, notamment l'absence de mots de passe et la recherche d'opportunités autour de l'authentification.",
-      "Il est crucial de considérer chaque agent d'IA déployé comme une nouvelle identité potentielle au sein du réseau, nécessitant une vigilance accrue."
-     ],
-     "enjeu": "La sécurité des agents d'IA est un enjeu majeur. Il est impératif de mettre en place des mesures de protection adaptées pour limiter les risques liés à cette technologie en évolution rapide."
-    }
-   }
-  },
-  {
-   "titre": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "lien": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-04T08:02:45+00:00",
-   "resume": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation d'une Vulnérabilité Zero-Jour dans un Plugin Acronis Backup",
-     "bref": "Un plugin Acronis Backup a été exploité dans le cadre d'attaques. Cette vulnérabilité, d'origine inconnue, permettrait à des attaquants d'accéder à des systèmes protégés par ce logiciel.",
-     "points": [
-      "Les plugins Acronis Backup sont concernés. L'exploitation se fait via une vulnérabilité zero-jour, c'est-à-dire inconnue pour le fournisseur.",
-      "Les attaquants cherchent à contourner les mécanismes de protection offerts par le logiciel de sauvegarde.",
-      "Il n'y a pas d'information sur un correctif ou une solution immédiate à ce problème."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité pour protéger les systèmes utilisant les plugins Acronis Backup. La mise à jour des logiciels est essentielle."
     }
    }
   },
@@ -1904,29 +2222,6 @@
       "La CISA et l'ONCD confirment la nécessité d'anticiper la modernisation des systèmes, sans pour autant considérer la menace comme immédiate."
      ],
      "enjeu": "Il est crucial pour les entreprises de se préparer à la transition vers la cryptographie post-quantique afin de garantir la sécurité de leurs systèmes et de leurs données face aux nouvelles menaces potentielles."
-    }
-   }
-  },
-  {
-   "titre": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "lien": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-03T16:51:28+00:00",
-   "resume": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Tentative d'extorsion d'un million de dollars suite à une intrusion chez Foxconn",
-     "bref": "Foxconn a confirmé une intrusion dans ses systèmes serveur, entraînant une tentative d'extorsion d'un million de dollars. Les équipes de sécurité examinent les causes et les conséquences de cet incident.",
-     "points": [
-      "La société Foxconn a subi une intrusion dans ses systèmes serveur.",
-      "Une tentative d'extorsion d'un million de dollars a été menée suite à cette intrusion.",
-      "L'incident souligne la nécessité d'évaluer les risques liés à l'adoption de l'IA et de la robotique dans les systèmes de sécurité."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des systèmes critiques et de surveiller attentivement l'évolution des menaces, notamment celles liées à l'utilisation croissante de l'intelligence artificielle."
     }
    }
   },
@@ -3564,54 +3859,6 @@
    }
   },
   {
-   "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-30T17:53:41+00:00",
-   "resume": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Nouvelle Technique Weight2Shell : Failles d'IA Cachées Activées par Matériel Spécifique",
-     "bref": "Des chercheurs de CertiK ont découvert une technique, Weight2Shell, exploitant des différences subtiles dans le traitement des nombres à virgule flottante entre différents matériels pour induire des comportements différents dans des modèles d'IA identiques.",
-     "points": [
-      "Cette technique affecte les systèmes utilisant des modèles d'IA, notamment ceux basés sur des formats BF16 et des gMLP.",
-      "La différence de comportement est due à des variations dans la manière dont le matériel et le logiciel gèrent les nombres à virgule flottante, en particulier les valeurs subnormales.",
-      "Il n'existe pas de correctif immédiat. La vigilance et l'analyse des modèles sont nécessaires pour identifier et atténuer ce risque."
-     ],
-     "enjeu": "Cette découverte souligne l'importance de la robustesse des modèles d'IA face à des variations matérielles et nécessite une évaluation rigoureuse des risques liés aux LLM."
-    }
-   }
-  },
-  {
-   "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-30T16:38:52+00:00",
-   "resume": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Botnet GreedyRat : Android TV Box Compromis et Utilisation pour le Bandwidth",
-     "bref": "La botnet GreedyRat utilise des boîtiers Android TV compromis pour exploiter le trafic internet des utilisateurs via des applications de partage de bande passante légitimes. L'opération a duré plusieurs années et génère des revenus importants.",
-     "points": [
-      "Les boîtiers Android TV sont infectés par un logiciel malveillant et exécutent discrètement des applications de partage de bande passante, comme Pawns.app, Honeygain et Repocket.",
-      "L'opérateur de la botnet génère des revenus via la vente de bande passante, les clics publicitaires, la revente de proxys et la location de téléphones VoIP.",
-      "Les attaquants ont pris le contrôle du cœur de la botnet et peuvent déployer de nouveaux logiciels malveillants, représentant une menace pour la sécurité des appareils."
-     ],
-     "enjeu": "Il est crucial de maintenir à jour le firmware des appareils Android TV et de surveiller l'activité des applications de partage de bande passante pour prévenir les compromissions et les pertes de données."
-    }
-   }
-  },
-  {
    "titre": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
    "source": "Le Monde Informatique",
@@ -3631,29 +3878,6 @@
       "Meta doit également revoir ses procédures internes de réclamation concernant la suppression de contenus, en tenant compte des conclusions de la Commission."
      ],
      "enjeu": "La simplification des procédures de signalement est cruciale pour garantir l'observance des règles européennes et éviter des sanctions potentielles, tout en améliorant l'expérience utilisateur."
-    }
-   }
-  },
-  {
-   "titre": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "lien": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-30T16:02:56+00:00",
-   "resume": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation chez easyDNS : Clés AWS et Hachages de Mots de Passe des Clients Exposés",
-     "bref": "Une faille de sécurité chez easyDNS a permis d'accéder aux clés AWS stockées par les clients et aux hachages de mots de passe de leur service easyMail. Un accès non autorisé à l'AWS account de l'entreprise a été détecté simultanément.",
-     "points": [
-      "Les clients utilisant easyDNS ont vu leurs clés AWS compromises, ce qui peut permettre un accès non autorisé à leurs comptes AWS.",
-      "Les hachages de mots de passe de l'easyMail service ont également été exposés, nécessitant un changement de mot de passe immédiat.",
-      "easyDNS recommande de faire tourner les clés AWS et de réinitialiser les mots de passe des panneaux de contrôle, en application des conseils d'AWS."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la gestion des accès et de la rotation des clés d'API, ainsi que la nécessité pour les utilisateurs de vérifier les configurations de leurs services de gestion de domaine."
     }
    }
   },
@@ -3679,29 +3903,6 @@
       "La propagation de MopsStealer continue, représentant une menace persistante."
      ],
      "enjeu": "Il est crucial de renforcer la sécurité des chaînes logicielles et de surveiller attentivement les outils de développement, notamment ceux basés sur l'IA, pour prévenir la propagation de ce type d'attaques."
-    }
-   }
-  },
-  {
-   "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-11-30T15:16:38+00:00",
-   "resume": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique Drupal Activement Exploité – Risque de Prise de Contrôle de Site",
-     "bref": "Une vulnérabilité critique dans le cœur de Drupal a été activement exploitée. Elle résulte d'un contrôle inadéquat des conditions inhabituelles et est liée à une vulnérabilité antérieure (CVE-2026-132165).",
-     "points": [
-      "La vulnérabilité CVE-2026-136716, notée 9.8 sur le CVSS, permet une prise de contrôle de site Drupal. Elle est activement exploitée.",
-      "La vulnérabilité est liée à une situation d'installation non corrigée, pouvant être abusivement utilisée même après application d'un correctif.",
-      "Les sites Drupal dont l'installateur (\"install.php\") a été sécurisé ne sont pas affectés. L'origine de l'exploitation reste inconnue."
-     ],
-     "enjeu": "La rapidité d'identification et de correction de cette vulnérabilité est cruciale pour minimiser le risque de compromission des sites Drupal. La vigilance est de mise."
     }
    }
   },
@@ -5249,178 +5450,6 @@
       "Le centre contribuera à la définition de méthodes et de référentiels communs pour l'adoption des technologies d'IA, en favorisant le partage des retours d'expérience."
      ],
      "enjeu": "Il est crucial de garantir la fiabilité des systèmes d'IA utilisés par les forces armées, notamment dans des contextes multinationaux, afin d'assurer leur fonctionnement et leur sécurité."
-    }
-   }
-  },
-  {
-   "titre": "Cybersécurité : OpenAI enrichit Daybreak de deux outils d’IA pour traquer les failles",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-openai-enrichit-daybreak-de-deux-out",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-13T06:37:37+00:00",
-   "resume": "OpenAI étoffe sa plateforme de cybersécurité Daybreak avec deux solutions reposant sur des agents d’intelligence artificielle. Présentés le 12 novembre 2026, Daybreak Red Team et Daybreak Defense Factory visent respectivement à automatiser les tests d’intrusion et à accélérer la préparation des…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "OpenAI Renforce Daybreak avec des Outils d'IA pour la Cybersécurité",
-     "bref": "OpenAI développe Daybreak, sa plateforme de cybersécurité, avec deux nouveaux outils d'IA. Ces outils automatisent les tests d'intrusion et accélèrent la préparation des correctifs pour lutter contre les cybermenaces.",
-     "points": [
-      "Daybreak Red Team utilise des agents d'IA pour réaliser des tests d'intrusion automatisés sur des applications web.",
-      "Daybreak Defense Factory analyse les vulnérabilités et aide à préparer les correctifs, optimisant ainsi la réponse aux incidents.",
-      "Ces solutions s'inscrivent dans la stratégie d'OpenAI d'automatiser les opérations de cybersécurité avec une supervision humaine."
-     ],
-     "enjeu": "La vigilance est de mise face à l'augmentation des cybermenaces et l'utilisation croissante de l'IA dans la défense des systèmes informatiques. La mise en œuvre de ces outils est essentielle pour renforcer la sécurité des applications."
-    }
-   }
-  },
-  {
-   "titre": "Zoom Workplace : une faille critique et une faille élevée corrigées sous Windows",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/zoom-workplace-une-faille-critique-et-une-faille-e",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-12T10:46:15+00:00",
-   "resume": "Zoom a publié des correctifs pour deux vulnérabilités affectant Workplace sous Windows, dont une faille critique d’élévation de privilèges notée 9,6 sur l’échelle CVSS. Référencées CVE-2026-108186 et CVE-2026-108187, elles pourraient permettre à un attaquant non authentifié d’obtenir des privilèges…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-108186",
-    "CVE-2026-108187"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Zoom Workplace (Windows) : Corrections de Failles Critiques et Élevées",
-     "bref": "Zoom a publié deux correctifs pour corriger des failles de sécurité dans son application Workplace pour Windows. Ces failles, évaluées comme critiques et élevées, pouvaient permettre à un attaquant d'élever ses privilèges.",
-     "points": [
-      "Les versions de Workplace pour Windows entre 7.1.0 et 7.1.8 sont affectées. L'exploitation nécessitait une interaction de l'utilisateur.",
-      "La première faille (CVE-2026-108186) est classée critique (CVSS 9.6) et résulte d'une validation insuffisante des données en entrée.",
-      "La seconde faille (CVE-2026-108187) est classée élevée (CVSS 8.1) et est due à un défaut de validation d'origine."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Zoom, en coordination avec l'ANSSI, pour minimiser le risque d'exploitation de ces vulnérabilités."
-    }
-   }
-  },
-  {
-   "titre": "Grok Build : plus de 35 000 applications IA accessibles sans authentification",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/grok-build-plus-de-35-000-applications-ia-accessib",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-12T07:45:45+00:00",
-   "resume": "Une étude de la société de cybersécurité Claroc révèle d’importants défauts de confidentialité dans des applications créées avec Grok Build, l’outil de création d’applications assistée par IA de SpaceXSI, l’éditeur de Grok anciennement appelé xAI. Sur les 37 571 applications actives examinées, 35…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Grok Build : Accès Non Authentifié à Plus de 35 000 Applications IA",
-     "bref": "L’outil Grok Build permet la création et publication d’applications IA via un assistant, mais une étude révèle que plus de 94% de ces applications étaient accessibles sans contrôle d’identité, exposant des données sensibles.",
-     "points": [
-      "Les applications créées avec Grok Build étaient accessibles sur Internet sans authentification, selon une étude de Claroc.",
-      "Plus de 35 000 applications, identifiées via le domaine grok.me, contenaient potentiellement des informations sensibles.",
-      "La simple difficulté à deviner l’adresse IP ne constitue pas une protection contre l’accès non contrôlé."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des applications IA générées par des outils comme Grok Build, notamment en imposant des contrôles d’accès stricts et en évaluant les risques liés à la publication de services sans validation."
-    }
-   }
-  },
-  {
-   "titre": "Scality devient autorité de numérotation CVE sous l’égide de l’ENISA",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/scality-devient-autorite-de-numerotation-cve-sous-",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-10T14:56:07+00:00",
-   "resume": "Scality a annoncé le 10 novembre 2026 son entrée dans le programme CVE en tant qu’autorité de numérotation, ou CNA (CVE Numbering Authority). L’éditeur peut désormais attribuer directement des identifiants aux vulnérabilités de ses logiciels et publier les enregistrements associés. Cette évolution…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Scality obtient le statut d'Autorité de Numérotation CVE sous l'égide de l'ENISA",
-     "bref": "Scality a été désignée Autorité de Numérotation CVE (Common Vulnerabilities and Exposures) par l'ENISA. Cette reconnaissance permet à l'entreprise de gérer et de publier des informations sur les vulnérabilités affectant ses logiciels, notamment Scality RING, ARTESCA et ADI.",
-     "points": [
-      "L'ENISA, via le programme Root, supervise Scality en tant qu'Autorité de Numérotation CVE (CNA).",
-      "Scality valide les vulnérabilités signalées, attribue les identifiants CVE et publie des enregistrements détaillant les versions concernées et les recommandations de remédiation.",
-      "Ce statut répond aux besoins des clients opérant dans des environnements réglementés et s'inscrit dans le cadre du Cyber Resilience Act, notamment en matière de signalement des vulnérabilités."
-     ],
-     "enjeu": "La désignation de Scality en tant que CNA renforce la traçabilité des vulnérabilités et facilite la mise en œuvre des correctifs, conformément aux exigences du Cyber Resilience Act."
-    }
-   }
-  },
-  {
-   "titre": "Cisco et IBM vont intégrer Mythos à leurs outils de cybersécurité",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cisco-et-ibm-vont-integrer-mythos-a-leurs-outils-d",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-10T10:58:58+00:00",
-   "resume": "Cisco et IBM préparent l’intégration de Claude Mythos dans leurs produits de sécurité. Le premier utilisera le modèle d’Anthropic pour renforcer les tests offensifs des systèmes d’IA. Le second vise la détection et la correction de vulnérabilités logicielles. Ces projets élargissent l’accès aux…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cisco et IBM Intègrent Mythos dans leurs Outils de Cybersécurité",
-     "bref": "Cisco et IBM étendent l'utilisation du modèle Mythos, initialement développé dans le cadre du Project Glasswing, à des outils de test de vulnérabilités et d'attaque. L'objectif est d'améliorer la détection des failles, notamment celles liées à l'IA.",
-     "points": [
-      "Le modèle Mythos est désormais intégré aux outils d'AI Defense pour concevoir des attaques ciblées contre les applications et agents d'IA.",
-      "IBM l'intègre à Concert Protect pour analyser les dépôts de code et identifier des vulnérabilités, y compris des failles zero-day.",
-      "L'accès au modèle reste strictement encadré via une interface contrôlée, avec des sessions limitées et des objectifs définis par un humain."
-     ],
-     "enjeu": "La vigilance est de mise pour garantir la sécurité des systèmes et des applications, compte tenu de l'utilisation de Mythos pour la simulation d'attaques et l'identification des vulnérabilités."
-    }
-   }
-  },
-  {
-   "titre": "Qubole : des accès cloud oubliés exposent les entreprises au vol de données",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/qubole-des-acces-cloud-oublies-exposent-les-entrep",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-10T07:47:39+00:00",
-   "resume": "Des attaquants ont détourné les accès AWS de Qubole pour voler des secrets et des données chez plusieurs entreprises clientes. Certaines avaient abandonné la plateforme sans révoquer ses autorisations. Rendue publique le 9 novembre 2026, la campagne a été observée du 14 au 26 octobre",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Qubole : Compromission d'Identifiants AWS Conduit au Vol de Données Clients",
-     "bref": "Des attaquants ont exploité des identifiants compromis associés au compte AWS de Qubole pour accéder aux environnements cloud de plusieurs clients. Ils ont volé des secrets et des données sensibles stockées dans des compartiments S3.",
-     "points": [
-      "Les clients de Qubole ont été affectés, notamment via l'accès à leurs environnements cloud AWS.",
-      "Les attaquants ont utilisé des identifiants AWS compromis pour accéder aux données, en exploitant des rôles IAM et des autorisations toujours actives.",
-      "L'incident a été détecté grâce au signalement d'activités suspectes par Sentra, impliquant une utilisation de l'API sts et des identifiants IAM spécifiques."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la gestion rigoureuse des identités et des accès dans les environnements cloud, ainsi que la nécessité d'une vigilance accrue face aux menaces ciblant les identifiants compromis."
-    }
-   }
-  },
-  {
-   "titre": "NIS 2 : la loi Résilience arrive enfin à l’Assemblée",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-loi-resilience-arrive-enfin-a-l-assemblee",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-10T06:30:04+00:00",
-   "resume": "Le projet de loi Résilience est examiné en séance publique après plusieurs reports. Son adoption doit permettre de préciser le cadre réglementaire applicable aux milliers d’organisations concernées.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Transposition de la Directive NIS 2 : Le Projet de Loi Résilience Entame sa Phase Parlementaire",
-     "bref": "La France finalise la transposition de la directive européenne NIS 2, entrée en vigueur le 16 janvier 2023. Le projet de loi Résilience, examiné par les parlements, élargit le périmètre des secteurs et des organisations concernées.",
-     "points": [
-      "La directive NIS 2, applicable depuis le 16 janvier 2023, est maintenant transposable par la loi. Elle cible une augmentation du nombre de secteurs (18 au total) et d'organisations (15 000).",
-      "Le champ d'application s'étend au-delà des opérateurs d'importance vitale et des grands acteurs numériques, incluant notamment les secteurs de l'énergie, des transports, de la santé et des…",
-      "Une disposition relative à la protection des solutions de chiffrement contre l'installation de portes dérobées a été introduite par le Sénat, entraînant des blocages au sein de l'Assemblée Nationale."
-     ],
-     "enjeu": "La mise en œuvre de la loi Résilience est cruciale pour renforcer la cybersécurité et la résilience des infrastructures critiques françaises, conformément aux exigences de la directive européenne NIS 2. Une vigilance accrue est nécessaire pour s'assurer de la…"
     }
    }
   }

@@ -2,6 +2,288 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "lien": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T13:25:47+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T13:18:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "US Power Giant NRG Reveals Customer Data Theft",
+   "lien": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T12:49:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "TeamViewer urges customers to patch max severity RCE chain",
+   "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T12:21:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "lien": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T12:00:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "lien": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T11:39:40+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "NRG Energy discloses data breach exposing customer information",
+   "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T11:18:27+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "lien": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T11:03:36+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-139934"
+   ],
+   "resume": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "lien": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T10:49:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "lien": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T09:35:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T09:34:17+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-139934"
+   ],
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934)…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T09:12:29+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145693"
+   ],
+   "resume": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T08:30:41+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA)…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "lien": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T08:28:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant,…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T08:15:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T08:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "lien": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T07:48:45+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T07:45:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T07:30:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress,…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T07:20:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-07T07:00:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "lien": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T06:16:21+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145693"
+   ],
+   "resume": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T05:42:14+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-129817"
+   ],
+   "resume": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The…",
+   "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
    "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
    "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
    "source": "BleepingComputer",
