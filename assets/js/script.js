@@ -152,6 +152,9 @@
     'projet-mallet.html':      'project-mallet.html',
     'projet-versailles.html':  'project-versailles.html',
     'experience.html':         'experience.html',
+    'stage-cyber.html': 'internship-cyber.html',
+    'stage-digimobee.html': 'internship-digimobee.html',
+    'stage-sablons.html': 'internship-sablons.html',
   };
   const PAGE_MAP_EN_TO_FR = {
     'index.html':              'index.html',
@@ -164,6 +167,9 @@
     'project-mallet.html':     'projet-mallet.html',
     'project-versailles.html': 'projet-versailles.html',
     'experience.html':         'experience.html',
+    'internship-cyber.html': 'stage-cyber.html',
+    'internship-digimobee.html': 'stage-digimobee.html',
+    'internship-sablons.html': 'stage-sablons.html',
   };
 
   // Switch langue — conserve la page courante
