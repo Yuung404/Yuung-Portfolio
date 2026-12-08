@@ -2,6 +2,255 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "lien": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T15:02:56+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-08T14:47:50+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "lien": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T13:29:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "lien": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T11:53:13+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "lien": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T11:39:46+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T11:35:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T11:20:18+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-143532"
+   ],
+   "resume": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "lien": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T10:50:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T10:49:13+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "lien": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T10:40:24+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "lien": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T10:30:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-08T10:09:28+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Australia Post discloses data breach affecting 5 million customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T09:57:06+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-08T09:43:14+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "lien": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T08:57:35+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "lien": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T08:48:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Woolworths shuts down website, online shopping after new breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T08:38:40+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "lien": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T07:44:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T07:36:09+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T06:10:57+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145693"
+   ],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV)…",
+   "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
    "titre": "AARP takes systems offline over AI-related security concerns",
    "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
    "source": "BleepingComputer",
@@ -3004,6 +3253,16 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-145693",
+   "editeur": "Microsoft",
+   "produit": "Exchange Server",
+   "nom": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "date": "2026-12-07T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+  },
   {
    "cve": "CVE-2026-139934",
    "editeur": "Microsoft",
