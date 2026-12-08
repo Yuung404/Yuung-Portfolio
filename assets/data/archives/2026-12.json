@@ -2,6 +2,179 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "AARP takes systems offline over AI-related security concerns",
+   "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T01:25:53+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-07T22:53:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T22:32:02+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T22:15:18+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "lien": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-07T21:35:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "LG Energy Solution cyberattack disrupts global production",
+   "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T20:30:40+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "HashiCorp GitHub breach exposes keys used to publish software",
+   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T18:25:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-07T18:20:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "lien": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T17:50:04+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "lien": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T16:12:42+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-07T15:55:18+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T15:00:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "DoorDash hack allegedly exposed 274 million email addresses",
+   "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T14:51:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "lien": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-07T14:26:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "lien": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T13:44:30+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
    "titre": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "lien": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
    "source": "SecurityWeek",
@@ -24,6 +197,21 @@
    "cve": [],
    "resume": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a…",
    "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-07T12:56:26+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-125690"
+   ],
+   "resume": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
   },
   {
    "titre": "US Power Giant NRG Reveals Customer Data Theft",
@@ -133,6 +321,21 @@
    ],
    "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934)…",
    "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-07T09:34:17+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-139934"
+   ],
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934)…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
   },
   {
    "titre": "Microsoft Exchange : une faille zero-day critique activement exploitée",
@@ -282,6 +485,60 @@
    ],
    "resume": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The…",
    "archive_le": "2026-12-07T13:43:22+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "source": "CERT-FR — Alertes",
+   "langue": "fr",
+   "date": "2026-12-07T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145693"
+   ],
+   "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-07T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-07T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-07T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "archive_le": "2026-12-08T03:36:41+00:00"
   },
   {
    "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
