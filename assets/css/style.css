@@ -275,7 +275,7 @@ body{background:var(--bg);color:var(--g3);font-family:var(--fb);overflow-x:hidde
 .doc-icon{font-family:var(--fm);font-size:1rem;color:var(--g3);min-width:24px;text-align:center;text-shadow:var(--glow-xs);}
 .doc-name{font-size:.88rem;color:var(--g3);flex:1;min-width:0;overflow-wrap:anywhere;}
 .doc-size{font-family:var(--fm);font-size:.52rem;letter-spacing:2px;color:var(--g6);}
-.doc-link{font-family:var(--fm);font-size:.54rem;letter-spacing:2px;color:var(--g5);text-decoration:none;border:1px solid rgba(127,207,154,.2);padding:4px 12px;border-radius:2px;transition:all .22s;cursor:none;}
+.doc-link{background:transparent;font-family:var(--fm);font-size:.54rem;letter-spacing:2px;color:var(--g5);text-decoration:none;border:1px solid rgba(127,207,154,.2);padding:4px 12px;border-radius:2px;transition:all .22s;cursor:none;}
 .doc-link:hover{color:var(--g3);border-color:var(--g3);}
 .doc-add{border-style:dashed!important;opacity:.35;}
 .doc-add .doc-name{color:rgba(127,207,154,.3);font-style:italic;}
