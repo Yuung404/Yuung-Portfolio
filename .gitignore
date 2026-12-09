@@ -1,0 +1,12 @@
+config.php
+app/config.local.php
+storage/logs/*
+storage/sessions/*
+!storage/logs/.gitkeep
+!storage/sessions/.gitkeep
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/.gitkeep
+.DS_Store
+__pycache__/
+*.pyc

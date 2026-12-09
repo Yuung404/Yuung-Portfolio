@@ -1,0 +1,55 @@
+# ───────── Portfolio PHP — configuration Apache / LiteSpeed ─────────
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+ServerSignature Off
+<IfModule mod_headers.c>
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
+</IfModule>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# HTTPS obligatoire (le test local peut le désactiver : variable PORTFOLIO_NO_HTTPS_REDIRECT)
+RewriteCond %{ENV:PORTFOLIO_NO_HTTPS_REDIRECT} !1
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Pages publiques : /fr/competences.html, /en/skills.html …
+RewriteRule ^(fr|en)/([a-z0-9-]+)\.html$ index.php?r=page&lang=$1&slug=$2 [L,QSA]
+RewriteRule ^index\.html$ index.php [L]
+RewriteRule ^sitemap\.xml$ index.php?r=sitemap [L]
+
+# Espace d'administration : /admin/, /admin/pages, /admin/login …
+RewriteRule ^admin/?$ admin/index.php [L]
+RewriteRule ^admin/([a-z0-9-]+)/?$ admin/index.php?p=$1 [L,QSA]
+</IfModule>
+
+# Dossiers et fichiers internes : jamais servis
+<IfModule mod_rewrite.c>
+RewriteRule ^(app|sql|storage|tests|tools|cron)(/|$) - [F,L]
+# Dossiers et fichiers cachés (.git, .env, …) : jamais servis
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+</IfModule>
+<FilesMatch "(^\.|\.(sql|md|log|ini|bak|sh|py|json5|lock|dist|sample|env|yml|yaml)$|^composer\.)">
+  Require all denied
+</FilesMatch>
+# Les données de la veille (JSON) restent publiques : lues par le navigateur
+<FilesMatch "^(veille|veille-syntheses|methode-veille|index|[0-9]{4}-[0-9]{2})\.json$">
+  Require all granted
+</FilesMatch>
+<FilesMatch "\.json$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
+
+# Types et mise en cache des ressources statiques
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/svg+xml "access plus 7 days"
+  ExpiresByType image/png "access plus 7 days"
+  ExpiresByType application/pdf "access plus 1 day"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>

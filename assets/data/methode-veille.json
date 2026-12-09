@@ -1,0 +1,212 @@
+{
+ "version": 1,
+ "maj": "2026-12-02T16:30:00+01:00",
+ "sujet": "L'intelligence artificielle dans la cybersécurité",
+ "objectif": "Suivre les attaques qui utilisent l'IA, les failles des outils d'IA (injection de prompt, agents, MCP) et les failles activement exploitées.",
+ "sources": [
+  {
+   "id": "thn",
+   "nom": "The Hacker News",
+   "url": "https://thehackernews.com",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "actu",
+   "langue": "en",
+   "actif": true,
+   "note": "Actualité cyber internationale, très réactive sur les nouvelles failles.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "bleeping",
+   "nom": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "actu",
+   "langue": "en",
+   "actif": true,
+   "note": "Rançongiciels, fuites de données, correctifs.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "darkreading",
+   "nom": "Dark Reading",
+   "url": "https://www.darkreading.com",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "actu",
+   "langue": "en",
+   "actif": true,
+   "note": "Analyses plus longues, menaces et défense.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "securityweek",
+   "nom": "SecurityWeek",
+   "url": "https://www.securityweek.com",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "actu",
+   "langue": "en",
+   "actif": true,
+   "note": "Vulnérabilités et actualité des éditeurs.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "lmi",
+   "nom": "Le Monde Informatique — Sécurité",
+   "url": "https://www.lemondeinformatique.fr",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "actu",
+   "langue": "fr",
+   "actif": true,
+   "note": "Source en français, contexte entreprises.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "embracethered",
+   "nom": "Embrace The Red",
+   "url": "https://embracethered.com",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "ia",
+   "langue": "en",
+   "actif": true,
+   "note": "Blog spécialisé dans les attaques contre les assistants IA (injection de prompt, exfiltration).",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "willison",
+   "nom": "Simon Willison — prompt injection",
+   "url": "https://simonwillison.net/tags/prompt-injection/",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "ia",
+   "langue": "en",
+   "actif": true,
+   "note": "Suivi de référence sur l'injection de prompt et la sécurité des agents IA.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "certfr-alerte",
+   "nom": "CERT-FR — Alertes",
+   "url": "https://cert.cyber.gouv.fr/alerte/",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "alerte",
+   "langue": "fr",
+   "actif": true,
+   "note": "Alertes officielles de l'ANSSI sur les failles exploitées.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "certfr-avis",
+   "nom": "CERT-FR — Avis de sécurité",
+   "url": "https://cert.cyber.gouv.fr/avis/",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "alerte",
+   "langue": "fr",
+   "actif": true,
+   "note": "Avis officiels sur les vulnérabilités et correctifs.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "cisa-kev",
+   "nom": "CISA — Failles exploitées (KEV)",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "mode": "push",
+   "outil": "robot",
+   "frequence": "heure",
+   "categorie": "alerte",
+   "langue": "en",
+   "actif": true,
+   "note": "Catalogue américain des failles réellement exploitées par des attaquants.",
+   "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "anssi-publications",
+   "nom": "ANSSI — Publications et guides",
+   "url": "https://cyber.gouv.fr/publications",
+   "mode": "pull",
+   "outil": "rapport",
+   "frequence": "mois",
+   "categorie": "alerte",
+   "langue": "fr",
+   "actif": true,
+   "note": "Je vais lire les rapports sur l'état de la menace et les recommandations sur l'IA.",
+   "ajoute_le": "2026-12-02"
+  },
+  {
+   "id": "google-actu",
+   "nom": "Google Actualités — « IA cybersécurité »",
+   "url": "https://news.google.com/search?q=IA%20cybers%C3%A9curit%C3%A9&hl=fr",
+   "mode": "pull",
+   "outil": "recherche",
+   "frequence": "semaine",
+   "categorie": "actu",
+   "langue": "fr",
+   "actif": true,
+   "note": "Recherche par mots-clés pour compléter les sources automatiques.",
+   "ajoute_le": "2026-12-02"
+  },
+  {
+   "id": "nvd",
+   "nom": "NVD — recherche de CVE",
+   "url": "https://nvd.nist.gov/vuln/search",
+   "mode": "pull",
+   "outil": "site",
+   "frequence": "ponctuel",
+   "categorie": "alerte",
+   "langue": "en",
+   "actif": true,
+   "note": "Quand une faille m'intéresse, je vérifie sa gravité (score CVSS) et les produits touchés.",
+   "ajoute_le": "2026-12-02"
+  }
+ ],
+ "sessions": [
+  {
+   "id": "s-20261105",
+   "date": "2026-11-05",
+   "mode": "push",
+   "duree": 90,
+   "sources": [
+    "thn",
+    "bleeping",
+    "darkreading",
+    "securityweek",
+    "lmi",
+    "embracethered",
+    "willison",
+    "certfr-alerte",
+    "certfr-avis",
+    "cisa-kev"
+   ],
+   "sujet": "Mise en place de l'agrégateur automatique de la veille",
+   "retenu": "9 flux RSS et le catalogue CISA branchés, mis à jour toutes les heures. Première collecte : 189 articles sur 30 jours, dont 46 sur l'IA, et 34 failles exploitées.",
+   "lien": "https://yuung404.github.io/Yuung-Portfolio/fr/veille.html"
+  }
+ ],
+ "historique": [
+  {
+   "date": "2026-11-05T12:00:00+01:00",
+   "action": "ajout",
+   "detail": "Agrégateur automatique : 10 sources en push, mise à jour toutes les heures"
+  },
+  {
+   "date": "2026-12-02T16:30:00+01:00",
+   "action": "ajout",
+   "detail": "Méthode de veille : 3 sources en pull (ANSSI, Google Actualités, NVD), journal et historique"
+  }
+ ]
+}
