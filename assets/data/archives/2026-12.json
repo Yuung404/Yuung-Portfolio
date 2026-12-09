@@ -2,6 +2,227 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T22:56:57+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-08T22:35:06+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T22:26:09+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO)…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "lien": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T21:55:55+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders.…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-08T21:38:32+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "lien": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-08T21:19:05+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T20:55:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T19:55:16+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Texas Workforce Commission down for days amid account hijack reports",
+   "lien": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T19:34:56+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T19:03:53+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "lien": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T18:58:50+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "New macOS malware hides remote access behind virtual display",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T18:55:03+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers.…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T18:41:02+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-08T18:37:33+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-08T16:41:24+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "lien": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T16:41:03+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "lien": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T16:29:40+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "lien": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T16:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience,…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+   "lien": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-08T15:35:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
    "titre": "SAP Patches Critical Flaws on December 2026 Patch Day",
    "lien": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
    "source": "SecurityWeek",
@@ -37,6 +258,19 @@
    "archive_le": "2026-12-08T15:37:39+00:00"
   },
   {
+   "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T13:31:48+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
    "titre": "HashiCorp Restricts Software Releases Following Cyberattack",
    "lien": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
    "source": "SecurityWeek",
@@ -46,6 +280,28 @@
    "cve": [],
    "resume": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases…",
    "archive_le": "2026-12-08T15:37:39+00:00"
+  },
+  {
+   "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-08T12:50:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "lien": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-08T12:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
   },
   {
    "titre": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
@@ -262,6 +518,97 @@
    "cve": [],
    "resume": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member…",
    "archive_le": "2026-12-08T03:36:41+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "archive_le": "2026-12-09T01:54:56+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-08T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,…",
+   "archive_le": "2026-12-09T01:54:56+00:00"
   },
   {
    "titre": "CISA Adds Critical Azure API Flaw to KEV Catalog",
