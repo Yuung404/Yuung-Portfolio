@@ -18,6 +18,16 @@ TMP="$SITE_DIR/_deploy_tmp"
   find "$SITE_DIR/public_html" -type d -exec chmod 755 {} +
   find "$SITE_DIR/public_html" -type f -exec chmod 644 {} +
   chmod 770 "$SITE_DIR/public_html/storage" "$SITE_DIR/public_html/storage/sessions" "$SITE_DIR/public_html/storage/logs" "$SITE_DIR/public_html/assets/uploads" "$SITE_DIR/public_html/assets/data" 2>/dev/null || true
+  # Première installation : config.php est construit (hors du dossier public) à partir de $HOME/pf.secrets
+  # (3 lignes : mot de passe MySQL, clé de chiffrement, clé d'installation), puis ce fichier est supprimé.
+  if [ ! -f "$SITE_DIR/config.php" ] && [ -f "$HOME/pf.secrets" ]; then
+    DBPASS=$(sed -n 1p "$HOME/pf.secrets"); APPKEY=$(sed -n 2p "$HOME/pf.secrets"); SETUPKEY=$(sed -n 3p "$HOME/pf.secrets")
+    DBN="${DB_NAME:-u447810633_portfolio}"; SITE_URL="${SITE_URL:-https://valid-tan-antelope-89.hostingersite.com}"
+    umask 077
+    printf "<?php\nreturn [\n 'db_host'=>'localhost','db_name'=>'%s','db_user'=>'%s','db_pass'=>'%s',\n 'site_url'=>'%s','app_key'=>'%s','setup_key'=>'%s','env'=>'prod','ip_header'=>null,\n];\n" \
+      "$DBN" "$DBN" "$DBPASS" "$SITE_URL" "$APPKEY" "$SETUPKEY" > "$SITE_DIR/config.php"
+    rm -f "$HOME/pf.secrets"; echo "config.php créé"
+  fi
   [ -f "$SITE_DIR/config.php" ] && echo "config.php présent" || echo "ATTENTION : config.php absent"
   echo "DEPLOY_OK"
 } >> "$HOME/deploy.log" 2>&1
