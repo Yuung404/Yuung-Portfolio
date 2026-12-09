@@ -101,8 +101,9 @@
         <p style="margin-top:12px;"><strong style="color:var(--g3);">3. In-house web server</strong><br>Debian 13 VM with no desktop, root disabled in favour of a named sudo account. The whole setup is automated in a re-runnable <code style="color:var(--g4);">provision.sh</code>: Apache and PHP 8.4, MariaDB listening locally only, HTTPS with <code style="color:var(--g4);">TLS 1.2 / 1.3</code>, security headers, UFW firewall (22, 80, 443), Fail2ban, key-based SSH, automatic security updates, nightly database backup. Three test scripts check the database (24 checks), the server (48) and an actual backup restore (9). A release is deployed from the PC with a single command.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">4. Application</strong><br>Framework-free PHP 8.4 with a single router that checks, for every page, the method, the CSRF token, the session and the role's permission. Incident reporting with a verified photo, technician queue sorted by priority, 6-status lifecycle, internal notes, notifications and e-mails in each user's language, server-side SVG dashboard, account administration through activation links.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">5. Justified, proven security</strong><br>For each measure: the threat, the reference (OWASP Top 10, ANSSI, CNIL) and the test that proves it. Prepared statements (sqlmap finds nothing injectable), output escaping and a strict CSP, CSRF tokens, atomic lockout after 5 failures (even with 12 attempts sent at the same instant), other users' tickets answer 404, photos checked by their content.</p>
-        <p style="margin-top:12px;"><strong style="color:var(--g3);">6. Tests and triple verification</strong><br>A test runner written for the project: <strong style="color:var(--g3);">285</strong> unit and functional tests, <strong style="color:var(--g3);">130</strong> checks in a real browser (Playwright, French, English and mobile), <strong style="color:var(--g3);">30</strong> on login, <strong style="color:var(--g3);">81</strong> on the server. Three cross-checks (two environments, an independent review, a fresh environment) found <strong style="color:var(--g3);">23 defects</strong>, all fixed with a regression test.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">6. Tests and triple verification</strong><br>A test runner written for the project. Run of 7 December 2026: <strong style="color:var(--g3);">526</strong> unit and functional checks (139 of them unit tests) and <strong style="color:var(--g3);">190</strong> checks in a real browser (Playwright, FR, EN and mobile), all passing, on top of the login, server and restore checks. Three cross-checks (two environments, an independent review, a fresh environment) found <strong style="color:var(--g3);">23 defects</strong>, all fixed with a regression test. An OWASP ZAP scan of the acceptance server found no high alert; the single medium alert (CSP header missing on an Apache error page) was fixed and tested.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">7. Documentation and hand-over</strong><br>Staff guide with screenshots, technical documentation, security file, acceptance test book, defect and client-exchange logs, professional situation sheet and project report, all gathered in the shared workspace. Hand-over to the client on 4 December 2026.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">8. "Galaxy" interface redesign and two-factor authentication</strong><br>An interface using the school's brand colours, a vector logo, a remembered dark or light mode, a mobile-first layout, and calculated contrast ratios (26 pairs checked, all at least 4.5 to 1), all without weakening the strict CSP. Privileged accounts (administrator, super administrator) get <strong style="color:var(--g3);">mandatory two-factor authentication</strong> with a time-based code (TOTP) and backup codes, an encrypted secret in the database, and only the super administrator manages these accounts. Covered in a dedicated presentation.</p>
       </div>
 
       <div class="pj-section rv">
@@ -133,6 +134,11 @@
             <div style="font-size:.8rem;color:var(--g3);">✓ SECURITY, TESTS, DOCS</div>
             <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Over 520 passing tests, 23 defects fixed</div>
           </div>
+          <div class="card" style="padding:16px;border-left:3px solid var(--g3);">
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">GALAXY INTERFACE</div>
+            <div style="font-size:.8rem;color:var(--g3);">✓ REDESIGN + 2FA</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Dark mode, mobile, two-factor authentication</div>
+          </div>
           <div class="card" style="padding:16px;border-left:3px solid var(--g7);">
             <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">PHASE 9</div>
             <div style="font-size:.8rem;color:#e6c76a;">⟳ GO-LIVE</div>
@@ -149,17 +155,18 @@
       <div class="pj-section rv">
         <h3>SKILLS DEMONSTRATED</h3>
         <p>
-          ▸ Analysing a real need and writing a specification<br>▸ Designing mock-ups for several user profiles<br>▸ Data modelling and advanced SQL (constraints, views)<br>▸ Installing and hardening a Debian server (ANSSI)<br>▸ Automating an installation with a Bash script<br>▸ Managing a 10-phase project on Trello<br>▸ Secure framework-free PHP development (OWASP)<br>▸ Automated, end-to-end and acceptance testing<br>▸ Scripted deployment and backups with tested restores<br>▸ Documentation for users, the administrator and the examiners
+          ▸ Analysing a real need and writing a specification<br>▸ Designing mock-ups for several user profiles<br>▸ Data modelling and advanced SQL (constraints, views)<br>▸ Installing and hardening a Debian server (ANSSI)<br>▸ Automating an installation with a Bash script<br>▸ Managing a 10-phase project on Trello<br>▸ Secure framework-free PHP development (OWASP)<br>▸ Automated, end-to-end and acceptance testing<br>▸ Scripted deployment and backups with tested restores<br>▸ Documentation for users, the administrator and the examiners<br>▸ Risk analysis and a full security approach (threats, requirements, decisions, acceptance, residual risks)<br>▸ Multi-factor authentication (TOTP) and privilege management<br>▸ Vulnerability scanning (OWASP ZAP, sqlmap) and fixing findings
         </p>
       </div>
 
       <div class="pj-section rv">
         <h3>DOCUMENTS &amp; DELIVERABLES</h3>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// PRESENTATIONS AND REPORT</div>
         <div class="doc-list">
           <div class="card doc-item">
             <span class="doc-icon">📝</span>
             <span class="doc-name">Final project report with screenshots (2 December 2026, in French)</span>
-            <span class="doc-size">~2.3 MB</span>
+            <span class="doc-size">~5.4 MB</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/compte-rendu.pdf','Final project report with screenshots (2 December 2026, in French)')"
               style="cursor:none;">OPEN</button>
@@ -175,36 +182,21 @@
           </div>
 
           <div class="card doc-item">
-            <span class="doc-icon">👤</span>
-            <span class="doc-name">C8 — User guide (in French)</span>
-            <span class="doc-size">~2.2 MB</span>
+            <span class="doc-icon">🌌</span>
+            <span class="doc-name">Presentation — "galaxy" interface redesign, dark mode and two-factor authentication (in French)</span>
+            <span class="doc-size">~2.4 MB</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/guide-utilisateur.pdf','C8 — User guide (in French)')"
+              onclick="openPDF('../assets/docs/projet-7/presentation-galaxie.pdf','Presentation — galaxy interface and two-factor authentication')"
               style="cursor:none;">OPEN</button>
           </div>
 
-          <div class="card doc-item">
-            <span class="doc-icon">🛠️</span>
-            <span class="doc-name">C8 — Support guide (in French)</span>
-            <span class="doc-size">~2.1 MB</span>
-            <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/guide-support.pdf','C8 — Support guide (in French)')"
-              style="cursor:none;">OPEN</button>
-          </div>
-
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// SECURITY</div>
+        <div class="doc-list">
           <div class="card doc-item">
             <span class="doc-icon">🛡️</span>
-            <span class="doc-name">C8 — Administrator guide (in French)</span>
-            <span class="doc-size">~2.1 MB</span>
-            <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/guide-administrateur.pdf','C8 — Administrator guide (in French)')"
-              style="cursor:none;">OPEN</button>
-          </div>
-
-          <div class="card doc-item">
-            <span class="doc-icon">🔐</span>
             <span class="doc-name">Deliverable R1 — Security analysis (in French)</span>
-            <span class="doc-size">~206 KB</span>
+            <span class="doc-size">~207 KB</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/rendu-r1-volet-securite.pdf','Deliverable R1 — Security analysis (in French)')"
               style="cursor:none;">OPEN</button>
@@ -213,14 +205,14 @@
           <div class="card doc-item">
             <span class="doc-icon">📐</span>
             <span class="doc-name">Deliverable R2 — Non-functional requirements (in French)</span>
-            <span class="doc-size">~169 KB</span>
+            <span class="doc-size">~170 KB</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/rendu-r2-exigences.pdf','Deliverable R2 — Non-functional requirements (in French)')"
               style="cursor:none;">OPEN</button>
           </div>
 
           <div class="card doc-item">
-            <span class="doc-icon">🧭</span>
+            <span class="doc-icon">⚖️</span>
             <span class="doc-name">Deliverable R3 — Security decision log (in French)</span>
             <span class="doc-size">~162 KB</span>
             <button class="doc-link"
@@ -231,7 +223,7 @@
           <div class="card doc-item">
             <span class="doc-icon">🧪</span>
             <span class="doc-name">Deliverable R4 — Security test report (in French)</span>
-            <span class="doc-size">~192 KB</span>
+            <span class="doc-size">~193 KB</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/rendu-r4-recette-securite.pdf','Deliverable R4 — Security test report (in French)')"
               style="cursor:none;">OPEN</button>
@@ -247,7 +239,64 @@
           </div>
 
           <div class="card doc-item">
+            <span class="doc-icon">🔐</span>
+            <span class="doc-name">Security file — threats, choices, references and tests: OWASP, ANSSI, CNIL (in French)</span>
+            <span class="doc-size">~219 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/dossier-securite.pdf','Security file (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🎯</span>
+            <span class="doc-name">Security tests — sqlmap, replayed attacks, server scan (in French)</span>
+            <span class="doc-size">~159 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/tests-securite.pdf','Security tests (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🔎</span>
+            <span class="doc-name">OWASP ZAP scan report (13 November 2026)</span>
+            <span class="doc-size">~115 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/rapport-zap.pdf','OWASP ZAP report')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🗝️</span>
+            <span class="doc-name">Permissions matrix — four roles (in French)</span>
+            <span class="doc-size">~149 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/matrice-des-droits.pdf','Permissions matrix (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">💾</span>
+            <span class="doc-name">Backup restore test report (in French)</span>
+            <span class="doc-size">~126 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/rapport-test-restauration.pdf','Backup restore test report (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// TESTS AND ACCEPTANCE</div>
+        <div class="doc-list">
+          <div class="card doc-item">
             <span class="doc-icon">✅</span>
+            <span class="doc-name">Automated test reports (7 December 2026, in French)</span>
+            <span class="doc-size">~128 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/rapports-tests-automatises.pdf','Automated test reports (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">📑</span>
             <span class="doc-name">Test book (in French)</span>
             <span class="doc-size">~162 KB</span>
             <button class="doc-link"
@@ -258,28 +307,87 @@
           <div class="card doc-item">
             <span class="doc-icon">🖊️</span>
             <span class="doc-name">Functional acceptance report (in French)</span>
-            <span class="doc-size">~130 KB</span>
+            <span class="doc-size">~131 KB</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/pv-recette.pdf','Functional acceptance report (in French)')"
               style="cursor:none;">OPEN</button>
           </div>
 
-
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// DESIGN AND PLANNING</div>
+        <div class="doc-list">
           <div class="card doc-item">
             <span class="doc-icon">📋</span>
-            <span class="doc-name">Specification — Ticket'Tournelle (in French)</span>
-            <span class="doc-size">~45 KB</span>
+            <span class="doc-name">Specification — Ticket’Tournelle (in French)</span>
+            <span class="doc-size">~44 KB</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/cahier-des-charges.pdf','Ticket'Tournelle specification')"
+              onclick="openPDF('../assets/docs/projet-7/cahier-des-charges.pdf','Ticket’Tournelle specification')"
               style="cursor:none;">OPEN</button>
           </div>
 
           <div class="card doc-item">
             <span class="doc-icon">🎨</span>
             <span class="doc-name">Screen mock-ups (12 screens)</span>
-            <span class="doc-size">~2.6 MB</span>
+            <span class="doc-size">~2.5 MB</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/maquettes.pdf','Ticket'Tournelle mock-ups')"
+              onclick="openPDF('../assets/docs/projet-7/maquettes.pdf','Ticket’Tournelle mock-ups')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🗄️</span>
+            <span class="doc-name">Data model — conceptual and logical (in French)</span>
+            <span class="doc-size">~262 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/mcd-mld.pdf','Data model (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🧭</span>
+            <span class="doc-name">Technical choices (in French)</span>
+            <span class="doc-size">~136 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/choix-techniques.pdf','Technical choices (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">📅</span>
+            <span class="doc-name">Planning, workload and roles (in French)</span>
+            <span class="doc-size">~120 KB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/planning-et-charges.pdf','Planning and workload (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// GUIDES (C8)</div>
+        <div class="doc-list">
+          <div class="card doc-item">
+            <span class="doc-icon">👤</span>
+            <span class="doc-name">C8 — User guide (in French)</span>
+            <span class="doc-size">~6.1 MB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/guide-utilisateur.pdf','C8 — User guide (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🛠️</span>
+            <span class="doc-name">C8 — Support guide (in French)</span>
+            <span class="doc-size">~4.6 MB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/guide-support.pdf','C8 — Support guide (in French)')"
+              style="cursor:none;">OPEN</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🛡️</span>
+            <span class="doc-name">C8 — Administrator guide (in French)</span>
+            <span class="doc-size">~6.2 MB</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/guide-administrateur.pdf','C8 — Administrator guide (in French)')"
               style="cursor:none;">OPEN</button>
           </div>
 

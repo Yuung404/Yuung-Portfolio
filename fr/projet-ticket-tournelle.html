@@ -101,8 +101,9 @@
         <p style="margin-top:12px;"><strong style="color:var(--g3);">3. Serveur web interne</strong><br>VM Debian 13 sans interface graphique, root désactivé au profit d'un compte nominatif sudo. Toute l'installation est automatisée dans <code style="color:var(--g4);">provision.sh</code>, rejouable : Apache et PHP 8.4, MariaDB qui n'écoute qu'en local, HTTPS en <code style="color:var(--g4);">TLS 1.2 / 1.3</code>, en-têtes de sécurité, pare-feu UFW (22, 80, 443), Fail2ban, SSH par clé, mises à jour de sécurité automatiques, sauvegarde de la base chaque nuit. Trois scripts de tests vérifient la base (24 contrôles), le serveur (48) et la restauration réelle d'une sauvegarde (9). Le déploiement d'une version se fait en une commande depuis le PC.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">4. Application</strong><br>PHP 8.4 sans framework, avec un routeur unique qui vérifie pour chaque page la méthode, le jeton CSRF, la session et le droit du rôle. Déclaration d'un incident avec photo contrôlée, file des techniciens triée par priorité, cycle de vie à 6 statuts, notes internes, notifications et mails dans la langue de chacun, tableau de bord dessiné en SVG côté serveur, administration des comptes par lien d'activation.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">5. Sécurité justifiée et prouvée</strong><br>Pour chaque mesure, la menace, la référence (OWASP Top 10, ANSSI, CNIL) et le test qui la prouve : requêtes préparées (sqlmap ne trouve rien à injecter), échappement et CSP stricte, jeton CSRF, verrouillage atomique après 5 échecs (même avec 12 essais envoyés au même instant), ticket d'autrui en 404, photo vérifiée par son contenu.</p>
-        <p style="margin-top:12px;"><strong style="color:var(--g3);">6. Tests et triple vérification</strong><br>Lanceur de tests écrit pour le projet : <strong style="color:var(--g3);">285</strong> tests unitaires et fonctionnels, <strong style="color:var(--g3);">130</strong> contrôles dans un vrai navigateur (Playwright, FR, EN et mobile), <strong style="color:var(--g3);">30</strong> sur la connexion, <strong style="color:var(--g3);">81</strong> sur le serveur. Trois vérifications croisées (deux environnements, une relecture indépendante, un environnement neuf) ont trouvé <strong style="color:var(--g3);">23 anomalies</strong>, toutes corrigées avec un test de non-régression.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">6. Tests et triple vérification</strong><br>Lanceur de tests écrit pour le projet. Campagne du 7 décembre 2026 : <strong style="color:var(--g3);">526</strong> vérifications unitaires et fonctionnelles (dont 139 unitaires) et <strong style="color:var(--g3);">190</strong> contrôles dans un vrai navigateur (Playwright, FR, EN et mobile), toutes réussies, en plus des contrôles de la connexion, du serveur et de la restauration. Trois vérifications croisées (deux environnements, une relecture indépendante, un environnement neuf) ont trouvé <strong style="color:var(--g3);">23 anomalies</strong>, toutes corrigées avec un test de non-régression. Un scan OWASP ZAP du serveur de recette n'a trouvé aucune alerte haute ; l'unique alerte moyenne (en-tête CSP absent d'une page d'erreur Apache) a été corrigée et testée.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">7. Documentation et restitution</strong><br>Guide des personnels avec captures, documentation technique, dossier sécurité, cahier de recette, registres des anomalies et des échanges avec le MOA, fiche de situation professionnelle et compte rendu, rassemblés dans l'espace collaboratif. Restitution au MOA le 4 décembre 2026.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">8. Refonte de l'interface « galaxie » et double authentification</strong><br>Interface reprenant les couleurs du support du lycée, logo vectoriel, mode sombre ou clair mémorisé, affichage pensé pour le téléphone, contrastes calculés (26 couples vérifiés, tous au moins 4,5 contre 1), le tout sans casser la CSP stricte. Les comptes à privilèges (administrateur, super administrateur) ont une <strong style="color:var(--g3);">double authentification obligatoire</strong> par code temporaire (TOTP) avec codes de secours, secret chiffré en base, et seul le super administrateur gère ces comptes. Présentée dans un support dédié.</p>
       </div>
 
       <div class="pj-section rv">
@@ -133,6 +134,11 @@
             <div style="font-size:.8rem;color:var(--g3);">✓ SÉCURITÉ, TESTS, DOCS</div>
             <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Plus de 520 tests au vert, 23 anomalies corrigées</div>
           </div>
+          <div class="card" style="padding:16px;border-left:3px solid var(--g3);">
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">INTERFACE GALAXIE</div>
+            <div style="font-size:.8rem;color:var(--g3);">✓ REFONTE + A2F</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Mode sombre, mobile, double authentification</div>
+          </div>
           <div class="card" style="padding:16px;border-left:3px solid var(--g7);">
             <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">PHASE 9</div>
             <div style="font-size:.8rem;color:#e6c76a;">⟳ MISE EN PRODUCTION</div>
@@ -149,17 +155,18 @@
       <div class="pj-section rv">
         <h3>COMPÉTENCES MOBILISÉES</h3>
         <p>
-          ▸ Analyse d'un besoin réel et rédaction d'un cahier des charges<br>▸ Conception de maquettes pour plusieurs profils d'utilisateurs<br>▸ Modélisation MCD/MLD et SQL avancé (contraintes, vues)<br>▸ Installation et durcissement d'un serveur Debian (ANSSI)<br>▸ Automatisation d'une installation par script Bash<br>▸ Gestion de projet en 10 phases sur Trello<br>▸ Développement PHP sécurisé sans framework (OWASP)<br>▸ Tests automatisés, tests de bout en bout et recette<br>▸ Déploiement scripté et sauvegarde avec restauration testée<br>▸ Documentation pour les utilisateurs, l'administrateur et le jury
+          ▸ Analyse d'un besoin réel et rédaction d'un cahier des charges<br>▸ Conception de maquettes pour plusieurs profils d'utilisateurs<br>▸ Modélisation MCD/MLD et SQL avancé (contraintes, vues)<br>▸ Installation et durcissement d'un serveur Debian (ANSSI)<br>▸ Automatisation d'une installation par script Bash<br>▸ Gestion de projet en 10 phases sur Trello<br>▸ Développement PHP sécurisé sans framework (OWASP)<br>▸ Tests automatisés, tests de bout en bout et recette<br>▸ Déploiement scripté et sauvegarde avec restauration testée<br>▸ Documentation pour les utilisateurs, l'administrateur et le jury<br>▸ Analyse de risques et démarche de sécurité complète (menaces, exigences, décisions, recette, risques résiduels)<br>▸ Authentification multifacteur (TOTP) et gestion des privilèges<br>▸ Scan de vulnérabilités (OWASP ZAP, sqlmap) et correction des constats
         </p>
       </div>
 
       <div class="pj-section rv">
         <h3>DOCUMENTS &amp; LIVRABLES</h3>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// PRÉSENTATIONS ET COMPTE RENDU</div>
         <div class="doc-list">
           <div class="card doc-item">
             <span class="doc-icon">📝</span>
             <span class="doc-name">Compte rendu final avec captures (2 décembre 2026)</span>
-            <span class="doc-size">~2,3 Mo</span>
+            <span class="doc-size">~5,4 Mo</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/compte-rendu.pdf','Compte rendu final avec captures (2 décembre 2026)')"
               style="cursor:none;">OUVRIR</button>
@@ -175,36 +182,21 @@
           </div>
 
           <div class="card doc-item">
-            <span class="doc-icon">👤</span>
-            <span class="doc-name">C8 — Guide utilisateur</span>
-            <span class="doc-size">~2,2 Mo</span>
+            <span class="doc-icon">🌌</span>
+            <span class="doc-name">Présentation — refonte de l’interface « galaxie », mode sombre et double authentification</span>
+            <span class="doc-size">~2,4 Mo</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/guide-utilisateur.pdf','C8 — Guide utilisateur')"
+              onclick="openPDF('../assets/docs/projet-7/presentation-galaxie.pdf','Présentation — interface galaxie et double authentification')"
               style="cursor:none;">OUVRIR</button>
           </div>
 
-          <div class="card doc-item">
-            <span class="doc-icon">🛠️</span>
-            <span class="doc-name">C8 — Guide support (techniciens)</span>
-            <span class="doc-size">~2,1 Mo</span>
-            <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/guide-support.pdf','C8 — Guide support (techniciens)')"
-              style="cursor:none;">OUVRIR</button>
-          </div>
-
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// SÉCURITÉ</div>
+        <div class="doc-list">
           <div class="card doc-item">
             <span class="doc-icon">🛡️</span>
-            <span class="doc-name">C8 — Guide administrateur</span>
-            <span class="doc-size">~2,1 Mo</span>
-            <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/guide-administrateur.pdf','C8 — Guide administrateur')"
-              style="cursor:none;">OUVRIR</button>
-          </div>
-
-          <div class="card doc-item">
-            <span class="doc-icon">🔐</span>
             <span class="doc-name">Rendu R1 — Volet sécurité</span>
-            <span class="doc-size">~206 Ko</span>
+            <span class="doc-size">~207 Ko</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/rendu-r1-volet-securite.pdf','Rendu R1 — Volet sécurité')"
               style="cursor:none;">OUVRIR</button>
@@ -213,14 +205,14 @@
           <div class="card doc-item">
             <span class="doc-icon">📐</span>
             <span class="doc-name">Rendu R2 — Exigences non fonctionnelles</span>
-            <span class="doc-size">~169 Ko</span>
+            <span class="doc-size">~170 Ko</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/rendu-r2-exigences.pdf','Rendu R2 — Exigences non fonctionnelles')"
               style="cursor:none;">OUVRIR</button>
           </div>
 
           <div class="card doc-item">
-            <span class="doc-icon">🧭</span>
+            <span class="doc-icon">⚖️</span>
             <span class="doc-name">Rendu R3 — Journal de décisions cyber</span>
             <span class="doc-size">~162 Ko</span>
             <button class="doc-link"
@@ -231,7 +223,7 @@
           <div class="card doc-item">
             <span class="doc-icon">🧪</span>
             <span class="doc-name">Rendu R4 — Rapport de recette sécurité</span>
-            <span class="doc-size">~192 Ko</span>
+            <span class="doc-size">~193 Ko</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/rendu-r4-recette-securite.pdf','Rendu R4 — Rapport de recette sécurité')"
               style="cursor:none;">OUVRIR</button>
@@ -247,7 +239,64 @@
           </div>
 
           <div class="card doc-item">
+            <span class="doc-icon">🔐</span>
+            <span class="doc-name">Dossier sécurité — menaces, choix, références et tests (OWASP, ANSSI, CNIL)</span>
+            <span class="doc-size">~219 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/dossier-securite.pdf','Dossier sécurité')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🎯</span>
+            <span class="doc-name">Tests de sécurité — sqlmap, attaques rejouées, scan du serveur</span>
+            <span class="doc-size">~159 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/tests-securite.pdf','Tests de sécurité')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🔎</span>
+            <span class="doc-name">Rapport du scan OWASP ZAP (13 novembre 2026, en anglais)</span>
+            <span class="doc-size">~115 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/rapport-zap.pdf','Rapport OWASP ZAP')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🗝️</span>
+            <span class="doc-name">Matrice des droits — quatre rôles</span>
+            <span class="doc-size">~149 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/matrice-des-droits.pdf','Matrice des droits')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">💾</span>
+            <span class="doc-name">Rapport de test de restauration des sauvegardes</span>
+            <span class="doc-size">~126 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/rapport-test-restauration.pdf','Rapport de test de restauration')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// TESTS ET RECETTE</div>
+        <div class="doc-list">
+          <div class="card doc-item">
             <span class="doc-icon">✅</span>
+            <span class="doc-name">Rapports de tests automatisés (7 décembre 2026)</span>
+            <span class="doc-size">~128 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/rapports-tests-automatises.pdf','Rapports de tests automatisés')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">📑</span>
             <span class="doc-name">Cahier de recette</span>
             <span class="doc-size">~162 Ko</span>
             <button class="doc-link"
@@ -258,28 +307,87 @@
           <div class="card doc-item">
             <span class="doc-icon">🖊️</span>
             <span class="doc-name">Procès-verbal de recette fonctionnelle</span>
-            <span class="doc-size">~130 Ko</span>
+            <span class="doc-size">~131 Ko</span>
             <button class="doc-link"
               onclick="openPDF('../assets/docs/projet-7/pv-recette.pdf','Procès-verbal de recette fonctionnelle')"
               style="cursor:none;">OUVRIR</button>
           </div>
 
-
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// CONCEPTION ET PILOTAGE</div>
+        <div class="doc-list">
           <div class="card doc-item">
             <span class="doc-icon">📋</span>
-            <span class="doc-name">Cahier des charges — Ticket'Tournelle</span>
-            <span class="doc-size">~45 Ko</span>
+            <span class="doc-name">Cahier des charges — Ticket’Tournelle</span>
+            <span class="doc-size">~44 Ko</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/cahier-des-charges.pdf','Cahier des charges Ticket'Tournelle')"
+              onclick="openPDF('../assets/docs/projet-7/cahier-des-charges.pdf','Cahier des charges Ticket’Tournelle')"
               style="cursor:none;">OUVRIR</button>
           </div>
 
           <div class="card doc-item">
             <span class="doc-icon">🎨</span>
             <span class="doc-name">Maquettes des écrans (12 écrans)</span>
-            <span class="doc-size">~2,6 Mo</span>
+            <span class="doc-size">~2,5 Mo</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-7/maquettes.pdf','Maquettes Ticket'Tournelle')"
+              onclick="openPDF('../assets/docs/projet-7/maquettes.pdf','Maquettes Ticket’Tournelle')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🗄️</span>
+            <span class="doc-name">Modèle de données — MCD et MLD</span>
+            <span class="doc-size">~262 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/mcd-mld.pdf','MCD et MLD')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🧭</span>
+            <span class="doc-name">Choix techniques</span>
+            <span class="doc-size">~136 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/choix-techniques.pdf','Choix techniques')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">📅</span>
+            <span class="doc-name">Planning prévisionnel, charges et rôles</span>
+            <span class="doc-size">~120 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/planning-et-charges.pdf','Planning et charges')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+        </div>
+        <div style="font-family:var(--fm);font-size:.56rem;letter-spacing:3px;color:var(--g6);margin:22px 0 10px;">// GUIDES (C8)</div>
+        <div class="doc-list">
+          <div class="card doc-item">
+            <span class="doc-icon">👤</span>
+            <span class="doc-name">C8 — Guide utilisateur</span>
+            <span class="doc-size">~6,1 Mo</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/guide-utilisateur.pdf','C8 — Guide utilisateur')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🛠️</span>
+            <span class="doc-name">C8 — Guide support (techniciens)</span>
+            <span class="doc-size">~4,6 Mo</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/guide-support.pdf','C8 — Guide support (techniciens)')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🛡️</span>
+            <span class="doc-name">C8 — Guide administrateur</span>
+            <span class="doc-size">~6,2 Mo</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-7/guide-administrateur.pdf','C8 — Guide administrateur')"
               style="cursor:none;">OUVRIR</button>
           </div>
 
