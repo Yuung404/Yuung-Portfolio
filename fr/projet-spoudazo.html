@@ -56,7 +56,7 @@
 
             <div class="card pj-meta-item">
               <span class="pj-meta-lbl">// STATUT</span>
-              <span class="pj-status st-success">✓ DÉPLOYÉ</span>
+              <span class="pj-status st-progress">⟳ V1 DÉPLOYÉE · V2 RECETTÉE EN LOCAL</span>
             </div>
 
             <div class="card pj-meta-item">
@@ -65,7 +65,7 @@
             </div>
             <div class="card pj-meta-item">
               <span class="pj-meta-lbl">// PÉRIODE</span>
-              <span class="pj-meta-val">Juillet — Août 2026 (version 1.6)</span>
+              <span class="pj-meta-val">Version 1 : juillet — août 2026 · Version 2 (site dynamique + espace admin) : décembre 2026</span>
             </div>
             <div class="card pj-meta-item">
               <span class="pj-meta-lbl">// ÉQUIPE</span>
@@ -73,15 +73,15 @@
             </div>
             <div class="card pj-meta-item">
               <span class="pj-meta-lbl">// STACK</span>
-              <span class="pj-meta-val">Next.js 15, React 19, TypeScript, Tailwind CSS 4, Supabase (PostgreSQL)</span>
+              <span class="pj-meta-val">V1 : Next.js 15, React 19, TypeScript, Tailwind CSS 4, Supabase · V2 : PHP 8, MySQL (PDO), HTML/CSS/JavaScript</span>
             </div>
             <div class="card pj-meta-item">
               <span class="pj-meta-lbl">// HÉBERGEMENT</span>
-              <span class="pj-meta-val">Site déployé · hébergement Vercel</span>
+              <span class="pj-meta-val">V1 en ligne sur Vercel · V2 prévue sur un hébergement mutualisé gratuit (PHP/MySQL)</span>
             </div>
             <div class="card pj-meta-item">
               <span class="pj-meta-lbl">// CODE</span>
-              <span class="pj-meta-val">Dépôt GitHub privé (projet client)</span>
+              <span class="pj-meta-val">Dossiers de projet privés (projet client)</span>
             </div>
 
           </div>
@@ -92,16 +92,38 @@
         <h3>CONTEXTE &amp; OBJECTIFS</h3>
         <p>SPOUDAZO Traiteur, fondée en 2010 à Kinshasa, sert des ministères, des ambassades, des organisations internationales et des entreprises, et exploite un Bar &amp; Restaurant à la FIKIN. Le client m'a remis un cahier des charges en juillet 2026 : un <strong style="color:var(--g3);">site vitrine</strong> qui présente l'entreprise, ses prestations, sa carte et ses références, avec une demande de devis en ligne.</p>
         <p style="margin-top:12px;">Les trois priorités du client : la <strong style="color:var(--g3);">sécurité</strong>, la facilité d'entretien et la possibilité de faire évoluer le site.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">Suite du projet (décembre 2026).</strong> Le client veut maintenant gérer lui-même son site : modifier un prix, un texte ou une photo, recevoir les demandes de devis et valider les avis, sans passer par un développeur. J'ai donc conçu une <strong style="color:var(--g3);">version 2 dynamique avec un espace d'administration</strong>, en appliquant la démarche de cybersécurité menée sur le projet Ticket'Tournelle. Il n'y a pas de maîtrise d'ouvrage scolaire ici : le dossier est plus court, sans registre de questions ni présentation de recette.</p>
       </div>
 
       <div class="pj-section rv">
-        <h3>CE QUE J'AI RÉALISÉ</h3>
+        <h3>VERSION 1 — SITE VITRINE STATIQUE (AOÛT 2026)</h3>
         <p><strong style="color:var(--g3);">1. Choix technique argumenté</strong><br>J'ai comparé WordPress (trop exposé aux attaques par ses extensions et sa page de connexion), un site HTML écrit à la main (pas évolutif) et Wix ou Squarespace (abonnement, peu de maîtrise). J'ai retenu <strong style="color:var(--g3);">Next.js</strong> en génération statique : sans base de données ni serveur exposé pour les pages, l'injection SQL et la prise de contrôle d'une administration n'ont aucune prise.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">2. Contenu centralisé</strong><br>11 catégories de carte et plus de 100 articles avec leurs prix, 9 formules traiteur, 5 catégories de références. Tout est rangé dans 4 fichiers de données (<code style="color:var(--g4);">src/data/</code>), séparés de l'affichage : changer un prix se fait en une ligne.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">3. Design en trois versions</strong><br>Après deux retours du client (« trop fade », puis « pas assez chic »), j'ai refait le site sur le thème d'un restaurant étoilé : noir profond, or, Playfair Display, photos pleine largeur. 10 animations, toutes désactivées pour les personnes sensibles au mouvement. Une illustration dessinée sous chaque photo évite toute zone vide si le réseau est lent.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">4. Avis clients et QR code</strong><br>Ajout hors cahier des charges : le client scanne un QR code sur la table et laisse une note. L'interface applique <strong style="color:var(--g3);">7 contrôles</strong> (modération obligatoire, piège à robots, délai minimal, limites par heure et par jour, suppression des balises et des liens), et l'adresse IP n'est stockée que sous forme d'empreinte SHA-256 salée. Base Supabase avec sécurité au niveau des lignes.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">5. Sécurité</strong><br>Six en-têtes HTTP vérifiés : <code style="color:var(--g4);">Content-Security-Policy</code>, <code style="color:var(--g4);">Strict-Transport-Security</code>, <code style="color:var(--g4);">X-Frame-Options: DENY</code>, <code style="color:var(--g4);">X-Content-Type-Options</code>, <code style="color:var(--g4);">Referrer-Policy</code> et <code style="color:var(--g4);">Permissions-Policy</code>. J'ai aussi refusé de publier les coordonnées bancaires demandées : une page copiée avec un autre numéro de compte permettrait de détourner les paiements.</p>
         <p style="margin-top:12px;"><strong style="color:var(--g3);">6. Documentation</strong><br>8 documents pour le client et un futur développeur : dossier de projet avec les décisions d'architecture, journal des versions, sécurité, hébergement, maintenance, avis et QR codes, guide de mise en ligne sans jargon, état d'avancement.</p>
+      </div>
+
+      <div class="pj-section rv">
+        <h3>VERSION 2 — SITE DYNAMIQUE ET ESPACE ADMINISTRATION (DÉCEMBRE 2026)</h3>
+        <p><strong style="color:var(--g3);">1. Le choix change, et son coût aussi</strong><br>Le besoin (stocker des demandes, des avis et des prix, et les modifier derrière un mot de passe) rend le site statique insuffisant. J'ai comparé trois voies : rester en statique (sûr, mais le client ne peut rien changer), WordPress (une grande surface d'attaque à mettre à jour en permanence) et <code style="color:var(--g4);">PHP</code> + <code style="color:var(--g4);">MySQL</code> écrits sur mesure, retenu parce que l'hébergement gratuit les fournit et que je ne livre que les fonctions dont le client a besoin. Contrepartie assumée : le site a maintenant une vraie surface d'attaque, qu'il faut maîtriser.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">2. Architecture</strong><br>Une page publique construite depuis la base, deux formulaires (devis et avis), et un espace d'administration de 10 pages : tableau de bord, demandes de devis avec statuts, modération des avis, menu et prix, photos, prestations, textes et coordonnées, générateur de QR code, compte et gestion des comptes. Base de 10 tables, accès uniquement par requêtes préparées.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">3. Deux rôles</strong><br>Le super administrateur (premier compte) crée et gère les comptes ; l'administrateur gère le contenu. Le site refuse de supprimer ou de rétrograder le dernier super administrateur.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">4. Contraintes de l'hébergement gratuit</strong><br>Pas d'envoi de courriel possible : les demandes de devis sont enregistrées en base et lues dans l'espace admin, avec un bouton qui ouvre WhatsApp avec un message déjà rédigé.</p>
+      </div>
+
+      <div class="pj-section rv">
+        <h3>DÉMARCHE DE SÉCURITÉ (VERSION 2)</h3>
+        <p>Même méthode que sur Ticket'Tournelle, adaptée à la taille du projet : chaque étape produit une trace vérifiable.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">1. Actifs à protéger</strong><br>7 actifs classés selon leur importance (confidentialité, intégrité, disponibilité, preuve) : demandes de devis et données personnelles, contenu du site, avis, comptes d'administration, site en ligne, base de données, comptes d'hébergement.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">2. Surface d'attaque</strong><br>12 éléments exposés recensés, avec pour chacun la mesure de réduction et la preuve associée.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">3. Scénarios de risque</strong><br>9 scénarios (SC1 à SC9) : mot de passe deviné, vol de session, usurpation par un tiers, injection SQL, script injecté dans un avis, fichier piégé envoyé à la place d'une photo, robots et spam, abus de droits, fuite d'informations techniques.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">4. Mesures retenues</strong><br>Mots de passe hachés avec bcrypt (12 caractères minimum), blocage après 5 échecs en 15 minutes, session <code style="color:var(--g4);">HttpOnly</code> / <code style="color:var(--g4);">SameSite</code> / <code style="color:var(--g4);">Secure</code> renouvelée à la connexion et fermée après 1 h d'inactivité, jeton anti-CSRF sur chaque formulaire, requêtes préparées partout, échappement de toute donnée affichée, politique <code style="color:var(--g4);">Content-Security-Policy</code> sans <code style="color:var(--g4);">unsafe-inline</code>, photos relues et ré-encodées côté serveur (formats contrôlés, noms aléatoires, métadonnées supprimées), champ piège et limites par adresse IP sur les formulaires publics, erreurs masquées, fichiers sensibles interdits d'accès.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">5. Journal de décisions</strong><br>11 décisions (D1 à D11) avec l'alternative écartée et la raison, dont le choix du hachage, du blocage par adresse IP stocké en base, et de la gestion des rôles.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">6. Recette de sécurité</strong><br>69 tests fonctionnels écrits avec le projet et 53 tests de sécurité complémentaires que j'ai ajoutés, rejoués sur un environnement local (PHP 8.3 et MariaDB). Résultat : <strong style="color:var(--g3);">69 sur 69</strong> et <strong style="color:var(--g3);">52 sur 53</strong>. Le test en échec (S-10) est un vrai constat, pas masqué : l'en-tête <code style="color:var(--g4);">X-Powered-By</code> révèle la version de PHP. Correction connue, d'une ligne, à appliquer avec l'accord du client.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">7. Risques résiduels</strong><br>11 risques acceptés et documentés (RR1 à RR11) : pas de double authentification, pas de journal des actions, pas de sauvegarde automatique, fenêtre de création du premier compte, blocage uniquement par adresse IP, identifiants de base dans un fichier de configuration, adresse IP conservée en clair, comptes d'hébergement et de domaine hors du code, aucun courriel, complexité du mot de passe limitée à la longueur.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--g3);">8. Limites de la recette</strong><br>Le fichier de configuration du serveur ne s'exécute pas sur le serveur de test local, et aucun scanneur automatique (ZAP, sqlmap) n'a été utilisé. Sept vérifications restent à faire après la mise en ligne (HTTPS, en-têtes, accès refusés, interdiction d'exécution dans le dossier des photos) : elles sont listées dans la recette et ne sont pas encore faites.</p>
       </div>
 
       <div class="pj-section rv">
@@ -123,14 +145,29 @@
             <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Intégrées par catégories</div>
           </div>
           <div class="card" style="padding:16px;border-left:3px solid var(--g3);">
-            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">MISE EN LIGNE</div>
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">MISE EN LIGNE V1</div>
             <div style="font-size:.8rem;color:var(--g3);">✓ DÉPLOYÉ</div>
-            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Site en ligne</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Version 1 en ligne</div>
+          </div>
+          <div class="card" style="padding:16px;border-left:3px solid var(--g3);">
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">VERSION 2</div>
+            <div style="font-size:.8rem;color:var(--g3);">✓ ESPACE ADMIN</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">10 pages, 2 rôles, 10 tables</div>
+          </div>
+          <div class="card" style="padding:16px;border-left:3px solid var(--g3);">
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">SÉCURITÉ V2</div>
+            <div style="font-size:.8rem;color:var(--g3);">✓ DÉMARCHE COMPLÈTE</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Actifs, scénarios, décisions, risques résiduels</div>
+          </div>
+          <div class="card" style="padding:16px;border-left:3px solid var(--g3);">
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">RECETTE V2</div>
+            <div style="font-size:.8rem;color:var(--g3);">✓ 69/69 · 52/53</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">1 écart documenté (en-tête X-Powered-By)</div>
           </div>
           <div class="card" style="padding:16px;border-left:3px solid var(--g7);">
-            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">PHASE 2</div>
-            <div style="font-size:.8rem;color:#e6c76a;">⟳ ESPACE ADMIN</div>
-            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">Carte, photos et actualités sans code</div>
+            <div style="font-family:var(--fm);font-size:.5rem;letter-spacing:2px;color:var(--g6);margin-bottom:8px;">MISE EN LIGNE V2</div>
+            <div style="font-size:.8rem;color:#e6c76a;">⟳ À FAIRE</div>
+            <div style="font-size:.72rem;color:var(--g7);margin-top:6px;">7 vérifications à réaliser en ligne</div>
           </div>
         </div>
       </div>
@@ -138,7 +175,7 @@
       <div class="pj-section rv">
         <h3>COMPÉTENCES MOBILISÉES</h3>
         <p>
-          ▸ Recueil et analyse d'un cahier des charges client<br>▸ Comparaison et justification d'un choix technique<br>▸ Développement Next.js, React et TypeScript<br>▸ Sécurité web : en-têtes HTTP, CSP, anti-abus, minimisation des données<br>▸ Conception d'une base PostgreSQL avec sécurité au niveau des lignes<br>▸ Intégration des retours d'un client et itérations sur le design<br>▸ Rédaction d'une documentation de transmission
+          ▸ Recueil et analyse d'un cahier des charges client<br>▸ Comparaison et justification d'un choix technique<br>▸ Développement Next.js, React et TypeScript<br>▸ Sécurité web : en-têtes HTTP, CSP, anti-abus, minimisation des données<br>▸ Conception d'une base PostgreSQL avec sécurité au niveau des lignes<br>▸ Intégration des retours d'un client et itérations sur le design<br>▸ Rédaction d'une documentation de transmission<br>▸ Développement PHP/MySQL sécurisé sans framework (requêtes préparées, sessions, CSRF, bcrypt)<br>▸ Analyse de risques : actifs, surface d'attaque, scénarios, exigences vérifiables, risques résiduels<br>▸ Écriture et exécution de tests de sécurité, et honnêteté sur les écarts constatés<br>▸ Guide d'administration destiné à un client non technique
         </p>
       </div>
 
@@ -148,10 +185,46 @@
 
           <div class="card doc-item">
             <span class="doc-icon">📝</span>
-            <span class="doc-name">Compte rendu — Site internet de SPOUDAZO Traiteur</span>
+            <span class="doc-name">Compte rendu — version 2 : site dynamique et espace admin (décembre 2026)</span>
+            <span class="doc-size">~400 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-6/compte-rendu-v2.pdf','Compte rendu Spoudazo — version 2')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">🛡️</span>
+            <span class="doc-name">Volet sécurité — actifs, surface d'attaque, scénarios, décisions, risques résiduels</span>
+            <span class="doc-size">~200 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-6/volet-securite.pdf','Volet sécurité Spoudazo')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">✅</span>
+            <span class="doc-name">Rapport de recette de sécurité — 122 tests rejoués, résultats et écart</span>
+            <span class="doc-size">~230 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-6/recette-securite.pdf','Recette de sécurité Spoudazo')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">👤</span>
+            <span class="doc-name">Guide de l'administrateur — pour le client, sans jargon</span>
+            <span class="doc-size">~410 Ko</span>
+            <button class="doc-link"
+              onclick="openPDF('../assets/docs/projet-6/guide-administrateur.pdf','Guide administrateur Spoudazo')"
+              style="cursor:none;">OUVRIR</button>
+          </div>
+
+          <div class="card doc-item">
+            <span class="doc-icon">📝</span>
+            <span class="doc-name">Compte rendu — version 1 : site vitrine statique (août 2026)</span>
             <span class="doc-size">~820 Ko</span>
             <button class="doc-link"
-              onclick="openPDF('../assets/docs/projet-6/compte-rendu.pdf','Compte rendu Spoudazo Traiteur')"
+              onclick="openPDF('../assets/docs/projet-6/compte-rendu.pdf','Compte rendu Spoudazo — version 1')"
               style="cursor:none;">OUVRIR</button>
           </div>
 
