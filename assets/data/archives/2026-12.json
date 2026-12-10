@@ -2,6 +2,645 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T22:37:40+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-10T21:43:49+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T21:38:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Who Knew DNA Could Secure Data Storage?",
+   "lien": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-10T20:38:29+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T20:18:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T19:39:59+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+   "lien": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-10T19:38:50+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T18:44:25+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-147577"
+   ],
+   "resume": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T18:18:28+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-0342"
+   ],
+   "resume": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "lien": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T18:07:02+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T17:43:18+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "lien": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T17:28:06+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T17:14:11+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-147577"
+   ],
+   "resume": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Emperador Ransomware Attack Spills From One Company to Another",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-10T16:33:02+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "lien": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T16:23:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "lien": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T15:31:31+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-10T15:18:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "lien": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T14:28:05+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-52910"
+   ],
+   "resume": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Nestlé confirms cyberattack impacting customer, partner data",
+   "lien": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T14:04:41+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T14:00:57+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "resume": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "lien": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T13:25:16+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "lien": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T12:29:25+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T12:15:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "lien": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T12:14:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "lien": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T11:32:54+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-147577"
+   ],
+   "resume": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-10T11:20:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "lien": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T11:19:29+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+   "lien": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T11:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Microsoft fixes printing issues triggered by security updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T10:52:26+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "lien": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T10:47:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "lien": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T10:45:54+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI)…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+   "lien": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T10:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T09:44:22+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T08:40:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "lien": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T08:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S.…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+   "lien": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-10T07:40:54+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131530"
+   ],
+   "resume": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T07:35:31+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "lien": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T07:27:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-10T06:42:44+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "lien": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T06:41:22+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T06:25:53+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-144435"
+   ],
+   "resume": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-10T06:20:08+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131530"
+   ],
+   "resume": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability,…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+   "source": "CERT-FR — Alertes",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131530"
+   ],
+   "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
+  },
+  {
    "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
    "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
    "source": "BleepingComputer",
@@ -740,6 +1379,21 @@
    "cve": [],
    "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,…",
    "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+   "source": "CERT-FR — Alertes",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-147577"
+   ],
+   "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non…",
+   "archive_le": "2026-12-10T22:59:09+00:00"
   },
   {
    "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
@@ -4340,6 +4994,66 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-23871",
+   "editeur": "Meta Platforms",
+   "produit": "WhatsApp",
+   "nom": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "date": "2026-12-09T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+  },
+  {
+   "cve": "CVE-2026-52910",
+   "editeur": "Linux",
+   "produit": "Kernel",
+   "nom": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "date": "2026-12-09T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "editeur": "Microsoft",
+   "produit": ".NET Framework",
+   "nom": "Microsoft .NET Framework Code Injection Vulnerability",
+   "date": "2026-12-09T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "editeur": "F5",
+   "produit": "BIG-IP APM",
+   "nom": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "date": "2026-12-09T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "editeur": "F5",
+   "produit": "AI Guardrails and Red Team",
+   "nom": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-09T00:00:00+00:00",
+   "ia": true,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "editeur": "Cisco",
+   "produit": "Secure Email Gateway",
+   "nom": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "date": "2026-12-09T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+  },
   {
    "cve": "CVE-2026-145693",
    "editeur": "Microsoft",
