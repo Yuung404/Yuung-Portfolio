@@ -2,6 +2,165 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-09T23:05:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "The Hidden Cost of Bias in Cybersecurity",
+   "lien": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-09T23:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-09T22:52:05+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "resume": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-09T21:14:07+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-09T20:57:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "lien": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-09T20:11:08+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-09T17:38:45+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET.…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "lien": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-09T17:28:54+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-09T16:58:35+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-09T15:52:58+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145705"
+   ],
+   "resume": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-09T15:41:45+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "lien": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-09T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-09T14:54:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
    "titre": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
    "source": "Le Monde Informatique",
@@ -11,6 +170,17 @@
    "cve": [],
    "resume": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour…",
    "archive_le": "2026-12-09T15:00:12+00:00"
+  },
+  {
+   "titre": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "lien": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-09T14:27:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
   },
   {
    "titre": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
@@ -492,6 +662,84 @@
    "cve": [],
    "resume": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
    "archive_le": "2026-12-09T15:00:12+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "archive_le": "2026-12-10T05:47:00+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-09T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,…",
+   "archive_le": "2026-12-10T05:47:00+00:00"
   },
   {
    "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
