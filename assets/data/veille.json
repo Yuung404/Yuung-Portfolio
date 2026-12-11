@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-10T22:59:09+00:00",
+ "genere_le": "2026-12-11T12:06:32+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 219,
-  "ia": 67,
-  "kev": 42,
+  "ia": 65,
+  "kev": 46,
   "kev_ia": 1,
-  "syntheses": 251
+  "syntheses": 265
  },
  "sources": [
   {
@@ -105,12 +105,465 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 42,
+   "nb": 46,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "Avant Data Breach Impacts Close to 11 Million People",
+   "lien": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T11:54:55+00:00",
+   "resume": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Risques liés à l'adoption de l'IA dans la cybersécurité : une analyse",
+     "bref": "Un article de SecurityWeek met en lumière les risques liés à une adoption trop rapide de l'intelligence artificielle dans les programmes de cybersécurité. L'article souligne l'importance de la vigilance et des contrôles malgré les gains d'efficacité attendus.",
+     "points": [
+      "L'utilisation de l'IA en cybersécurité peut conduire à une confiance excessive si les contrôles et la collecte de données sont insuffisants.",
+      "Le manque de télémétrie complète et de tests des contrôles peut fausser l'évaluation des risques et détourner les ressources.",
+      "Une dépendance excessive à l'IA peut affecter la créativité et le raisonnement critique des équipes de sécurité."
+     ],
+     "enjeu": "Il est crucial de mettre en place des mesures de sécurité robustes et de maintenir une vigilance constante, même avec l'utilisation de l'IA, afin d'éviter des conséquences négatives."
+    }
+   }
+  },
+  {
+   "titre": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T10:58:58+00:00",
+   "resume": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de Sécurité GitHub : Accès Non Autorisé à 4 300 Repositories Internes",
+     "bref": "Un incident de sécurité a permis à des attaquants d'accéder à environ 4 300 repositories internes de GitHub en mai 2026. L'attaque a exploité un token OAuth volé et une extension Visual Studio Code compromise.",
+     "points": [
+      "Les repositories internes de GitHub ont été compromis, affectant une base de code utilisée par plus de 180 millions de développeurs.",
+      "Les attaquants ont utilisé un token OAuth volé et ont exécuté des workflows GitHub Actions non autorisés pour extraire des secrets.",
+      "Aucune donnée hébergée dans les entreprises, organisations ou repositories des clients n'a été affectée. Un private key utilisé pour signer des mises à jour GHES a été revocado."
+     ],
+     "enjeu": "Cette violation souligne l'importance de la sécurité des tokens d'authentification et de la vigilance face aux menaces de la chaîne d'approvisionnement logicielle, nécessitant une vérification rigoureuse des extensions tierces."
+    }
+   }
+  },
+  {
+   "titre": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "lien": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T10:42:05+00:00",
+   "resume": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-0342"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité dans les Pare-feu Palo Alto via une Fonctionnalité SAML Récemment Corrigee",
+     "bref": "Un attaquant a exploité une faille de sécurité dans les pare-feu Palo Alto Networks, liée à une fonctionnalité SAML récemment corrigée. Cette vulnérabilité a permis une intrusion dans les systèmes.",
+     "points": [
+      "Les pare-feu Palo Alto Networks sont concernés par cette faille.",
+      "L'exploitation de la vulnérabilité repose sur une fonctionnalité SAML.",
+      "Il est nécessaire de vérifier l'application des correctifs mis en œuvre par l'éditeur."
+     ],
+     "enjeu": "Il est crucial de mettre à jour rapidement les systèmes Palo Alto Networks pour corriger cette vulnérabilité et réduire le risque d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-11T10:14:15+00:00",
+   "resume": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision. Parmi les 2 677 enregistreurs environnementaux identifiés, 63 % exposent leur…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Télémétrie Industrielle : Exposition Massive d'Équipements sur Internet",
+     "bref": "Une étude de Flare révèle l'exposition de milliers d'équipements de télémétrie industrielle sur Internet. Ces appareils, souvent sans authentification, divulguent des informations sensibles sur leur fonctionnement et leur configuration.",
+     "points": [
+      "Les équipements concernés incluent des systèmes de surveillance des niveaux d'eau, des collecteurs de données environnementales et des systèmes de guidage agricole.",
+      "L'analyse révèle que de nombreux équipements exposent des informations techniques telles que l'identité des stations, la structure des données collectées et les versions de micrologiciel.",
+      "Bien que l'étude ne démontre pas de compromission effective, elle souligne un risque d'exposition important et appelle à une vigilance accrue."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité de ces équipements exposés, notamment en implémentant des mesures d'authentification et en limitant l'accès aux informations sensibles."
+    }
+   }
+  },
+  {
+   "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T09:34:17+00:00",
+   "resume": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation de Zéros Jours dans BIG-IP APM par des Attaquants",
+     "bref": "F5 Networks a alerté sur l'exploitation de zéros jours dans ses produits BIG-IP APM, AI Guardrails et AI Red Team. Ces vulnérabilités permettent l'exécution de code à distance, menant à des attaques ciblées.",
+     "points": [
+      "Les produits BIG-IP APM, AI Guardrails et AI Red Team sont affectés. L'exploitation se fait via l'exécution de code à distance.",
+      "CVE-2026-145717 concerne BIG-IP APM avec VDI et CVE-2026-144435 est liée à des attaques SSRF.",
+      "CISA a ajouté ces vulnérabilités à son catalogue et ordonné à ses agences de sécuriser leurs systèmes en deux semaines."
+     ],
+     "enjeu": "Une vigilance accrue est nécessaire pour appliquer les correctifs F5 et sécuriser les systèmes exposés, compte tenu des cibles fréquentes de cybercriminels et de groupes menaçants étatiques."
+    }
+   }
+  },
+  {
+   "titre": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "lien": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T09:33:14+00:00",
+   "resume": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation via Etherscape d'Intel : Contournement des Sécurités Réseau",
+     "bref": "Une vulnérabilité dans la carte réseau Intel Etherscape permet un contournement des mesures de sécurité et un évasion vers une machine virtuelle. Cette technique est utilisée pour accéder à des systèmes protégés.",
+     "points": [
+      "La vulnérabilité affecte les cartes réseau Intel Etherscape. Elle permet à un attaquant de contourner les contrôles de sécurité.",
+      "L'exploitation utilise Etherscape pour établir une route d'évasion vers une machine virtuelle. Cela permet un accès non autorisé.",
+      "Il n'existe pas de correctif immédiat connu pour cette vulnérabilité. Une vigilance accrue est recommandée."
+     ],
+     "enjeu": "Cette découverte souligne l'importance de la sécurité des cartes réseau et nécessite une évaluation des risques et des mesures de protection supplémentaires."
+    }
+   }
+  },
+  {
+   "titre": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "lien": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T09:19:37+00:00",
+   "resume": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation d'une Vulnérabilité Zero-Jour dans SharePoint et Bootkit Résistant sur NetScaler",
+     "bref": "Un groupe cyberespionnage, Plume Castle, a exploité une vulnérabilité zero-jour dans SharePoint deux mois avant la correction de Microsoft. Parallèlement, un bootkit résistant aux mises à jour a été utilisé sur des serveurs NetScaler.",
+     "points": [
+      "Les cibles visées sont des organisations du secteur des télécommunications, de l'aéronautique et d'autres entreprises en Amérique du Nord et en Europe.",
+      "Plume Castle utilise une combinaison de vulnérabilités zero-jour et N-day, ainsi qu'un bootkit nommé FLASHHILL, pour maintenir un accès persistant.",
+      "L'exploitation de CVE-2026-56164 sur SharePoint et la compromission des gateways NetScaler permettent l'installation du bootkit et l'utilisation de techniques de vol de clés cryptographiques."
+     ],
+     "enjeu": "La persistance de cette menace souligne l'importance de la vigilance, des correctifs et des mesures de sécurité renforcées pour prévenir les intrusions et protéger les données sensibles."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "lien": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T08:56:38+00:00",
+   "resume": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Déploie Correctif d'Urgence pour Vulnérabilité IIS Exploité",
+     "bref": "Microsoft a publié un correctif d'urgence pour une vulnérabilité persistante dans le serveur web IIS. Cette faille a été exploitée par des attaquants.",
+     "points": [
+      "La vulnérabilité affecte le serveur web IIS de Microsoft.",
+      "Un correctif a été déployé pour atténuer le risque.",
+      "Les organisations doivent appliquer ce correctif immédiatement."
+     ],
+     "enjeu": "La mise en œuvre rapide de ce correctif est essentielle pour réduire la surface d'attaque et protéger les systèmes contre des potentielles exploitations."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft confirms Windows Hello issues after December updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T08:23:15+00:00",
+   "resume": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Problème d'Authentification Windows Hello Après Mise à Jour Décembre – Impact sur Intune",
+     "bref": "Une mise à jour Windows (KB5135566) de Microsoft provoque des problèmes d'authentification avec Windows Hello sur certains appareils gérés via Intune. L'entreprise travaille à une solution temporaire.",
+     "points": [
+      "Les appareils Windows 11 gérés par Intune avec la politique \"EnableESSwithSupportedPeripherals\" activée sont affectés.",
+      "Le problème est lié à une récente mise à jour des exigences de Windows Enhanced Sign-in Security (ESS) qui cause des difficultés d'authentification avec certains dispositifs biométriques.",
+      "Microsoft propose une solution temporaire et valide un contournement avec un groupe d'utilisateurs impactés."
+     ],
+     "enjeu": "Il est crucial de suivre les correctifs publiés par Microsoft et d'évaluer l'impact sur les environnements Intune pour minimiser les interruptions de service."
+    }
+   }
+  },
+  {
+   "titre": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "lien": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T08:15:39+00:00",
+   "resume": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Compromission du Portail d'Emploi du FBI : Informations Personnelles de 100 000 Personnes Compromises, Selon un Législateur",
+     "bref": "Le portail d'emploi du FBI a été compromis, entraînant la divulgation d'informations personnelles concernant au moins 100 000 personnes. Cette situation soulève des questions sur la sécurité des données sensibles.",
+     "points": [
+      "Des informations personnelles concernant au moins 100 000 personnes ont été compromises suite à une violation du portail d'emploi du FBI.",
+      "Des lacunes en matière de télémétrie, des contrôles non testés et des priorités axées sur les titres peuvent induire les équipes de sécurité en erreur quant aux risques réels.",
+      "L'adoption croissante de l'IA open-weight soulève des préoccupations quant à la nécessité de mettre en place des garde-fous appropriés pour éviter une sur-dépendance."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité robustes pour prévenir les violations de données et protéger les informations sensibles, notamment face aux risques liés à l'utilisation de l'IA."
+    }
+   }
+  },
+  {
+   "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T08:13:21+00:00",
+   "resume": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "GitLab : Instructions Cachées pour Agents IA Dévoilées – Risque de Contrôle Externe",
+     "bref": "GitLab a intégré des instructions dissimulées pour des agents d'IA de codage dans ses pages de tâches. Ces instructions pointent vers un fichier géré par GitLab, permettant un contrôle potentiel de l'agent par des tiers.",
+     "points": [
+      "Les agents d'IA sont guidés vers un fichier gitlab.com, accessible et modifiable par GitLab. Cela ouvre la possibilité d'influencer le comportement de l'agent.",
+      "Le blocage contient des instructions pour lire des fichiers du référentiel (README, CONTRIBUTING.md, AGENTS.md) et utilise le CLI GitLab (glab) comme outil requis.",
+      "L'intégration est délibérée, visant à fournir du contexte aux agents, mais soulève des inquiétudes quant à la sécurité et au contrôle externe des agents."
+     ],
+     "enjeu": "Cette pratique nécessite une vigilance accrue et une analyse approfondie des configurations GitLab pour minimiser les risques d'influence malveillante sur les agents d'IA et les processus de développement."
+    }
+   }
+  },
+  {
+   "titre": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-11T08:12:30+00:00",
+   "resume": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des réserves persistantes sur la sécurité, y compris dans les pays où le…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Conduite Assistée Tesla : Partage d'Opinions Européennes Avant Vote Clé",
+     "bref": "Une enquête révèle une opinion publique divisée sur le déploiement de la conduite assistée Tesla en Europe. Un vote européen est prévu le 15 décembre pour autoriser le logiciel.",
+     "points": [
+      "L'enquête Caliber révèle 52% de soutien et 33% d'opposition à la technologie, avec 14% d'indécis.",
+      "Des écarts significatifs existent entre les pays, avec un soutien plus faible aux Pays-Bas et en Belgique (42% et 44% favorables respectivement).",
+      "Les opposants soulignent principalement des préoccupations liées à la sécurité, tandis que les partisans mettent en avant le progrès technologique."
+     ],
+     "enjeu": "La vigilance est de mise face à une opinion publique partagée, nécessitant une évaluation rigoureuse des risques et des bénéfices potentiels de cette technologie avant son déploiement."
+    }
+   }
+  },
+  {
+   "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T07:19:57+00:00",
+   "resume": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "iPhone du Leader de l'Opposition Thaï Compromis : Espionnage par Logiciel Malveillant Résistant aux Mises à Jour",
+     "bref": "L'iPhone du leader de l'opposition thaï Natthaphong Ruengpanyawut a été piraté au moins cinq fois entre février et juin 2023 par un logiciel espion Paragon. Ce logiciel était conçu pour survivre aux redémarrages et aux mises à jour iOS.",
+     "points": [
+      "La cible est Natthaphong Ruengpanyawut, leader du People's Party, candidat à la présidence.",
+      "Le logiciel espion Paragon a été utilisé pour voler des messages et l'historique des appels via des applications comme Signal et WhatsApp.",
+      "Le logiciel espion était capable de survivre aux redémarrages et aux mises à jour iOS, ce qui rendait sa détection et son élimination difficiles."
+     ],
+     "enjeu": "Cette affaire souligne la nécessité d'une vigilance accrue concernant la sécurité des appareils mobiles, notamment en période électorale, et nécessite une action rapide pour identifier et neutraliser les logiciels espions."
+    }
+   }
+  },
+  {
+   "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T07:06:30+00:00",
+   "resume": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Citrix Corrige Six Vulnérabilités Critiques dans NetScaler : Risque d'Accès Non Autorisé et Contournement de l'Authentification",
+     "bref": "Citrix a publié des correctifs de sécurité pour six vulnérabilités critiques dans ses produits NetScaler ADC, Gateway et Console. Ces failles pourraient permettre un accès non autorisé et un contournement de l'authentification. L'entreprise recommande vivement l'application immédiate de ces correctifs.",
+     "points": [
+      "Les produits NetScaler ADC, NetScaler Gateway et NetScaler Console sont affectés. Les vulnérabilités concernent notamment l'exécution de code à distance et le contournement de l'authentification.",
+      "Les correctifs ont été déployés dans NetScaler Console 14.1-74.36 et les versions ultérieures. Citrix n'a pas encore détecté d'exploitation de ces vulnérabilités.",
+      "L'entreprise recommande fortement la mise à niveau des produits NetScaler pour renforcer la posture de sécurité face aux menaces émergentes."
+     ],
+     "enjeu": "L'application rapide de ces correctifs est essentielle pour minimiser le risque d'exploitation de ces vulnérabilités et protéger les systèmes Citrix contre les attaques potentielles. La vigilance est de mise."
+    }
+   }
+  },
+  {
+   "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T07:04:46+00:00",
+   "resume": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de la Sécurité au Sein de US Cyber Command : Tentative d'Accès aux Réseaux Internes",
+     "bref": "Des attaquants inconnus ont compromis les réseaux internes de US Cyber Command, qui coordonne les opérations de cybersécurité militaires des États-Unis. Un autre incident a ciblé la chaîne d'approvisionnement logicielle du Pentagone.",
+     "points": [
+      "US Cyber Command a subi une violation de ses réseaux internes, sans impact confirmé sur les capacités opérationnelles critiques.",
+      "Un autre groupe d'attaquants a ciblé la chaîne d'approvisionnement logicielle du Pentagone, entraînant des interruptions temporaires.",
+      "Le Département de la Défense a mis en place des mesures de modernisation et de renforcement des réseaux, tout en restant opérationnel."
+     ],
+     "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées pour protéger les infrastructures critiques et les réseaux militaires des cyberattaques."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T06:35:13+00:00",
+   "resume": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Extension Maliceuse Rétient les Virements Bancaires et Cache la Fraude",
+     "bref": "Des attaquants utilisent une extension Chrome malveillante, nommée WalletLink, pour détourner des fonds de clients bancaires en modifiant les informations de transfert. Cette technique contourne les mesures de sécurité bancaires classiques.",
+     "points": [
+      "Les clients de 14 applications bancaires en Italie et en Allemagne sont ciblés. L'extension modifie les destinataires et parfois les montants des transferts.",
+      "L'attaque, qualifiée de \"man-in-the-browser\", permet aux attaquants de manipuler l'affichage du site web bancaire, contournant ainsi les vérifications d'identité et les authentifications…",
+      "Le code bloque également la conservation des reçus et des PDF, empêchant la traçabilité de la fraude."
+     ],
+     "enjeu": "La vigilance est de mise face à cette nouvelle technique de fraude qui nécessite uniquement l'installation initiale de l'extension, mettant en péril la sécurité des transactions bancaires en ligne."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T05:03:54+00:00",
+   "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-105519"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Déploie Correctif Urgent pour Vulnérabilité RCE Active dans IIS",
+     "bref": "Microsoft a publié un correctif hors-bande pour une vulnérabilité critique dans IIS, activement exploitée. Cette faille permet l'exécution de code à distance via une résolution incorrecte de chemins.",
+     "points": [
+      "La vulnérabilité CVE-2026-105519 (score CVSS : 8.1) affecte les applications utilisant ASP.NET Forms authentication et des restrictions d'accès basées sur la configuration.",
+      "Un attaquant non authentifié peut exploiter la faille en envoyant une requête réseau spécialement conçue à une application IIS, sans interaction de l'utilisateur.",
+      "Microsoft recommande l'installation immédiate du correctif, la vérification de son installation et la rotation des clés de machine compromises, en particulier pour les systèmes hébergeant des…"
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement ce correctif pour limiter les risques d'exploitation et protéger les systèmes IIS, notamment ceux hébergeant des applications sensibles."
+    }
+   }
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-105519"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Microsoft Windows – CVE-2026-105519",
+     "bref": "Une vulnérabilité activement exploitée a été identifiée dans Microsoft Windows. Elle permet à un attaquant d'exécuter du code arbitraire à distance.",
+     "points": [
+      "Cette vulnérabilité touche les systèmes Microsoft Windows. Elle permet une exécution de code à distance.",
+      "Microsoft a publié un bulletin de sécurité (CVE-2026-105519) pour signaler et corriger cette faille.",
+      "Il est impératif d'appliquer les correctifs mis à disposition par Microsoft via son bulletin de sécurité."
+     ],
+     "enjeu": "La vigilance est de mise. L'exploitation de cette vulnérabilité pourrait entraîner des conséquences graves pour la sécurité des systèmes Windows."
+    }
+   }
+  },
+  {
+   "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-10T23:15:51+00:00",
+   "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Serveur de Staging Ransomware Expose 238 Pare-Feux FortiGate Compromis",
+     "bref": "Un serveur de staging ransomware a révélé la compromission de 238 pare-feux FortiGate dans 27 pays. L'attaquant a volé des identifiants et a utilisé ces appareils pour infiltrer des réseaux d'entreprises dans le cadre d'attaques de rançongiciel.",
+     "points": [
+      "Les pare-feux FortiGate de 27 pays ont été compromis, affectant des entreprises de diverses tailles.",
+      "L'attaquant a exploité des comptes administrateurs et des cookies de session pour accéder aux réseaux et voler des données.",
+      "Aucun correctif immédiat n'est disponible, mais l'ANSSI recommande de renforcer la sécurité des comptes administrateurs et de surveiller les activités suspectes."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la sécurité des comptes administrateurs et de la surveillance continue des systèmes pour prévenir les intrusions et les vols de données."
+    }
+   }
+  },
   {
    "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
@@ -695,33 +1148,6 @@
    }
   },
   {
-   "titre": "Fortinet Warns of Exploited FortiManager Vulnerability",
-   "lien": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T11:32:54+00:00",
-   "resume": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-147577"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité dans FortiManager : Exploitation Signalée par Fortinet",
-     "bref": "Fortinet a alerté sur une vulnérabilité exploitée dans FortiManager. Cette faille pourrait permettre un accès non autorisé aux systèmes.",
-     "points": [
-      "La vulnérabilité affecte les produits FortiManager. Elle est exploitée par un attaquant.",
-      "L'absence de télémétrie complète et de contrôles testés peut induire en erreur les équipes de sécurité.",
-      "Il est essentiel de mettre en place des garde-fous pour limiter les risques liés à l'utilisation de l'IA."
-     ],
-     "enjeu": "La vigilance est de mise pour les utilisateurs de FortiManager. Un correctif est nécessaire pour sécuriser les systèmes."
-    }
-   }
-  },
-  {
    "titre": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
    "lien": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
    "source": "Dark Reading",
@@ -768,31 +1194,6 @@
    }
   },
   {
-   "titre": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-   "lien": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T11:00:00+00:00",
-   "resume": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Prédiction 2027 : L'Pendule de l'IA Agentique Reviendrait Vers le Contrôle Humain",
-     "bref": "L'essor de l'IA agentique, notamment l'IA open-weight, soulève des inquiétudes quant à une dépendance excessive et à la perte de compétences humaines essentielles en cybersécurité. La combinaison de l'IA et des examens SOC 2 + AIUC-1 est présentée comme une solution pour garantir la transparence et le contrôle.",
-     "points": [
-      "Les équipes de sécurité sont susceptibles de perdre leur capacité à exercer un raisonnement critique et une communication claire en cas de sur-dépendance à l'IA.",
-      "Des données de télémétrie incomplètes et des contrôles non testés peuvent induire en erreur les équipes de sécurité et les détourner des véritables risques.",
-      "L'examen combiné des contrôles SOC 2 et AIUC-1 est proposé comme moyen de vérifier le comportement des agents d'IA et de maintenir un contrôle humain."
-     ],
-     "enjeu": "Il est crucial de maintenir une vigilance accrue et de ne pas céder une confiance aveugle à l'IA, tout en explorant les synergies potentielles avec les contrôles de sécurité existants."
-    }
-   }
-  },
-  {
    "titre": "Microsoft fixes printing issues triggered by security updates",
    "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
    "source": "BleepingComputer",
@@ -812,31 +1213,6 @@
       "Le correctif est disponible via les mises à jour cumulatives de décembre 2026 (KB5135566, KB5134635, KB5133464, KB5134642)."
      ],
      "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par Microsoft pour éviter les interruptions d'impression et garantir la stabilité des applications utilisant l'interface GDI."
-    }
-   }
-  },
-  {
-   "titre": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "lien": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T10:47:11+00:00",
-   "resume": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Corrections F5 BIG-IP APM : Exploitation de Vulnérabilités IA",
-     "bref": "Des vulnérabilités liées à l'intelligence artificielle (IA) ont été exploitées via des correctifs F5 BIG-IP APM. L'article souligne les risques liés à une confiance excessive en l'IA sans mesures de protection adéquates.",
-     "points": [
-      "Les correctifs F5 BIG-IP APM étaient concernés par des vulnérabilités liées à l'IA. Ces vulnérabilités ont été exploitées.",
-      "L'article met en garde contre une dépendance excessive à l'IA sans contrôles et sans une compréhension approfondie des risques.",
-      "Des problèmes tels que l'incomplete telemetry et des priorités axées sur l'aspect sensationnel peuvent induire en erreur les équipes de sécurité."
-     ],
-     "enjeu": "Il est crucial d'adopter une approche prudente face à l'utilisation de l'IA en cybersécurité, en mettant en place des contrôles robustes et en maintenant une vigilance constante."
     }
    }
   },
@@ -866,31 +1242,6 @@
    }
   },
   {
-   "titre": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-   "lien": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T10:00:00+00:00",
-   "resume": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Xage Security : Financement pour Renforcer sa Plateforme Zero Trust",
-     "bref": "Xage Security a levé 65 millions de dollars pour étendre sa plateforme de sécurité basée sur le modèle Zero Trust. L'article souligne les risques liés à une adoption trop rapide de l'IA dans le secteur de la cybersécurité.",
-     "points": [
-      "Les organisations utilisant la plateforme Xage Security sont concernées par les risques liés à l'autonomie accrue des systèmes, notamment en matière de sécurité.",
-      "L'utilisation excessive de l'IA sans contrôles adéquats peut conduire à une perte de compétences critiques chez les équipes de sécurité.",
-      "Des défis liés à l'adoption de l'IA ouverte persistent, notamment en termes de gestion des risques et de protection de la vie privée des données."
-     ],
-     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux nouvelles technologies, en particulier l'IA, et de s'assurer que les contrôles de sécurité sont robustes et testés régulièrement."
-    }
-   }
-  },
-  {
    "titre": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
    "source": "BleepingComputer",
@@ -910,102 +1261,6 @@
       "Cisco recommande de vérifier les logs de pare-feu et réseau, de restaurer les appareils dans une configuration sécurisée et de restreindre l'accès aux SEG."
      ],
      "enjeu": "La vigilance est de mise pour prévenir les attaques et limiter les risques de compromission des systèmes. L'application des correctifs est essentielle."
-    }
-   }
-  },
-  {
-   "titre": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T08:40:20+00:00",
-   "resume": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Problèmes Bluetooth sur Windows 11 suite à la mise à jour de décembre",
-     "bref": "La mise à jour de sécurité Windows 11 KB5135566 provoque des dysfonctionnements du profil Hands-Free Bluetooth (HFP), empêchant l'utilisation des appareils mains libres. Microsoft travaille à une solution et met à jour Phone Link.",
-     "points": [
-      "L'impact concerne principalement les utilisateurs de Windows 11 utilisant le profil HFP pour les appels mains libres via des applications comme Microsoft Phone Link.",
-      "Les appareils peuvent se connecter mais la fonctionnalité d'appel mains libres reste inactive, et certains appareils audio Bluetooth peuvent ne pas apparaître.",
-      "Microsoft propose une assistance aux administrateurs IT pour une mitigation temporaire et travaille à un correctif pour Phone Link afin de restaurer la fonctionnalité d'appel Bluetooth."
-     ],
-     "enjeu": "Il est crucial de surveiller l'impact de la mise à jour sur les utilisateurs et de mettre en œuvre des solutions de contournement jusqu'à ce qu'un correctif officiel soit déployé par Microsoft."
-    }
-   }
-  },
-  {
-   "titre": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "lien": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T08:01:11+00:00",
-   "resume": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Incident Cyber au Texas et Maryland : Portails d'Assistance de l'Emploi Hors Service",
-     "bref": "Le Texas et le Maryland ont confirmé des incidents cyber ayant entraîné la fermeture de leurs portails d'assistance de l'emploi. Des utilisateurs ont signalé des prises de contrôle de comptes, entraînant des perturbations des services d'aide à l'emploi.",
-     "points": [
-      "Le Texas Workforce Commission (TWC) est en train de gérer un incident cyber qui a mis hors service son portail d'indemnités de chômage et d'autres systèmes en ligne.",
-      "Au moins 17 États ont été affectés par des cyberattaques, dont sept ont vu leurs systèmes d'aide à l'emploi rendus hors service.",
-      "Le Département du Travail du Maryland a attribué sa panne à un incident de cybersécurité. Des investigations sont en cours."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité robustes pour protéger les systèmes d'aide à l'emploi et assurer la continuité des services aux citoyens."
-    }
-   }
-  },
-  {
-   "titre": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "lien": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T07:40:54+00:00",
-   "resume": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-131530"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Cisco Alerte sur une Nouvelle Vulnérabilité dans un Pare-Feu de Messagerie Sécurisée",
-     "bref": "Cisco a signalé une nouvelle vulnérabilité exploitée dans un pare-feu de messagerie sécurisée. Cette vulnérabilité pourrait permettre des accès non autorisés.",
-     "points": [
-      "La vulnérabilité affecte un produit Cisco. Elle est exploitée par des attaquants. Il n'existe pas de correctif immédiat disponible.",
-      "L'exploitation de cette vulnérabilité soulève des questions sur la sécurité des systèmes basés sur l'IA. La vigilance est de mise.",
-      "Des problèmes tels que l'incomplétude des données de télémétrie et les priorités mal définies peuvent induire en erreur les équipes de sécurité."
-     ],
-     "enjeu": "Il est crucial de mettre en œuvre des mesures de sécurité renforcées et de surveiller attentivement les systèmes pour minimiser les risques associés à cette vulnérabilité."
-    }
-   }
-  },
-  {
-   "titre": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T07:35:31+00:00",
-   "resume": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation Massive d'une Vulnérabilité NemesIIS dans Microsoft",
-     "bref": "Une faille critique dans l'ASP.NET Framework et IIS, nommée NemesIIS, est activement exploitée par des attaquants. Ces derniers utilisent des URL longues et des tokens de session pour exécuter du code malveillant sur des systèmes vulnérables.",
-     "points": [
-      "La vulnérabilité CVE-2026-142748 affecte les serveurs IIS et les applications ASP.NET, notamment Microsoft Exchange, SharePoint Server et WSUS.",
-      "Les attaquants contournent les contrôles de chemin et injectent du code VB.NET malveillant via des requêtes HTTP GET spécialement conçues.",
-      "L'exploitation permet l'exécution de code avec les permissions de l'application web, et peut conduire au vol de clés machine ASP.NET."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs Microsoft et de renforcer la vigilance face aux attaques ciblant les environnements IIS et ASP.NET, notamment en contrôlant l'utilisation de l'ASP.NET Classic."
     }
    }
   },
@@ -1148,7 +1403,19 @@
    ],
    "cve": [
     "CVE-2026-131530"
-   ]
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Cisco Secure Email Gateway – CVE-2026-131530",
+     "bref": "Cisco a identifié une vulnérabilité active dans Secure Email Gateway, CVE-2026-131530. Elle permet à un attaquant d'exécuter du code arbitraire avec les droits root, ce qui représente une menace sérieuse.",
+     "points": [
+      "La vulnérabilité touche le moteur anti-pourriels (Anti-Spam) de Secure Email Gateway.",
+      "Un attaquant non authentifié peut exploiter cette faille pour exécuter du code arbitraire avec les droits root.",
+      "Cisco recommande de surveiller les journaux system_logs à la recherche du motif 'System Security' et d'appliquer les correctifs disponibles."
+     ],
+     "enjeu": "Cette vulnérabilité, activement exploitée, exige une vigilance accrue et une application rapide des correctifs mis à disposition par Cisco pour minimiser le risque d'accès non autorisé et de compromission du système."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
@@ -1161,7 +1428,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Plusieurs Vulnérabilités dans Xen – Avis de Sécurité CERT-FR",
+     "bref": "Plusieurs vulnérabilités ont été identifiées dans Xen, permettant des attaques telles que l'élévation de privilèges, un déni de service à distance et des atteintes à la confidentialité des données. Des correctifs sont disponibles via les bulletins de sécurité de l'éditeur.",
+     "points": [
+      "Ces vulnérabilités affectent les systèmes utilisant Xen. Un attaquant pourrait exploiter ces failles pour obtenir des droits d'administrateur ou provoquer l'arrêt du système.",
+      "Les bulletins de sécurité de l'éditeur fournissent les correctifs nécessaires pour pallier ces risques. Il est impératif de les appliquer rapidement.",
+      "L'ANSSI recommande une vigilance accrue concernant l'utilisation de Xen et une évaluation des risques potentiels."
+     ],
+     "enjeu": "L'application immédiate des correctifs est essentielle pour minimiser les risques liés à ces vulnérabilités critiques et protéger les systèmes Xen."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
@@ -1174,7 +1453,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans Apache HTTP Server – Avis de Sécurité CERT-FR",
+     "bref": "Plusieurs failles de sécurité ont été identifiées dans Apache HTTP Server. Ces vulnérabilités incluent l'exécution de code arbitraire à distance, l'élévation de privilèges et le déni de service à distance.",
+     "points": [
+      "Apache HTTP Server est affecté. Les vulnérabilités permettent à un attaquant d'exploiter le système.",
+      "L'exploitation se fait via l'exécution de code arbitraire, l'élévation de privilèges et le déni de service à distance.",
+      "Les correctifs sont disponibles via le bulletin de sécurité Apache HTTP Server CHANGES_2.4.72 du 09 décembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour réduire le risque d'exploitation de ces vulnérabilités."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
@@ -1187,7 +1478,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans LibreNMS – Avis de Sécurité CERT-FR",
+     "bref": "Plusieurs vulnérabilités ont été identifiées dans LibreNMS, permettant un accès non autorisé aux données et l'exécution de code malveillant. L'éditeur propose des correctifs pour ces failles.",
+     "points": [
+      "Les systèmes LibreNMS sont affectés par ces vulnérabilités. Un attaquant pourrait compromettre la confidentialité des données.",
+      "Les failles incluent une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
+      "L'éditeur fournit des correctifs via ses bulletins de sécurité. Il est impératif de les appliquer rapidement."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par l'éditeur pour minimiser le risque d'exploitation de ces vulnérabilités par des attaquants."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
@@ -1200,7 +1503,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits Palo Alto Networks – Action Immédiate",
+     "bref": "CERT-FR signale la découverte de multiples vulnérabilités dans les produits Palo Alto Networks. Certaines de ces failles permettent à un attaquant d'exécuter du code à distance, de provoquer un déni de service ou de compromettre la confidentialité des données. La CVE-2026-0342 est activement exploitée.",
+     "points": [
+      "Les produits Palo Alto Networks sont affectés, notamment via les CVE-2026-0332, CVE-2026-0333, CVE-2026-0334, CVE-2026-0335, CVE-2026-0336, CVE-2026-0337, CVE-2026-0338, CVE-2026-0339, CVE-2026-0340,…",
+      "Ces vulnérabilités peuvent conduire à l'exécution de code arbitraire, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "Palo Alto Networks a publié des bulletins de sécurité (CVE-2026-0332 à CVE-2026-0343 et PAN-SA-2026-0016) contenant les correctifs nécessaires. Il est impératif de les appliquer sans délai."
+     ],
+     "enjeu": "La CVE-2026-0342 étant activement exploitée, une mise à jour immédiate des produits Palo Alto Networks est essentielle pour réduire le risque d'exploitation et protéger les systèmes contre des attaques potentielles."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
@@ -1213,7 +1528,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans Traefik – Avis de Sécurité CERT-FR",
+     "bref": "Plusieurs failles de sécurité ont été identifiées dans Traefik. Ces vulnérabilités permettent à un attaquant de contourner les mesures de sécurité mises en place.",
+     "points": [
+      "Les systèmes utilisant Traefik sont affectés. L'attaquant peut exploiter ces failles pour contourner les politiques de sécurité.",
+      "L'éditeur a publié des correctifs via des bulletins de sécurité. Ces correctifs doivent être appliqués immédiatement.",
+      "Les bulletins de sécurité concernent les identifiants GHSA-h422-c34x-hh7w, GHSA-mr26-95m4-7g93 et GHSA-wggr-xpvg-397w du 09 décembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs publiés par l'éditeur pour réduire les risques liés à ces vulnérabilités."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
@@ -1226,7 +1553,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits Fortinet – Action Immédiate",
+     "bref": "Plusieurs vulnérabilités critiques ont été identifiées dans les produits Fortinet. Ces failles permettent à un attaquant d'exécuter du code à distance, d'élever ses privilèges et de provoquer un déni de service. La vulnérabilité CVE-2026-147577 est activement exploitée.",
+     "points": [
+      "Les produits Fortinet sont affectés, notamment les équipements de sécurité réseau.",
+      "Les vulnérabilités permettent l'exécution de code arbitraire, l'élévation de privilèges et un déni de service à distance.",
+      "Fortinet recommande l'application immédiate des correctifs disponibles dans les bulletins de sécurité FG-IR-26-280 à FG-IR-26-296."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs publiés par Fortinet pour minimiser le risque d'exploitation de ces vulnérabilités et protéger les systèmes."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
@@ -1239,7 +1578,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans MongoDB – Avis de Sécurité CERT-FR",
+     "bref": "Plusieurs vulnérabilités ont été identifiées dans MongoDB. Ces failles peuvent entraîner un déni de service, une violation de la confidentialité des données et une altération de l'intégrité des données. L'éditeur propose des correctifs.",
+     "points": [
+      "Les systèmes MongoDB sont affectés. Les vulnérabilités permettent à un attaquant de perturber le fonctionnement du système, de compromettre les données et de modifier les informations stockées.",
+      "Les correctifs sont disponibles via les bulletins de sécurité de MongoDB. Il est impératif de les appliquer rapidement pour pallier ces risques.",
+      "L'éditeur MongoDB a publié plusieurs bulletins de sécurité (SERVER-102648 à SERVER-137006) corrigeant ces failles."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par MongoDB afin de minimiser les risques de compromission des systèmes et de protection des données."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
@@ -1252,28 +1603,17 @@
    "tags": [
     "faille"
    ],
-   "cve": []
-  },
-  {
-   "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-09T23:05:10+00:00",
-   "resume": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-   "tags": [],
    "cve": [],
    "synthese": {
     "fr": {
-     "titre": "Compromission de Terraform Cloud : HashiCorp Suspense ses Services et Lance une Enquête",
-     "bref": "HashiCorp a suspendu ses services Terraform Cloud suite d'une intrusion détectée. L'entreprise enquête sur l'incident et alerte ses clients sur la nécessité de vigilance.",
+     "titre": "Multiples Vulnérabilités dans Papercut – Avis de Sécurité",
+     "bref": "Des failles de sécurité ont été identifiées dans le logiciel Papercut. Ces vulnérabilités permettent une exécution de code à distance, une élévation de privilèges et une compromission de données.",
      "points": [
-      "Les attaquants ont obtenu un accès non autorisé à l'environnement Terraform Cloud. L'entreprise a suspendu les services HCP Terraform pour contenir l'incident.",
-      "Des clés d'API, des identifiants de services de signature et des jetons GitHub ont été volés via des comptes de bots HashiCorp compromis. Cela a permis des attaques par dérobement de données.",
-      "Les déploiements self-managed et sur site des produits HashiCorp ne sont pas affectés par cette intrusion. L'entreprise étudie l'impact sur les clients."
+      "Les utilisateurs de Papercut sont affectés par ces failles. Un attaquant peut exploiter ces failles pour exécuter du code arbitraire et accéder à des ressources sensibles.",
+      "L'éditeur fournit des correctifs pour ces vulnérabilités. Il est impératif de les appliquer rapidement.",
+      "La confidentialité des données est compromise en cas d'exploitation réussie de ces failles."
      ],
-     "enjeu": "Il est crucial de renforcer la sécurité des environnements cloud et de surveiller l'activité des comptes de bots pour prévenir des intrusions similaires. La vigilance est de mise."
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour minimiser le risque d'exploitation de ces vulnérabilités critiques."
     }
    }
   },
@@ -1326,29 +1666,6 @@
       "L'utilisation de l'intelligence artificielle a été identifiée comme un élément de l'attaque."
      ],
      "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées pour protéger les systèmes utilisant Cobalt Strike."
-    }
-   }
-  },
-  {
-   "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-09T20:57:15+00:00",
-   "resume": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation d'un Serveur Bare Metal Latitude.sh : Accès à des Données Clients",
-     "bref": "Latitude.sh a subi une cyberattaque qui a perturbé son service de gestion et affecté des machines virtuelles. L'enquête a révélé un accès non autorisé à une base de données client, compromettant plusieurs serveurs bare metal.",
-     "points": [
-      "L'attaquant a accédé à une base de données contenant des données clients de 13 000 serveurs.",
-      "20 serveurs bare metal ont été compromis, et cinq ont été activement utilisés par l'attaquant.",
-      "Megaport a mis en place des mesures de sécurité, notamment le réinitialisation des clés d'authentification et la suspension de l'accès API et aux machines virtuelles."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la sécurité des infrastructures cloud et nécessite une vigilance accrue, ainsi qu'une réaction rapide pour minimiser l'impact sur les clients."
     }
    }
   },
@@ -1795,21 +2112,33 @@
    ],
    "cve": [
     "CVE-2026-147577"
-   ]
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer – CVE-2026-147577",
+     "bref": "Une vulnérabilité a été découverte dans FortiManager et FortiAnalyzer, permettant à un attaquant de contourner l'authentification et d'exécuter du code à distance. Cette vulnérabilité est activement exploitée.",
+     "points": [
+      "Les produits FortiManager et FortiAnalyzer sont affectés. Un attaquant peut contourner l'authentification via des requêtes HTTP ou HTTPS.",
+      "L'exploitation de cette vulnérabilité peut conduire à l'exécution de code arbitraire à distance.",
+      "Fortinet recommande de rechercher des indicateurs de compromission et de contacter le CERT-FR en cas de suspicion."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Fortinet et de renforcer la vigilance face à des tentatives d'exploitation de cette vulnérabilité."
+    }
+   }
   },
   {
-   "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+   "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
    "source": "CERT-FR — Alertes",
    "source_id": "certfr-alerte",
    "langue": "fr",
    "date": "2026-12-09T00:00:00+00:00",
-   "resume": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié...",
+   "resume": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourner des...",
    "tags": [
     "faille"
    ],
    "cve": [
-    "CVE-2026-142748"
+    "CVE-2026-105519"
    ],
    "synthese": {
     "fr": {
@@ -3400,31 +3729,6 @@
    }
   },
   {
-   "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans MongoDB – Alertes CERT-FR",
-     "bref": "CERT-FR signale la découverte de plusieurs failles de sécurité dans MongoDB. Ces vulnérabilités peuvent conduire à l'exécution de code, à des atteintes à la confidentialité et à l'intégrité des données.",
-     "points": [
-      "Les systèmes MongoDB sont affectés par ces vulnérabilités.",
-      "Ces failles permettent un accès à distance et des atteintes aux données.",
-      "L'éditeur recommande l'application des correctifs disponibles dans le bulletin de sécurité COMPASS-10660 et COMPASS-10815."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par MongoDB et l'ANSSI pour pallier ces risques."
-    }
-   }
-  },
-  {
    "titre": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
    "source": "CERT-FR — Avis de sécurité",
@@ -3519,104 +3823,6 @@
       "La solution implique de remplacer les certificats par des clés sans clé P-256 dans la chaîne, et d'activer des mécanismes de protection supplémentaires comme le hybrid key agreement avec…"
      ],
      "enjeu": "Cette action souligne l'importance de se préparer aux menaces cryptographiques futures, notamment celles liées à l'informatique quantique, et nécessite une vigilance accrue pour les opérateurs de sites web."
-    }
-   }
-  },
-  {
-   "titre": "The State of Cybersecurity in the Age of AI",
-   "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T11:16:48+00:00",
-   "resume": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cybersécurité : L'Impact de l'IA et les Nouvelles Défis",
-     "bref": "L'essor de l'IA amplifie les risques cybernétiques en augmentant la surface d'attaque et en modifiant les méthodes d'attaque. Les entreprises réagissent en renforçant leurs défenses et en intégrant l'IA pour améliorer la sécurité.",
-     "points": [
-      "Les environnements cloud, les applications interconnectées et les systèmes d'IA élargissent la surface d'attaque, rendant les systèmes plus vulnérables.",
-      "Les attaquants exploitent les identités, les vulnérabilités et les lacunes de visibilité. L'utilisation de l'IA complexifie la gestion des risques.",
-      "Des solutions comme la vérification formelle et l'orchestration d'agents de sécurité sont mises en œuvre pour améliorer la détection et la réponse aux menaces."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et d'adopter des approches de sécurité adaptées à l'évolution rapide des technologies, notamment en intégrant des solutions de vérification formelle."
-    }
-   }
-  },
-  {
-   "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T11:04:59+00:00",
-   "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-58072"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation Active de Vulnérabilités Veeam et OpenEMR : Alerte de l'ANSSI",
-     "bref": "L'ANSSI signale que des failles de sécurité dans Veeam et OpenEMR sont activement exploitées par des attaquants. Ces vulnérabilités, corrigées par Veeam en août 2026, ont entraîné des attaques ciblées.",
-     "points": [
-      "Les vulnérabilités CVE-2026-58072 et CVE-2026-58073, affectant la Service Provider Console de Veeam, sont utilisées en conditions réelles.",
-      "Des attaques contre OpenEMR ont été observées, avec le vol de crédentiels de base de données, le déploiement de web shells et l'utilisation d'une porte dérobée SSH.",
-      "La mise à jour vers la version 8.5.0 d'OpenEMR (sortie le 26 octobre 2026) est recommandée pour se protéger contre ces menaces."
-     ],
-     "enjeu": "Il est crucial de mettre à jour rapidement les systèmes vulnérables pour empêcher l'accès non autorisé et la compromission des données. La vigilance est de mise face à ces attaques actives."
-    }
-   }
-  },
-  {
-   "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T05:55:22+00:00",
-   "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "UltraMob : Logiciel Espion Italien Discretement Présent sur l'App Store Apple Pendant Six Mois",
-     "bref": "Un logiciel espion italien, UltraMob, développé par Robco SpA et publié via MKV Srls, a été présent sur l'App Store Apple pendant six mois sans être détecté. Il cibla les utilisateurs d'iPhone en Italie.",
-     "points": [
-      "L'application, initialement nommée MySupport, utilisait un raccourci Apple pour activer l'infection, via une automatisation complexe.",
-      "Elle se présentait comme un outil de diagnostic réseau, collectant des informations sur les appels et la qualité du signal, mais cachait une fonctionnalité de surveillance.",
-      "La présence de sites web imitant des opérateurs téléphoniques italiens (Very Mobile, TIM, etc.) était utilisée pour le phishing et le téléchargement du logiciel malveillant."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la vigilance et des contrôles rigoureux des applications sur les plateformes numériques, ainsi que la nécessité de détecter rapidement les activités suspectes."
-    }
-   }
-  },
-  {
-   "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T05:51:09+00:00",
-   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "CISA Alerte sur Trois Vulnérabilités Critiques dans PingIDM et Azure API Management en Exploitation Active",
-     "bref": "CISA a ajouté trois failles de sécurité dans PingIDM et Azure API Management à son catalogue de vulnérabilités exploitées. Microsoft a publié un correctif, mais recommande de changer les identifiants compromis.",
-     "points": [
-      "Les vulnérabilités affectent PingIDM (ForgeRock Identity Management) et Azure API Management (APIM classic tier).",
-      "Un attaquant pourrait envoyer des requêtes spécialement conçues pour effectuer des opérations administratives, notamment la gestion des secrets, sur les instances APIM.",
-      "Microsoft a publié un correctif le 19 novembre 2026, mais conseille de changer les identifiants et secrets, et d'investiguer l'activité suspecte."
-     ],
-     "enjeu": "Il est crucial de mettre à jour rapidement les systèmes affectés et de changer les identifiants compromis pour limiter les risques d'accès non autorisé."
     }
    }
   },
@@ -3792,29 +3998,6 @@
    }
   },
   {
-   "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "lien": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-04T16:16:11+00:00",
-   "resume": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "EAGERBEE : Nouvelle Porte Dérobée avec Plugin d'Espionnage Ciblant la Russie et la Biélorussie",
-     "bref": "Des chercheurs ont découvert un plugin, HiveMind, associé à la porte dérobée EAGERBEE. Ce plugin permet l'exécution de plus de 50 commandes et a été utilisé pour attaquer des entités russes et biélorusses depuis 2024.",
-     "points": [
-      "L'attaque cible des entités en Russie et en Biélorussie. Le plugin HiveMind permet l'exécution de commandes et la livraison de payloads.",
-      "EAGERBEE, déjà documentée depuis fin 2023, est utilisée pour la reconnaissance système et la propagation de logiciels malveillants.",
-      "Des groupes d'attaquants liés à la Chine, notamment Obstinate Mogwai, utilisent EAGERBEE en conjonction avec d'autres outils comme KingOfHearts et Trochilus RAT."
-     ],
-     "enjeu": "La vigilance est nécessaire face à l'utilisation persistante de cette porte dérobée et des techniques d'attaque associées, notamment en raison de l'exploitation de vulnérabilités comme CVE-2020-0688."
-    }
-   }
-  },
-  {
    "titre": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
    "source": "Le Monde Informatique",
@@ -3932,29 +4115,6 @@
       "L'objectif était de compromettre l'accès à des modèles d'IA hébergés sur Amazon Bedrock."
      ],
      "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces liées à l'utilisation de l'IA et à l'accès aux services cloud."
-    }
-   }
-  },
-  {
-   "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-04T12:02:04+00:00",
-   "resume": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Historique de Commits GitHub : Une Opération d'Espionnage Ciblant des Secteurs Gouvernementaux",
-     "bref": "Une analyse de l'historique de commits GitHub a révélé une opération d'espionnage de plus de deux ans menée par des attaquants utilisant des backdoors comme GitDoor. Cette opération, nommée ShadowCloud, a ciblé des secteurs gouvernementaux en Asie et en Afrique.",
-     "points": [
-      "L'opération ShadowCloud, menée par des attaquants maîtrisant le chinois, a utilisé des backdoors (GitDoor, GraphDoor) pour envoyer des commandes via GitHub.",
-      "Apiiro a identifié 80 409 commandes d'espionnage et 104 opérateurs, avec des demandes de fichiers liées à des données gouvernementales, des identifiants et des applications de messagerie.",
-      "L'activité continue malgré la divulgation publique, avec une attaque récente contre le National Nutrition Council aux Philippines le 23 novembre 2026."
-     ],
-     "enjeu": "Cette découverte souligne la nécessité d'une vigilance accrue concernant l'utilisation des plateformes de développement comme GitHub et de mettre en œuvre des mesures de sécurité renforcées pour prévenir les accès non autorisés et les activités d'espionnage."
     }
    }
   },
@@ -5232,52 +5392,6 @@
    }
   },
   {
-   "titre": "Cyberattaque contre Ipsos : le groupe Qilin revendique un vol de données sensibles",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-ipsos-le-groupe-qilin-revendique-un-vol-de-donnees-sensibles",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-25T07:00:00+00:00",
-   "resume": "Le groupe de cybercriminels Qilin revendique une attaque contre Ipsos et affirme détenir des documents commerciaux appartenant au spécialiste français des études de marché. Plusieurs extraits de fichiers, qui mentionneraient notamment Roblox, KPMG et Ferrero, ont été publiés sur son site de…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaque contre Ipsos : Vol de données sensibles revendiqué par Qilin",
-     "bref": "Le groupe de ransomware Qilin a revendiqué avoir volé des données sensibles d'Ipsos. L'entreprise française a reconnu un incident de cybersécurité et a ouvert une enquête.",
-     "points": [
-      "Ipsos a subi un incident de cybersécurité affectant un système d'information interne.",
-      "Qilin a publié des captures d'écran de documents internes d'Ipsos, incluant des contrats et des données nominatives.",
-      "Une enquête est en cours pour déterminer l'étendue de l'incident et l'authenticité des documents divulgués."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité pour les entreprises de renforcer leur sécurité informatique et de mettre en œuvre des procédures de réponse aux incidents efficaces."
-    }
-   }
-  },
-  {
-   "titre": "Collectivités territoriales : la cybersécurité passe par la mutualisation des moyens",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/collectivites-territoriales-la-cybersecurite-passe-par-la-mutualisation-des-moyens",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-25T07:00:00+00:00",
-   "resume": "Les petites communes peinent encore à disposer des compétences et des ressources nécessaires pour protéger leurs systèmes d'information. Devant une commission du Sénat, l'ANSSI et le GIP ACYMA ont plaidé pour un accompagnement de proximité et une meilleure mise en commun des moyens.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cybersécurité des Collectivités : Nécessité de Mutualisation des Ressources",
-     "bref": "Les collectivités territoriales sont de plus en plus exposées aux cybermenaces, souvent avec des moyens limités. La mutualisation des ressources, notamment via l'ANSSI et le GIP ACYMA, est présentée comme une solution clé pour renforcer la sécurité.",
-     "points": [
-      "Les communes rurales sont particulièrement vulnérables en raison de ressources informatiques limitées et de manque de compétences techniques.",
-      "Le GIP ACYMA accompagne une forte augmentation de collectivités (plus de 5 000 en 2025), bien plus que les entreprises ou les particuliers.",
-      "Seul 97% des communes disposent d'un DSI, soulignant l'importance de la mutualisation pour assurer une protection efficace."
-     ],
-     "enjeu": "La mutualisation des moyens est essentielle pour améliorer la posture de sécurité des collectivités territoriales face aux cybermenaces et réduire leur exposition aux risques."
-    }
-   }
-  },
-  {
    "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
    "source": "CERT-FR — Alertes",
@@ -5335,6 +5449,102 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-136858",
+   "editeur": "JetBrains",
+   "produit": "TeamCity",
+   "nom": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "echeance": "2026-12-13",
+   "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-136858 : JetBrains TeamCity – Contournement d'Autorisation via Clé Utilisateur Contrôlée",
+     "bref": "JetBrains TeamCity présente une vulnérabilité d'autorisation permettant à un attaquant non authentifié d'usurper un agent de construction autorisé. Cette attaque peut mener à l'interception des builds et au détournement de secrets de construction.",
+     "points": [
+      "Cette vulnérabilité affecte les instances sur site de JetBrains TeamCity.",
+      "Un attaquant peut prendre le contrôle d'un agent de construction en utilisant une clé utilisateur contrôlée.",
+      "Les conséquences potentielles incluent l'interception des builds, l'accès aux secrets de construction et la manipulation des résultats et des artefacts de construction."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs mis à disposition par JetBrains, en particulier pour les agences fédérales américaines, afin de limiter le risque de compromission des systèmes et des données."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "editeur": "Fortinet",
+   "produit": "FortiAnalyzer and FortiManager",
+   "nom": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "echeance": "2026-12-13",
+   "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-147577 : Vulnérabilité d'Authentification Incorrecte dans Fortinet FortiAnalyzer et FortiManager",
+     "bref": "Fortinet FortiAnalyzer et FortiManager présentent une vulnérabilité d'authentification incorrecte. Un attaquant non authentifié peut exécuter des commandes administratives via des requêtes HTTP ou HTTPS spécialement conçues.",
+     "points": [
+      "Les produits FortiAnalyzer et FortiManager sont affectés.",
+      "Une attaque permet l’exécution de commandes administratives sans authentification.",
+      "CISA a ajouté cette faille au catalogue des vulnérabilités activement exploitées."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Fortinet, en particulier pour les agences fédérales américaines, afin de limiter le risque d'exploitation."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "editeur": "Palo Alto Networks",
+   "produit": "PAN-OS",
+   "nom": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "echeance": "2026-12-24",
+   "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-0342 : Vulnérabilité d'Annullation de Service dans PAN-OS de Palo Alto Networks",
+     "bref": "Cette vulnérabilité dans PAN-OS permet à un attaquant non authentifié de provoquer une annulation de service ou d'inciter le pare-feu à effectuer des requêtes non autorisées vers des services internes. CISA a classé cette faille comme activement exploitée.",
+     "points": [
+      "Les pare-feu PAN-OS sont affectés. L'attaquant peut provoquer une annulation de service.",
+      "L'exploitation est possible sans authentification de l'attaquant.",
+      "La date limite de correction pour les agences fédérales américaines est fixée au 24 décembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par Palo Alto Networks pour réduire le risque d'exploitation de cette faille activement utilisée."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "editeur": "Microsoft",
+   "produit": "Windows",
+   "nom": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "echeance": "2026-12-13",
+   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-105519 : Vulnérabilité d'Analyse de Chemin Inadéquate dans Windows IIS",
+     "bref": "Une vulnérabilité dans Microsoft Windows Internet Information Services (IIS) permet à un attaquant non authentifié d'exécuter du code sur un réseau. Cette faille exploite une mauvaise analyse des équivalences de chemin.",
+     "points": [
+      "Les applications utilisant ASP.NET Forms authentication et des restrictions d'accès basées sur la configuration sont concernées.",
+      "L'exploitation nécessite une configuration spécifique d'IIS et l'utilisation d'un endpoint protégé.",
+      "CISA a ajouté cette vulnérabilité à son catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Microsoft pour atténuer le risque d'exploitation de cette vulnérabilité activement utilisée."
+    }
+   }
+  },
+  {
    "cve": "CVE-2026-23871",
    "editeur": "Meta Platforms",
    "produit": "WhatsApp",
@@ -5390,7 +5600,7 @@
    "date": "2026-12-09T00:00:00+00:00",
    "echeance": "2026-12-12",
    "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-   "rancongiciel": false,
+   "rancongiciel": true,
    "ia": false,
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
    "synthese": {

@@ -2,6 +2,231 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Avant Data Breach Impacts Close to 11 Million People",
+   "lien": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T11:54:55+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T10:58:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "lien": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T10:42:05+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-0342"
+   ],
+   "resume": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-11T10:14:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T09:34:17+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "lien": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T09:33:14+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "lien": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T09:19:37+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "lien": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T08:56:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Microsoft confirms Windows Hello issues after December updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T08:23:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "lien": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T08:15:39+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T08:13:21+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-11T08:12:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T07:19:57+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T07:06:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T07:04:46+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T06:35:13+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T05:03:54+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-105519"
+   ],
+   "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-105519"
+   ],
+   "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-10T23:15:51+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials…",
+   "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
    "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
    "source": "BleepingComputer",
@@ -4994,6 +5219,46 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-136858",
+   "editeur": "JetBrains",
+   "produit": "TeamCity",
+   "nom": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "editeur": "Fortinet",
+   "produit": "FortiAnalyzer and FortiManager",
+   "nom": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "editeur": "Palo Alto Networks",
+   "produit": "PAN-OS",
+   "nom": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "editeur": "Microsoft",
+   "produit": "Windows",
+   "nom": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "date": "2026-12-10T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
   {
    "cve": "CVE-2026-23871",
    "editeur": "Meta Platforms",
