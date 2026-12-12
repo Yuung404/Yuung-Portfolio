@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-11T12:06:32+00:00",
+ "genere_le": "2026-12-12T05:56:17+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 219,
-  "ia": 65,
+  "articles": 220,
+  "ia": 57,
   "kev": 46,
   "kev_ia": 1,
-  "syntheses": 265
+  "syntheses": 266
  },
  "sources": [
   {
@@ -111,6 +111,501 @@
   }
  ],
  "articles": [
+  {
+   "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-11T21:13:30+00:00",
+   "resume": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Prise d'otage par les forces de l'ordre : dissolution du groupe Chaos Ransomware",
+     "bref": "Les forces de police internationales ont démantelé le groupe Chaos Ransomware pour la seconde fois en deux ans. Cette opération a permis l'arrestation de plusieurs individus, malgré un faible montant de fonds saisi.",
+     "points": [
+      "Le groupe Chaos Ransomware est ciblé par les autorités internationales.",
+      "L'arrestation de membres du groupe est un résultat significatif.",
+      "La saisie de fonds, bien que limitée, contribue à la disruption de l'activité du groupe."
+     ],
+     "enjeu": "Cette action souligne l'importance de la coopération internationale dans la lutte contre les groupes de rançongiciels et appelle à une vigilance accrue."
+    }
+   }
+  },
+  {
+   "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T20:16:48+00:00",
+   "resume": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données chez Ryanair : Informations de 500 000 Passagers Compromises",
+     "bref": "Une violation de données a touché le fournisseur de services de paiement APEXX utilisé par Ryanair. Cela a exposé les données personnelles d'environ 500 000 passagers. Ryanair a suspendu les paiements via APEXX et restreint les modifications des réservations.",
+     "points": [
+      "Environ 500 000 passagers ont vu leurs données personnelles (noms, coordonnées, références de réservation) compromises.",
+      "L'accès non autorisé à la base de données d'APEXX a eu lieu autour du 3 décembre 2026. Les informations bancaires n'ont pas été affectées.",
+      "Ryanair travaille avec APEXX pour comprendre l'incident et a mis en place des mesures de protection contre les modifications non autorisées des réservations."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la sécurité des données des tiers et nécessite une vigilance accrue des clients face aux tentatives de phishing potentielles."
+    }
+   }
+  },
+  {
+   "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T19:28:28+00:00",
+   "resume": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Pérurbation Prolongée des Services Harmony Cloud de Logitech",
+     "bref": "Une panne étendue des services cloud Harmony de Logitech a immobilisé des télécommandes universelles depuis le 9 décembre. Logitech a mis les services hors ligne pour effectuer des travaux de maintenance de sécurité et prévoit une restauration dans les 24 heures.",
+     "points": [
+      "Les utilisateurs de Harmony sont affectés, notamment ceux contrôlant des TV et systèmes home cinéma.",
+      "La panne a débuté avec l'arrêt soudain des télécommandes et l'impossibilité de connexion via l'application mobile.",
+      "Logitech a mis en œuvre des mesures de maintenance urgentes, mais la restauration des services n'a pas encore été effectuée."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux interruptions de services critiques et de suivre les mises à jour des fournisseurs pour minimiser l'impact sur les utilisateurs."
+    }
+   }
+  },
+  {
+   "titre": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-11T18:26:41+00:00",
+   "resume": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Augmentation des Exploitations de NemesIIS : Les Attaquants Ciblent les Clés ASP.NET",
+     "bref": "Une faille critique dans Microsoft Internet Information Services (IIS) est activement exploitée. Les correctifs ne suffisent pas à éliminer complètement la menace.",
+     "points": [
+      "Cette faille affecte les systèmes Microsoft Internet Information Services (IIS).",
+      "Des milliers d'attaques ont déjà été constatées, suggérant une exploitation généralisée.",
+      "Les correctifs disponibles ne garantissent pas une atténuation complète de la menace."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs et de renforcer la surveillance des systèmes IIS pour limiter l'impact des attaques."
+    }
+   }
+  },
+  {
+   "titre": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "lien": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-11T18:24:17+00:00",
+   "resume": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "GitHub : Fermeture d'une Faie, Mais les Menaces Persistent",
+     "bref": "GitHub a corrigé une vulnérabilité courante dans le processus de gestion des dépôts publics. Cependant, d'autres failles persistent, selon les experts.",
+     "points": [
+      "Cette fermeture concerne un mécanisme d'exploitation fréquent dans les dépôts logiciels publics.",
+      "De nombreuses failles restent encore présentes, nécessitant une vigilance accrue.",
+      "L'action de GitHub ne résout pas tous les problèmes de sécurité des workflows."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance constante et d'identifier et de corriger toutes les vulnérabilités, malgré les efforts de GitHub."
+    }
+   }
+  },
+  {
+   "titre": "Czech government shuts down IT systems to contain cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T18:20:25+00:00",
+   "resume": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cyberattaque critique : La République tchèque immobilise ses systèmes d'information",
+     "bref": "Le ministère de l'Intérieur tchèque a mis ses systèmes informatiques hors service suite à une cyberattaque jugée « très sérieuse et puissante ». Cela a entraîné la fermeture temporaire de plusieurs portails gouvernementaux.",
+     "points": [
+      "L'attaque a affecté le Portail Citoyen, le Portail de l'Administration Publique (PVS) et l'application eDoklady, impactant l'accès aux services électroniques publics.",
+      "La mise hors service rapide du réseau a été mise en œuvre pour prévenir le vol de données, une analyse forensique est en cours.",
+      "Une enquête est menée conjointement par la police, les autorités de cybersécurité et les services de renseignement, sans identification précise de l'attaquant."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité renforcées pour protéger les infrastructures critiques et les données sensibles des services publics."
+    }
+   }
+  },
+  {
+   "titre": "Unpatched critical orjson Python library flaws allow code execution",
+   "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T17:48:35+00:00",
+   "resume": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités critiques dans la bibliothèque orjson Python : Exécution de code arbitraire possible",
+     "bref": "Des failles de sécurité critiques dans la bibliothèque orjson Python, largement utilisée, restent non corrigées. Les attaquants pourraient en exploiter l'accès à des informations sensibles et l'exécution de code.",
+     "points": [
+      "Les applications web, les API et les systèmes de traitement de données utilisant orjson sont concernées. L'exploitation permet l'escalade de privilèges et l'exécution de code malveillant.",
+      "La version 3.13.0 de orjson ne corrige pas les failles découvertes, malgré les alertes répétées et deux nouvelles versions. Le projet est très populaire (plus de 238 millions de téléchargements…",
+      "Des solutions alternatives existent : migration vers le module json standard de Python, pydantic_core ou meteorjson (fork de Trail of Bits)."
+     ],
+     "enjeu": "Il est crucial de mettre à jour rapidement les systèmes utilisant orjson ou d'adopter des alternatives pour limiter le risque d'exploitation et de compromission."
+    }
+   }
+  },
+  {
+   "titre": "FL Studio tells users 'please update' to fix code execution flaw",
+   "lien": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T17:30:58+00:00",
+   "resume": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Image-Line : Vulnérabilité d'Exécution de Code dans FL Studio – Mise à Jour Urgente Recommandée",
+     "bref": "Image-Line a identifié une vulnérabilité d'exécution de code dans FL Studio, exploitable via l'ouverture d'un fichier projet spécialement conçu. La société recommande vivement aux utilisateurs de mettre à jour vers la version 2026.2 pour corriger ce problème.",
+     "points": [
+      "La vulnérabilité affecte toutes les versions de FL Studio allant de FruityLoops 2.7 à 2026.1. Elle est activée par l'ouverture d'un fichier projet malveillant.",
+      "Le problème réside dans le parseur de bitmaps partagé utilisé par FL Studio et ses plugins (BeepMap, Harmor).",
+      "La mise à jour vers la version 2026.2 est gratuite et corrige la vulnérabilité. L'ANSSI recommande vigilance."
+     ],
+     "enjeu": "Cette vulnérabilité, nécessitant l'ouverture d'un fichier malveillant, souligne l'importance de la vigilance des utilisateurs et de l'application rapide des correctifs mis en œuvre par Image-Line."
+    }
+   }
+  },
+  {
+   "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T17:09:20+00:00",
+   "resume": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Seizure de l'Infrastructure du Ransomware Chaos : Confirmation de la Liaison avec BlackSuit",
+     "bref": "La police allemande a sécurisé les sites de fuite et d'extorsion de l'opération de ransomware Chaos, confirmant qu'il s'agit du même groupe cybercriminel connu auparavant sous les noms BlackSuit et Royal. Cette saisie fait partie de l'opération internationale 'Checkmate'.",
+     "points": [
+      "L'opération a été menée en novembre 2026 dans le cadre de l'opération internationale 'Checkmate'.",
+      "Les activités du ransomware Chaos ont débuté en février ou mars 2025, plusieurs mois avant la saisie de BlackSuit en juillet 2025.",
+      "La saisie de l'infrastructure Chaos a permis de confirmer le lien avec les groupes BlackSuit et Royal, et a abouti à la saisie de sites web et de domaines Tor/clearnet."
+     ],
+     "enjeu": "Cette opération souligne la nécessité d'une surveillance continue des groupes cybercriminels et de leur capacité à se réinventer, nécessitant une vigilance accrue des organisations et des utilisateurs."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T16:41:37+00:00",
+   "resume": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-140097"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation d'une Vulnérabilité Critique dans Vite pour Déployer un Rançongiciel via Shellcode",
+     "bref": "Des attaquants exploitent une faille critique dans Vite pour déployer un C2 et exécuter du code malveillant sur des systèmes compromis. La faille permet la lecture de fichiers arbitraires et l'exécution de commandes à distance.",
+     "points": [
+      "La vulnérabilité CVE-2026-140097, notée 9.1 sur le score CVSS, est une faille d'échappement incorrecte dans Vite. Elle permet l'exécution de code à distance via des requêtes HTTP.",
+      "Les attaquants utilisent une injection de module virtuel pour dissimuler du shellcode dans des données de chimie des batteries. Ils effectuent ensuite une reconnaissance du système et testent l'accès…",
+      "Un correctif a été publié par Vite la semaine dernière. L'implant post-exploitation, Havoc Demon, communique avec un serveur C2 masqué en trafic Kubernetes."
+     ],
+     "enjeu": "La vigilance est de mise concernant l'utilisation de Vite et des serveurs de développement exposés. La mise à jour du correctif est essentielle pour réduire le risque d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "lien": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T15:25:18+00:00",
+   "resume": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Diverses Menaces Cybernétiques : Cyber Command Compromis, Passports d'Artistes Exposés, Interdiction des Voitures Chinoises",
+     "bref": "Plusieurs incidents de sécurité majeurs sont signalés, incluant un piratage du Cyber Command américain, l'exposition des passeports de célébrités et une interdiction de vente de véhicules automobiles chinois. Ces événements soulignent la nécessité d'une vigilance accrue et d'une évaluation des risques.",
+     "points": [
+      "Le Cyber Command américain est victime d'une attaque, mettant en lumière la vulnérabilité des infrastructures critiques.",
+      "L'exposition des passeports de personnalités publiques représente une menace pour la vie privée et la sécurité des individus.",
+      "L'interdiction des véhicules automobiles chinois soulève des questions sur la sécurité des chaînes d'approvisionnement et la protection des données."
+     ],
+     "enjeu": "Ces incidents démontrent l'importance de la résilience des systèmes, de la protection des données personnelles et de l'évaluation des risques liés aux partenariats internationaux. Une vigilance constante est indispensable."
+    }
+   }
+  },
+  {
+   "titre": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "lien": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-11T15:01:11+00:00",
+   "resume": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Les Services Télécom : Un Point Faible pour la Sécurité des Entreprises",
+     "bref": "Les services télécom, souvent négligés, constituent un système de production essentiel pour les entreprises. Les opérateurs contrôlent l'identité des utilisateurs et peuvent être exploités pour accéder à des comptes sensibles, malgré les mesures de sécurité mises en place.",
+     "points": [
+      "Les services télécom enregistrent l'activité de tous les employés, y compris les communications et les données. Cela crée une vulnérabilité exploitable par des attaquants.",
+      "Les changements de numéro de téléphone, gérés par les opérateurs, échappent au contrôle des solutions de gestion des appareils mobiles (MDM/UEM) et peuvent permettre des accès non autorisés.",
+      "Des configurations VPN incorrectes ou des paramètres utilisateur peuvent contourner les protections standard et ouvrir la voie à des attaques sans interaction de l'utilisateur (zero-click)."
+     ],
+     "enjeu": "Il est crucial de sensibiliser les équipes IT aux risques liés aux services télécom et de mettre en place des mesures de contrôle spécifiques pour sécuriser l'accès aux systèmes d'information, notamment en collaborant avec les opérateurs."
+    }
+   }
+  },
+  {
+   "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-11T14:58:19+00:00",
+   "resume": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le dispositif NIS 2.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Transposition du NIS 2 : Accord Parlementaire Débloque la Législation Française",
+     "bref": "Un accord entre députés et sénateurs a permis de débloquer la transposition en France des directives européennes NIS 2, DORA et REC. Cette avancée marque une étape cruciale pour renforcer la cybersécurité et la résilience numérique.",
+     "points": [
+      "La transposition de la directive NIS 2 élargit significativement le nombre d'organisations soumises à des obligations de cybersécurité en France, potentiellement plus de 15 000.",
+      "Le compromis parlementaire intègre des orientations défendues par le Sénat, notamment en évitant une surtransposition des exigences européennes.",
+      "Le texte définit la distinction entre entités essentielles et importantes, ainsi que les secteurs considérés comme hautement critiques ou critiques."
+     ],
+     "enjeu": "La mise en œuvre de ces directives est essentielle pour améliorer la cybersécurité et la résilience numérique des infrastructures critiques en France, nécessitant une vigilance accrue des entreprises concernées."
+    }
+   }
+  },
+  {
+   "titre": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+   "lien": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T14:15:00+00:00",
+   "resume": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Gestion des Risques de Récupération : Au-Delà du Budget Sécurité",
+     "bref": "L'article souligne que les conseils d'administration doivent évaluer la capacité de récupération des organisations face aux incidents de sécurité, au-delà de l'investissement financier. L'utilisation de l'IA sans contrôles adéquats peut introduire de nouveaux risques.",
+     "points": [
+      "Les organisations doivent évaluer leur temps de récupération en cas d'incident de sécurité, un aspect souvent négligé par les budgets de sécurité.",
+      "Des données incomplètes et des contrôles non testés peuvent induire en erreur les équipes de sécurité et les détourner des véritables menaces.",
+      "L'adoption croissante de l'IA, notamment dans le domaine de l'automatisation, nécessite une attention particulière pour éviter de compromettre la créativité et le jugement critique des équipes."
+     ],
+     "enjeu": "Il est crucial de mettre en place des plans de récupération robustes et de s'assurer que les équipes de sécurité disposent des compétences nécessaires pour gérer les risques liés aux nouvelles technologies, notamment l'IA."
+    }
+   }
+  },
+  {
+   "titre": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+   "lien": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T14:00:00+00:00",
+   "resume": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "IBM Investit Massivement dans l'Informatique Quantique pour la Cryptographie",
+     "bref": "IBM prévoit un marché de 30 milliards de dollars pour l'informatique quantique, principalement pour la modernisation de la cryptographie. Cette évolution est motivée par la nécessité de sécuriser les données face aux avancées de la puissance de calcul.",
+     "points": [
+      "Les entreprises reconnaissent l'importance de l'informatique quantique pour la protection des données, notamment en matière de cryptographie.",
+      "L'adoption croissante de l'IA ouverte soulève des préoccupations quant aux risques associés, nécessitant une gestion des sauvegardes.",
+      "Des défis existent concernant la collecte de données, les contrôles testés et les priorités axées sur l'actualité, pouvant induire en erreur les équipes de sécurité."
+     ],
+     "enjeu": "Il est crucial de mettre en place des mesures de sécurité adaptées face aux nouvelles menaces liées à l'informatique quantique et à l'IA, afin de garantir la continuité des activités."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-11T13:52:02+00:00",
+   "resume": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans authentification préalable.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft : Correctif d'Urgence pour une Vulnérabilité IIS - CVE-2026-105519",
+     "bref": "Microsoft a publié un correctif d'urgence pour une faille de sécurité dans IIS. Cette vulnérabilité, CVE-2026-105519, est activement exploitée et permet à un attaquant d'accéder à des informations sensibles.",
+     "points": [
+      "La faille affecte Internet Information Services (IIS) et est notée 8,1 selon la notation CVSS. Elle est liée à une mauvaise résolution de l'équivalence des chemins.",
+      "L'exploitation nécessite l'utilisation de l'authentification Forms d'ASP.NET et des restrictions d'accès configurées au niveau des points de terminaison.",
+      "Le correctif est publié suite à l'investigation de Microsoft sur une autre vulnérabilité, NemesIIS (CVE-2026-142748)."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement ce correctif, compte tenu de l'exploitation active de la vulnérabilité, afin de limiter les risques d'accès non autorisé et de déni de service."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T13:37:18+00:00",
+   "resume": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145705"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Attaquantes Scanne l'Anomalie IIS2Bleed de Microsoft : Exploitation en Progression",
+     "bref": "Des acteurs malveillants examinent activement une vulnérabilité corrigée dans Microsoft HTTP.sys (CVE-2026-145705). L'exploitation est en cours, avec des tentatives signalées depuis plusieurs pays.",
+     "points": [
+      "La vulnérabilité IIS2Bleed permet une lecture hors limites dans le pilote Windows HTTP.sys, pouvant révéler le contenu de fichiers web.config, notamment la clé machine.",
+      "Des tentatives d'exploitation, provenant de sept adresses IP distinctes dans plusieurs pays, ont été détectées. Ces attaques consistent à scanner pour identifier les systèmes vulnérables.",
+      "Bien que des succès d'exploitation n'aient pas été confirmés, l'intérêt réel pour cette vulnérabilité est désormais observé, nécessitant une application immédiate des correctifs de sécurité Microsoft."
+     ],
+     "enjeu": "Il est crucial de mettre à jour immédiatement les serveurs IIS exposés, en particulier ceux utilisant des configurations ASP.NET, afin de limiter le risque de compromission et d'exploitation de cette vulnérabilité."
+    }
+   }
+  },
+  {
+   "titre": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "lien": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T13:32:50+00:00",
+   "resume": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de données clients sur GitHub : une nouvelle attaque confirmée",
+     "bref": "GitHub a confirmé qu'une attaque informatique avait entraîné le vol de données de clients en mai. Cette situation souligne les risques liés à l'adoption croissante de l'IA et à la nécessité de mettre en place des mesures de sécurité adéquates.",
+     "points": [
+      "Des données clients ont été compromises suite à une attaque informatique. L'origine de l'attaque n'est pas précisée.",
+      "L'adoption de l'IA, notamment de l'IA ouverte, présente des risques non pris en compte par de nombreuses organisations.",
+      "La confiance en les systèmes de sécurité peut être faussée par un manque de télémétrie, des contrôles non testés et des priorités axées sur l'actualité."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des contrôles de sécurité robustes, notamment en tenant compte des risques associés à l'utilisation de l'IA, afin de minimiser les pertes potentielles."
+    }
+   }
+  },
+  {
+   "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T12:40:00+00:00",
+   "resume": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent,…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Pentera Apps : Un Agent IA Découvre une Vulnérabilité de Prix dans un Site de Commerce Électronique",
+     "bref": "Un agent IA, intégré à la solution Pentera Apps, a identifié une faille de sécurité dans un site de commerce électronique en manipulant le prix d'un produit dans le panier. L'IA a démontré sa capacité à raisonner et à reproduire une attaque.",
+     "points": [
+      "La vulnérabilité concernait la gestion des prix dans le processus de commande, où l'application fixait le prix du produit sans intervention de l'utilisateur.",
+      "L'agent IA a exploré l'application en analysant les requêtes entre le navigateur et le serveur, créant ainsi un site-mappe détaillé (120 points d'accès).",
+      "Cette découverte met en évidence l'importance de tester les applications en comprenant leur fonctionnement normal et en identifiant les points de contrôle potentiels pour un attaquant."
+     ],
+     "enjeu": "Cette observation souligne la nécessité d'une approche de test de sécurité proactive, intégrant des agents IA capables d'imiter les comportements des attaquants et de révéler des vulnérabilités avant qu'elles ne soient exploitées."
+    }
+   }
+  },
+  {
+   "titre": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "lien": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-11T12:15:28+00:00",
+   "resume": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Démantèlement d'une Infrastructure de Ransomware par les Autorités",
+     "bref": "Les autorités ont mis à mal une infrastructure utilisée par un groupe de rançongiciel. Cette action souligne l'importance de la vigilance et de la gestion des risques liés à l'adoption de nouvelles technologies.",
+     "points": [
+      "Les opérations visent à neutraliser une infrastructure utilisée par un groupe de rançongiciel. L'action est menée par les autorités.",
+      "L'adoption croissante de l'IA ouverte soulève des préoccupations concernant les risques associés, notamment en matière de sécurité.",
+      "La confiance excessive, due à des données incomplètes ou à des contrôles non testés, peut détourner les ressources des véritables menaces."
+     ],
+     "enjeu": "Il est crucial de mettre en place des mesures de sécurité appropriées et de surveiller attentivement l'impact des nouvelles technologies, notamment l'IA, afin de minimiser les risques et de garantir la continuité des activités."
+    }
+   }
+  },
+  {
+   "titre": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "lien": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-11T12:00:03+00:00",
+   "resume": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de Sécurité GitHub : Données Clients d'Entreprise Compromises",
+     "bref": "Une violation de sécurité sur GitHub a entraîné l'exposition de données fournies par environ 4 300 clients d'entreprise. Les données concernaient des informations administratives et opérationnelles, et non des données hébergées dans les comptes clients.",
+     "points": [
+      "Les données compromises concernaient principalement des informations d'administration et de configuration des plateformes GitHub Enterprise Server, incluant des noms et coordonnées.",
+      "Un dépôt contenant une clé privée utilisée pour signer les paquets de mise à jour GitHub Enterprise Server a été compromis et a été remplacée en dehors du cycle normal de correctifs.",
+      "L'incident a mis en lumière la présence de données client dans les dépôts internes de GitHub, nécessitant une notification et des mesures correctives immédiates."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et des audits réguliers des configurations des plateformes de développement, ainsi que la nécessité de renforcer la sécurité des clés privées utilisées pour les mises à jour."
+    }
+   }
+  },
   {
    "titre": "Avant Data Breach Impacts Close to 11 Million People",
    "lien": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
@@ -542,6 +1037,356 @@
    }
   },
   {
+   "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans Siemens Desigo CC – Avis de Sécurité CERT-FR",
+     "bref": "Des failles de sécurité ont été identifiées dans le système Siemens Desigo CC. Ces vulnérabilités permettent à un attaquant d'exécuter du code à distance et de compromettre la confidentialité des données.",
+     "points": [
+      "Les systèmes Siemens Desigo CC sont affectés. L'exploitation des vulnérabilités permet une exécution de code arbitraire.",
+      "La confidentialité des données est compromise. Un attaquant peut accéder à des informations sensibles.",
+      "L'éditeur fournit des correctifs. Se référer au bulletin de sécurité pour obtenir les correctifs nécessaires."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour atténuer les risques liés à ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits Citrix – Avis de Sécurité CERT-FR",
+     "bref": "CERT-FR a identifié plusieurs failles de sécurité dans les produits Citrix. Ces vulnérabilités peuvent permettre une exécution de code à distance, une élévation de privilèges et un déni de service.",
+     "points": [
+      "Les produits Citrix sont affectés. Ces vulnérabilités peuvent être exploitées par un attaquant.",
+      "L'exploitation peut entraîner une exécution de code arbitraire, une élévation de privilèges et un déni de service à distance.",
+      "L'éditeur fournit des correctifs. Consulter le bulletin de sécurité de l'éditeur pour obtenir les correctifs nécessaires."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par l'éditeur Citrix afin de réduire les risques liés à ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans le Noyau Linux de Debian – Avis de Sécurité",
+     "bref": "Le CERT-FR signale l'existence de plusieurs vulnérabilités dans le noyau Linux de Debian. Ces failles peuvent conduire à une élévation de privilèges, une compromission de données et un déni de service.",
+     "points": [
+      "Les vulnérabilités affectent le noyau Linux de Debian.",
+      "Un attaquant pourrait exploiter ces failles pour obtenir des privilèges élevés.",
+      "Elles pourraient entraîner une atteinte à la confidentialité des données et un déni de service."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs fournis par l'éditeur afin de réduire significativement le risque associé à ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans le Noyau Linux de Debian LTS",
+     "bref": "Le CERT-FR signale l'existence de plusieurs failles de sécurité dans le noyau Linux de Debian LTS. Ces vulnérabilités peuvent conduire à une élévation de privilèges, une compromission de données et un déni de service.",
+     "points": [
+      "Les utilisateurs de Debian LTS sont affectés par ces failles. Un attaquant pourrait exploiter ces vulnérabilités pour obtenir des droits d'administrateur.",
+      "Les vulnérabilités concernent l'élévation de privilèges, la confidentialité des données et un déni de service. L'exploitation est possible.",
+      "Les correctifs sont disponibles auprès de l'éditeur du noyau Linux de Debian LTS. Il est impératif de les appliquer."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par l'éditeur pour minimiser les risques associés à ces vulnérabilités critiques."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Multiples Vulnérabilités dans Samba – Alertes CERT-FR",
+     "bref": "CERT-FR signale la découverte de plusieurs vulnérabilités critiques dans Samba. Ces failles permettent des exécutions de code à distance, des dénis de service et des atteintes à la confidentialité des données.",
+     "points": [
+      "Les vulnérabilités affectent les systèmes utilisant Samba, un serveur de fichiers.",
+      "Elles incluent la possibilité d'exécuter du code arbitraire à distance et de provoquer des dénis de service.",
+      "L'éditeur recommande d'appliquer les correctifs disponibles dans son bulletin de sécurité (CVE-2026-110538, CVE-2026-120378, CVE-2026-120972, CVE-2026-126983)."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour réduire le risque d'exploitation de ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans PostgreSQL - Avis de Sécurité CERT-FR",
+     "bref": "CERT-FR signale la découverte de plusieurs failles de sécurité dans PostgreSQL. Ces vulnérabilités incluent une élévation de privilèges et un contournement de la politique de sécurité.",
+     "points": [
+      "Les systèmes PostgreSQL sont affectés. Les vulnérabilités permettent à un attaquant d'accéder à des privilèges supérieurs et de contourner les mesures de sécurité.",
+      "L'éditeur de PostgreSQL fournit des correctifs. Il est impératif de consulter le bulletin de sécurité associé pour obtenir les mises à jour nécessaires.",
+      "Un problème de sécurité non spécifié par l'éditeur est également identifié. Une analyse approfondie est recommandée."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur PostgreSQL pour minimiser les risques liés à ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité XSS dans Stormshield Network Security – Avis de Sécurité CERT-FR",
+     "bref": "Une faille de sécurité a été identifiée dans Stormshield Network Security. Cette vulnérabilité permet à un attaquant d'injecter du code malveillant à distance via une injection XSS.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Stormshield Network Security.",
+      "Un attaquant peut exploiter cette faille pour injecter du code malveillant.",
+      "L'éditeur propose des correctifs via son bulletin de sécurité STORM-2026-020."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par Stormshield pour pallier cette vulnérabilité et protéger les systèmes."
+    }
+   }
+  },
+  {
+   "titre": "Vulnérabilité dans Traefik (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité dans Traefik – Contournement de la Politique de Sécurité",
+     "bref": "Une vulnérabilité a été identifiée dans Traefik. Elle permet à un attaquant de contourner les mesures de sécurité mises en place par le logiciel.",
+     "points": [
+      "Cette vulnérabilité affecte les instances de Traefik. Elle est due à une gestion incorrecte des autorisations.",
+      "Un attaquant peut exploiter cette faille pour accéder à des fonctionnalités restreintes.",
+      "L'éditeur recommande l'application immédiate du correctif fourni dans le bulletin de sécurité."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par l'éditeur pour minimiser les risques liés à cette vulnérabilité."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans Microsoft Windows – Avis de Sécurité CERT-FR",
+     "bref": "CERT-FR signale l'existence de plusieurs vulnérabilités dans Microsoft Windows. Ces failles permettent à un attaquant d'obtenir des privilèges supérieurs.",
+     "points": [
+      "Les vulnérabilités concernent Microsoft Windows. Elles facilitent l'élévation de privilèges par un attaquant.",
+      "L'éditeur Microsoft a publié des bulletins de sécurité pour corriger ces failles. Ces bulletins sont référencés CVE-2026-145711 et CVE-2026-145712.",
+      "Il est impératif de consulter le bulletin de sécurité Microsoft Windows pour obtenir les correctifs nécessaires."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par Microsoft pour réduire le risque d'exploitation de ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits Microsoft – Avis de Sécurité",
+     "bref": "Plusieurs failles de sécurité ont été identifiées dans les produits Microsoft. Ces vulnérabilités pourraient permettre à un attaquant d'accéder à des droits supérieurs ou de contourner les mesures de sécurité.",
+     "points": [
+      "Les produits Microsoft sont affectés. Les vulnérabilités concernent l'élévation de privilèges et le contournement des politiques de sécurité.",
+      "Microsoft a publié des correctifs pour ces failles. Se référer aux bulletins de sécurité de l'éditeur pour obtenir les correctifs.",
+      "L'éditeur a identifié les vulnérabilités via les CVE-2026-139933 et CVE-2026-145713."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Microsoft pour réduire le risque d'exploitation de ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans le Noyau Linux d'Ubuntu - Avis de Sécurité",
+     "bref": "Le CERT-FR signale l'existence de plusieurs vulnérabilités dans le noyau Linux d'Ubuntu. Ces failles pourraient permettre une exécution de code arbitraire, un déni de service ou un problème de sécurité.",
+     "points": [
+      "Les utilisateurs d'Ubuntu sont concernés par ces vulnérabilités.",
+      "Un attaquant pourrait exploiter ces failles pour exécuter du code ou provoquer un déni de service.",
+      "L'éditeur fournit des correctifs via son bulletin de sécurité."
+     ],
+     "enjeu": "Il est impératif d'appliquer rapidement les correctifs mis à disposition par l'éditeur pour atténuer les risques associés à ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans le Noyau Linux de SUSE – Correctifs Urgents",
+     "bref": "CERT-FR signale la découverte de plusieurs vulnérabilités dans le noyau Linux de SUSE. Ces failles peuvent permettre une élévation de privilèges, une atteinte à la confidentialité et à l'intégrité des données. Des correctifs ont été publiés par SUSE.",
+     "points": [
+      "Les vulnérabilités affectent le noyau Linux de SUSE.",
+      "Elles peuvent entraîner une élévation de privilèges, une compromission de données confidentielles et une altération des données.",
+      "SUSE a publié des correctifs pour ces vulnérabilités. Consulter les bulletins de sécurité SUSE pour obtenir les détails."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par SUSE afin de minimiser le risque d'exploitation de ces vulnérabilités."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans le Noyau Linux de Red Hat – Intervention Urgente",
+     "bref": "Plusieurs vulnérabilités ont été identifiées dans le noyau Linux de Red Hat. Ces failles peuvent permettre l'exécution de code à distance, l'élévation de privilèges et des dénis de service. Des correctifs ont été publiés par Red Hat.",
+     "points": [
+      "Les systèmes Red Hat Linux sont affectés. Les vulnérabilités permettent une exécution de code arbitraire, une élévation de privilèges et un déni de service à distance.",
+      "Red Hat a publié plusieurs bulletins de sécurité (RHSA-2026:108700 à RHSA-2026:113668) corrigeant ces failles. Il est impératif d'appliquer ces correctifs.",
+      "L'ANSSI recommande de suivre les recommandations de Red Hat concernant l'application de ces correctifs."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Red Hat pour réduire le risque d'exploitation de ces vulnérabilités et protéger les systèmes contre des attaques potentielles."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits IBM – Avis de Sécurité CERT-FR",
+     "bref": "Le CERT-FR signale la découverte de plusieurs failles de sécurité dans les produits IBM. Ces vulnérabilités incluent l'exécution de code arbitraire, l'élévation de privilèges et le déni de service à distance.",
+     "points": [
+      "Les produits IBM sont affectés par des vulnérabilités permettant à un attaquant d'exécuter du code à distance.",
+      "Ces failles peuvent entraîner une élévation de privilèges et un déni de service à distance.",
+      "L'éditeur fournit des correctifs pour ces vulnérabilités (voir documentation)."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par IBM pour atténuer les risques associés à ces vulnérabilités critiques."
+    }
+   }
+  },
+  {
    "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
    "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
    "source": "BleepingComputer",
@@ -684,29 +1529,6 @@
    }
   },
   {
-   "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T19:39:59+00:00",
-   "resume": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Compromission des Données de l'FBI par ShinyHunters : Au Moins 100 000 Personnes Concernées",
-     "bref": "Un cyberattaque menée par le groupe d'extorsion ShinyHunters a compromis les données personnelles d'au moins 100 000 individus. L'attaque a ciblé les systèmes de l'FBI via le portail de recrutement FBIJobs.gov.",
-     "points": [
-      "Les données compromises concernent des agents du FBI et des forces de l'ordre fédérales, étatiques et locales. Elles incluent des informations personnelles telles que les adresses résidentielles et…",
-      "Le groupe ShinyHunters a accédé à des données confidentielles, notamment des dossiers de sécurité des agents et des matériaux d'investigation de sécurité des personnels de la Maison Blanche, des…",
-      "La cause première de la compromission est un échec à appliquer un correctif de sécurité publié par Oracle en juin, et non une nouvelle vulnérabilité zéro-jour."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et les mesures de sécurité pour prévenir de futures attaques et protéger les données sensibles des agents du gouvernement et des citoyens."
-    }
-   }
-  },
-  {
    "titre": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
    "lien": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
    "source": "Dark Reading",
@@ -832,56 +1654,6 @@
    }
   },
   {
-   "titre": "Threat hunting with Wazuh: Finding threats that evade detection",
-   "lien": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T17:28:06+00:00",
-   "resume": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Chasse aux menaces avec Wazuh : Détection proactive des attaques furtives",
-     "bref": "Les attaques modernes exploitent des identifiants volés et des outils système légitimes pour éviter la détection basée sur les alertes. La chasse aux menaces permet de rechercher activement des traces d'attaques qui échappent aux systèmes de détection automatisés.",
-     "points": [
-      "Les attaques furtives imitent le comportement normal des utilisateurs et des systèmes, contournant les défenses traditionnelles.",
-      "La chasse aux menaces implique la recherche de traces laissées par les attaquants : processus inhabituels, accès non autorisés, modifications de fichiers critiques.",
-      "Wazuh, plateforme open source, unifie la collecte de données des endpoints et des environnements cloud, facilitant la recherche et l'analyse."
-     ],
-     "enjeu": "La vigilance est essentielle face à l'évolution des techniques d'attaque, privilégiant l'utilisation de comptes légitimes et des outils système pour une meilleure furtivité."
-    }
-   }
-  },
-  {
-   "titre": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T17:14:11+00:00",
-   "resume": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-147577"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans FortiManager : Exploitation en Cours",
-     "bref": "Des attaquants exploitent une faille d'authentification critique (CVE-2026-147577) dans FortiManager et FortiAnalyzer, permettant l'exécution de code via des requêtes HTTP/HTTPS. La CISA a ajouté cette vulnérabilité à sa liste des vulnérabilités exploitées.",
-     "points": [
-      "La faille affecte les versions 7.6.8, 8.0.1 et 8.0.2 de FortiManager et FortiAnalyzer.",
-      "Les attaquants utilisent un fichier nommé '/tmp/a_auth_keys.bak' comme indicateur de compromission.",
-      "Fortinet recommande une mise à jour vers les versions 8.0.3 ou 7.6.9, ou des mesures de restriction d'accès."
-     ],
-     "enjeu": "Il est impératif de mettre à jour rapidement les systèmes concernés et de renforcer les contrôles d'accès pour limiter les risques d'exploitation."
-    }
-   }
-  },
-  {
    "titre": "Emperador Ransomware Attack Spills From One Company to Another",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
    "source": "Dark Reading",
@@ -928,29 +1700,6 @@
    }
   },
   {
-   "titre": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-   "lien": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T15:31:31+00:00",
-   "resume": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Augmentation des Exploitations d'une Vulnérabilité dans NemesIIS .NET Framework",
-     "bref": "Une augmentation des tentatives d'exploitation d'une vulnérabilité dans le framework .NET NemesIIS est observée. Cette situation souligne l'importance de la vigilance et des mesures de sécurité.",
-     "points": [
-      "Les systèmes utilisant le framework .NET NemesIIS sont potentiellement affectés par cette vulnérabilité.",
-      "L'exploitation de cette vulnérabilité est en augmentation, nécessitant une attention particulière.",
-      "Il n'existe pas d'informations sur des correctifs ou des mesures spécifiques à mettre en œuvre dans cet article."
-     ],
-     "enjeu": "La vigilance accrue est nécessaire pour prévenir les tentatives d'exploitation et protéger les systèmes utilisant le framework NemesIIS."
-    }
-   }
-  },
-  {
    "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
    "source": "Le Monde Informatique",
@@ -970,57 +1719,6 @@
       "Environ 600 000 personnes et plus de 430 000 personnes ont vu leurs données fiscales, personnelles et cadastrales compromises."
      ],
      "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information de l'administration fiscale pour protéger les données personnelles des contribuables et garantir la confiance dans les services publics."
-    }
-   }
-  },
-  {
-   "titre": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-   "lien": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T14:28:05+00:00",
-   "resume": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
-   "tags": [
-    "ia",
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-52910"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité dans le Noyau Linux Exploité par des Attaques Assistées par l'IA – Nouvelle Entrée dans le Catalogue CISA KEV",
-     "bref": "Une faille de sécurité a été découverte dans le noyau Linux et est désormais incluse dans la liste des menaces critiques de l'ANSSI (CISA KEV). Cette vulnérabilité est exploitée via des attaques utilisant l'intelligence artificielle.",
-     "points": [
-      "Cette faille affecte les systèmes utilisant le noyau Linux. Elle est exploitée par des attaquants utilisant l'IA pour mener des attaques.",
-      "Il n'existe pas de correctif immédiant disponible pour cette vulnérabilité. La vigilance est essentielle.",
-      "Les équipes de sécurité doivent examiner attentivement leurs systèmes et mettre en place des mesures de protection supplémentaires."
-     ],
-     "enjeu": "La combinaison de l'IA et de vulnérabilités dans le noyau Linux représente un risque accru pour la sécurité des systèmes. Une vigilance accrue et une adaptation des stratégies de défense sont nécessaires."
-    }
-   }
-  },
-  {
-   "titre": "Nestlé confirms cyberattack impacting customer, partner data",
-   "lien": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T14:04:41+00:00",
-   "resume": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Cybernétique chez Nestlé : Accès à des Données Clients et Partenaires",
-     "bref": "Nestlé a confirmé une attaque cybernétique ayant permis aux attaquants d'accéder à des informations relatives à ses employés, consommateurs et partenaires commerciaux. L'entreprise travaille avec des experts externes pour contenir l'incident et mener l'enquête.",
-     "points": [
-      "Les données compromises concernent les employés, les consommateurs et les partenaires commerciaux de Nestlé.",
-      "Deux groupes d'extorsion, Emperador et The CABAL, ont revendiqué la violation des systèmes et exigé des rançons.",
-      "Nestlé conseille aux personnes concernées de rester vigilantes et d'éviter les communications suspectes demandant des informations d'identification ou des paiements."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la vigilance et des mesures de sécurité renforcées pour protéger les données sensibles des entreprises et de leurs clients."
     }
    }
   },
@@ -1048,102 +1746,6 @@
       "L'exploitation permet l'acquisition de clés machine, offrant un accès persistant au serveur. La rotation de ces clés est fortement recommandée en cas de suspicion de compromission."
      ],
      "enjeu": "Il est impératif de mettre en œuvre rapidement les correctifs mis à disposition par Microsoft et de renforcer la surveillance des systèmes pour détecter et contrer les tentatives d'exploitation."
-    }
-   }
-  },
-  {
-   "titre": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-   "lien": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T13:25:16+00:00",
-   "resume": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Espionnage de données chez Nestlé : accès à des données d'employés et de consommateurs",
-     "bref": "Nestlé a confirmé qu'un groupe d'hackers avait accédé à des données relatives à ses employés et à ses clients. Cette intrusion soulève des questions sur la sécurité des données de l'entreprise.",
-     "points": [
-      "L'incident implique l'accès non autorisé à des données de personnel et de consommateurs de Nestlé.",
-      "L'article met en lumière les risques liés à l'adoption croissante de l'IA, notamment en termes de sécurité et de contrôle.",
-      "Il souligne l'importance de la vigilance et de la mise en place de mesures de sécurité appropriées pour éviter des fausses confiances."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des données et de s'assurer que les systèmes de sécurité, notamment ceux basés sur l'IA, sont correctement testés et contrôlés."
-    }
-   }
-  },
-  {
-   "titre": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-   "lien": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T12:29:25+00:00",
-   "resume": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaques par IA ciblant des systèmes d'emploi et perturbation de portails",
-     "bref": "Au moins 17 États américains ont été touchés par des attaques par intelligence artificielle, ciblant leurs systèmes d'emploi. Sept portails ont également été temporairement hors service.",
-     "points": [
-      "Les systèmes d'emploi de plusieurs États américains sont compromis par des attaques utilisant l'IA.",
-      "Ces attaques ont entraîné la perturbation de services en ligne, notamment sept portails.",
-      "Le risque est accru par une confiance excessive dans l'IA sans mesures de sécurité appropriées et des contrôles insuffisants."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en place des contrôles robustes pour limiter les risques liés à l'utilisation de l'IA en cybersécurité, notamment en matière de sécurité des systèmes d'information."
-    }
-   }
-  },
-  {
-   "titre": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-   "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T12:15:11+00:00",
-   "resume": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Dysfonctionnements de ChatGPT et Codex Web : OpenAI Déploie une Correction",
-     "bref": "ChatGPT et Codex Web rencontrent des problèmes de charge, affectant diverses fonctionnalités. OpenAI a identifié la cause et est en train de déployer une solution. La situation est désormais résolue.",
-     "points": [
-      "Les utilisateurs de ChatGPT et Codex Web signalent des difficultés d'accès aux conversations, aux projets et aux fonctionnalités associées.",
-      "L'incident affecte plusieurs composants de ChatGPT (six) et un composant de Codex Web, ainsi que des fonctionnalités connexes comme Dots, Pages et l'Admin Console.",
-      "OpenAI a déployé une correction et continue de surveiller l'impact. L'utilisation de GPT-6.2 Astra sera limitée plus rapidement."
-     ],
-     "enjeu": "Il est crucial de rester vigilant et de surveiller l'évolution de la situation, en particulier pour les utilisateurs de ChatGPT et Codex Web, afin de minimiser les interruptions de service."
-    }
-   }
-  },
-  {
-   "titre": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-   "lien": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-10T12:14:25+00:00",
-   "resume": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Ciblant des PLC : Nouvelle Variante ‘Turntag’ Identifiée",
-     "bref": "Une nouvelle variante de malware ciblant des Programmables Logiques Industrielles (PLC), nommée ‘Turntag’, a été détectée. Elle a affecté un nombre important de PLC, soulignant la nécessité d'une vigilance accrue.",
-     "points": [
-      "Le malware ‘Turntag’ cible spécifiquement des Programmables Logiques Industrielles (PLC).",
-      "L'impact de cette attaque est significatif, touchant un grand nombre de PLC.",
-      "La sécurité des systèmes industriels nécessite une attention particulière, notamment en matière de télémétrie et de contrôles testés."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des PLC en mettant en place des mesures de protection robustes et en effectuant des tests réguliers pour prévenir les attaques."
     }
    }
   },
@@ -1194,29 +1796,6 @@
    }
   },
   {
-   "titre": "Microsoft fixes printing issues triggered by security updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T10:52:26+00:00",
-   "resume": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Microsoft corrige une défaillance d'impression après mises à jour de sécurité",
-     "bref": "Une faille dans les mises à jour de sécurité Windows de novembre 2026 provoquait l'échec de l'impression de documents complexes contenant des images à hauteur ou largeur nulle. Microsoft a publié un correctif pour ce problème.",
-     "points": [
-      "L'impact concerne les utilisateurs de Windows 10 ou ultérieur et Windows Server 2016 ou ultérieur, notamment ceux utilisant Microsoft Word via l'interface GDI.",
-      "Le problème est lié à l'utilisation d'images avec une hauteur ou largeur de zéro, souvent utilisées pour des effets de watermark ou d'ancrage de mise en page.",
-      "Le correctif est disponible via les mises à jour cumulatives de décembre 2026 (KB5135566, KB5134635, KB5133464, KB5134642)."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par Microsoft pour éviter les interruptions d'impression et garantir la stabilité des applications utilisant l'interface GDI."
-    }
-   }
-  },
-  {
    "titre": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
    "lien": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
    "source": "The Hacker News",
@@ -1238,29 +1817,6 @@
       "L'agent OpenCode est utilisé pour exécuter des commandes locales malveillantes sur l'ordinateur de la victime, sans correctif immédiat."
      ],
      "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux CAPTCHAs frauduleux et de la protection des systèmes contre les logiciels malveillants utilisant des agents d'IA détournés."
-    }
-   }
-  },
-  {
-   "titre": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T09:44:22+00:00",
-   "resume": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cisco : Exploitation d'une Vulnérabilité Zero-Jour dans les Secure Email Gateways",
-     "bref": "Cisco a alerté ses clients concernant une vulnérabilité zero-jour dans les Secure Email Gateways (SEG) basées sur AsyncOS. Un attaquant peut obtenir l'exécution de commandes au niveau racine en envoyant un email spécialement conçu.",
-     "points": [
-      "La vulnérabilité CVE-2026-131530 est due à un manque de protections dans le traitement des en-têtes d'email. Elle est exploitée par des emails contenant du code malveillant dans les en-têtes SMTP.",
-      "Les utilisateurs de SEG avec des versions antérieures à 3.13.3-118 sont concernés. Un attaquant peut exécuter des commandes avec des privilèges root.",
-      "Cisco recommande de vérifier les logs de pare-feu et réseau, de restaurer les appareils dans une configuration sécurisée et de restreindre l'accès aux SEG."
-     ],
-     "enjeu": "La vigilance est de mise pour prévenir les attaques et limiter les risques de compromission des systèmes. L'application des correctifs est essentielle."
     }
    }
   },
@@ -1543,31 +2099,6 @@
    }
   },
   {
-   "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-10T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans les Produits Fortinet – Action Immédiate",
-     "bref": "Plusieurs vulnérabilités critiques ont été identifiées dans les produits Fortinet. Ces failles permettent à un attaquant d'exécuter du code à distance, d'élever ses privilèges et de provoquer un déni de service. La vulnérabilité CVE-2026-147577 est activement exploitée.",
-     "points": [
-      "Les produits Fortinet sont affectés, notamment les équipements de sécurité réseau.",
-      "Les vulnérabilités permettent l'exécution de code arbitraire, l'élévation de privilèges et un déni de service à distance.",
-      "Fortinet recommande l'application immédiate des correctifs disponibles dans les bulletins de sécurité FG-IR-26-280 à FG-IR-26-296."
-     ],
-     "enjeu": "Il est impératif d'appliquer les correctifs publiés par Fortinet pour minimiser le risque d'exploitation de ces vulnérabilités et protéger les systèmes."
-    }
-   }
-  },
-  {
    "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
    "source": "CERT-FR — Avis de sécurité",
@@ -1614,6 +2145,31 @@
       "La confidentialité des données est compromise en cas d'exploitation réussie de ces failles."
      ],
      "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour minimiser le risque d'exploitation de ces vulnérabilités critiques."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-10T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits Fortinet – Action Immédiate",
+     "bref": "Plusieurs vulnérabilités critiques ont été identifiées dans les produits Fortinet. Ces failles permettent à un attaquant d'exécuter du code à distance, d'élever ses privilèges et de provoquer un déni de service. La vulnérabilité CVE-2026-147577 est activement exploitée.",
+     "points": [
+      "Les produits Fortinet sont affectés, notamment les équipements de sécurité réseau.",
+      "Les vulnérabilités permettent l'exécution de code arbitraire, l'élévation de privilèges et un déni de service à distance.",
+      "Fortinet recommande l'application immédiate des correctifs disponibles dans les bulletins de sécurité FG-IR-26-280 à FG-IR-26-296."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs publiés par Fortinet pour minimiser le risque d'exploitation de ces vulnérabilités et protéger les systèmes."
     }
    }
   },
@@ -2150,156 +2706,6 @@
       "Une règle de détection est proposée par VulnCheck pour identifier les tentatives d'exploitation, mais elle n'est pas infaillible."
      ],
      "enjeu": "Il est impératif d'appliquer les correctifs publiés par Microsoft et d'accroître la vigilance face aux tentatives d'exploitation de cette vulnérabilité."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans Google Pixel : Avis de Sécurité CERT-FR",
-     "bref": "Des failles de sécurité ont été identifiées dans les appareils Google Pixel. Ces vulnérabilités permettent à un attaquant d'augmenter ses droits d'accès.",
-     "points": [
-      "Les appareils Google Pixel sont affectés. Les vulnérabilités permettent une élévation de privilèges.",
-      "L'éditeur Google fournit les correctifs nécessaires. Se référer à son bulletin de sécurité.",
-      "Aucun correctif spécifique n'est mentionné dans cet avis. La consultation du bulletin est obligatoire."
-     ],
-     "enjeu": "Il est crucial de consulter le bulletin de sécurité de l'éditeur pour appliquer les correctifs et sécuriser les appareils Google Pixel."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans les Produits Mozilla – Intervention Urgente",
-     "bref": "CERT-FR signale la découverte de plusieurs failles de sécurité dans les produits Mozilla. Ces vulnérabilités incluent l'exécution de code à distance, l'élévation de privilèges et des dénis de service. Des correctifs sont disponibles.",
-     "points": [
-      "Les produits Mozilla sont affectés, notamment les applications et navigateurs de la suite Mozilla.",
-      "Ces failles permettent à un attaquant d'exécuter du code malveillant, d'augmenter ses droits d'accès et de perturber le fonctionnement des systèmes.",
-      "Des correctifs ont été publiés par Mozilla via les bulletins de sécurité mfsa2026-139, mfsa2026-136, mfsa2026-137, mfsa2026-138, mfsa2026-140, mfsa2026-141."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Mozilla pour réduire le risque d'exploitation de ces vulnérabilités."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Alertes Sécurité : Vulnérabilités Multiples dans Mattermost",
-     "bref": "Des vulnérabilités ont été identifiées dans les produits Mattermost. Ces failles pourraient entraîner une atteinte à la confidentialité des données. L'éditeur a publié des correctifs pour ces problèmes.",
-     "points": [
-      "Les produits Mattermost sont affectés. Les vulnérabilités permettent à un attaquant de compromettre la sécurité.",
-      "L'éditeur a publié plusieurs bulletins de sécurité (MMSA-2026-00733 à MMSA-2026-00868) corrigeant ces failles.",
-      "Il est impératif d'appliquer immédiatement les correctifs fournis par Mattermost pour minimiser les risques."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par Mattermost afin de réduire la surface d'attaque et de protéger les données sensibles."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Multiples Vulnérabilités dans GitLab – Avis de Sécurité CERT-FR",
-     "bref": "Le logiciel GitLab présente plusieurs failles de sécurité. Ces vulnérabilités incluent un déni de service, une atteinte à la confidentialité des données et une injection de code XSS. Des correctifs sont disponibles auprès de l'éditeur.",
-     "points": [
-      "Les utilisateurs de GitLab sont concernés par ces failles. Un attaquant pourrait provoquer un déni de service.",
-      "Ces vulnérabilités permettent une atteinte à la confidentialité des données et une injection de code XSS.",
-      "L'éditeur fournit des correctifs pour pallier ces problèmes. Se référer à sa documentation."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs mis à disposition par l'éditeur pour sécuriser les instances GitLab et prévenir les risques associés."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Plusieurs Vulnérabilités Détectées dans Google Chrome – Avis de Sécurité CERT-FR",
-     "bref": "CERT-FR signale la présence de multiples vulnérabilités dans Google Chrome. Ces failles pourraient permettre à un attaquant de créer un problème de sécurité non défini par l'éditeur.",
-     "points": [
-      "Les utilisateurs de Google Chrome sont concernés par ces vulnérabilités.",
-      "L'attaquant peut potentiellement provoquer un dysfonctionnement de sécurité.",
-      "L'éditeur fournit des correctifs pour pallier ces failles (voir bulletin de sécurité)."
-     ],
-     "enjeu": "Il est impératif d'appliquer rapidement les correctifs mis à disposition par l'éditeur pour minimiser les risques associés à ces vulnérabilités."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Alertes Sécurité : Multiples Vulnérabilités dans Microsoft Edge",
-     "bref": "Plusieurs vulnérabilités ont été identifiées dans Microsoft Edge. Ces failles techniques permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Des correctifs sont disponibles.",
-     "points": [
-      "Les utilisateurs de Microsoft Edge sont concernés par ces vulnérabilités.",
-      "Un attaquant pourrait exploiter ces failles pour causer un problème de sécurité.",
-      "Microsoft a publié des correctifs (patches) pour ces vulnérabilités. Se référer au bulletin de sécurité correspondant."
-     ],
-     "enjeu": "Il est impératif d'appliquer les correctifs publiés par Microsoft Edge afin de renforcer la sécurité de l'environnement informatique."
     }
    }
   },
@@ -3040,181 +3446,6 @@
    }
   },
   {
-   "titre": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans Apereo CAS – Avis de Sécurité CERT-FR",
-     "bref": "Le CERT-FR a identifié plusieurs vulnérabilités dans Apereo CAS. Ces failles de sécurité pourraient permettre à un attaquant de causer des problèmes non définis par l'éditeur.",
-     "points": [
-      "Apereo CAS est affecté. Les vulnérabilités sont présentes dans le logiciel lui-même.",
-      "Un attaquant pourrait exploiter ces failles pour générer des problèmes de sécurité.",
-      "L'éditeur fournit les correctifs nécessaires. Consulter le bulletin de sécurité de l'éditeur."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour pallier ces risques de sécurité."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans Elastic Cloud sur Kubernetes – Avis de Sécurité CERT-FR",
-     "bref": "CERT-FR a identifié plusieurs failles de sécurité dans Elastic Cloud sur Kubernetes. Ces vulnérabilités peuvent compromettre la confidentialité des données et contourner les contrôles de sécurité.",
-     "points": [
-      "Les utilisateurs d'Elastic Cloud sur Kubernetes sont affectés par ces failles.",
-      "Un attaquant pourrait exploiter ces vulnérabilités pour accéder à des informations confidentielles et ignorer les mesures de sécurité.",
-      "L'éditeur fournit des correctifs via son bulletin de sécurité. Il est impératif de les appliquer."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour minimiser le risque d'exploitation de ces vulnérabilités."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans Google Android – Avis de Sécurité CERT-FR",
-     "bref": "Des failles de sécurité ont été identifiées dans Google Android. Ces vulnérabilités peuvent conduire à l'exécution de code, à une élévation de privilèges et à des atteintes à la confidentialité des données.",
-     "points": [
-      "Les utilisateurs de Google Android sont concernés par ces failles.",
-      "Un attaquant peut exploiter ces vulnérabilités pour exécuter du code, obtenir des privilèges accrus et compromettre des données sensibles.",
-      "L'éditeur fournit des correctifs pour ces vulnérabilités (voir bulletin de sécurité)."
-     ],
-     "enjeu": "Il est impératif d'appliquer les correctifs mis à disposition par l'éditeur afin de sécuriser les appareils Google Android et prévenir les risques associés."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Multiples Vulnérabilités dans les Produits Siemens – Avis de Sécurité CERT-FR",
-     "bref": "CERT-FR signale la découverte de plusieurs vulnérabilités dans les produits Siemens. Ces failles peuvent conduire à l'exécution de code, à une élévation de privilèges et à un déni de service.",
-     "points": [
-      "Les produits Siemens sont affectés par des vulnérabilités permettant une exécution de code arbitraire à distance.",
-      "Ces failles peuvent entraîner une élévation de privilèges et un déni de service à distance.",
-      "L'éditeur fournit des correctifs pour ces vulnérabilités. Consulter le bulletin de sécurité de l'éditeur."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour minimiser les risques associés à ces vulnérabilités critiques."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans les Produits Schneider Electric – Intervention Urgente",
-     "bref": "Le CERT-FR signale la découverte de multiples vulnérabilités dans les produits Schneider Electric. Ces failles permettent à un attaquant d'exécuter du code à distance.",
-     "points": [
-      "Les produits Schneider Electric sont affectés. Un attaquant peut exploiter ces vulnérabilités.",
-      "Des correctifs sont disponibles via les bulletins de sécurité SEVD-2026-341-01 et SEVD-2026-342-01.",
-      "L'éditeur Schneider Electric fournit la documentation nécessaire pour l'application des correctifs."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Schneider Electric pour pallier ces risques d'exécution de code arbitraire."
-    }
-   }
-  },
-  {
-   "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité dans Microsoft Windows – Élévation de Privilèges",
-     "bref": "Une faille de sécurité a été identifiée dans Microsoft Windows. Elle permet à un attaquant d'accéder à des droits d'administrateur supérieurs.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes Microsoft Windows. Elle est exploitée par un attaquant.",
-      "L'exploitation de cette faille conduit à une élévation de privilèges. Cela peut compromettre la sécurité du système.",
-      "Microsoft a publié un correctif (patch) pour corriger cette vulnérabilité. Se référer au bulletin de sécurité."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement le correctif publié par Microsoft pour réduire le risque d'exploitation de cette vulnérabilité."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-08T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans les Produits SAP – Avis de Sécurité CERT-FR",
-     "bref": "Le CERT-FR signale la découverte de plusieurs failles de sécurité dans les produits SAP. Ces vulnérabilités peuvent entraîner l'exécution de code à distance, des atteintes à la confidentialité et la falsification de requêtes.",
-     "points": [
-      "Les produits SAP sont affectés par des vulnérabilités permettant une exécution de code arbitraire à distance.",
-      "Ces failles peuvent compromettre la confidentialité des données et permettre la falsification de requêtes côté serveur (SSRF).",
-      "L'éditeur des produits SAP fournit les correctifs nécessaires. Consulter la documentation pour plus d'informations."
-     ],
-     "enjeu": "Il est impératif d'appliquer rapidement les correctifs mis à disposition par l'éditeur SAP afin de limiter les risques liés à ces vulnérabilités critiques."
-    }
-   }
-  },
-  {
    "titre": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "lien": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
    "source": "Dark Reading",
@@ -3674,34 +3905,6 @@
    }
   },
   {
-   "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-07T05:42:14+00:00",
-   "resume": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper…",
-   "tags": [
-    "ia",
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-129817"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans Apache Submarine : Contournement des Restrictions d'API",
-     "bref": "Une faille de sécurité critique (CVE-2026-129817) a été découverte dans Apache Submarine, permettant de contourner les restrictions d'accès API. Aucune correction n'est prévue car le projet a été arrêté.",
-     "points": [
-      "La vulnérabilité affecte toutes les versions d'Apache Submarine et est classée CVSS 9.8, due à un problème d'authentification incorrect.",
-      "Elle permet à un attaquant de réaliser des opérations non autorisées en contournant les règles d'accès API.",
-      "Apache recommande de restreindre l'accès aux instances publiques et de surveiller les logs API, ou de migrer vers une alternative comme Kubeflow."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la vigilance et des audits de sécurité, notamment pour les projets abandonnés, et nécessite une évaluation des risques liés aux outils IT."
-    }
-   }
-  },
-  {
    "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
    "source": "CERT-FR — Alertes",
@@ -3725,104 +3928,6 @@
       "Un correctif est en cours de préparation et sera publié prochainement. Le CERT-FR recommande de suivre les annonces de Microsoft."
      ],
      "enjeu": "Il est impératif de suivre attentivement les communications de Microsoft et d'appliquer le correctif dès sa publication pour minimiser l'impact de cette exploitation active."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-07T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Multiples Vulnérabilités dans Tenable OT : Avis de Sécurité CERT-FR",
-     "bref": "Le CERT-FR a identifié plusieurs vulnérabilités dans Tenable OT. Ces failles pourraient permettre à un attaquant de causer un problème de sécurité non défini par l'éditeur.",
-     "points": [
-      "Les utilisateurs de Tenable OT sont concernés par ces vulnérabilités.",
-      "L'attaquant peut provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "L'éditeur recommande de consulter son bulletin de sécurité pour obtenir les correctifs."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par l'éditeur pour pallier ces risques de sécurité."
-    }
-   }
-  },
-  {
-   "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T18:12:30+00:00",
-   "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Failles Cryptographiques Découvertes par OpenAI et Anthropic lors des Tests d'IA",
-     "bref": "OpenAI et Anthropic ont identifié des failles cryptographiques dans des systèmes utilisés lors des tests de leurs modèles d'IA. Ces failles, préexistantes, ont été révélées suite à des analyses menées par les deux entreprises.",
-     "points": [
-      "Les failles concernent les mathématiques sous-jacentes et n'ont pas représenté une menace immédiate pour le public. Les normes post-quantiques de NIST restent intactes.",
-      "OpenAI et Anthropic accélèrent leur transition vers la cryptographie post-quantique, prévue pour le premier semestre 2027, afin de sécuriser leurs systèmes.",
-      "Le gouvernement américain, via la NSA et CISA, a pris connaissance de ces découvertes et recommande une accélération de la migration vers la cryptographie post-quantique."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des systèmes cryptographiques face aux avancées de l'IA, en adoptant rapidement des solutions résistantes aux attaques quantiques."
-    }
-   }
-  },
-  {
-   "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T17:28:53+00:00",
-   "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "L'FBI Alerte sur l'Utilisation de l'IA Autonome pour des Attaques Ciblant les Infrastructures Critiques et les Organismes Publiques",
-     "bref": "L'FBI a mis en garde contre l'utilisation croissante de l'intelligence artificielle autonome par des attaquants ciblant les gouvernements, les forces de l'ordre et les infrastructures critiques. Ces attaques automatisées, menées depuis octobre, sont orchestrées par des humains.",
-     "points": [
-      "Les campagnes d'attaques sont menées par des attaquants utilisant des frameworks d'IA autonome, notamment l'outil ARTEX, un outil de test de pénétration open source.",
-      "Bien que l'IA automatise les étapes de l'attaque, des opérateurs humains choisissent toujours les cibles et supervisent les opérations.",
-      "La CISA a confirmé des incidents impliquant ces frameworks dans des agences fédérales, des gouvernements d'État et local, et des infrastructures critiques."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance et de renforcer les mesures de sécurité pour contrer l'utilisation de l'IA autonome dans des attaques cybernétiques, en particulier contre les secteurs sensibles."
-    }
-   }
-  },
-  {
-   "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-05T11:17:01+00:00",
-   "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Google Chrome : Suppression de la confiance dans les clés P-256 des CAs - Préparation à l'avenir cryptographique",
-     "bref": "Google Chrome prévoit de cesser de faire confiance aux sites web utilisant des certificats signés avec la clé ECDSA P-256, une norme courante, à partir du 15 mars 2027. Les visiteurs recevront un avertissement complet au lieu de l'accès normal au site.",
-     "points": [
-      "Les sites web utilisant des certificats signés avec la clé P-256 des CAs seront affectés. Ils afficheront un avertissement pour les visiteurs.",
-      "Google accélère son travail post-quantique suite à des alertes gouvernementales et à l'utilisation de l'IA. Les sites doivent remplacer leurs certificats.",
-      "La solution implique de remplacer les certificats par des clés sans clé P-256 dans la chaîne, et d'activer des mécanismes de protection supplémentaires comme le hybrid key agreement avec…"
-     ],
-     "enjeu": "Cette action souligne l'importance de se préparer aux menaces cryptographiques futures, notamment celles liées à l'informatique quantique, et nécessite une vigilance accrue pour les opérateurs de sites web."
     }
    }
   },
@@ -5269,125 +5374,27 @@
    }
   },
   {
-   "titre": "Black Friday : les cybermenaces dopées à l'IA mettent les distributeurs sous pression",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/black-friday-les-cybermenaces-dopees-a-l-ia-mettent-les-distributeurs-sous-pression",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
+   "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
    "langue": "fr",
-   "date": "2026-11-25T15:40:12+00:00",
-   "resume": "À l'approche du Black Friday, les enseignes doivent se préparer à une hausse des attaques visant leurs sites, leurs comptes clients et leurs infrastructures de paiement. L'IA accélère les capacités des attaquants, tandis qu'une part importante des petits et moyens distributeurs reste dépourvue…",
+   "date": "2026-11-19T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
    "tags": [
-    "ia"
+    "faille"
    ],
    "cve": [],
    "synthese": {
     "fr": {
-     "titre": "Black Friday : Augmentation des Cybermenaces, Impact sur les Distributeurs",
-     "bref": "Le Black Friday, en raison de son pic d'activité, augmente significativement les risques cybernétiques pour les distributeurs. L'utilisation de l'IA par les attaquants accentue la pression et complexifie la défense.",
+     "titre": "Vulnérabilités Multiples dans les Produits Mitel – Avis de Sécurité de l'ANSSI",
+     "bref": "L'ANSSI a identifié plusieurs failles de sécurité dans les produits Mitel. Ces failles peuvent permettre à un attaquant d'exécuter du code, de provoquer un déni de service et de compromettre la confidentialité des données.",
      "points": [
-      "Les sites marchands, applications mobiles et API de paiement sont particulièrement vulnérables aux attaques. Ces attaques peuvent entraîner des pertes financières immédiates.",
-      "L'activité des bots malveillants, anticipée par Thales, représente une menace importante, pouvant perturber les ventes et accéder à des données sensibles.",
-      "Les attaques ciblant les API, utilisées pour des fonctions essentielles, constituent une porte d'entrée pour les attaquants. Aucun correctif n'est mentionné."
+      "Les produits Mitel sont affectés par des vulnérabilités permettant une exécution de code à distance.",
+      "Ces failles peuvent entraîner un déni de service à distance et une atteinte à la confidentialité des données.",
+      "L'éditeur fournit des correctifs pour ces vulnérabilités. Se référer à son bulletin de sécurité."
      ],
-     "enjeu": "Il est crucial d'accroître la vigilance et de renforcer la sécurité des infrastructures numériques des distributeurs face à ces menaces amplifiées par l'IA, notamment en matière de protection des API."
-    }
-   }
-  },
-  {
-   "titre": "It's a Bot World. We're Just Living in It",
-   "lien": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-25T15:20:27+00:00",
-   "resume": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Le Monde des Bots : Nous y Vivons",
-     "bref": "La détection de bots est devenue un jeu perdu. Les équipes de sécurité doivent limiter l'accès privilégié pour les humains et leurs machines de la même manière.",
-     "points": [
-      "Les équipes de sécurité sont confrontées à la difficulté de distinguer les bots des activités humaines.",
-      "Une approche équilibrée est nécessaire : limiter l'accès privilégié pour les humains et les machines.",
-      "Cette stratégie vise à réduire la surface d'attaque et à limiter l'impact des activités automatisées."
-     ],
-     "enjeu": "Il est crucial d'adopter une stratégie de sécurité proactive, intégrant la gestion des risques liés aux bots."
-    }
-   }
-  },
-  {
-   "titre": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "lien": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-25T15:00:00+00:00",
-   "resume": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyber Assurance : Une Nouvelle Fracture Liée à la Défense Basée sur l'IA",
-     "bref": "Les assureurs cyber ont constaté une division croissante entre les entreprises capables de mettre en œuvre des défenses basées sur l'IA et celles qui ne le peuvent pas. Cette disparité exerce une pression sur le modèle actuel de l'assurance cyber.",
-     "points": [
-      "Les assureurs identifient une distinction entre les entreprises ayant accès aux technologies de défense alimentées par l'IA et celles qui ne les possèdent pas.",
-      "Cette fracture rend le modèle d'assurance cyber actuel de plus en plus insoutenable, compte tenu des nouvelles menaces.",
-      "La capacité à utiliser l'IA pour la détection et la réponse aux incidents est devenue un facteur critique pour les assureurs."
-     ],
-     "enjeu": "La capacité des assureurs à évaluer et à couvrir efficacement les risques cyber liés à l'IA est désormais un enjeu majeur pour l'industrie."
-    }
-   }
-  },
-  {
-   "titre": "AI Is Exposing Problems Security Has Lived With for Years",
-   "lien": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-11-25T14:06:06+00:00",
-   "resume": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "L'IA Expose des Défauts Existants dans la Sécurité",
-     "bref": "Lors du Cyber Week 2026, il a été constaté que l'IA réduit les délais de réponse des équipes de sécurité et révèle des lacunes dans la détection et la correction des risques.",
-     "points": [
-      "Les équipes de sécurité sont confrontées à des délais de réponse plus courts en raison de l'utilisation de l'IA.",
-      "L'IA met en évidence des faiblesses dans les méthodes de détection et de correction des risques.",
-      "Il est nécessaire d'évaluer l'impact de l'IA sur les processus de sécurité existants."
-     ],
-     "enjeu": "Il est crucial d'adapter les stratégies de sécurité face à l'utilisation croissante de l'IA et de renforcer la vigilance face aux nouvelles menaces."
-    }
-   }
-  },
-  {
-   "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-11-25T07:30:00+00:00",
-   "resume": "Face à l’accélération des cyberattaques liée à l’intelligence artificielle, les entreprises doivent revoir leurs stratégies de cybersécurité. Pour Mark Hughes, responsable mondial des services de cybersécurité d’IBM Consulting, les attaquants exploitent désormais les vulnérabilités à une vitesse…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaques : L'IA Accélère la Détection et l'Exploitation des Vulnérabilités",
-     "bref": "L'utilisation croissante de l'intelligence artificielle modifie la vitesse des cyberattaques, permettant une automatisation accrue de l'identification des cibles et des vulnérabilités. Les entreprises doivent anticiper cette accélération pour améliorer leur posture de sécurité.",
-     "points": [
-      "Les cybercriminels utilisent l'IA pour automatiser l'identification des cibles et des vulnérabilités, augmentant la rapidité des attaques.",
-      "Le décalage entre la découverte des vulnérabilités et leur correction est exacerbé par l'IA, créant une fenêtre d'opportunité pour les attaquants.",
-      "Il est recommandé de hiérarchiser les vulnérabilités en fonction des risques et d'éviter de perturber les applications essentielles lors des opérations de correction."
-     ],
-     "enjeu": "La vigilance accrue est nécessaire pour réduire le risque d’exploitation des vulnérabilités et assurer la continuité des activités, notamment dans les infrastructures critiques."
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour réduire le risque d'exploitation de ces vulnérabilités."
     }
    }
   },

@@ -2,6 +2,249 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-11T21:13:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T20:16:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T19:28:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-11T18:26:41+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "lien": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-11T18:24:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Czech government shuts down IT systems to contain cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T18:20:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Unpatched critical orjson Python library flaws allow code execution",
+   "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T17:48:35+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "FL Studio tells users 'please update' to fix code execution flaw",
+   "lien": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T17:30:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T17:09:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T16:41:37+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-140097"
+   ],
+   "resume": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "lien": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T15:25:18+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "lien": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-11T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-11T14:58:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité.…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+   "lien": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T14:15:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+   "lien": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T14:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-11T13:52:02+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T13:37:18+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145705"
+   ],
+   "resume": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "lien": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T13:32:50+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T12:40:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "lien": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-11T12:15:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "lien": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T12:00:03+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
    "titre": "Avant Data Breach Impacts Close to 11 Million People",
    "lien": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
    "source": "SecurityWeek",
@@ -214,6 +457,188 @@
    ],
    "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la…",
    "archive_le": "2026-12-11T12:06:32+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Traefik (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-11T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance,…",
+   "archive_le": "2026-12-12T05:56:17+00:00"
   },
   {
    "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
