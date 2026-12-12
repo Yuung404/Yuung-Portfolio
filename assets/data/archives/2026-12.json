@@ -2,6 +2,102 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "EVE Online data breach exposes players' real-world identities",
+   "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-12T17:50:56+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-12T15:16:54+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-12T14:10:19+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-12T11:48:35+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "lien": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-12T10:53:27+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-12T10:10:06+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET,…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "lien": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-12T10:06:50+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
+   "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-12T09:44:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in…",
+   "archive_le": "2026-12-12T22:23:41+00:00"
+  },
+  {
    "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
    "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
    "source": "Dark Reading",
@@ -5644,6 +5740,16 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-140097",
+   "editeur": "Vite",
+   "produit": "Vite",
+   "nom": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "date": "2026-12-11T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+  },
   {
    "cve": "CVE-2026-136858",
    "editeur": "JetBrains",

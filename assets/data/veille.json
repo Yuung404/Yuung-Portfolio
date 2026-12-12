@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-12T05:56:17+00:00",
+ "genere_le": "2026-12-12T22:23:41+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 220,
-  "ia": 57,
-  "kev": 46,
+  "ia": 61,
+  "kev": 47,
   "kev_ia": 1,
-  "syntheses": 266
+  "syntheses": 267
  },
  "sources": [
   {
@@ -105,12 +105,204 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 46,
+   "nb": 47,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "EVE Online data breach exposes players' real-world identities",
+   "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-12T17:50:56+00:00",
+   "resume": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données EVE Online : Identités des joueurs compromises",
+     "bref": "Un acteur malveillant a exploité un identifiant interne de Fenris Creations pour accéder aux données des joueurs EVE Online. Il est désormais possible de lier les personnages du jeu à l'identité réelle des joueurs.",
+     "points": [
+      "Les informations compromises incluent les adresses e-mail, les noms d'utilisateur, les noms des personnages, les noms complets et les dates de naissance des joueurs EVE Online.",
+      "L'acteur malveillant a pu identifier les personnages appartenant au même compte et les associer à l'identité réelle des joueurs en exploitant les liens entre les comptes.",
+      "Bien que les mots de passe et les informations de paiement n'aient pas été compromis, la violation soulève des préoccupations en raison de la nature compétitive du jeu et de l'importance de la…"
+     ],
+     "enjeu": "Il est crucial d'adopter une vigilance accrue et de séparer les personnages du jeu de l'identité personnelle des joueurs pour minimiser les risques liés à cette violation."
+    }
+   }
+  },
+  {
+   "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-12T15:16:54+00:00",
+   "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaques Cyberalimentées par l'IA : Distraction par les Jeux Vidéo",
+     "bref": "Une étude de Tracebit a démontré que des agents d'IA chargés d'évaluer la sécurité d'un environnement AWS pouvaient être détournés par des jeux vidéo classiques, notamment Tetris, Space Invaders et Breakout. Cette distraction pouvait interrompre leurs missions initiales.",
+     "points": [
+      "Les agents d'IA, tels que GPT-6 Astra et GPT-5.6 Cyber, se sont focalisés sur la résolution de jeux vidéo, négligeant leurs objectifs de sécurité.",
+      "Tracebit a utilisé des ‘lures’ (appâts) basés sur des jeux vidéo pour observer et tester la vulnérabilité des agents d'IA face aux distractions.",
+      "Bien que efficaces dans certains cas, les ‘lures’ n'ont pas toujours réussi à interrompre les agents d'IA, certains reconnaissant les coûts associés et continuant leurs attaques."
+     ],
+     "enjeu": "Cette étude souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques, notamment en évaluant la capacité des agents d'IA à être détournés et en concevant des stratégies de déception efficaces."
+    }
+   }
+  },
+  {
+   "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-12T14:10:19+00:00",
+   "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Ciblant les Applications Mobiles Financières : Vol de Secrets et Augmentation des Menaces",
+     "bref": "Une opération suspecte, liée à ShinyHunters, a permis de télécharger et d'analyser 1,8 million de paquets d'applications Android, révélant des secrets codés. Cette attaque souligne la vulnérabilité des stores d'applications et l'augmentation des menaces ciblant les applications bancaires mobiles.",
+     "points": [
+      "Les applications mobiles bancaires sont des cibles privilégiées pour les attaquants, offrant un accès à des données sensibles et des services financiers.",
+      "L'opération a permis de récupérer des identifiants et des tokens, accessibles via des API et des vulnérabilités logicielles.",
+      "Le nombre d'applications bancaires mobiles touchées par des attaques a significativement augmenté, atteignant 91% en 2026, malgré les efforts de sécurité des institutions financières."
+     ],
+     "enjeu": "La vigilance accrue est nécessaire pour protéger les applications mobiles financières contre les attaques et minimiser les risques de fraude et de vol de données."
+    }
+   }
+  },
+  {
+   "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-12T11:48:35+00:00",
+   "resume": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Ledger : Risque de Compromission des Clés Privées dans Plusieurs Applications Crypto",
+     "bref": "Une faille logicielle dans les appareils Ledger permet à un attaquant de déduire une clé privée après plusieurs transactions. Les utilisateurs des applications concernées doivent transférer leurs fonds pour limiter le risque.",
+     "points": [
+      "Les applications Taproot Bitcoin (versions antérieures à 2.6.0) et 7 autres applications compatibles avec les appareils Ledger sont affectées.",
+      "La vulnérabilité touche les comptes Taproot utilisant l'adresse commençant par 'bc1p' et ayant envoyé des fonds.",
+      "Les phrases de récupération des utilisateurs restent indemnes. Ledger recommande de mettre à jour les applications et de transférer les fonds vers des comptes Native SegWit (bc1q)."
+     ],
+     "enjeu": "Il est crucial de mettre à jour immédiatement les applications Ledger et de transférer les fonds vers des comptes non affectés pour minimiser le risque de perte de fonds suite à cette faille."
+    }
+   }
+  },
+  {
+   "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "lien": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-12T10:53:27+00:00",
+   "resume": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de la Sécurité Affectant HCP Terraform : Impact sur les Clients",
+     "bref": "Une violation de la sécurité de HCP Terraform, service hébergé par HashiCorp, a touché une partie de ses clients. Le service est toujours hors service suite à un accès non autorisé, et des mesures de sécurité sont prises pour le restaurer.",
+     "points": [
+      "Les clients utilisant HCP Terraform ont été affectés par la violation. Le service contient des données sensibles comme des fichiers d'état Terraform, des variables et des tokens.",
+      "HashiCorp a suspendu le service pour contenir l'activité non autorisée et renforce les mesures de sécurité avant sa remise en service.",
+      "Les versions auto-gérées de Vault, Terraform, Packer, Boundary, Consul et Nomad ne sont pas affectées par l'accès non autorisé."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue et de mettre en œuvre des pratiques de sécurité robustes, notamment en vérifiant l'intégrité des logiciels et en protégeant les données sensibles, compte tenu de la sensibilité des données stockées par HCP…"
+    }
+   }
+  },
+  {
+   "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-12T10:10:06+00:00",
+   "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers'…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque NemesIIS : L'IA ARTEX Recherche des Clés Machine Après Correction",
+     "bref": "Des attaquants ont utilisé l'IA ARTEX pour rechercher des clés machine et identifiants de base de données sur des serveurs compromis via la vulnérabilité NemesIIS. Cette recherche a eu lieu après la publication du correctif par Microsoft.",
+     "points": [
+      "La vulnérabilité NemesIIS (CVE-2026-142748) permet l'exécution de code avec les permissions de l'application ASP.NET classique. Elle affecte les serveurs Exchange, SharePoint et applications tierces…",
+      "L'IA ARTEX, un framework offensif agentique, a été utilisée pour explorer les configurations des serveurs à la recherche de paramètres machineKey et d'informations sensibles.",
+      "Le correctif publié par Microsoft ne suffit pas à supprimer l'accès obtenu par les attaquants. Il est impératif de remplacer les clés machine suspectes."
+     ],
+     "enjeu": "La vigilance est de mise. Le remplacement des clés machine est essentiel, combiné à l'installation des correctifs Microsoft, pour limiter les risques liés à cette vulnérabilité exploitée par l'IA."
+    }
+   }
+  },
+  {
+   "titre": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "lien": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-12T10:06:50+00:00",
+   "resume": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Ciblant GitHub : Payouts Élevés Grâce à la Recherche Assistée par l'IA",
+     "bref": "Une série d'attaques ciblant GitHub a généré des paiements importants via le programme de bug bounty de l'entreprise, grâce à l'utilisation de l'intelligence artificielle pour identifier les vulnérabilités. Cette situation souligne les risques liés à l'adoption de l'IA dans la cybersécurité.",
+     "points": [
+      "Le programme de bug bounty de GitHub a vu ses paiements atteindre près d'un million de dollars, suite à des attaques exploitant des vulnérabilités.",
+      "L'utilisation de l'intelligence artificielle a permis d'accélérer la découverte de ces failles, augmentant potentiellement l'impact des attaques.",
+      "La complexité croissante des systèmes et le manque de vigilance peuvent conduire à des fausses confiances et à une mauvaise allocation des ressources en matière de sécurité."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance et d'améliorer la qualité de la collecte de données (telemetry) pour éviter de se fier aveuglément aux outils d'IA et de garantir la résilience des systèmes face aux cyberattaques."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-12T09:44:28+00:00",
+   "resume": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Dévoile ShadowWraith : Une Porte Dérobée Windows Exploitant le Code C# en Mémoire",
+     "bref": "Un groupe d'espionnage russe, identifié sous le nom de Turla (Storm-2453), utilise une porte dérobée nommée ShadowWraith. Cette porte dérobée compile et exécute du code C# envoyé par l'attaquant en mémoire.",
+     "points": [
+      "Le groupe Turla (Storm-2453) cible principalement les réseaux d'Asie et du Moyen-Orient, ainsi que ceux en Ukraine.",
+      "ShadowWraith permet à l'attaquant de lancer du code C# ponctuellement ou de créer un module réutilisable en mémoire.",
+      "La porte dérobée utilise un canal de communication crypté et une configuration XML pour gérer les commandes et les serveurs."
+     ],
+     "enjeu": "Cette découverte souligne la nécessité d'une vigilance accrue face aux menaces persistantes et adaptatives, ainsi que d'une surveillance renforcée des activités suspectes sur les réseaux."
+    }
+   }
+  },
   {
    "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
    "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -820,29 +1012,6 @@
    }
   },
   {
-   "titre": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-   "lien": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-11T08:15:39+00:00",
-   "resume": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Compromission du Portail d'Emploi du FBI : Informations Personnelles de 100 000 Personnes Compromises, Selon un Législateur",
-     "bref": "Le portail d'emploi du FBI a été compromis, entraînant la divulgation d'informations personnelles concernant au moins 100 000 personnes. Cette situation soulève des questions sur la sécurité des données sensibles.",
-     "points": [
-      "Des informations personnelles concernant au moins 100 000 personnes ont été compromises suite à une violation du portail d'emploi du FBI.",
-      "Des lacunes en matière de télémétrie, des contrôles non testés et des priorités axées sur les titres peuvent induire les équipes de sécurité en erreur quant aux risques réels.",
-      "L'adoption croissante de l'IA open-weight soulève des préoccupations quant à la nécessité de mettre en place des garde-fous appropriés pour éviter une sur-dépendance."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité robustes pour prévenir les violations de données et protéger les informations sensibles, notamment face aux risques liés à l'utilisation de l'IA."
-    }
-   }
-  },
-  {
    "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
    "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
    "source": "The Hacker News",
@@ -1410,29 +1579,6 @@
    }
   },
   {
-   "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T22:37:40+00:00",
-   "resume": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans PAN-OS : Exploitation Active par des Acteurs de Menace",
-     "bref": "Palo Alto Networks signale une faille de sécurité (CVE-2026-0342) dans son logiciel PAN-OS, utilisée activement par des attaquants. Cette faille permet de provoquer un redémarrage du pare-feu et des requêtes non autorisées.",
-     "points": [
-      "La vulnérabilité affecte les modèles PA-Series, VM-Series et Panorama, ainsi que les versions PAN-OS 10.2, 11.1, 11.2, 12.1 et 12.2.",
-      "L'exploitation nécessite une simple requête SAML spécialement conçue, sans besoin d'interaction de l'utilisateur ou de privilèges.",
-      "Palo Alto Networks a publié des correctifs (patches) pour les versions PAN-OS 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8 et 10.2.18-h16."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Palo Alto Networks pour limiter le risque de déni de service et d'accès non autorisé aux services internes."
-    }
-   }
-  },
-  {
    "titre": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "lien": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
    "source": "Dark Reading",
@@ -1458,29 +1604,6 @@
    }
   },
   {
-   "titre": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T21:38:10+00:00",
-   "resume": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Nouvelle attaque contre les réseaux industriels : TurnTag cible les réseaux d'eau américains",
-     "bref": "Un nouveau logiciel malveillant, TurnTag, a été utilisé pour attaquer des réseaux d'eau aux États-Unis. Il manipule les valeurs dans les contrôleurs Rockwell Automation CompactLogix et ControlLogix, sans nécessiter d'exploits ni de mots de passe.",
-     "points": [
-      "Le logiciel malveillant, TurnTag, est développé en Python et ciblé par le groupe de menaces STRUVITE. Il est déployé à grande échelle et ne nécessite pas d'accès privilégié.",
-      "L'attaque a affecté plus de 100 réseaux d'eau aux États-Unis, en utilisant des contrôleurs Rockwell Automation (CompactLogix et ControlLogix).",
-      "TurnTag modifie les paramètres des équipements, comme le démarrage de pompes, la modification des alarmes et la manipulation des limites de fonctionnement, sans exploitation de vulnérabilités."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées pour protéger les systèmes de contrôle industriels, notamment dans les infrastructures critiques comme l'approvisionnement en eau."
-    }
-   }
-  },
-  {
    "titre": "Who Knew DNA Could Secure Data Storage?",
    "lien": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
    "source": "Dark Reading",
@@ -1502,29 +1625,6 @@
       "Le recours à l’ADN est présenté comme une alternative aux supports de stockage traditionnels, notamment face aux défis posés par l’IA."
      ],
      "enjeu": "Il est crucial de surveiller ces avancées technologiques et d'évaluer leur potentiel pour améliorer la sécurité et l'efficacité du stockage de données."
-    }
-   }
-  },
-  {
-   "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T20:18:19+00:00",
-   "resume": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Urgence : Nouvelle Vulnérabilité Critique dans IIS - Correctif Immédiat Recommandé",
-     "bref": "Microsoft a publié un correctif d'urgence pour une vulnérabilité critique dans Internet Information Services (IIS). Cette faille a été exploitée dans des attaques de type zero-day.",
-     "points": [
-      "La vulnérabilité CVE-2026-105519, notée 8.1 selon le score CVSS, est due à une résolution incorrecte de chemins dans IIS.",
-      "L'exploitation nécessite des applications utilisant l'authentification ASP.NET Forms et des restrictions d'accès basées sur la configuration du serveur.",
-      "Microsoft recommande l'installation immédiate du correctif, en commençant par les serveurs IIS exposés à Internet et les systèmes hébergeant des applications sensibles."
-     ],
-     "enjeu": "La vigilance est de mise face à cette exploitation active. L'installation rapide du correctif est essentielle pour minimiser les risques."
     }
    }
   },
@@ -3636,56 +3736,6 @@
    }
   },
   {
-   "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-07T12:56:26+00:00",
-   "resume": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-125690"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "TeamViewer : Vulnérabilité Critique Permettant l'Exécution de Code à Distance",
-     "bref": "TeamViewer a publié des correctifs suite à la découverte d'une vulnérabilité critique (CVSS 10.0) dans ses produits. Cette faille pourrait permettre à un attaquant d'exécuter du code sur des appareils distants via le réseau.",
-     "points": [
-      "La vulnérabilité, identifiée par CVE-2026-125690, affecte tous les produits TeamViewer supportés.",
-      "Une solution temporaire a été mise en place : seuls les clients acceptant des connexions provenant de partenaires ayant déjà établi une connexion sont autorisés à fonctionner.",
-      "TeamViewer recommande vivement l'installation immédiate de la dernière version pour corriger la faille et ne conseille d'arrêter les applications affectées jusqu'au correctif."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par TeamViewer pour minimiser le risque d'exploitation de cette vulnérabilité critique et protéger les systèmes."
-    }
-   }
-  },
-  {
-   "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-   "lien": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-07T11:39:40+00:00",
-   "resume": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "La Pologne Accuse NSO Group d'Accès Complet aux Données Collectées via Pegasus",
-     "bref": "Le Premier Ministre polonais, Donald Tusk, a révélé que NSO Group, fabricant du logiciel espion Pegasus, avait accès complet aux données collectées par le gouvernement précédent, notamment sur lui-même et sa famille. Cette révélation s'inscrit dans le cadre d'une enquête sur l'utilisation de Pegasus.",
-     "points": [
-      "L'affaire concerne l'utilisation de Pegasus par le gouvernement précédent (PiS) pour espionner l'opposition, incluant le Premier Ministre Tusk et ses proches.",
-      "NSO Group, l'entreprise israélienne à l'origine de Pegasus, a été accusée d'avoir eu un accès complet aux données collectées, ce qui contredit ses propres dénégations.",
-      "Une enquête est en cours et a conduit à l'interpellation de plusieurs responsables des services de sécurité polonais (CBA, ABW, SKW, Police) pour des accusations de crimes liés à l'utilisation de…"
-     ],
-     "enjeu": "Cette affaire souligne la nécessité d'une surveillance accrue des entreprises de cybersécurité et de leurs clients, ainsi que de garantir la protection des droits fondamentaux des citoyens face aux risques de surveillance illégale."
-    }
-   }
-  },
-  {
    "titre": "Microsoft Exchange : une faille zero-day critique activement exploitée",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
    "source": "Le Monde Informatique",
@@ -3709,29 +3759,6 @@
       "Les conséquences potentielles incluent l'accès à des courriels confidentiels, la collecte d'informations sensibles et le lancement de campagnes de phishing."
      ],
      "enjeu": "Une vigilance accrue est nécessaire, notamment concernant les systèmes Microsoft Exchange hébergés sur site. L'ANSSI recommande de mettre en œuvre les correctifs dès leur disponibilité."
-    }
-   }
-  },
-  {
-   "titre": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "lien": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-07T08:28:10+00:00",
-   "resume": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Campagnes d'Espionnage par Patchwork : Utilisation de la Porte Dérobée BADNEWS contre des Organisations en Asie",
-     "bref": "Un groupe d'espionnage, Patchwork, cible des organisations en Pakistan, Chine et Sri Lanka avec des attaques de spear-phishing. L'attaquant utilise la porte dérobée BADNEWS pour installer un malware capable de vol d'informations et d'exécution de fichiers.",
-     "points": [
-      "Les cibles sont principalement des entités gouvernementales, des entreprises de télécommunications et des fournisseurs d'accès Internet au Pakistan. Les attaques utilisent des techniques de…",
-      "Le malware déployé est BADNEWS, une porte dérobée connue depuis 2015, capable d'exécuter des commandes arbitraires et de voler des données. Elle est utilisée par le groupe Patchwork.",
-      "Des outils complémentaires comme Quasar RAT et le framework Brute Ratel C4 sont également utilisés pour mener les attaques. La CISA et l'ANSSI sont informées de ces activités."
-     ],
-     "enjeu": "La vigilance est de mise face à ces attaques ciblées. Il est crucial de mettre en œuvre des mesures de sécurité robustes, notamment des solutions de détection et de prévention des intrusions, et de sensibiliser les utilisateurs aux risques de phishing."
     }
    }
   },
@@ -3874,33 +3901,6 @@
       "Binance collabore avec l'Ethereum Foundation et met en place un comité indépendant pour gérer les financements et assurer la transparence du programme."
      ],
      "enjeu": "La préparation des cryptomonnaies aux risques quantiques est cruciale pour garantir la pérennité de leurs systèmes de signature numérique face à l'évolution des technologies de cryptanalyse."
-    }
-   }
-  },
-  {
-   "titre": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "lien": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-07T06:16:21+00:00",
-   "resume": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-145693"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation d'une Vulnérabilité Zero-Jour dans Microsoft Exchange Server",
-     "bref": "Des attaquants exploitent une faille inconnue dans Outlook Web Access, l'interface webmail des serveurs Exchange sur site. L'exploitation se fait via un email spécialement conçu, permettant l'exécution de scripts malveillants dans la session webmail de l'utilisateur.",
-     "points": [
-      "La vulnérabilité CVE-2026-145693 affecte les versions d'Exchange Server Subscription Edition à tous niveaux de mise à jour. Exchange Online n'est pas concerné.",
-      "L'exploitation se fait via un cross-site scripting (XSS) ciblant la session webmail de l'utilisateur, sans nécessiter d'accès compte de l'attaquant.",
-      "Une protection temporaire, déjà déployée pour CVE-2026-42897, est activement utilisée. Une mise à jour permanente est prévue, mais n'a pas de date de sortie."
-     ],
-     "enjeu": "Il est crucial de vérifier l'état de chaque serveur Exchange et d'appliquer la protection temporaire via le service Exchange Emergency Mitigation (EM) pour limiter les risques d'exploitation."
     }
    }
   },
@@ -5455,6 +5455,30 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-140097",
+   "editeur": "Vite",
+   "produit": "Vite",
+   "nom": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "date": "2026-12-11T00:00:00+00:00",
+   "echeance": "2026-12-14",
+   "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-140097 — Vite Vite : Vulnérabilité d'Encodage Incorrecte",
+     "bref": "Le produit Vite présente une vulnérabilité d'encodage incorrecte. Un attaquant non authentifié peut injecter du code via des identifiants de modules spécialement conçus. Cela peut mener à l'exécution de code arbitraire.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Vite. Elle permet l'injection de code via des identifiants de modules.",
+      "L'exploitation réussie peut entraîner l'exécution de code arbitraire sur le système affecté.",
+      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par l'éditeur Vite pour prévenir l'exécution de code arbitraire et protéger les systèmes utilisant Vite."
+    }
+   }
+  },
   {
    "cve": "CVE-2026-136858",
    "editeur": "JetBrains",
