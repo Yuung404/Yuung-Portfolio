@@ -727,34 +727,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:26:15+00:00"
   },
-  "kev:CVE-2026-114713": {
-   "fr": {
-    "titre": "CVE-2026-114713 : Vulnérabilité dans UnrealIRCd – Injection de Commandes Serveur-Serveur",
-    "bref": "UnrealIRCd présente une vulnérabilité d'injection de commandes. Elle permet à un utilisateur sur un réseau avec plusieurs serveurs de lancer des commandes exécutées avec les privilèges d'un serveur.",
-    "points": [
-     "Cette vulnérabilité affecte les utilisateurs d'UnrealIRCd sur réseaux multiples.",
-     "Elle permet l'injection de commandes serveur-serveur, exécutées avec les droits d'un serveur.",
-     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur UnrealIRCd pour limiter le risque d'exploitation et de compromission des systèmes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:26:33+00:00"
-  },
-  "kev:CVE-2026-123039": {
-   "fr": {
-    "titre": "CVE-2026-123039 — Vulnérabilité Check Point : Attribution Incorrecte des Permissions",
-    "bref": "Une faille de sécurité a été découverte dans plusieurs produits Check Point. Elle résulte d'une attribution incorrecte des permissions pour des ressources critiques. L'exploitation de cette vulnérabilité permet à un utilisateur authentifié d'envoyer des commandes.",
-    "points": [
-     "Les produits concernés incluent Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway et Security Management Server.",
-     "La vulnérabilité se produit lorsque le Gaia OS DynamicCLI daemon s'exécute en root et écoute sur un socket local accessible au monde sans authentification.",
-     "La CISA a ajouté cette faille à son catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-11-16."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Check Point pour limiter le risque d'exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:26:53+00:00"
-  },
   "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": {
    "fr": {
     "titre": "Attaques Ciblant les Infrastructures Hydrauliques : Besoin Urgent d'Expertise et de Financement",
@@ -1496,20 +1468,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-08T03:40:42+00:00"
-  },
-  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": {
-   "fr": {
-    "titre": "Nouvelle Menace : Exploitation des Failles par des Attaquants Utilisant l'IA – La Fracture de la Détection",
-    "bref": "Des attaquants utilisant l'IA contournent facilement les systèmes de détection traditionnels en modifiant leurs tactiques. Une SOC alimentée par l'IA est efficace uniquement si ses détections couvrent un large éventail de comportements.",
-    "points": [
-     "Les attaques basées sur l'IA peuvent facilement contourner les détections à un seul niveau, en modifiant leurs tactiques. Ces détections se concentrent souvent sur des indicateurs isolés, ce qui…",
-     "La complexité des attaques est accrue en combinant des vulnérabilités de différents niveaux, sans déclencher d'alertes critiques. Cela permet aux attaquants d'atteindre leurs objectifs sans être…",
-     "Une approche multi-couches et multi-étapes de la détection, combinant plusieurs moteurs de détection et reliant les informations, est essentielle pour contrer ces attaques."
-    ],
-    "enjeu": "Il est crucial d'adopter une stratégie de détection plus large et intégrée, combinant plusieurs couches de sécurité et reliant les données pour anticiper et contrer efficacement les attaques sophistiquées basées sur l'IA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-08T03:41:35+00:00"
   },
   "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog": {
    "fr": {
@@ -3734,6 +3692,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-12T22:33:21+00:00"
+  },
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+   "fr": {
+    "titre": "Campagne de Phishing Sliver : Attaquants Chinois Exploitant les Dénaissances sur les Inondations au Népal-Tibet",
+    "bref": "Un groupe cyberespionnage, identifié comme StormBamboo, cible des organisations tibétaines avec une attaque de phishing utilisant des fausses alertes concernant les inondations au Népal-Tibet. L'objectif est de déployer l'implémentation Sliver.",
+    "points": [
+     "Les cibles sont principalement des organisations tibétaines et népalaises, mais aussi des entités internationales. L'attaque utilise des emails frauduleux pour inciter à l'ouverture de liens…",
+     "Le groupe StormBamboo utilise des comptes email compromis, comme celui du gouvernement provincial de Bagmati au Népal, et des sites web légitimes pour diffuser le logiciel malveillant.",
+     "Le logiciel malveillant déployé est l'implémentation Sliver, téléchargée depuis blog.tibetanmonasteries[.]com après l'extraction d'un fichier TAR.GZ."
+    ],
+    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux campagnes de phishing, notamment celles exploitant des événements récents pour gagner en crédibilité. Une action immédiate est requise pour mettre en œuvre les correctifs et renforcer la…"
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-13T10:04:36+00:00"
   }
  },
  "echecs": {},

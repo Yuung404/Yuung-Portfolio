@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-12T22:23:41+00:00",
+ "genere_le": "2026-12-13T10:02:05+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 220,
-  "ia": 61,
-  "kev": 47,
+  "ia": 60,
+  "kev": 45,
   "kev_ia": 1,
-  "syntheses": 267
+  "syntheses": 265
  },
  "sources": [
   {
@@ -105,12 +105,35 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 47,
+   "nb": 45,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-13T06:14:43+00:00",
+   "resume": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Campagne de Phishing Sliver : Attaquants Chinois Exploitant les Dénaissances sur les Inondations au Népal-Tibet",
+     "bref": "Un groupe cyberespionnage, identifié comme StormBamboo, cible des organisations tibétaines avec une attaque de phishing utilisant des fausses alertes concernant les inondations au Népal-Tibet. L'objectif est de déployer l'implémentation Sliver.",
+     "points": [
+      "Les cibles sont principalement des organisations tibétaines et népalaises, mais aussi des entités internationales. L'attaque utilise des emails frauduleux pour inciter à l'ouverture de liens…",
+      "Le groupe StormBamboo utilise des comptes email compromis, comme celui du gouvernement provincial de Bagmati au Népal, et des sites web légitimes pour diffuser le logiciel malveillant.",
+      "Le logiciel malveillant déployé est l'implémentation Sliver, téléchargée depuis blog.tibetanmonasteries[.]com après l'extraction d'un fichier TAR.GZ."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux campagnes de phishing, notamment celles exploitant des événements récents pour gagner en crédibilité. Une action immédiate est requise pour mettre en œuvre les correctifs et renforcer la…"
+    }
+   }
+  },
   {
    "titre": "EVE Online data breach exposes players' real-world identities",
    "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -3688,31 +3711,6 @@
    }
   },
   {
-   "titre": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "lien": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-07T13:44:30+00:00",
-   "resume": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Nouvelle Menace : Exploitation des Failles par des Attaquants Utilisant l'IA – La Fracture de la Détection",
-     "bref": "Des attaquants utilisant l'IA contournent facilement les systèmes de détection traditionnels en modifiant leurs tactiques. Une SOC alimentée par l'IA est efficace uniquement si ses détections couvrent un large éventail de comportements.",
-     "points": [
-      "Les attaques basées sur l'IA peuvent facilement contourner les détections à un seul niveau, en modifiant leurs tactiques. Ces détections se concentrent souvent sur des indicateurs isolés, ce qui…",
-      "La complexité des attaques est accrue en combinant des vulnérabilités de différents niveaux, sans déclencher d'alertes critiques. Cela permet aux attaquants d'atteindre leurs objectifs sans être…",
-      "Une approche multi-couches et multi-étapes de la détection, combinant plusieurs moteurs de détection et reliant les informations, est essentielle pour contrer ces attaques."
-     ],
-     "enjeu": "Il est crucial d'adopter une stratégie de détection plus large et intégrée, combinant plusieurs couches de sécurité et reliant les données pour anticiper et contrer efficacement les attaques sophistiquées basées sur l'IA."
-    }
-   }
-  },
-  {
    "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
    "source": "Le Monde Informatique",
@@ -6531,54 +6529,6 @@
       "La CISA a ajouté cette faille à son catalogue des vulnérabilités activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-12-01."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Perforce et de renforcer la vigilance face aux requêtes PUT suspectes pour prévenir toute compromission du serveur Puppet."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-114713",
-   "editeur": "UnrealIRCd",
-   "produit": "UnrealIRCd",
-   "nom": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-   "date": "2026-11-13T00:00:00+00:00",
-   "echeance": "2026-11-16",
-   "description": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-114713 : Vulnérabilité dans UnrealIRCd – Injection de Commandes Serveur-Serveur",
-     "bref": "UnrealIRCd présente une vulnérabilité d'injection de commandes. Elle permet à un utilisateur sur un réseau avec plusieurs serveurs de lancer des commandes exécutées avec les privilèges d'un serveur.",
-     "points": [
-      "Cette vulnérabilité affecte les utilisateurs d'UnrealIRCd sur réseaux multiples.",
-      "Elle permet l'injection de commandes serveur-serveur, exécutées avec les droits d'un serveur.",
-      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur UnrealIRCd pour limiter le risque d'exploitation et de compromission des systèmes."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-123039",
-   "editeur": "Check Point",
-   "produit": "Multiple Products",
-   "nom": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "date": "2026-11-13T00:00:00+00:00",
-   "echeance": "2026-11-16",
-   "description": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command…",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-123039 — Vulnérabilité Check Point : Attribution Incorrecte des Permissions",
-     "bref": "Une faille de sécurité a été découverte dans plusieurs produits Check Point. Elle résulte d'une attribution incorrecte des permissions pour des ressources critiques. L'exploitation de cette vulnérabilité permet à un utilisateur authentifié d'envoyer des commandes.",
-     "points": [
-      "Les produits concernés incluent Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway et Security Management Server.",
-      "La vulnérabilité se produit lorsque le Gaia OS DynamicCLI daemon s'exécute en root et écoute sur un socket local accessible au monde sans authentification.",
-      "La CISA a ajouté cette faille à son catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-11-16."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Check Point pour limiter le risque d'exploitation de cette vulnérabilité critique."
     }
    }
   }
