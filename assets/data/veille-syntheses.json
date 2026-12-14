@@ -2909,20 +2909,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-11T12:24:13+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls": {
-   "fr": {
-    "titre": "Serveur de Staging Ransomware Expose 238 Pare-Feux FortiGate Compromis",
-    "bref": "Un serveur de staging ransomware a révélé la compromission de 238 pare-feux FortiGate dans 27 pays. L'attaquant a volé des identifiants et a utilisé ces appareils pour infiltrer des réseaux d'entreprises dans le cadre d'attaques de rançongiciel.",
-    "points": [
-     "Les pare-feux FortiGate de 27 pays ont été compromis, affectant des entreprises de diverses tailles.",
-     "L'attaquant a exploité des comptes administrateurs et des cookies de session pour accéder aux réseaux et voler des données.",
-     "Aucun correctif immédiat n'est disponible, mais l'ANSSI recommande de renforcer la sécurité des comptes administrateurs et de surveiller les activités suspectes."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la sécurité des comptes administrateurs et de la surveillance continue des systèmes pour prévenir les intrusions et les vols de données."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-11T12:25:01+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022": {
    "fr": {
     "titre": "Vulnérabilité Critique dans Cisco Secure Email Gateway – CVE-2026-131530",
@@ -3706,6 +3692,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-13T10:04:36+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2": {
+   "fr": {
+    "titre": "Cloudflare Abandonne le Service DNS 1.1.1.1 en Belgique Suite à Ordonnance Judiciaire",
+    "bref": "Cloudflare doit cesser de proposer son service DNS public 1.1.1.1 en Belgique à partir du 2 janvier 2027, suite à une injonction judiciaire l'obligeant à bloquer l'accès à des sites de violation du droit d'auteur. Cette décision est liée à une action en justice menée par DAZN et The 12th Player.",
+    "points": [
+     "Cette décision affecte les utilisateurs belges utilisant le service 1.1.1.1 pour la résolution DNS.",
+     "L'ordonnance judiciaire, rendue par le tribunal commercial de Bruxelles, impose à Cloudflare de bloquer l'accès à des sites de violation du droit d'auteur.",
+     "Cloudflare a contesté cette injonction, mais les pénalités financières vont commencer à s'appliquer à partir du 2 janvier 2027, en attendant l'examen de son appel."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la protection du droit d'auteur et les défis liés à la mise en œuvre de mesures de blocage de contenu via les services DNS, ainsi que la nécessité d'une compréhension approfondie des technologies par les tribunaux."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-14T02:01:30+00:00"
   }
  },
  "echecs": {},

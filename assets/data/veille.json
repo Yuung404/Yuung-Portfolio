@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-13T10:02:05+00:00",
+ "genere_le": "2026-12-14T01:59:01+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 220,
@@ -111,6 +111,29 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-13T15:26:13+00:00",
+   "resume": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cloudflare Abandonne le Service DNS 1.1.1.1 en Belgique Suite à Ordonnance Judiciaire",
+     "bref": "Cloudflare doit cesser de proposer son service DNS public 1.1.1.1 en Belgique à partir du 2 janvier 2027, suite à une injonction judiciaire l'obligeant à bloquer l'accès à des sites de violation du droit d'auteur. Cette décision est liée à une action en justice menée par DAZN et The 12th Player.",
+     "points": [
+      "Cette décision affecte les utilisateurs belges utilisant le service 1.1.1.1 pour la résolution DNS.",
+      "L'ordonnance judiciaire, rendue par le tribunal commercial de Bruxelles, impose à Cloudflare de bloquer l'accès à des sites de violation du droit d'auteur.",
+      "Cloudflare a contesté cette injonction, mais les pénalités financières vont commencer à s'appliquer à partir du 2 janvier 2027, en attendant l'examen de son appel."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la protection du droit d'auteur et les défis liés à la mise en œuvre de mesures de blocage de contenu via les services DNS, ainsi que la nécessité d'une compréhension approfondie des technologies par les tribunaux."
+    }
+   }
+  },
   {
    "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -425,7 +448,7 @@
    "source_id": "darkreading",
    "langue": "en",
    "date": "2026-12-11T18:24:17+00:00",
-   "resume": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "resume": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "tags": [],
    "cve": [],
    "synthese": {
@@ -1575,29 +1598,6 @@
       "L'éditeur fournit des correctifs pour ces vulnérabilités (voir documentation)."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par IBM pour atténuer les risques associés à ces vulnérabilités critiques."
-    }
-   }
-  },
-  {
-   "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-10T23:15:51+00:00",
-   "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Serveur de Staging Ransomware Expose 238 Pare-Feux FortiGate Compromis",
-     "bref": "Un serveur de staging ransomware a révélé la compromission de 238 pare-feux FortiGate dans 27 pays. L'attaquant a volé des identifiants et a utilisé ces appareils pour infiltrer des réseaux d'entreprises dans le cadre d'attaques de rançongiciel.",
-     "points": [
-      "Les pare-feux FortiGate de 27 pays ont été compromis, affectant des entreprises de diverses tailles.",
-      "L'attaquant a exploité des comptes administrateurs et des cookies de session pour accéder aux réseaux et voler des données.",
-      "Aucun correctif immédiat n'est disponible, mais l'ANSSI recommande de renforcer la sécurité des comptes administrateurs et de surveiller les activités suspectes."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la sécurité des comptes administrateurs et de la surveillance continue des systèmes pour prévenir les intrusions et les vols de données."
     }
    }
   },
@@ -3984,7 +3984,7 @@
    "source_id": "darkreading",
    "langue": "en",
    "date": "2026-12-04T18:15:04+00:00",
-   "resume": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "resume": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
    "tags": [
     "ia"
    ],
@@ -4583,13 +4583,13 @@
    }
   },
   {
-   "titre": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "titre": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
    "lien": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
    "source": "Dark Reading",
    "source_id": "darkreading",
    "langue": "en",
    "date": "2026-12-01T21:09:18+00:00",
-   "resume": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "resume": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "tags": [
     "ia"
    ],
