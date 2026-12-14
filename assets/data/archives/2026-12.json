@@ -2,6 +2,434 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T17:01:55+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T16:52:05+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T16:36:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T15:37:39+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-14T15:33:19+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-14T15:24:27+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Backup is now a security control: Building the 2027 MSP stack",
+   "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-14T14:44:55+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-105519"
+   ],
+   "resume": "Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait conduire à une exécution de code à distance. Les…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "lien": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T14:27:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "lien": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T14:20:20+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T14:04:56+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-14T14:04:29+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "lien": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T13:30:05+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-140097"
+   ],
+   "resume": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "lien": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T13:16:33+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "lien": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T13:16:08+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T12:53:26+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "lien": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T12:53:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "MedCom Solutions Data Breach Affects 500,000 People",
+   "lien": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T12:19:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "lien": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T12:06:52+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Microsoft says December security updates may fail on some PCs",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T11:46:23+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "lien": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T11:40:03+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T11:03:06+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "lien": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T11:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "lien": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T10:59:08+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Deloitte discloses data breach affecting employee payroll info",
+   "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T10:40:07+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "lien": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T10:03:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "lien": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T09:28:23+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1,…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "lien": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T09:26:25+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Five European Airlines Disclose Customer Data Breaches",
+   "lien": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-14T09:02:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-14T08:44:29+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "EY France mobilise 600 experts dans un pôle Défense et Sécurité",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-14T08:15:01+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité. Dirigée par Dorothée Belle et…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T07:57:25+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "lien": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T07:48:35+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-14T07:30:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-14T07:15:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé…",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-14T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+   "archive_le": "2026-12-14T17:36:51+00:00"
+  },
+  {
    "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
    "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
    "source": "BleepingComputer",
