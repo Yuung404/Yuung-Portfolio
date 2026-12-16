@@ -2,6 +2,168 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "lien": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-15T22:27:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "lien": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-15T22:06:45+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "lien": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-15T21:06:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-15T20:53:52+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-15T20:00:03+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "lien": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-15T17:46:26+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "lien": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-15T17:26:33+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Aurascape Raises $55 Million in Series B Funding",
+   "lien": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-15T16:32:56+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "lien": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-15T16:22:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-15T16:18:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "lien": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-15T16:10:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Trend Micro discloses data breach after NemesIIS attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-15T16:00:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Cloud security: Credentials can be rotated, but trust can't",
+   "lien": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-15T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "lien": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-15T14:27:17+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes,…",
+   "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
    "titre": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
    "lien": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
    "source": "SecurityWeek",
@@ -22,6 +184,17 @@
    "cve": [],
    "resume": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket…",
    "archive_le": "2026-12-15T14:04:23+00:00"
+  },
+  {
+   "titre": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-15T13:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "archive_le": "2026-12-16T07:00:29+00:00"
   },
   {
    "titre": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
