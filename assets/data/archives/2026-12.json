@@ -2,6 +2,399 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "lien": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T17:00:55+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "lien": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T16:56:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "lien": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T16:46:07+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-16T15:48:55+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T15:28:51+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-16T15:18:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "lien": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T15:16:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T15:00:10+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+   "lien": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-16T14:46:24+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "lien": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T14:22:28+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-142383"
+   ],
+   "resume": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "lien": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T13:05:45+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "lien": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T13:01:09+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "lien": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T13:00:23+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "lien": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T12:54:08+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "lien": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T12:30:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Rebuild the planet",
+   "lien": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T11:46:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "lien": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T11:31:30+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "lien": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T11:24:34+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-151084"
+   ],
+   "resume": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "lien": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T11:18:31+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-120017"
+   ],
+   "resume": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "lien": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T11:08:31+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Microsoft fixes Windows Hello issues caused by December updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T10:54:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T10:24:02+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-120017"
+   ],
+   "resume": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T09:34:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "lien": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T09:30:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T08:29:14+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "lien": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-16T08:18:44+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-16T07:30:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T07:19:18+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "lien": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T07:14:09+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI)…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "lien": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T06:26:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T05:46:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-16T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
+   "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-16T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
+  },
+  {
    "titre": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
    "lien": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
    "source": "Dark Reading",
@@ -11,6 +404,19 @@
    "cve": [],
    "resume": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
    "archive_le": "2026-12-16T07:00:29+00:00"
+  },
+  {
+   "titre": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-15T22:23:42+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and…",
+   "archive_le": "2026-12-16T18:03:38+00:00"
   },
   {
    "titre": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
@@ -423,6 +829,19 @@
    "cve": [],
    "resume": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
    "archive_le": "2026-12-15T14:04:23+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-15T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-16T18:03:38+00:00"
   },
   {
    "titre": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
@@ -6670,6 +7089,26 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-142119",
+   "editeur": "ONLYOFFICE",
+   "produit": "Workspace",
+   "nom": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "date": "2026-12-15T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "editeur": "Broadcom",
+   "produit": "VMware vCenter Server",
+   "nom": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "date": "2026-12-15T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+  },
   {
    "cve": "CVE-2026-140097",
    "editeur": "Vite",
