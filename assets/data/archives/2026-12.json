@@ -2,6 +2,166 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T18:35:51+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Germany sends Android device alerts to Keenadu malware victims",
+   "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T17:32:37+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T16:53:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T16:38:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T16:11:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T15:29:51+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T15:01:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T14:55:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T14:49:19+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Redis Development Systems Hacked, Customer Data Exposed",
+   "lien": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T14:41:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T14:27:54+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T14:24:20+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T13:51:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "TikTok fined $2 bilion in Europe over addictive design",
+   "lien": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T13:24:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
    "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
    "source": "Le Monde Informatique",
@@ -13,6 +173,30 @@
    "cve": [],
    "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés…",
    "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "lien": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T12:57:41+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "lien": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T12:40:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
   },
   {
    "titre": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
@@ -74,6 +258,19 @@
    ],
    "resume": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild…",
    "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "lien": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T11:30:39+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
   },
   {
    "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -266,6 +463,47 @@
    "cve": [],
    "resume": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the…",
    "archive_le": "2026-12-17T06:10:36+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+   "source": "CERT-FR — Alertes",
+   "langue": "fr",
+   "date": "2026-12-17T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131524"
+   ],
+   "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Drupal (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-17T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-17T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la…",
+   "archive_le": "2026-12-17T19:05:39+00:00"
   },
   {
    "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -7475,6 +7713,26 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-151754",
+   "editeur": "Barracuda Networks",
+   "produit": "Email Security Gateway (ESG)",
+   "nom": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "date": "2026-12-17T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "editeur": "Drupal",
+   "produit": "Core",
+   "nom": "Drupal Core Missing Authorization Vulnerability",
+   "date": "2026-12-17T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+  },
   {
    "cve": "CVE-2022-32793",
    "editeur": "Apple",
