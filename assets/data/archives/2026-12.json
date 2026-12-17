@@ -2,6 +2,126 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T22:32:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-16T22:23:17+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "Hostelworld data breach exposes guest bookings, contact details",
+   "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T21:37:40+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.…",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "Resy dining reservation service taken offline after security incident",
+   "lien": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T20:46:03+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T20:42:34+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to…",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-16T20:38:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T19:26:51+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145930"
+   ],
+   "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to…",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T19:04:36+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to…",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-16T18:49:03+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131524"
+   ],
+   "resume": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could…",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
+   "titre": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "lien": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-16T18:15:05+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands…",
+   "archive_le": "2026-12-17T00:16:22+00:00"
+  },
+  {
    "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
    "lien": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
    "source": "The Hacker News",
@@ -7089,6 +7209,216 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2022-32793",
+   "editeur": "Apple",
+   "produit": "Multiple Products",
+   "nom": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "editeur": "Apple",
+   "produit": "Multiple Products",
+   "nom": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "editeur": "Google",
+   "produit": "Chromium",
+   "nom": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "editeur": "SAP",
+   "produit": "NetWeaver AS ABAP and ABAP Platform",
+   "nom": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "editeur": "Vercel",
+   "produit": "Next.js",
+   "nom": "Vercel Next.js Improper Authorization Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "editeur": "Claris",
+   "produit": "FileMaker Server",
+   "nom": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "editeur": "Veeam",
+   "produit": "Service Provider Console",
+   "nom": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "editeur": "Veeam",
+   "produit": "Service Provider Console",
+   "nom": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "editeur": "F5",
+   "produit": "BIG-IP",
+   "nom": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "editeur": "Adobe",
+   "produit": "Experience Manager",
+   "nom": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "editeur": "Liferay",
+   "produit": "Portal and DXP",
+   "nom": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "editeur": "Grafana",
+   "produit": "Grafana",
+   "nom": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "editeur": "Liferay",
+   "produit": "Portal and DXP",
+   "nom": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "editeur": "ADOdb",
+   "produit": "ADOdb",
+   "nom": "ADOdb SQL Injection Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "editeur": "Apache",
+   "produit": "HTTP Server",
+   "nom": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "editeur": "Liferay",
+   "produit": "Portal and DXP",
+   "nom": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "editeur": "Argo Project",
+   "produit": "Argo CD",
+   "nom": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "editeur": "Apache",
+   "produit": "Tomcat",
+   "nom": "Apache Tomcat Improper Input Validation Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "editeur": "Zyxel",
+   "produit": "Multiple Firewalls",
+   "nom": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "editeur": "Fortinet",
+   "produit": "FortiWeb",
+   "nom": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "editeur": "Cisco",
+   "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "nom": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+  },
   {
    "cve": "CVE-2026-142119",
    "editeur": "ONLYOFFICE",

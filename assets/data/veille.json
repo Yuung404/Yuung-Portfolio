@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-16T18:03:38+00:00",
+ "genere_le": "2026-12-17T00:16:22+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 222,
-  "ia": 57,
-  "kev": 47,
+  "ia": 56,
+  "kev": 67,
   "kev_ia": 1,
-  "syntheses": 260
+  "syntheses": 289
  },
  "sources": [
   {
@@ -105,12 +105,252 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 47,
+   "nb": 67,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-16T22:32:21+00:00",
+   "resume": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données chez OMEGA : accès à des données clients via une vulnérabilité tierce",
+     "bref": "Le fabricant de montres OMEGA a révélé qu'un attaquant avait exploité une faille dans un composant tiers pour accéder aux données personnelles de ses clients. L'incident concernait les commandes passées entre 2017 et 2021.",
+     "points": [
+      "Les données compromises concernaient les informations liées aux commandes passées entre 2017 et 2021. Aucune donnée bancaire ou information de connexion n'a été extraite.",
+      "OMEGA a mis à jour la vulnérabilité, fermé son site web et mis en place des mesures de sécurité pour prévenir de nouvelles intrusions.",
+      "L'entreprise recommande aux clients de rester vigilants face aux tentatives de phishing et de surveiller leurs comptes MyOmega."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux attaques de phishing et de renforcer la sécurité des comptes en ligne, notamment en modifiant régulièrement les mots de passe."
+    }
+   }
+  },
+  {
+   "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-16T22:23:17+00:00",
+   "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cybermenaces dans le Secteur Assurances : Escalade des Attaques",
+     "bref": "Le secteur des assurances, notamment Allstate et MetLife, est devenu une cible privilégiée pour des attaquants utilisant l'intelligence artificielle. Ces derniers cherchent à voler des données sensibles et à exploiter les liens complexes entre les entreprises.",
+     "points": [
+      "Les assureurs sont des cibles de valeur pour les attaquants, notamment ceux utilisant l'IA.",
+      "L'objectif principal est le vol de données sensibles et l'exploitation des interconnexions commerciales.",
+      "Aucun correctif spécifique n'est mentionné dans cet article."
+     ],
+     "enjeu": "Il est crucial d'accroître la vigilance et de renforcer la sécurité des systèmes d'information au sein du secteur des assurances face à cette escalade des attaques."
+    }
+   }
+  },
+  {
+   "titre": "Hostelworld data breach exposes guest bookings, contact details",
+   "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-16T21:37:40+00:00",
+   "resume": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données chez Hostelworld : Informations de réservation compromises",
+     "bref": "Hostelworld a subi une violation de données suite à l'exploitation d'une vulnérabilité dans ses systèmes informatiques. Des informations relatives aux réservations des clients et à leurs coordonnées ont été compromises. La situation a été rapidement maîtrisée.",
+     "points": [
+      "Les données compromises concernent principalement les informations relatives aux réservations des clients, sans impact sur les mots de passe, les photos de profil, les données d'activité ou les…",
+      "L'attaque a débuté le 10 décembre et s'est manifestée par des tentatives de phishing via des messages WhatsApp demandant des informations de réservation et des données de paiement.",
+      "Hostelworld a pris des mesures correctives, notamment la résolution de la vulnérabilité, la notification des clients et le signalement à l'autorité de protection des données irlandaise."
+     ],
+     "enjeu": "Cette violation souligne l'importance de la vigilance des utilisateurs face aux tentatives de phishing et nécessite une surveillance accrue des systèmes et des données sensibles par les entreprises."
+    }
+   }
+  },
+  {
+   "titre": "Resy dining reservation service taken offline after security incident",
+   "lien": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-16T20:46:03+00:00",
+   "resume": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Incident de Sécurité : Service de Réservation Resy Hors Service",
+     "bref": "Resy, service de réservation de restaurants, a subi une panne de plus de sept heures suite à une activité suspecte détectée sur ses systèmes. L'entreprise a pris des mesures pour protéger ses clients et a temporairement mis ses services hors ligne.",
+     "points": [
+      "L'incident a affecté l'application Resy, le site web resy.com et le logiciel ResyOS utilisé par les restaurants partenaires.",
+      "La cause de l'incident est une activité suspecte détectée le 16 décembre, sans explication précise à ce jour.",
+      "Tock, un service de réservation concurrent, est resté opérationnel, tandis que Resy a mis en place des correctifs temporaires et continue d'enquêter."
+     ],
+     "enjeu": "Cette interruption souligne l'importance de la vigilance et des mesures de sécurité robustes pour les entreprises reliant des services en ligne, notamment en matière de protection des données et de continuité des opérations."
+    }
+   }
+  },
+  {
+   "titre": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-16T20:42:34+00:00",
+   "resume": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation d'une Vulnérabilité FortiWeb : Création de Comptes Administratifs Compromis",
+     "bref": "Des attaquants exploitent une faille critique dans FortiWeb pour créer des comptes d'administrateur illégitimes, voler des configurations et accéder à des applications internes. La vulnérabilité a été découverte et corrigée par Fortinet.",
+     "points": [
+      "La faille CVE-2026-142383, d'importance critique (CVSS 9.8), permet de contourner l'authentification.",
+      "Les attaquants créent des comptes administratifs compromis, offrant un accès persistant aux systèmes FortiWeb.",
+      "Des tentatives d'exploitation observées à partir du 15 décembre, avec une première attaque réussie sur un honeypot après la publication d'un POC."
+     ],
+     "enjeu": "La vigilance est de mise face à cette exploitation active. Une mise à jour immédiate des systèmes FortiWeb est essentielle pour prévenir les accès non autorisés."
+    }
+   }
+  },
+  {
+   "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-16T20:38:20+00:00",
+   "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "RandReaper : Malware Destructeur Ciblant l'Écosystème Sécuritaire Israélien",
+     "bref": "Un groupe affilié à l'Iran, nommé Rusty Boots, a déployé un malware destructeur, RandReaper. Le déploiement initial a rencontré des difficultés, suggérant une sophistication limitée.",
+     "points": [
+      "L'attaque est menée par un groupe associé à l'Iran, Rusty Boots.",
+      "Le malware, RandReaper, est conçu pour être destructeur.",
+      "Le déploiement initial a été mal exécuté, ce qui limite la sophistication de l'attaque."
+     ],
+     "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue face aux menaces provenant de groupes soutenus par des États, et d'une analyse rigoureuse des déploiements de logiciels."
+    }
+   }
+  },
+  {
+   "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-16T19:26:51+00:00",
+   "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS,…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145930"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation Dirty Wrap : Accès Root Local dans les Distributions Linux",
+     "bref": "Une faille, nommée Dirty Wrap, permet à un utilisateur local non privilégié d'obtenir les droits root sur des systèmes Linux affectés. L'exploitation a été démontrée avec succès dans des conteneurs Docker et des environnements Kubernetes.",
+     "points": [
+      "La faille CVE-2026-145930 cible le module kTLS du noyau Linux, introduit en décembre 2018.",
+      "Elle permet à un utilisateur local d'accéder aux droits root en manipulant le cache mémoire de fichiers système, notamment /bin/su.",
+      "L'exploitation nécessite une présence préalable de l'utilisateur sur le système, et est particulièrement critique dans des environnements partagés ou avec des conteneurs."
+     ],
+     "enjeu": "Cette vulnérabilité souligne l'importance de la vigilance et des correctifs de sécurité, notamment dans les environnements où des utilisateurs non privilégiés peuvent exécuter du code, et nécessite une vérification des configurations kTLS."
+    }
+   }
+  },
+  {
+   "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-16T19:04:36+00:00",
+   "resume": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans les Pare-Feux Cisco ASA et FTD : Exploitation Active",
+     "bref": "Cisco signale une vulnérabilité critique de type exécution de code à distance dans ses pare-feux ASA et FTD. Cette faille est activement exploitée et permet à des attaquants non authentifiés de prendre le contrôle des appareils affectés.",
+     "points": [
+      "La vulnérabilité CVE-2026-131524, classée 10.0 sur la échelle CVSS, résulte d'une mauvaise gestion d'un tampon interne dans le serveur web VPN des pare-feux Cisco Secure Firewall Adaptive Security…",
+      "Les attaquants peuvent exploiter cette faille en envoyant des requêtes HTTP spécialement conçues. Cela peut entraîner un crash du système ou l'exécution de code arbitraire avec les droits…",
+      "Cisco a publié un correctif dans sa mise à jour de sécurité de septembre 2026, mais a révélé la vulnérabilité seulement aujourd'hui. Le FMC n'est pas affecté."
+     ],
+     "enjeu": "Il est impératif de vérifier immédiatement l'état des configurations des pare-feux ASA et FTD et d'appliquer la mise à jour de sécurité de septembre 2026 pour corriger cette faille critique et limiter le risque de compromission."
+    }
+   }
+  },
+  {
+   "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-16T18:49:03+00:00",
+   "resume": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server,…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131524"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Cisco : Exploitation Actuelle d'une Vulnérabilité Critique dans les Pare-Feux ASA et FTD",
+     "bref": "Une faille critique dans les logiciels Cisco Secure Firewall ASA et FTD a été activement exploitée. Elle permet à un attaquant sans accès initial de faire fonctionner du code ou de planter le dispositif. Un correctif existe depuis septembre.",
+     "points": [
+      "Les dispositifs ASA et FTD vulnérables sont ceux avec le VPN web server activé et SSL VPN ou IKEv2 remote-access VPN avec services client.",
+      "La faille CVE-2026-131524 a été identifiée par l'ANSSI et ajoutée au catalogue des vulnérabilités exploitées par CISA.",
+      "Un correctif a été publié en septembre, mais il est nécessaire d'appliquer les mises à jour les plus récentes pour corriger les autres failles associées."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Cisco, en particulier pour les organisations utilisant les modèles ASA et FTD, afin de limiter les risques d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "lien": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-16T18:15:05+00:00",
+   "resume": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Oracle Database : Exécution de Commandes à Distance",
+     "bref": "Une faille de sécurité critique, nommée « Oracle24Shell », a été découverte dans Oracle Database. Elle permet à des attaquants distants d'exécuter des commandes avec des privilèges système, même sans authentification.",
+     "points": [
+      "Cette vulnérabilité (CVE-2026-127507) affecte les versions d'Oracle Database 9.2.0.1 et ultérieures, y compris Oracle Database Free 23.26.3.0.",
+      "Elle exploite une faille d'exécution de code à distance (RCE) via des requêtes HTTP malformées, entraînant une corruption de mémoire et l'exécution de commandes système.",
+      "L'attaquant peut utiliser le compte d'utilisateur ‘oracle’ pour accéder aux fichiers et perturber les opérations de la base de données, malgré l'absence de droits root."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par Oracle et de renforcer la surveillance des ports TCP 8080 et 1521 pour prévenir toute tentative d'exploitation."
+    }
+   }
+  },
   {
    "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
    "lien": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
@@ -425,7 +665,7 @@
    "source_id": "thn",
    "langue": "en",
    "date": "2026-12-16T12:54:08+00:00",
-   "resume": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.…",
+   "resume": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key…",
    "tags": [],
    "cve": [],
    "synthese": {
@@ -790,7 +1030,19 @@
    "date": "2026-12-16T07:14:09+00:00",
    "resume": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli…",
    "tags": [],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "RandReaper : Nouvelle Outil de Suppression de Disques Ciblant une Entreprise Israélienne",
+     "bref": "Un groupe de cybermenaces affilié à l'Iran a ciblé une entreprise israélienne liée à l'industrie de la défense avec un outil de suppression UEFI appelé RandReaper. L'objectif était de rendre les systèmes inopérables en effaçant les données des disques.",
+     "points": [
+      "L'attaque visait une entreprise israélienne du secteur de la construction et de la fabrication d'appareils, avec des liens avec l'industrie de la défense.",
+      "Le malware, RandReaper, utilise l'interface UEFI pour effacer les données des disques en utilisant l'instruction RDRAND, ce qui nécessite un processeur compatible.",
+      "Bien que l'initial access vector soit inconnu, l'attaque souligne la nécessité d'activer UEFI Secure Boot par défaut et de maintenir une vigilance accrue face aux menaces de ce type."
+     ],
+     "enjeu": "Cette attaque met en évidence la sophistication croissante des menaces cybernétiques et la nécessité d'une protection robuste des systèmes, notamment en activant les mécanismes de sécurité UEFI et en restant vigilant face aux activités suspectes."
+    }
+   }
   },
   {
    "titre": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
@@ -801,7 +1053,19 @@
    "date": "2026-12-16T06:26:32+00:00",
    "resume": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it…",
    "tags": [],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Oracle24Shell : Exécution de Commandes Système Sans Authentification",
+     "bref": "Une faille dans Oracle Database permet à un attaquant d'exécuter des commandes système sur le serveur hébergeant la base de données, sans nécessiter d'authentification. Oracle a publié un correctif, mais la vigilance reste de mise.",
+     "points": [
+      "La vulnérabilité affecte les versions Oracle Database 19.3 à 23.26.3. Elle permet à un attaquant d'exécuter des commandes système sur le serveur.",
+      "L'exploitation nécessite un accès réseau à la base de données et le nom du serveur. L'attaque se produit via HTTPS ou le listener TCP sur le port 1521.",
+      "Oracle a publié un correctif (versions 19.33 et ultérieures, 23.26.4 et ultérieures). La vérification du correctif est indispensable."
+     ],
+     "enjeu": "Cette vulnérabilité, classée critique par Oracle (score 9.8/10), souligne l'importance de maintenir les bases de données à jour et de mettre en place des mesures de sécurité robustes, notamment le contrôle des accès et la surveillance du trafic réseau."
+    }
+   }
   },
   {
    "titre": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
@@ -812,7 +1076,19 @@
    "date": "2026-12-16T05:46:48+00:00",
    "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
    "tags": [],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "CISA Signale des Vulnérabilités Critiques dans VMware vCenter et ONLYOFFICE : Exploitation Active",
+     "bref": "CISA a ajouté deux vulnérabilités critiques dans VMware vCenter et ONLYOFFICE Workspace à son catalogue de vulnérabilités exploitées. Des preuves d'exploitation active ont été observées, notamment par un attaquant utilisant l'IA.",
+     "points": [
+      "Les systèmes VMware vCenter 8.0.0 et ONLYOFFICE Workspace sont affectés. Un attaquant a exploité la CVE-2026-123903 pour obtenir des droits d'administrateur non authentifiés.",
+      "L'attaquant a utilisé un script d'IA pour cibler rapidement une appliance vCenter non corrigée au Japon, obtenant ainsi un accès privilégié.",
+      "L'attaquant a mis en place une porte dérobée persistante et volé la clé privée de signature des tokens SAML, permettant la falsification de tokens et le maintien de l'accès après correction."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la correction rapide des correctifs de sécurité et de la vigilance accrue face aux attaques ciblées, notamment celles utilisant l'IA pour automatiser les processus d'exploitation."
+    }
+   }
   },
   {
    "titre": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
@@ -848,7 +1124,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Oracle Database Server (Oracle24Shell) – Exécution de Code Arbitraire à Distance",
+     "bref": "Une vulnérabilité a été identifiée dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant d'exécuter du code arbitraire à distance. Un correctif est disponible auprès d'Oracle.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Oracle Database Server (Oracle24Shell).",
+      "Elle permet à un attaquant d'exécuter du code arbitraire à distance, compromettant potentiellement la sécurité du système.",
+      "Oracle a publié un bulletin de sécurité (cspudec2026) avec les correctifs nécessaires pour pallier cette vulnérabilité."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Oracle pour sécuriser les systèmes exposés à cette vulnérabilité et éviter toute compromission."
+    }
+   }
   },
   {
    "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
@@ -861,7 +1149,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Compromission de l'environnement de développement Redis – Risques Potentiels de Versions Compromises",
+     "bref": "Un attaquant a compromis les comptes de développeurs Redis et injecté du code malveillant dans plusieurs dépôts de l'éditeur. L'étendue des données potentiellement compromises reste inconnue, mais des versions validées pourraient avoir été affectées.",
+     "points": [
+      "Les développeurs Redis et les dépôts RediSearch, RedisJSON, RedisTimeSeries et Redis Cloud Terraform sont affectés.",
+      "L'attaquant a pu pousser des versions potentiellement piégées des logiciels.",
+      "L'éditeur recommande de consulter le bulletin de sécurité pour obtenir les correctifs nécessaires."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par l'éditeur pour limiter les risques liés à des versions compromises et protéger l'environnement des systèmes Redis."
+    }
+   }
   },
   {
    "titre": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
@@ -893,7 +1193,7 @@
    "source_id": "darkreading",
    "langue": "en",
    "date": "2026-12-15T22:23:42+00:00",
-   "resume": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "resume": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "tags": [
     "ia"
    ],
@@ -983,31 +1283,6 @@
    }
   },
   {
-   "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-15T20:00:03+00:00",
-   "resume": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque par Chaîne d'Approvisionnement : Logiciel Malveillant Injecté via SerDia",
-     "bref": "Une attaque par chaîne d'approvisionnement a ciblé l'infrastructure de mise à jour du logiciel de diagnostic SerDia de DEUTZ, injectant un logiciel vol de données. L'attaquant a utilisé un framework d'attaque piloté par l'IA pour diffuser le malware.",
-     "points": [
-      "Des centaines d'organisations ont été affectées, notamment des fabricants d'équipements, des distributeurs de moteurs et des ateliers de réparation DEUTZ.",
-      "Le logiciel malveillant a volé des identifiants et des données provenant des appareils clients via l'infrastructure de mise à jour compromise.",
-      "Microsoft a identifié un framework d'attaque basé sur l'outil ARTEX, utilisé pour la diffusion rapide du malware et l'exfiltration des données."
-     ],
-     "enjeu": "La vigilance est de mise concernant les logiciels de diagnostic et les canaux de mise à jour, ainsi que l'application des correctifs et la surveillance des activités suspectes."
-    }
-   }
-  },
-  {
    "titre": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
    "lien": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
    "source": "Dark Reading",
@@ -1079,29 +1354,6 @@
    }
   },
   {
-   "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-15T16:18:25+00:00",
-   "resume": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Kit de Phishing Hostile Harbor : Plus de 2 800 Comptes Microsoft 365 Compromis",
-     "bref": "Un kit de phishing, Hostile Harbor, a été utilisé pour prendre le contrôle de plus de 2 800 comptes Microsoft 365 dans des attaques automatisées. L'outil permet un accès persistant en seulement 18 secondes.",
-     "points": [
-      "Les organisations touchées sont plus de 265, avec des comptes Microsoft 365 compromis.",
-      "L'attaquant utilise des emails frauduleux contenant des pièces jointes et des liens vers des pages de phishing, exploitant des services légitimes comme SendGrid et OneDrive.",
-      "Le kit utilise des proxys résidentiels et contourne les contrôles d'accès conditionnels, y compris l'authentification multifacteur (MFA)."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance face aux attaques de phishing et de renforcer la protection des identifiants, notamment en activant et en configurant correctement l'authentification multifacteur."
-    }
-   }
-  },
-  {
    "titre": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
    "lien": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
    "source": "The Hacker News",
@@ -1121,52 +1373,6 @@
       "Ledger a publié un correctif pour atténuer cette vulnérabilité, et les chercheurs ont vérifié chaque clé récupérée."
      ],
      "enjeu": "Cette découverte souligne l'importance de respecter les normes de sécurité lors de la génération de signatures Bitcoin, notamment en ce qui concerne la variabilité du nonce, pour prévenir les attaques et protéger les fonds."
-    }
-   }
-  },
-  {
-   "titre": "Trend Micro discloses data breach after NemesIIS attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-15T16:00:30+00:00",
-   "resume": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Trend Micro : Violation de données suite aux attaques NemesIIS",
-     "bref": "Trend Micro a subi une violation de données après que des attaquants aient exploité la vulnérabilité NemesIIS dans Microsoft IIS pour voler des informations sur les clients, notamment les identifiants du portail partenaire. L'entreprise a pris des mesures correctives et a notifié les parties concernées.",
-     "points": [
-      "Les clients de Trend Micro, notamment ceux utilisant le portail partenaire, ont vu leurs informations personnelles compromises, incluant noms, noms d'entreprises, adresses e-mail et identifiants de…",
-      "L'exploitation de la vulnérabilité CVE-2026-142748 a permis aux attaquants de compromettre des milliers de serveurs et de déployer des logiciels malveillants.",
-      "Trend Micro a mis en œuvre des mesures défensives, réinitialisé les mots de passe affectés et travaille à sécuriser ses produits et services SaaS."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la vigilance et de la mise à jour rapide des correctifs de sécurité, notamment pour les applications Microsoft IIS, afin de prévenir les atteintes à la confidentialité des données."
-    }
-   }
-  },
-  {
-   "titre": "Cloud security: Credentials can be rotated, but trust can't",
-   "lien": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-15T15:01:11+00:00",
-   "resume": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships.…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de la confiance : Impact des relations de confiance dans les environnements Cloud",
-     "bref": "Un incident récent, impliquant une plateforme Terraform (HCP), met en lumière le danger de déléguer la confiance à des fournisseurs tiers. La simple rotation des identifiants ne suffit pas à sécuriser les environnements Cloud, car l'accès reste possible tant que la confiance est maintenue.",
-     "points": [
-      "Les incidents de sécurité, comme celui impliquant HCP Terraform, révèlent que la vulnérabilité réside dans la délégation de confiance à des plateformes tierces.",
-      "La rotation des identifiants (clés, OAuth tokens, API keys) ne corrige pas le problème fondamental : la confiance dans l'émetteur reste intacte tant que ce dernier est compromis.",
-      "Il est crucial de contrôler et de restreindre les droits d'accès accordés aux identités, ainsi que de pouvoir revocar cette confiance en cas de besoin."
-     ],
-     "enjeu": "La sécurité des environnements Cloud exige une vigilance accrue quant aux relations de confiance établies avec les fournisseurs tiers. La simple rotation des identifiants est insuffisante ; il faut une gestion proactive des droits et une capacité à revocar…"
     }
    }
   },
@@ -1270,29 +1476,6 @@
    }
   },
   {
-   "titre": "Woolworths reports $180 million sales loss after cyberattacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-15T11:14:19+00:00",
-   "resume": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Perte de Ventes de 180 Millions de Dollars pour Woolworths Suite à des Cyberattaques",
-     "bref": "Woolworths, une grande entreprise australienne de vente au détail, a subi une perte de ventes de 180 millions de dollars suite à une cyberattaque. Cette attaque a forcé la fermeture temporaire de ses services en ligne et a déclenché une autre intrusion.",
-     "points": [
-      "Les clients australiens sont concernés par une violation de données affectant jusqu'à 14 millions de personnes.",
-      "L'attaque a perturbé les opérations des centres de distribution et des magasins, entraînant des pertes de ventes importantes.",
-      "Woolworths collabore avec des organismes gouvernementaux et des experts en cybersécurité pour évaluer et corriger l'incident."
-     ],
-     "enjeu": "Il est crucial pour Woolworths de restaurer rapidement ses systèmes et de renforcer sa sécurité informatique pour minimiser l'impact financier et protéger les données de ses clients."
-    }
-   }
-  },
-  {
    "titre": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
    "lien": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
    "source": "The Hacker News",
@@ -1337,29 +1520,6 @@
       "Les fichiers déposés, les mots de passe et les informations de paiement n'ont pas été compromis, soulignant la nature limitée de la fuite."
      ],
      "enjeu": "Cette situation souligne l'importance de la vigilance des utilisateurs et nécessite une analyse approfondie des mesures de sécurité mises en place par iLovePDF, notamment pour prévenir des campagnes d'hameçonnage ciblées."
-    }
-   }
-  },
-  {
-   "titre": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-15T09:54:27+00:00",
-   "resume": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Microsoft : Systèmes Windows 11 sans TPM 2.0 affectés par des problèmes de performance et de blocages",
-     "bref": "Microsoft a alerté sur des problèmes de performance et de blocages sur les systèmes Windows 11 dépourvus du module TPM 2.0 après l'installation des mises à jour de sécurité de novembre 2026. L'utilisation d'un TPM 2.0 est désormais une exigence obligatoire pour Windows 11.",
-     "points": [
-      "Les systèmes Windows 11 sans TPM 2.0 sont susceptibles de rencontrer des ralentissements et des blocages, notamment dans les environnements VDI.",
-      "Des erreurs liées à svchost.exe et des échecs de KeyPreGenTask sont observées, indiquant un problème de performance.",
-      "Microsoft recommande d'activer le TPM 2.0 ou d'utiliser le Known Issue Rollback (KIR) comme solution temporaire."
-     ],
-     "enjeu": "La présence d'un TPM 2.0 est désormais une condition essentielle pour la stabilité et la sécurité des systèmes Windows 11, nécessitant une vigilance accrue et une mise à jour rapide."
     }
    }
   },
@@ -1447,7 +1607,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans GitLab – Exécution de Code Arbitraire à Distance",
+     "bref": "Une faille de sécurité a été identifiée dans GitLab, permettant à un attaquant d'exécuter du code arbitraire à distance. Cette vulnérabilité représente un risque majeur pour les systèmes utilisant GitLab.",
+     "points": [
+      "Les utilisateurs de GitLab sont concernés, notamment ceux utilisant des projets avec des droits d'accès élevés.",
+      "L'attaquant exploite une vulnérabilité dans le logiciel pour lancer une attaque ciblant l'infrastructure.",
+      "L'éditeur recommande l'application immédiate des correctifs disponibles dans le bulletin de sécurité."
+     ],
+     "enjeu": "Il est impératif d'appliquer rapidement les correctifs fournis par l'éditeur pour atténuer le risque d'exécution de code arbitraire et protéger les systèmes GitLab."
+    }
+   }
   },
   {
    "titre": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
@@ -3056,29 +3228,6 @@
    }
   },
   {
-   "titre": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-   "lien": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-10T16:23:21+00:00",
-   "resume": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Deux Vulnérabilités Linux TCP/IP Permettent l'Escalade de Privilèges vers Root Sans Namespace Utilisateur",
-     "bref": "Des failles dans le noyau Linux TCP/IP permettent à un utilisateur local non privilégié d'obtenir les droits root sur un système non corrigé. Ces failles n'utilisent pas de namespace utilisateur, rendant l'exploitation plus facile.",
-     "points": [
-      "Les vulnérabilités concernent la gestion des sockets réseau et le stockage d'état après un changement d'adresse. Elles sont classées 7.8 selon la CVSS.",
-      "Des correctifs ont été publiés dans les branches principales du noyau Linux (CVE-2026-143204 et CVE-2026-143466).",
-      "L'exploitation a été démontrée sur Ubuntu 26.04 avec le noyau 7.0.0-30-generic, et peut potentiellement être utilisée pour échapper d'un conteneur."
-     ],
-     "enjeu": "La vigilance est de mise pour appliquer rapidement les correctifs publiés par l'ANSSI et les éditeurs de noyaux afin de limiter le risque d'exploitation."
-    }
-   }
-  },
-  {
    "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
    "source": "Le Monde Informatique",
@@ -3098,33 +3247,6 @@
       "Environ 600 000 personnes et plus de 430 000 personnes ont vu leurs données fiscales, personnelles et cadastrales compromises."
      ],
      "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information de l'administration fiscale pour protéger les données personnelles des contribuables et garantir la confiance dans les services publics."
-    }
-   }
-  },
-  {
-   "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-   "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-10T14:00:57+00:00",
-   "resume": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-142748"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique ASP.NET NemesIIS : Exploitation Massive et Impact Élargi",
-     "bref": "Une faille critique, NemesIIS (CVE-2026-142748), dans ASP.NET et IIS est activement exploitée. Elle permet à un attaquant non authentifié d'exécuter du code à distance sur des serveurs affectés.",
-     "points": [
-      "La faille touche les versions de Windows Server de 2012 à 2025 utilisant IIS et ASP.NET Framework 3.5 ou 4.x, incluant des serveurs non-web comme des contrôleurs de domaine.",
-      "Plus de 12 390 tentatives d'exploitation ont été détectées provenant de 773 adresses IP distinctes dans 47 pays, indiquant une activité d'attaque à grande échelle.",
-      "L'exploitation permet l'acquisition de clés machine, offrant un accès persistant au serveur. La rotation de ces clés est fortement recommandée en cas de suspicion de compromission."
-     ],
-     "enjeu": "Il est impératif de mettre en œuvre rapidement les correctifs mis à disposition par Microsoft et de renforcer la surveillance des systèmes pour détecter et contrer les tentatives d'exploitation."
     }
    }
   },
@@ -3837,7 +3959,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Alertes Sécurité : Multiples Vulnérabilités dans Microsoft Windows",
+     "bref": "Des vulnérabilités critiques ont été identifiées dans Microsoft Windows, permettant des exécutions de code à distance, une élévation de privilèges et des atteintes à la confidentialité des données. Des correctifs sont disponibles auprès de Microsoft.",
+     "points": [
+      "Les systèmes Windows sont affectés par ces vulnérabilités.",
+      "Un attaquant pourrait exécuter du code arbitraire, obtenir des privilèges élevés et accéder à des données confidentielles.",
+      "Microsoft a publié des correctifs (patches) pour ces vulnérabilités. Il est impératif de les appliquer rapidement."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Microsoft pour réduire le risque d'exploitation de ces vulnérabilités et protéger les données sensibles."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
@@ -3850,7 +3984,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Multiples Vulnérabilités dans les Produits Microsoft – Avis de Sécurité CERT-FR",
+     "bref": "CERT-FR signale la découverte de plusieurs vulnérabilités dans les produits Microsoft. Ces failles permettent à un attaquant d'exécuter du code à distance, de provoquer un déni de service et de contourner les politiques de sécurité.",
+     "points": [
+      "Les produits Microsoft sont affectés. Les vulnérabilités permettent l'exécution de code arbitraire, un déni de service et un contournement de sécurité.",
+      "Des bulletins de sécurité Microsoft ont été publiés. Ces bulletins contiennent les correctifs nécessaires pour pallier ces failles.",
+      "L'ANSSI et CERT-FR recommandent l'application immédiate des correctifs fournis par Microsoft."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par Microsoft pour réduire le risque d'exploitation de ces vulnérabilités et protéger les systèmes."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
@@ -4961,29 +5107,6 @@
    }
   },
   {
-   "titre": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-02T07:00:00+00:00",
-   "resume": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Failles de Sécurité API : Fraude Massive dans le Système de Sécurité Sociale en Afrique du Sud",
-     "bref": "Des fraudeurs ont exploité une vulnérabilité dans un processus d'accès API pour accéder à près de la moitié des comptes d'un programme de sécurité sociale ciblant les jeunes adultes. Cette action a conduit à une fraude massive.",
-     "points": [
-      "Le système de sécurité sociale cible les jeunes adultes, particulièrement vulnérables.",
-      "L'exploitation d'une faille de sécurité API a permis un accès non autorisé aux comptes.",
-      "La conséquence est une fraude à grande échelle, impactant un programme social important."
-     ],
-     "enjeu": "Cette situation souligne l'importance de sécuriser les processus d'accès API et de renforcer la vigilance face aux tentatives de fraude."
-    }
-   }
-  },
-  {
    "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
    "source": "CERT-FR — Alertes",
@@ -5005,31 +5128,6 @@
       "Le CERT-FR détecte des compromissions et recommande de surveiller les indicateurs de compromission. Une mise à jour corrective est en attente."
      ],
      "enjeu": "La rapidité d'application des correctifs est cruciale pour minimiser le risque de compromission des systèmes Mitel et protéger les données sensibles. La vigilance est de mise."
-    }
-   }
-  },
-  {
-   "titre": "Canada Spots AI Threats to Government Networks",
-   "lien": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-01T21:33:10+00:00",
-   "resume": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Menaces d'IA sur les réseaux gouvernementaux canadiens détectées",
-     "bref": "Le Canada a identifié des menaces liées à l'intelligence artificielle ciblant ses réseaux informatiques gouvernementaux. Des mesures préventives, incluant des fermetures de sites web, sont envisagées.",
-     "points": [
-      "Les attaques sont réalisées grâce à des systèmes d'IA. Elles ciblent des réseaux gouvernementaux.",
-      "Des mesures de précaution, comme des fermetures de sites web, sont planifiées.",
-      "Cette situation est observée au Canada et dans d'autres pays."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance face aux nouvelles formes d'attaques, notamment celles exploitant l'IA, pour protéger les infrastructures critiques."
     }
    }
   },
@@ -5307,7 +5405,19 @@
    "tags": [
     "faille"
    ],
-   "cve": []
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités Multiples dans les Produits VMware – Avis de Sécurité CERT-FR",
+     "bref": "CERT-FR a identifié plusieurs failles de sécurité dans les produits VMware. Ces vulnérabilités peuvent permettre une exécution de code à distance, une élévation de privilèges et un déni de service. L'éditeur propose des correctifs.",
+     "points": [
+      "Les produits VMware sont affectés par des vulnérabilités.",
+      "Ces failles peuvent entraîner une exécution de code arbitraire, une élévation de privilèges et un déni de service.",
+      "L'éditeur fournit des correctifs pour remédier à ces problèmes. Se référer à la documentation pour les détails."
+     ],
+     "enjeu": "Il est impératif d'appliquer rapidement les correctifs mis à disposition par l'éditeur pour minimiser les risques liés à ces vulnérabilités critiques."
+    }
+   }
   },
   {
    "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
@@ -5391,6 +5501,510 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2022-32793",
+   "editeur": "Apple",
+   "produit": "Multiple Products",
+   "nom": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité d'écriture hors limites dans les pilotes GPU d'Apple",
+     "bref": "Apple a identifié une vulnérabilité d'écriture hors limites dans ses pilotes GPU pour iOS, iPadOS, macOS, tvOS et watchOS. Cette faille permettrait à une application de divulguer de la mémoire du noyau.",
+     "points": [
+      "Les produits Apple concernés incluent iOS, iPadOS, macOS, tvOS et watchOS.",
+      "L'exploitation de cette vulnérabilité pourrait entraîner la divulgation de données du noyau.",
+      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs mis à disposition par Apple immédiatement pour atténuer le risque de divulgation de données sensibles."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "editeur": "Apple",
+   "produit": "Multiple Products",
+   "nom": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2022-26771 : Vulnérabilité d'Écriture Hors Limites dans les Produits Apple",
+     "bref": "Les produits Apple iOS, iPadOS, watchOS et tvOS sont affectés d'une vulnérabilité de corruption de mémoire. Un logiciel malveillant pourrait alors exécuter du code avec des privilèges du noyau.",
+     "points": [
+      "Cette vulnérabilité touche les utilisateurs des produits Apple mentionnés.",
+      "Elle permet à un logiciel malveillant d'exécuter du code avec des droits d'administrateur.",
+      "L'ANSSI a classifié cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Apple pour limiter le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "editeur": "Google",
+   "produit": "Chromium",
+   "nom": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-30",
+   "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2024-3157 : Vulnérabilité d'écriture hors limites dans Google Chromium",
+     "bref": "Une vulnérabilité d'écriture hors limites dans le composant Compositing de Google Chromium permettrait à un attaquant compromettant le processus GPU d'échapper au sandbox. Cela pourrait affecter plusieurs navigateurs utilisant Chromium.",
+     "points": [
+      "Cette vulnérabilité touche les navigateurs utilisant Chromium, notamment Google Chrome, Microsoft Edge et Opera.",
+      "Un attaquant doit avoir compromis le processus GPU pour exploiter la vulnérabilité.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées et fixe une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Google pour limiter le risque d'exploitation de cette vulnérabilité par des attaquants."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "editeur": "SAP",
+   "produit": "NetWeaver AS ABAP and ABAP Platform",
+   "nom": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-120017 : Vulnérabilité d'Imprévéabilité de Signature Cryptographique dans NetWeaver AS ABAP et ABAP Platform",
+     "bref": "Une faille d'imprévéabilité de signature cryptographique a été découverte dans NetWeaver AS ABAP et ABAP Platform. Un attaquant non authentifié pourrait contourner l'authentification et usurper des comptes, y compris des comptes privilégiés.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes utilisant NetWeaver AS ABAP et ABAP Platform. Elle permet à un attaquant de compromettre entièrement le système.",
+      "L'exploitation réussie pourrait entraîner une atteinte complète au système et affecter les systèmes connectés.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction a été fixée pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par SAP pour atténuer ce risque de compromission complète du système et protéger les systèmes connectés."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "editeur": "Vercel",
+   "produit": "Next.js",
+   "nom": "Vercel Next.js Improper Authorization Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-29927 — Vulnérabilité d'Autorisation Non Appropriée dans Next.js de Vercel",
+     "bref": "Next.js présente une vulnérabilité d'autorisation qui permettrait à un attaquant de contourner les contrôles d'accès. Cela pourrait mener à un accès non autorisé aux ressources d'applications protégées.",
+     "points": [
+      "Les applications utilisant Next.js middleware sont concernées.",
+      "Un attaquant pourrait accéder à des ressources protégées sans autorisation.",
+      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Vercel pour éviter un accès non autorisé aux applications Next.js."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "editeur": "Claris",
+   "produit": "FileMaker Server",
+   "nom": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-86934 : Contournement de l'autorisation dans FileMaker Server - Claris",
+     "bref": "Claris FileMaker Server présente une vulnérabilité d'autorisation. Une requête contenant un en-tête de privilèges étendu peut contourner les restrictions et accéder à l'interface XML Web Publishing.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de FileMaker Server. Elle permet un contournement des autorisations.",
+      "L'exploitation se fait via l'envoi d'une requête spécifique avec un en-tête de privilèges étendu.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction est fixée au 19 décembre 2026 pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Claris pour éviter un accès non autorisé et potentiellement compromettre les données."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "editeur": "Veeam",
+   "produit": "Service Provider Console",
+   "nom": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-58072 : Vulnérabilité de type \"Path Traversal\" dans Veeam Service Provider Console",
+     "bref": "La Veeam Service Provider Console présente une vulnérabilité de type \"Path Traversal\". Un attaquant pourrait ainsi écrire des fichiers arbitraires sur le serveur de gestion, menant potentiellement à l'exécution de code à distance.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de la Veeam Service Provider Console.",
+      "Elle permet à un attaquant d'écrire des fichiers arbitraires sur le serveur de gestion.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et a fixé une date limite de correction."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Veeam, notamment en collaboration avec l'ANSSI, pour éviter une compromission potentielle du système."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "editeur": "Veeam",
+   "produit": "Service Provider Console",
+   "nom": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-58073 : Contournement de l'Authentification dans Veeam Service Provider Console",
+     "bref": "Une vulnérabilité d'authentification dans Veeam Service Provider Console permet à un attaquant non authentifié d'usurper un agent géré et de voler ses identifiants. Cette faille a été identifiée par CISA et est activement exploitée.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Veeam Service Provider Console.",
+      "Un attaquant peut contourner l'authentification en utilisant un chemin ou un canal alternatif.",
+      "La date limite de correction pour les agences fédérales américaines est fixée au 19 décembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Veeam pour prévenir l'usurpation d'identité et la compromission des agents gérés."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "editeur": "F5",
+   "produit": "BIG-IP",
+   "nom": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-41225 : Vulnérabilité d'Utilisation Incorrecte des APIs Privilégiées dans F5 BIG-IP",
+     "bref": "Une faille de sécurité a été découverte dans F5 BIG-IP. Elle permet à un attaquant authentifié disposant d'un rôle privilégié de créer des objets de configuration exécutant des commandes arbitraires. CISA a classé cette vulnérabilité comme activement exploitée.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes F5 BIG-IP. Un attaquant peut exploiter l’utilisation incorrecte des APIs pour créer des objets de configuration.",
+      "L'exploitation nécessite une authentification avec au moins le rôle Manager. Cela signifie que l'accès initial est une condition préalable.",
+      "La date limite de correction pour les agences fédérales américaines est fixée au 2026-12-19."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par F5 afin de limiter le risque d'exploitation de cette vulnérabilité activement exploitée par CISA."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "editeur": "Adobe",
+   "produit": "Experience Manager",
+   "nom": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-30",
+   "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-54249 : Vulnérabilité Server-Side Request Forgery dans Adobe Experience Manager",
+     "bref": "Une vulnérabilité de type Server-Side Request Forgery (SSRF) a été découverte dans Adobe Experience Manager. Un attaquant pourrait manipuler des requêtes côté serveur, contourner les contrôles de sécurité et accéder à des données non autorisées.",
+     "points": [
+      "Cette vulnérabilité affecte Adobe Experience Manager. Un attaquant, même avec des privilèges limités, peut modifier des requêtes côté serveur.",
+      "Elle permet de contourner les mesures de sécurité et d’obtenir un accès en lecture non autorisé aux données.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est fixée au 30 décembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Adobe pour réduire le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "editeur": "Liferay",
+   "produit": "Portal and DXP",
+   "nom": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-4576 : Vulnérabilité XSS dans Liferay Portal et DXP",
+     "bref": "Liferay Portal et DXP sont affectés d'une vulnérabilité XSS dans le composant blogs. Un attaquant non authentifié peut injecter du code JavaScript dans une légende d'image de couverture, exécutant le code dans le navigateur de l'utilisateur.",
+     "points": [
+      "Cette vulnérabilité touche les utilisateurs de Liferay Portal et Liferay DXP.",
+      "Un attaquant non authentifié peut exploiter cette faille pour injecter du code JavaScript malveillant.",
+      "La correction est urgente, avec une date limite fixée par CISA pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Liferay pour éviter l'exécution de code malveillant dans les navigateurs des utilisateurs. La vigilance est de mise."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "editeur": "Grafana",
+   "produit": "Grafana",
+   "nom": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-30",
+   "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized…",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-4123 : Vulnérabilité XSS et Redirection Ouverte dans Grafana",
+     "bref": "Grafana présente une vulnérabilité XSS combinée à une redirection ouverte. Un attaquant peut rediriger les utilisateurs vers un site malveillant, exécutant ainsi du code JavaScript arbitraire dans leur navigateur.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Grafana, notamment ceux ayant installé le plugin Grafana Image Renderer.",
+      "L'attaquant exploite une redirection vers un site malveillant, permettant l'exécution de code JavaScript arbitraire dans le navigateur de l'utilisateur.",
+      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Grafana pour éviter l'exécution de code malveillant et protéger les utilisateurs de cette vulnérabilité activement exploitée."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "editeur": "Liferay",
+   "produit": "Portal and DXP",
+   "nom": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-4388 : Vulnérabilité XSS dans Liferay Portal et DXP",
+     "bref": "Liferay Portal et DXP sont affectés par une vulnérabilité XSS dans le composant Marketplace App Manager. Un attaquant non authentifié peut injecter du code JavaScript exécutable dans le navigateur d'un utilisateur.",
+     "points": [
+      "Les systèmes Liferay Portal et DXP sont affectés.",
+      "L'exploitation de cette vulnérabilité permet l'exécution de code JavaScript dans le navigateur de l'utilisateur.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles actives. Une date limite de correction est fixée pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Liferay pour prévenir l'exploitation de cette vulnérabilité XSS et protéger les utilisateurs."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "editeur": "ADOdb",
+   "produit": "ADOdb",
+   "nom": "ADOdb SQL Injection Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2025-46337 — Vulnérabilité d'Injection SQL dans ADOdb",
+     "bref": "ADOdb présente une vulnérabilité d'injection SQL. Un attaquant peut exécuter des requêtes SQL arbitraires en utilisant des données utilisateur lors de la connexion à une base de données PostgreSQL.",
+     "points": [
+      "La vulnérabilité affecte les applications utilisant la méthode pg_insert_id() de ADOdb connectées à une base de données PostgreSQL.",
+      "Un attaquant peut exploiter cette faille pour exécuter des commandes SQL malveillantes.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par ADOdb pour éviter toute exploitation de cette vulnérabilité et protéger les données de la base de données."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "editeur": "Apache",
+   "produit": "HTTP Server",
+   "nom": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2024-38474 : Vulnérabilité d'Encodage Incorrect dans Apache HTTP Server",
+     "bref": "Apache HTTP Server présente une vulnérabilité d'encodage ou d'échappement incorrecte dans mod_rewrite. Un attaquant pourrait exécuter des scripts sur le serveur en exploitant des règles de réécriture mal configurées.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Apache HTTP Server utilisant mod_rewrite. L'exploitabilité dépend de la configuration des règles de réécriture.",
+      "Elle permet à un attaquant d'exécuter des scripts dans des répertoires autorisés par la configuration du serveur, même si ces répertoires ne sont pas directement accessibles via une URL.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est fixée au 19 décembre 2026."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Apache pour réduire le risque d'exploitation de cette vulnérabilité activement utilisée."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "editeur": "Liferay",
+   "produit": "Portal and DXP",
+   "nom": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-30",
+   "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2024-25608 : Vulnérabilité d'Redirection Ouverte dans Liferay Portal et DXP",
+     "bref": "Liferay Portal et DXP présentent une vulnérabilité de redirection ouverte. Un attaquant externe peut contourner la validation de redirection et rediriger les utilisateurs vers une URL externe arbitraire.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Liferay Portal et Liferay DXP.",
+      "Un attaquant peut exploiter cette faille pour rediriger les utilisateurs vers des sites malveillants.",
+      "L’ANSSI recommande une correction immédiate pour les agences fédérales américaines avant le 30 décembre 2026."
+     ],
+     "enjeu": "Il est crucial d’appliquer rapidement les correctifs fournis par Liferay pour limiter le risque de redirection vers des sites malveillants et protéger les utilisateurs."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "editeur": "Argo Project",
+   "produit": "Argo CD",
+   "nom": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2024-37152 : Vulnérabilité d'Authentification dans Argo CD",
+     "bref": "Argo CD présente une faille d'authentification. Un attaquant non authentifié peut accéder à des paramètres sensibles via l'endpoint /api/v1/settings. L'exposition du paramètre passwordPattern constitue un risque majeur.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes utilisant Argo CD. Elle permet un accès non autorisé aux paramètres de configuration.",
+      "L'attaquant exploite une faille dans le mécanisme d'authentification d'Argo CD.",
+      "La CISA a classé cette vulnérabilité comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par l'éditeur Argo Project pour sécuriser les instances d'Argo CD et prévenir toute compromission."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "editeur": "Apache",
+   "produit": "Tomcat",
+   "nom": "Apache Tomcat Improper Input Validation Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2023-45648 — Vulnérabilité d'Invalidation de Saisie dans Apache Tomcat",
+     "bref": "Apache Tomcat présente une vulnérabilité d'invalidation de saisie dans l'analyse des en-têtes HTTP. Un attaquant externe peut soumettre un en-tête de traîneur invalide spécialement conçu, provoquant un traitement d'une requête unique comme plusieurs requêtes.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Apache Tomcat. Elle permet l'empoisonnement des requêtes HTTP via l'utilisation d'en-têtes de traîneur malveillants.",
+      "Un attaquant non authentifié peut exploiter cette faille pour potentiellement réaliser des attaques par empoisonnement de requêtes lorsqu'Apache Tomcat est déployé derrière un proxy inverse.",
+      "La CISA a ajouté cette faille au catalogue des vulnérabilités actives. La date limite de correction pour les agences fédérales américaines est fixée au 2026-12-19."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Apache pour prévenir les attaques potentielles et protéger les systèmes Tomcat déployés."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "editeur": "Zyxel",
+   "produit": "Multiple Firewalls",
+   "nom": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2022-0342 : Vulnérabilité d'Authentification Incorrecte dans les Pare-Feux Zyxel Multiple Firewalls",
+     "bref": "Une vulnérabilité d'authentification incorrecte a été découverte dans les pare-feux Zyxel Multiple Firewalls. Un attaquant non authentifié pourrait exploiter cette faille pour contourner l'authentification web et obtenir un accès administratif.",
+     "points": [
+      "Les modèles USG/ZyWALL, USG FLEX, ATP, VPN et NSG sont concernés. Cette vulnérabilité permet un accès non autorisé.",
+      "Un attaquant externe, à distance, peut exploiter cette faille pour accéder à des fonctions administratives.",
+      "La CISA a classé cette faille comme activement exploitée. La date limite de correction pour les agences fédérales américaines est le 2026-12-19."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Zyxel pour limiter le risque d'accès non autorisé et de compromission des systèmes."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "editeur": "Fortinet",
+   "produit": "FortiWeb",
+   "nom": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-142383 : Vulnérabilité de Traversal de Chemin dans Fortinet FortiWeb",
+     "bref": "Fortinet FortiWeb présente une vulnérabilité de traversal de chemin dans son interface graphique. Un attaquant non authentifié peut contourner l'authentification et exécuter des requêtes en tant qu'administrateur.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes FortiWeb. Elle permet à un attaquant externe non authentifié de compromettre l'accès administrateur.",
+      "CISA a ajouté cette faille à son catalogue des failles activement exploitées. La date limite de correction est fixée au 19 décembre 2026.",
+      "Les agences fédérales américaines sont concernées et doivent appliquer un correctif sans délai."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement le correctif fourni par Fortinet pour éviter une compromission potentielle des systèmes FortiWeb et des données qu'ils protègent."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "editeur": "Cisco",
+   "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "nom": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "echeance": "2026-12-19",
+   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-131524 : Vulnérabilité de Débordement de Tampon Heap dans Cisco Secure Firewall ASA et FTD",
+     "bref": "Une vulnérabilité de débordement de tampon heap a été découverte dans Cisco Secure Firewall ASA et FTD Software. Un attaquant non authentifié et distant peut exécuter du code arbitraire sur les appareils affectés.",
+     "points": [
+      "Cette vulnérabilité touche les produits Cisco Secure Firewall Adaptive Security Appliance (ASA) Software et Secure Firewall Threat Defense (FTD) Software.",
+      "Un attaquant peut exploiter cette faille pour exécuter du code arbitraire sur les appareils concernés, sans authentification.",
+      "L'ANSSI a ajouté cette vulnérabilité au catalogue CISA des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Cisco pour corriger cette vulnérabilité critique et prévenir toute exploitation par des attaquants."
+    }
+   }
+  },
   {
    "cve": "CVE-2026-142119",
    "editeur": "ONLYOFFICE",
@@ -6491,30 +7105,6 @@
       "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et a fixé une date limite de correction."
      ],
      "enjeu": "Il est crucial d'appliquer les correctifs mis à disposition par Apache et les éditeurs pour corriger cette vulnérabilité et prévenir les attaques potentielles."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-115731",
-   "editeur": "Perforce",
-   "produit": "Puppet Enterprise",
-   "nom": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "date": "2026-11-17T00:00:00+00:00",
-   "echeance": "2026-12-01",
-   "description": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without…",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-115731 : Vulnérabilité de Désérialisation de Données Non Fiables dans Perforce Puppet Enterprise",
-     "bref": "Perforce Puppet Enterprise présente une vulnérabilité de désérialisation de données non fiables dans le code de traitement des rapports de Puppet. Un attaquant peut exécuter du code arbitraire sur le serveur Puppet en soumettant un rapport contenant un type de données riches spécialement conçus.",
-     "points": [
-      "Cette vulnérabilité affecte les clients disposant d'un certificat CA signé. Un attaquant peut ainsi prendre le contrôle du serveur Puppet.",
-      "L'exploitation se fait via une requête PUT contenant un rapport avec un type de données riches spécialement conçu.",
-      "La CISA a ajouté cette faille à son catalogue des vulnérabilités activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-12-01."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Perforce et de renforcer la vigilance face aux requêtes PUT suspectes pour prévenir toute compromission du serveur Puppet."
     }
    }
   }
