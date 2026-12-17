@@ -2,6 +2,222 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T13:15:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "lien": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T12:34:51+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Une faille critique dans les pare-feux Cisco activement exploitée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T12:30:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD. Notée 10 sur 10 sur l'échelle CVSS, cette faille permet à un…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T12:21:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T12:08:37+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "lien": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T11:53:15+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-145705"
+   ],
+   "resume": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T11:19:46+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T10:55:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "lien": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T10:54:33+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "lien": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T10:37:49+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-131524"
+   ],
+   "resume": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T10:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "lien": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T08:47:35+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T08:36:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries,…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "lien": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T08:30:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "lien": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T08:01:26+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T07:15:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T07:14:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
+   "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-17T07:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les…",
+   "archive_le": "2026-12-17T13:21:20+00:00"
+  },
+  {
    "titre": "UAE, Saudi Institutions Targeted by Hackers for Hire",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
    "source": "Dark Reading",
