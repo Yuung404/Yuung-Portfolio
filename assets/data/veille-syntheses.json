@@ -56,20 +56,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-03T19:43:55+00:00"
   },
-  "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp": {
-   "fr": {
-    "titre": "Cyberattaque Assistée par l'IA : Impact Rapide et Détectable sur un Fournisseur d'Accès Internet",
-    "bref": "Une attaque informatique, facilitée par l'intelligence artificielle, a ciblé les données des abonnés d'un fournisseur d'accès internet. L'IA a permis une progression rapide, mais a également laissé une trace détectable pour les équipes de défense.",
-    "points": [
-     "Les données des abonnés ont été compromises en sept minutes grâce à l'utilisation de l'IA.",
-     "La rapidité et l'adaptabilité de l'attaque ont généré une empreinte importante pour les équipes de sécurité.",
-     "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces assistées par l'IA."
-    ],
-    "enjeu": "Il est crucial d'améliorer la détection et la réponse aux attaques sophistiquées, notamment celles exploitant l'IA, pour protéger les données des utilisateurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:45:25+00:00"
-  },
   "kev:CVE-2026-125160": {
    "fr": {
     "titre": "CVE-2026-125160 : Vulnérabilité de Divulgation d'Erreur dans TYPO3 CMS",
@@ -1833,20 +1819,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-12T06:01:01+00:00"
   },
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité Critique dans Vite pour Déployer un Rançongiciel via Shellcode",
-    "bref": "Des attaquants exploitent une faille critique dans Vite pour déployer un C2 et exécuter du code malveillant sur des systèmes compromis. La faille permet la lecture de fichiers arbitraires et l'exécution de commandes à distance.",
-    "points": [
-     "La vulnérabilité CVE-2026-140097, notée 9.1 sur le score CVSS, est une faille d'échappement incorrecte dans Vite. Elle permet l'exécution de code à distance via des requêtes HTTP.",
-     "Les attaquants utilisent une injection de module virtuel pour dissimuler du shellcode dans des données de chimie des batteries. Ils effectuent ensuite une reconnaissance du système et testent l'accès…",
-     "Un correctif a été publié par Vite la semaine dernière. L'implant post-exploitation, Havoc Demon, communique avec un serveur C2 masqué en trafic Kubernetes."
-    ],
-    "enjeu": "La vigilance est de mise concernant l'utilisation de Vite et des serveurs de développement exposés. La mise à jour du correctif est essentielle pour réduire le risque d'exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T06:03:52+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise": {
    "fr": {
     "titre": "Transposition du NIS 2 : Accord Parlementaire Débloque la Législation Française",
@@ -2140,20 +2112,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-12T22:32:29+00:00"
-  },
-  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": {
-   "fr": {
-    "titre": "Microsoft Dévoile ShadowWraith : Une Porte Dérobée Windows Exploitant le Code C# en Mémoire",
-    "bref": "Un groupe d'espionnage russe, identifié sous le nom de Turla (Storm-2453), utilise une porte dérobée nommée ShadowWraith. Cette porte dérobée compile et exécute du code C# envoyé par l'attaquant en mémoire.",
-    "points": [
-     "Le groupe Turla (Storm-2453) cible principalement les réseaux d'Asie et du Moyen-Orient, ainsi que ceux en Ukraine.",
-     "ShadowWraith permet à l'attaquant de lancer du code C# ponctuellement ou de créer un module réutilisable en mémoire.",
-     "La porte dérobée utilise un canal de communication crypté et une configuration XML pour gérer les commandes et les serveurs."
-    ],
-    "enjeu": "Cette découverte souligne la nécessité d'une vigilance accrue face aux menaces persistantes et adaptatives, ainsi que d'une surveillance renforcée des activités suspectes sur les réseaux."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T22:33:21+00:00"
   },
   "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
    "fr": {
@@ -3275,20 +3233,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T00:27:12+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité FortiWeb : Création de Comptes Administratifs Compromis",
-    "bref": "Des attaquants exploitent une faille critique dans FortiWeb pour créer des comptes d'administrateur illégitimes, voler des configurations et accéder à des applications internes. La vulnérabilité a été découverte et corrigée par Fortinet.",
-    "points": [
-     "La faille CVE-2026-142383, d'importance critique (CVSS 9.8), permet de contourner l'authentification.",
-     "Les attaquants créent des comptes administratifs compromis, offrant un accès persistant aux systèmes FortiWeb.",
-     "Des tentatives d'exploitation observées à partir du 15 décembre, avec une première attaque réussie sur un honeypot après la publication d'un POC."
-    ],
-    "enjeu": "La vigilance est de mise face à cette exploitation active. Une mise à jour immédiate des systèmes FortiWeb est essentielle pour prévenir les accès non autorisés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:27:36+00:00"
-  },
   "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem": {
    "fr": {
     "titre": "RandReaper : Malware Destructeur Ciblant l'Écosystème Sécuritaire Israélien",
@@ -3316,20 +3260,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T00:28:15+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans les Pare-Feux Cisco ASA et FTD : Exploitation Active",
-    "bref": "Cisco signale une vulnérabilité critique de type exécution de code à distance dans ses pare-feux ASA et FTD. Cette faille est activement exploitée et permet à des attaquants non authentifiés de prendre le contrôle des appareils affectés.",
-    "points": [
-     "La vulnérabilité CVE-2026-131524, classée 10.0 sur la échelle CVSS, résulte d'une mauvaise gestion d'un tampon interne dans le serveur web VPN des pare-feux Cisco Secure Firewall Adaptive Security…",
-     "Les attaquants peuvent exploiter cette faille en envoyant des requêtes HTTP spécialement conçues. Cela peut entraîner un crash du système ou l'exécution de code arbitraire avec les droits…",
-     "Cisco a publié un correctif dans sa mise à jour de sécurité de septembre 2026, mais a révélé la vulnérabilité seulement aujourd'hui. Le FMC n'est pas affecté."
-    ],
-    "enjeu": "Il est impératif de vérifier immédiatement l'état des configurations des pare-feux ASA et FTD et d'appliquer la mise à jour de sécurité de septembre 2026 pour corriger cette faille critique et limiter le risque de compromission."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:28:46+00:00"
   },
   "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
    "fr": {
@@ -4100,6 +4030,90 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T19:24:23+00:00"
+  },
+  "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": {
+   "fr": {
+    "titre": "Analyse : Présence de Code Chinois Détectée dans Platform One de l'Armée de l'Air",
+    "bref": "Un article de Dark Reading révèle la découverte de code chinois dans Platform One, une plateforme utilisée par l'Armée de l'Air. Cette situation soulève des préoccupations concernant la sécurité des systèmes.",
+    "points": [
+     "L'incident concerne Platform One, une solution de HashiCorp. La présence de code chinois est une anomalie.",
+     "Microsoft a émis une nouvelle alerte concernant les risques liés à l'utilisation de l'intelligence artificielle.",
+     "Il n'y a pas d'informations sur des correctifs ou des mesures spécifiques prises pour remédier à cette situation."
+    ],
+    "enjeu": "Cette découverte souligne l'importance de la vigilance et des audits de sécurité, notamment concernant l'origine du code utilisé dans les systèmes critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T22:54:45+00:00"
+  },
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
+   "fr": {
+    "titre": "Menaces Cyber : Compromission Rapide de Comptes et Exploitation par l'IA",
+    "bref": "Un kit de phishing sophistiqué, ‘Hostile Harbor’, permet une prise de contrôle de comptes en 18 secondes. L'IA est utilisée pour automatiser des attaques, et des failles connues sont exploitées avec succès.",
+    "points": [
+     "Le kit ‘Hostile Harbor’ cible des comptes utilisateurs via un phishing sophistiqué, en utilisant une authentification à deux facteurs contrôlée par l'attaquant.",
+     "L'attaque se déroule en moins de 18 secondes après la première connexion, automatisant l'enregistrement d'une authentification et facilitant le business email compromise.",
+     "CERT-EU recommande de désactiver les systèmes pour contrer cette menace, soulignant l'importance de la vigilance face aux attaques basées sur des vulnérabilités existantes."
+    ],
+    "enjeu": "La rapidité d'exécution de ces attaques souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées, notamment en matière d'authentification et de détection des activités suspectes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T22:55:36+00:00"
+  },
+  "kev:CVE-2026-133146": {
+   "fr": {
+    "titre": "CVE-2026-133146 : Vulnérabilité dans Ping Identity PingAM – Accès Non Autorisé",
+    "bref": "PingAM, produit de Ping Identity, présente une vulnérabilité liée à une liste incomplète des entrées interdites. Un attaquant peut alors enregistrer un nom d'utilisateur correspondant à une identité réservée, obtenant ainsi un accès temporaire et non intentionnel à des privilèges élevés.",
+    "points": [
+     "Cette vulnérabilité affecte les déploiements auto-hébergés par défaut et non renforcés de PingAM, notamment ceux utilisant PingIDM ou ForgeOps.",
+     "Un attaquant peut exploiter cette faille pour enregistrer un nom d'utilisateur et obtenir un accès temporaire à des droits accrus.",
+     "La CISA a classé cette vulnérabilité comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines : 2026-12-20."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Ping Identity pour prévenir les accès non autorisés et sécuriser les systèmes utilisant PingAM, conformément aux directives de la CISA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T22:56:19+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data": {
+   "fr": {
+    "titre": "Violation de données chez un prestataire de Booking.com : données d'identification compromise",
+    "bref": "Booking.com a été informée d'une violation de données affectant un prestataire de vérification d'identité. Des données personnelles sensibles, notamment des informations sur les documents d'identité, ont été potentiellement compromises.",
+    "points": [
+     "Les données compromises incluent des informations provenant de documents d'identité, des images soumises lors de la vérification d'identité et les résultats de ces vérifications.",
+     "Le prestataire a pris des mesures pour contenir la violation, a mis en œuvre des mesures de sécurité supplémentaires et Booking.com suit l'enquête.",
+     "Booking.com recommande aux utilisateurs de vigilance face au phishing et au fraude, notamment en utilisant des mots de passe uniques et en vérifiant régulièrement leurs comptes."
+    ],
+    "enjeu": "Il est crucial d'être vigilant face aux tentatives de phishing et de fraude, et de renforcer la sécurité des comptes en ligne pour minimiser les risques liés à cette violation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T22:57:00+00:00"
+  },
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans Node.js 26 : Exécution de Code à Distance",
+    "bref": "Une faille dans la fonction JSON.parse() de Node.js 26 permet à un attaquant distant de provoquer un crash de l'application, sans nécessiter de connexion. L'exploitation a permis l'exécution de code sur le serveur.",
+    "points": [
+     "Cette vulnérabilité affecte les versions 26.x antérieures à 26.15.1. Elle est due à une corruption de mémoire dans le moteur V8.",
+     "L'exploitation nécessite une configuration spécifique : un endpoint qui renvoie des données, le binaire Node.js 26.15.0 et un accès direct à l'application sans proxy.",
+     "La CISA recommande de mettre à jour vers la version 26.15.1 immédiatement pour corriger cette faille critique."
+    ],
+    "enjeu": "Il est impératif de mettre à jour rapidement vers la version 26.15.1 afin de limiter le risque d'exploitation et de protéger les systèmes Node.js contre cette vulnérabilité critique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T22:57:48+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups": {
+   "fr": {
+    "titre": "Violation de Sécurité chez Redis : Accès Non Autorisé et Vol de Sauvegardes Clients",
+    "bref": "Une faille de sécurité a permis à des attaquants d'accéder aux infrastructures de développement et de publication de Redis. Cela a conduit au vol de sauvegardes de bases de données clients et à l'exploitation de tokens GitHub.",
+    "points": [
+     "Les sauvegardes de 26 bases de données Redis de niveau débutant, acquises via des services tiers, ont été compromises. L'impact est limité compte tenu de l'utilisation de Redis.",
+     "L'attaquant a exploité des tokens GitHub pour injecter des workflows malveillants dans des dépôts publics et internes, affectant notamment des projets Redis Search, RedisJSON et Redis Time Series.",
+     "La compromission de l'infrastructure de développement, des systèmes de build et des identifiants a soulevé des préoccupations concernant la sécurité de la chaîne d'approvisionnement logicielle."
+    ],
+    "enjeu": "Cette situation souligne l'importance de renforcer la sécurité des infrastructures de développement et des systèmes de build, ainsi que de surveiller attentivement les activités des identifiants et des dépôts open source."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T22:58:36+00:00"
   }
  },
  "echecs": {},

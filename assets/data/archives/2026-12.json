@@ -2,6 +2,65 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "lien": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-17T21:30:07+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI…",
+   "archive_le": "2026-12-17T22:52:22+00:00"
+  },
+  {
+   "titre": "Booking.com warns of third-party breach exposing ID verification data",
+   "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T20:19:23+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including…",
+   "archive_le": "2026-12-17T22:52:22+00:00"
+  },
+  {
+   "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T19:48:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported…",
+   "archive_le": "2026-12-17T22:52:22+00:00"
+  },
+  {
+   "titre": "Redis suffers security breach exposing customer database backups",
+   "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T19:24:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "archive_le": "2026-12-17T22:52:22+00:00"
+  },
+  {
+   "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T18:55:47+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a…",
+   "archive_le": "2026-12-17T22:52:22+00:00"
+  },
+  {
    "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
    "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
    "source": "SecurityWeek",
@@ -7732,6 +7791,16 @@
    "ia": false,
    "rancongiciel": false,
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "editeur": "Ping Identity",
+   "produit": "PingAM",
+   "nom": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "date": "2026-12-17T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
   },
   {
    "cve": "CVE-2022-32793",

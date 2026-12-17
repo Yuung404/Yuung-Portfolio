@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-17T19:05:39+00:00",
+ "genere_le": "2026-12-17T22:52:22+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 223,
-  "ia": 56,
-  "kev": 70,
+  "ia": 57,
+  "kev": 71,
   "kev_ia": 1,
-  "syntheses": 293
+  "syntheses": 294
  },
  "sources": [
   {
@@ -105,12 +105,131 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 70,
+   "nb": 71,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "lien": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-17T21:30:07+00:00",
+   "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Analyse : Présence de Code Chinois Détectée dans Platform One de l'Armée de l'Air",
+     "bref": "Un article de Dark Reading révèle la découverte de code chinois dans Platform One, une plateforme utilisée par l'Armée de l'Air. Cette situation soulève des préoccupations concernant la sécurité des systèmes.",
+     "points": [
+      "L'incident concerne Platform One, une solution de HashiCorp. La présence de code chinois est une anomalie.",
+      "Microsoft a émis une nouvelle alerte concernant les risques liés à l'utilisation de l'intelligence artificielle.",
+      "Il n'y a pas d'informations sur des correctifs ou des mesures spécifiques prises pour remédier à cette situation."
+     ],
+     "enjeu": "Cette découverte souligne l'importance de la vigilance et des audits de sécurité, notamment concernant l'origine du code utilisé dans les systèmes critiques."
+    }
+   }
+  },
+  {
+   "titre": "Booking.com warns of third-party breach exposing ID verification data",
+   "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-17T20:19:23+00:00",
+   "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données chez un prestataire de Booking.com : données d'identification compromise",
+     "bref": "Booking.com a été informée d'une violation de données affectant un prestataire de vérification d'identité. Des données personnelles sensibles, notamment des informations sur les documents d'identité, ont été potentiellement compromises.",
+     "points": [
+      "Les données compromises incluent des informations provenant de documents d'identité, des images soumises lors de la vérification d'identité et les résultats de ces vérifications.",
+      "Le prestataire a pris des mesures pour contenir la violation, a mis en œuvre des mesures de sécurité supplémentaires et Booking.com suit l'enquête.",
+      "Booking.com recommande aux utilisateurs de vigilance face au phishing et au fraude, notamment en utilisant des mots de passe uniques et en vérifiant régulièrement leurs comptes."
+     ],
+     "enjeu": "Il est crucial d'être vigilant face aux tentatives de phishing et de fraude, et de renforcer la sécurité des comptes en ligne pour minimiser les risques liés à cette violation."
+    }
+   }
+  },
+  {
+   "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-17T19:48:21+00:00",
+   "resume": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Node.js 26 : Exécution de Code à Distance",
+     "bref": "Une faille dans la fonction JSON.parse() de Node.js 26 permet à un attaquant distant de provoquer un crash de l'application, sans nécessiter de connexion. L'exploitation a permis l'exécution de code sur le serveur.",
+     "points": [
+      "Cette vulnérabilité affecte les versions 26.x antérieures à 26.15.1. Elle est due à une corruption de mémoire dans le moteur V8.",
+      "L'exploitation nécessite une configuration spécifique : un endpoint qui renvoie des données, le binaire Node.js 26.15.0 et un accès direct à l'application sans proxy.",
+      "La CISA recommande de mettre à jour vers la version 26.15.1 immédiatement pour corriger cette faille critique."
+     ],
+     "enjeu": "Il est impératif de mettre à jour rapidement vers la version 26.15.1 afin de limiter le risque d'exploitation et de protéger les systèmes Node.js contre cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "titre": "Redis suffers security breach exposing customer database backups",
+   "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-17T19:24:00+00:00",
+   "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de Sécurité chez Redis : Accès Non Autorisé et Vol de Sauvegardes Clients",
+     "bref": "Une faille de sécurité a permis à des attaquants d'accéder aux infrastructures de développement et de publication de Redis. Cela a conduit au vol de sauvegardes de bases de données clients et à l'exploitation de tokens GitHub.",
+     "points": [
+      "Les sauvegardes de 26 bases de données Redis de niveau débutant, acquises via des services tiers, ont été compromises. L'impact est limité compte tenu de l'utilisation de Redis.",
+      "L'attaquant a exploité des tokens GitHub pour injecter des workflows malveillants dans des dépôts publics et internes, affectant notamment des projets Redis Search, RedisJSON et Redis Time Series.",
+      "La compromission de l'infrastructure de développement, des systèmes de build et des identifiants a soulevé des préoccupations concernant la sécurité de la chaîne d'approvisionnement logicielle."
+     ],
+     "enjeu": "Cette situation souligne l'importance de renforcer la sécurité des infrastructures de développement et des systèmes de build, ainsi que de surveiller attentivement les activités des identifiants et des dépôts open source."
+    }
+   }
+  },
+  {
+   "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-17T18:55:47+00:00",
+   "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Menaces Cyber : Compromission Rapide de Comptes et Exploitation par l'IA",
+     "bref": "Un kit de phishing sophistiqué, ‘Hostile Harbor’, permet une prise de contrôle de comptes en 18 secondes. L'IA est utilisée pour automatiser des attaques, et des failles connues sont exploitées avec succès.",
+     "points": [
+      "Le kit ‘Hostile Harbor’ cible des comptes utilisateurs via un phishing sophistiqué, en utilisant une authentification à deux facteurs contrôlée par l'attaquant.",
+      "L'attaque se déroule en moins de 18 secondes après la première connexion, automatisant l'enregistrement d'une authentification et facilitant le business email compromise.",
+      "CERT-EU recommande de désactiver les systèmes pour contrer cette menace, soulignant l'importance de la vigilance face aux attaques basées sur des vulnérabilités existantes."
+     ],
+     "enjeu": "La rapidité d'exécution de ces attaques souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées, notamment en matière d'authentification et de détection des activités suspectes."
+    }
+   }
+  },
   {
    "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
    "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
@@ -1214,29 +1333,6 @@
    }
   },
   {
-   "titre": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-16T20:42:34+00:00",
-   "resume": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation d'une Vulnérabilité FortiWeb : Création de Comptes Administratifs Compromis",
-     "bref": "Des attaquants exploitent une faille critique dans FortiWeb pour créer des comptes d'administrateur illégitimes, voler des configurations et accéder à des applications internes. La vulnérabilité a été découverte et corrigée par Fortinet.",
-     "points": [
-      "La faille CVE-2026-142383, d'importance critique (CVSS 9.8), permet de contourner l'authentification.",
-      "Les attaquants créent des comptes administratifs compromis, offrant un accès persistant aux systèmes FortiWeb.",
-      "Des tentatives d'exploitation observées à partir du 15 décembre, avec une première attaque réussie sur un honeypot après la publication d'un POC."
-     ],
-     "enjeu": "La vigilance est de mise face à cette exploitation active. Une mise à jour immédiate des systèmes FortiWeb est essentielle pour prévenir les accès non autorisés."
-    }
-   }
-  },
-  {
    "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
    "source": "Dark Reading",
@@ -1283,29 +1379,6 @@
       "L'exploitation nécessite une présence préalable de l'utilisateur sur le système, et est particulièrement critique dans des environnements partagés ou avec des conteneurs."
      ],
      "enjeu": "Cette vulnérabilité souligne l'importance de la vigilance et des correctifs de sécurité, notamment dans les environnements où des utilisateurs non privilégiés peuvent exécuter du code, et nécessite une vérification des configurations kTLS."
-    }
-   }
-  },
-  {
-   "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-16T19:04:36+00:00",
-   "resume": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans les Pare-Feux Cisco ASA et FTD : Exploitation Active",
-     "bref": "Cisco signale une vulnérabilité critique de type exécution de code à distance dans ses pare-feux ASA et FTD. Cette faille est activement exploitée et permet à des attaquants non authentifiés de prendre le contrôle des appareils affectés.",
-     "points": [
-      "La vulnérabilité CVE-2026-131524, classée 10.0 sur la échelle CVSS, résulte d'une mauvaise gestion d'un tampon interne dans le serveur web VPN des pare-feux Cisco Secure Firewall Adaptive Security…",
-      "Les attaquants peuvent exploiter cette faille en envoyant des requêtes HTTP spécialement conçues. Cela peut entraîner un crash du système ou l'exécution de code arbitraire avec les droits…",
-      "Cisco a publié un correctif dans sa mise à jour de sécurité de septembre 2026, mais a révélé la vulnérabilité seulement aujourd'hui. Le FMC n'est pas affecté."
-     ],
-     "enjeu": "Il est impératif de vérifier immédiatement l'état des configurations des pare-feux ASA et FTD et d'appliquer la mise à jour de sécurité de septembre 2026 pour corriger cette faille critique et limiter le risque de compromission."
     }
    }
   },
@@ -2828,29 +2901,6 @@
    }
   },
   {
-   "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-12T09:44:28+00:00",
-   "resume": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Microsoft Dévoile ShadowWraith : Une Porte Dérobée Windows Exploitant le Code C# en Mémoire",
-     "bref": "Un groupe d'espionnage russe, identifié sous le nom de Turla (Storm-2453), utilise une porte dérobée nommée ShadowWraith. Cette porte dérobée compile et exécute du code C# envoyé par l'attaquant en mémoire.",
-     "points": [
-      "Le groupe Turla (Storm-2453) cible principalement les réseaux d'Asie et du Moyen-Orient, ainsi que ceux en Ukraine.",
-      "ShadowWraith permet à l'attaquant de lancer du code C# ponctuellement ou de créer un module réutilisable en mémoire.",
-      "La porte dérobée utilise un canal de communication crypté et une configuration XML pour gérer les commandes et les serveurs."
-     ],
-     "enjeu": "Cette découverte souligne la nécessité d'une vigilance accrue face aux menaces persistantes et adaptatives, ainsi que d'une surveillance renforcée des activités suspectes sur les réseaux."
-    }
-   }
-  },
-  {
    "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
    "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
    "source": "Dark Reading",
@@ -2916,33 +2966,6 @@
       "L'action de GitHub ne résout pas tous les problèmes de sécurité des workflows."
      ],
      "enjeu": "Il est crucial de maintenir une vigilance constante et d'identifier et de corriger toutes les vulnérabilités, malgré les efforts de GitHub."
-    }
-   }
-  },
-  {
-   "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-11T16:41:37+00:00",
-   "resume": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-140097"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation d'une Vulnérabilité Critique dans Vite pour Déployer un Rançongiciel via Shellcode",
-     "bref": "Des attaquants exploitent une faille critique dans Vite pour déployer un C2 et exécuter du code malveillant sur des systèmes compromis. La faille permet la lecture de fichiers arbitraires et l'exécution de commandes à distance.",
-     "points": [
-      "La vulnérabilité CVE-2026-140097, notée 9.1 sur le score CVSS, est une faille d'échappement incorrecte dans Vite. Elle permet l'exécution de code à distance via des requêtes HTTP.",
-      "Les attaquants utilisent une injection de module virtuel pour dissimuler du shellcode dans des données de chimie des batteries. Ils effectuent ensuite une reconnaissance du système et testent l'accès…",
-      "Un correctif a été publié par Vite la semaine dernière. L'implant post-exploitation, Havoc Demon, communique avec un serveur C2 masqué en trafic Kubernetes."
-     ],
-     "enjeu": "La vigilance est de mise concernant l'utilisation de Vite et des serveurs de développement exposés. La mise à jour du correctif est essentielle pour réduire le risque d'exploitation."
     }
    }
   },
@@ -5291,31 +5314,6 @@
    }
   },
   {
-   "titre": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "lien": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-02T20:53:15+00:00",
-   "resume": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaque Assistée par l'IA : Impact Rapide et Détectable sur un Fournisseur d'Accès Internet",
-     "bref": "Une attaque informatique, facilitée par l'intelligence artificielle, a ciblé les données des abonnés d'un fournisseur d'accès internet. L'IA a permis une progression rapide, mais a également laissé une trace détectable pour les équipes de défense.",
-     "points": [
-      "Les données des abonnés ont été compromises en sept minutes grâce à l'utilisation de l'IA.",
-      "La rapidité et l'adaptabilité de l'attaque ont généré une empreinte importante pour les équipes de sécurité.",
-      "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces assistées par l'IA."
-     ],
-     "enjeu": "Il est crucial d'améliorer la détection et la réponse aux attaques sophistiquées, notamment celles exploitant l'IA, pour protéger les données des utilisateurs."
-    }
-   }
-  },
-  {
    "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
    "source": "CERT-FR — Alertes",
@@ -5565,6 +5563,30 @@
       "La date limite de correction pour les agences fédérales américaines est fixée au 2026-12-20."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Drupal pour réduire le risque d'exploitation de cette vulnérabilité activement exploitée."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "editeur": "Ping Identity",
+   "produit": "PingAM",
+   "nom": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "date": "2026-12-17T00:00:00+00:00",
+   "echeance": "2026-12-20",
+   "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-133146 : Vulnérabilité dans Ping Identity PingAM – Accès Non Autorisé",
+     "bref": "PingAM, produit de Ping Identity, présente une vulnérabilité liée à une liste incomplète des entrées interdites. Un attaquant peut alors enregistrer un nom d'utilisateur correspondant à une identité réservée, obtenant ainsi un accès temporaire et non intentionnel à des privilèges élevés.",
+     "points": [
+      "Cette vulnérabilité affecte les déploiements auto-hébergés par défaut et non renforcés de PingAM, notamment ceux utilisant PingIDM ou ForgeOps.",
+      "Un attaquant peut exploiter cette faille pour enregistrer un nom d'utilisateur et obtenir un accès temporaire à des droits accrus.",
+      "La CISA a classé cette vulnérabilité comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines : 2026-12-20."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Ping Identity pour prévenir les accès non autorisés et sécuriser les systèmes utilisant PingAM, conformément aux directives de la CISA."
     }
    }
   },
