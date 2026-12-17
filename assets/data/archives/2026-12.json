@@ -2,6 +2,56 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-17T06:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "archive_le": "2026-12-17T06:10:36+00:00"
+  },
+  {
+   "titre": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "lien": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-17T05:31:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion…",
+   "archive_le": "2026-12-17T06:10:36+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T05:16:22+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-142383"
+   ],
+   "resume": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8),…",
+   "archive_le": "2026-12-17T06:10:36+00:00"
+  },
+  {
+   "titre": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "lien": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-17T01:34:34+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the…",
+   "archive_le": "2026-12-17T06:10:36+00:00"
+  },
+  {
    "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
    "source": "BleepingComputer",
@@ -7418,6 +7468,16 @@
    "ia": false,
    "rancongiciel": false,
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "editeur": "Microsoft",
+   "produit": "Windows",
+   "nom": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "date": "2026-12-16T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
   },
   {
    "cve": "CVE-2026-142119",

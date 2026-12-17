@@ -1,19 +1,5 @@
 {
  "fiches": {
-  "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands": {
-   "fr": {
-    "titre": "Vulnérabilité Artex : Sites Web Transformés en Plateformes d'Attaque",
-    "bref": "Une faille d'injection de prompt dans l'outil de test de pénétration Artex permet l'exécution de commandes shell via des instructions malveillantes sur un site web. Cela transforme le site en plateforme d'attaque.",
-    "points": [
-     "Cette faille affecte les sites web utilisant l'outil Artex.",
-     "Un attaquant peut exécuter des commandes shell sur le serveur hébergeant le site web.",
-     "Il n'existe pas de correctif immédiat connu pour cette vulnérabilité."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la vigilance et des contrôles de sécurité rigoureux lors de l'utilisation d'outils d'analyse de sécurité, notamment ceux basés sur l'IA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-02T16:02:37+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude": {
    "fr": {
     "titre": "Cryptographie Post-Quantique : Anthropic Identifie des Faiblesses Potentielles dans des Standards NIST",
@@ -1553,20 +1539,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-10T23:01:38+00:00"
   },
-  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans la Bibliothèque JSON Python ‘orjson’ : Exécution de Code Arbitraire",
-    "bref": "Une bibliothèque JSON Python, ‘orjson’, présente des failles de sécurité non corrigées permettant à un attaquant d’exécuter son propre code et de modifier les données lues par les applications. Les chercheurs recommandent de migrer vers une autre bibliothèque.",
-    "points": [
-     "Les applications utilisant ‘orjson’ versions 2.0.10 à 3.13.0 sont affectées. La vulnérabilité exploite une cache faible et un hash défaillant.",
-     "L’attaquant contrôle le nom d’un champ dans un token JWT valide. Cela peut conduire à la lecture d’un token administrateur.",
-     "Des débordements de tampon sur la pile et des lectures après libération peuvent entraîner des plantages, des fuites de données et l’exécution de code arbitraire."
-    ],
-    "enjeu": "La situation est critique et nécessite une vigilance accrue. Il est impératif de migrer vers une alternative à ‘orjson’ afin de limiter le risque d’exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T23:02:21+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5": {
    "fr": {
     "titre": "Modèle Ouvert Kimi K3.1 Pro : Performances Émergentes Face aux Attaques Ciblant des Réseaux d'Entreprise",
@@ -2925,20 +2897,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-16T07:02:46+00:00"
   },
-  "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round": {
-   "fr": {
-    "titre": "Risques liés à l'adoption de l'IA ouverte : une nouvelle menace à évaluer",
-    "bref": "Une entreprise, Doppel Hits, a levé 150 millions de dollars dans une nouvelle série de financement. L'article souligne les risques liés à l'adoption de l'IA ouverte, notamment en matière de sécurité et de gestion des risques.",
-    "points": [
-     "L'adoption de l'IA ouverte est motivée par des facteurs tels que les coûts réduits et le contrôle accru des données. Cependant, elle présente des risques non adressés.",
-     "Des lacunes en matière de télémétrie, de contrôles non testés et de priorités axées sur l'actualité peuvent induire en erreur les équipes de sécurité.",
-     "Il est crucial de mettre en place des garde-fous appropriés pour éviter que les gains de productivité ne soient dépassés par les risques liés à l'autonomie."
-    ],
-    "enjeu": "La vigilance est de mise pour anticiper et atténuer les risques liés à l'utilisation de l'IA ouverte, en particulier en termes de sécurité et de conformité."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T07:04:19+00:00"
-  },
   "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
    "fr": {
     "titre": "iOS 27.3 : Bug iCloud Private Relay Réintroduit, Fuite d'Adresses IP",
@@ -2980,20 +2938,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-16T07:06:05+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed": {
-   "fr": {
-    "titre": "Violation de la passerelle de paiement Redsys : 500 000 cartes bancaires potentiellement compromises",
-    "bref": "Un attaquant a compromis une partie de la passerelle de paiement Redsys, exposant potentiellement les données de 500 000 cartes bancaires. L'incident a été neutralisé et Redsys a renforcé ses systèmes de surveillance.",
-    "points": [
-     "La violation concernait une partie de la passerelle de paiement Redsys, utilisée par 1,6 million de commerçants et traitant environ 21,5 milliards de transactions annuellement.",
-     "L'attaque a affecté les acheteurs ayant manuellement saisi les détails de leurs cartes bancaires, sans impact sur les paiements en magasin, via des terminaux ou les systèmes de transfert Bizum.",
-     "Bien que l'incident ait été neutralisé, Redsys travaille avec les institutions financières et les autorités compétentes pour évaluer l'impact et prévenir toute fraude."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité renforcées dans les systèmes de traitement des paiements, notamment pour protéger les données sensibles des clients."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T07:06:51+00:00"
   },
   "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers": {
    "fr": {
@@ -4044,6 +3988,76 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T00:32:51+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave": {
+   "fr": {
+    "titre": "Attaque Ciblant le DOJ : Exploitation d'une Vulnérabilité IIS par l'IA",
+    "bref": "Le Département Justice des États-Unis est en train d'enquêter sur une violation de données suite à une attaque informatique menée par l'IA. Les attaquants ont exploité la vulnérabilité NemesIIS dans Microsoft IIS, permettant l'exécution de code sur des serveurs.",
+    "points": [
+     "La vulnérabilité CVE-2026-142748 a été exploitée par des attaquants utilisant un framework de test de pénétration basé sur l'IA (ARTEX).",
+     "Les logs des attaquants ont révélé l'accès à des bases de données contenant des informations sur les employés du DOJ, notamment des numéros de téléphone et communications textuelles.",
+     "Le système compromis, déjà en cours de décommissionnement, a été mis hors service et l'enquête est en cours."
+    ],
+    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces informatiques, notamment celles exploitant l'IA, et la rapidité de mise en œuvre des correctifs de sécurité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T06:12:44+00:00"
+  },
+  "kev:CVE-2026-145705": {
+   "fr": {
+    "titre": "CVE-2026-145705 : Vulnérabilité de Lecture Hors Limites dans Windows HTTP.sys",
+    "bref": "Une vulnérabilité de lecture hors limites dans HTTP.sys de Windows permet à un attaquant non authentifié d'accéder à des données mémoire sensibles via des requêtes HTTP spécialement conçues. Cette vulnérabilité a été identifiée par CISA.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Windows.",
+     "Un attaquant non authentifié peut accéder à des données mémoire sensibles.",
+     "La correction est exigée pour les agences fédérales américaines avant le 19 décembre 2026."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Microsoft pour atténuer le risque d'accès non autorisé à des données sensibles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T06:13:17+00:00"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire": {
+   "fr": {
+    "titre": "Cibles des Institutions Émiriennes : Activités de Cyber-Espionnage",
+    "bref": "Un groupe de cybermenaces anonyme cible des institutions des Émirats Arabes Unis et de l'Arabie Saoudite. Il collecte des informations sur les politiques et stratégies d'investissement de ces pays.",
+    "points": [
+     "Les institutions des Émirats Arabes Unis et de l'Arabie Saoudite sont les cibles de cette activité.",
+     "Le groupe de cybermenaces collecte des données relatives aux politiques et aux stratégies d'investissement.",
+     "L'identité des clients et des motivations de cette opération restent inconnues."
+    ],
+    "enjeu": "Cette opération souligne la nécessité d'une vigilance accrue concernant les cyberattaques et la protection des informations sensibles des institutions gouvernementales."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T06:13:46+00:00"
+  },
+  "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation": {
+   "fr": {
+    "titre": "Irregular : Une Escroquerie Financière Ciblant les Entreprises à 200 Millions de Dollars",
+    "bref": "Une escroquerie impliquant des comptes bancaires frauduleux a entraîné une perte de 200 millions de dollars pour une entreprise, évaluant à 1,5 milliard de dollars. Cette affaire souligne les risques liés à la gestion des finances et à la sécurité des systèmes.",
+    "points": [
+     "L'entreprise victime a subi une perte financière importante due à des comptes bancaires compromis.",
+     "L'évaluation de l'entreprise est de 1,5 milliard de dollars, indiquant une activité significative.",
+     "Cette situation met en lumière l'importance de la vigilance et des contrôles internes pour prévenir les fraudes financières."
+    ],
+    "enjeu": "Il est crucial de renforcer les mesures de sécurité financière et de mettre en place des contrôles robustes pour minimiser les risques de fraude et protéger les actifs de l'entreprise."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T06:14:33+00:00"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+   "fr": {
+    "titre": "Exploitation Active d'une Vulnérabilité Critique dans FortiWeb : Backdoors Installés",
+    "bref": "Une faille critique dans FortiWeb (CVE-2026-142383) est activement exploitée. Un attaquant a utilisé cette faille pour installer des comptes d'administrateur avec des portes dérobées, même après l'application des correctifs.",
+    "points": [
+     "Les systèmes FortiWeb sont affectés, notamment les versions non corrigées. L'attaquant a contourné l'authentification pour exécuter des commandes en tant qu'administrateur.",
+     "L'exploitation a permis au attaquant de voler la configuration du dispositif, récupérer les mots de passe et accéder à une application interne.",
+     "La CISA a ajouté cette vulnérabilité à sa liste des vulnérabilités exploitées, soulignant la nécessité d'une vigilance accrue."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Fortinet et de renforcer la surveillance des accès administratifs pour prévenir toute intrusion."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-17T06:15:26+00:00"
   }
  },
  "echecs": {},
