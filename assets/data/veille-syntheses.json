@@ -1175,34 +1175,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-10T05:54:56+00:00"
   },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705": {
-   "fr": {
-    "titre": "Vulnérabilités Multiples dans Node.js – Avis de Sécurité CERT-FR",
-    "bref": "Plusieurs failles de sécurité ont été identifiées dans Node.js. Ces vulnérabilités peuvent entraîner un déni de service, une violation de la confidentialité des données et le contournement des contrôles de sécurité.",
-    "points": [
-     "Les applications Node.js sont affectées. Un attaquant peut provoquer un déni de service à distance.",
-     "La confidentialité des données est compromise. Il est possible de contourner les politiques de sécurité.",
-     "L'éditeur recommande l'application des correctifs disponibles dans le bulletin de sécurité de décembre 2026."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par l'éditeur pour minimiser les risques associés à ces vulnérabilités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T06:01:05+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706": {
-   "fr": {
-    "titre": "Vulnérabilité dans les produits Belden – Exécution de Code Arbitraire à Distance",
-    "bref": "Une vulnérabilité a été identifiée dans les produits Belden, permettant à un attaquant d'exécuter du code arbitraire à distance. Un correctif est disponible auprès de l'éditeur.",
-    "points": [
-     "Cette vulnérabilité affecte les produits Belden. Un attaquant peut exploiter cette faille pour lancer du code malveillant.",
-     "Le bulletin de sécurité Belden PSIRT-12-Java4Shell fournit les instructions pour l'application du correctif.",
-     "L'ANSSI recommande d'appliquer immédiatement le correctif publié par Belden."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par Belden pour éviter une exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T06:01:35+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707": {
    "fr": {
     "titre": "Vulnérabilités Multiples dans Curl – Correctifs Obligatoires",
@@ -1959,20 +1931,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-12T06:15:47+00:00"
   },
-  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
-   "fr": {
-    "titre": "Attaque NemesIIS : L'IA ARTEX Recherche des Clés Machine Après Correction",
-    "bref": "Des attaquants ont utilisé l'IA ARTEX pour rechercher des clés machine et identifiants de base de données sur des serveurs compromis via la vulnérabilité NemesIIS. Cette recherche a eu lieu après la publication du correctif par Microsoft.",
-    "points": [
-     "La vulnérabilité NemesIIS (CVE-2026-142748) permet l'exécution de code avec les permissions de l'application ASP.NET classique. Elle affecte les serveurs Exchange, SharePoint et applications tierces…",
-     "L'IA ARTEX, un framework offensif agentique, a été utilisée pour explorer les configurations des serveurs à la recherche de paramètres machineKey et d'informations sensibles.",
-     "Le correctif publié par Microsoft ne suffit pas à supprimer l'accès obtenu par les attaquants. Il est impératif de remplacer les clés machine suspectes."
-    ],
-    "enjeu": "La vigilance est de mise. Le remplacement des clés machine est essentiel, combiné à l'installation des correctifs Microsoft, pour limiter les risques liés à cette vulnérabilité exploitée par l'IA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T22:28:14+00:00"
-  },
   "kev:CVE-2026-140097": {
    "fr": {
     "titre": "CVE-2026-140097 — Vite Vite : Vulnérabilité d'Encodage Incorrecte",
@@ -1986,48 +1944,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-12T22:29:52+00:00"
-  },
-  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": {
-   "fr": {
-    "titre": "Vulnérabilité Ledger : Risque de Compromission des Clés Privées dans Plusieurs Applications Crypto",
-    "bref": "Une faille logicielle dans les appareils Ledger permet à un attaquant de déduire une clé privée après plusieurs transactions. Les utilisateurs des applications concernées doivent transférer leurs fonds pour limiter le risque.",
-    "points": [
-     "Les applications Taproot Bitcoin (versions antérieures à 2.6.0) et 7 autres applications compatibles avec les appareils Ledger sont affectées.",
-     "La vulnérabilité touche les comptes Taproot utilisant l'adresse commençant par 'bc1p' et ayant envoyé des fonds.",
-     "Les phrases de récupération des utilisateurs restent indemnes. Ledger recommande de mettre à jour les applications et de transférer les fonds vers des comptes Native SegWit (bc1q)."
-    ],
-    "enjeu": "Il est crucial de mettre à jour immédiatement les applications Ledger et de transférer les fonds vers des comptes non affectés pour minimiser le risque de perte de fonds suite à cette faille."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T22:31:36+00:00"
-  },
-  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
-   "fr": {
-    "titre": "Violation de la Sécurité Affectant HCP Terraform : Impact sur les Clients",
-    "bref": "Une violation de la sécurité de HCP Terraform, service hébergé par HashiCorp, a touché une partie de ses clients. Le service est toujours hors service suite à un accès non autorisé, et des mesures de sécurité sont prises pour le restaurer.",
-    "points": [
-     "Les clients utilisant HCP Terraform ont été affectés par la violation. Le service contient des données sensibles comme des fichiers d'état Terraform, des variables et des tokens.",
-     "HashiCorp a suspendu le service pour contenir l'activité non autorisée et renforce les mesures de sécurité avant sa remise en service.",
-     "Les versions auto-gérées de Vault, Terraform, Packer, Boundary, Consul et Nomad ne sont pas affectées par l'accès non autorisé."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue et de mettre en œuvre des pratiques de sécurité robustes, notamment en vérifiant l'intégrité des logiciels et en protégeant les données sensibles, compte tenu de la sensibilité des données stockées par HCP…"
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T22:32:29+00:00"
-  },
-  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
-   "fr": {
-    "titre": "Campagne de Phishing Sliver : Attaquants Chinois Exploitant les Dénaissances sur les Inondations au Népal-Tibet",
-    "bref": "Un groupe cyberespionnage, identifié comme StormBamboo, cible des organisations tibétaines avec une attaque de phishing utilisant des fausses alertes concernant les inondations au Népal-Tibet. L'objectif est de déployer l'implémentation Sliver.",
-    "points": [
-     "Les cibles sont principalement des organisations tibétaines et népalaises, mais aussi des entités internationales. L'attaque utilise des emails frauduleux pour inciter à l'ouverture de liens…",
-     "Le groupe StormBamboo utilise des comptes email compromis, comme celui du gouvernement provincial de Bagmati au Népal, et des sites web légitimes pour diffuser le logiciel malveillant.",
-     "Le logiciel malveillant déployé est l'implémentation Sliver, téléchargée depuis blog.tibetanmonasteries[.]com après l'extraction d'un fichier TAR.GZ."
-    ],
-    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux campagnes de phishing, notamment celles exploitant des événements récents pour gagner en crédibilité. Une action immédiate est requise pour mettre en œuvre les correctifs et renforcer la…"
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-13T10:04:36+00:00"
   },
   "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
    "fr": {
@@ -2112,20 +2028,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-14T17:41:56+00:00"
-  },
-  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité Vite : Installation de Porte Dérobée Ciblant les Outils de Codage IA",
-    "bref": "Des acteurs malveillants exploitent une faille de sécurité corrigée dans Vite pour installer un implant conçu pour voler des identifiants et des jetons associés à des outils de codage IA tels que Claude Code, Codex et Gemini CLI. L'exploitation utilise la CVE-2026-140097.",
-    "points": [
-     "Les serveurs de développement Vite accessibles sur le réseau sont ciblés. L'exploitation nécessite l'option `--host` ou `server.host`.",
-     "L'implant se cache à l'intérieur du serveur de développement, sur le chemin `/_sw_rpc`, et cible les identifiants des outils de codage IA (Claude Code, Codex, Antigravity, Gemini CLI).",
-     "L'attaque permet une escalade de privilèges, potentiellement jusqu'à l'accès root, en utilisant le socket Docker ou en modifiant la configuration sudo."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs pour Vite et de renforcer la vigilance face aux tentatives d'exploitation de failles de sécurité dans les environnements de développement."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:42:22+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures": {
    "fr": {
@@ -2252,20 +2154,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-14T17:50:21+00:00"
-  },
-  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
-   "fr": {
-    "titre": "Mitel : Mise à Jour du Script de Renforcement pour Réduire l'Exposition aux Exploitations",
-    "bref": "Mitel a publié une version mise à jour de son script de renforcement pour aider ses clients à limiter leur vulnérabilité suite à l'exploitation active de failles de sécurité dans MiCollab et MiVoice Business Solution Virtual Instance. L'entreprise recommande l'application immédiate de ces mesures.",
-    "points": [
-     "Les systèmes MiCollab et MiVB SVI, notamment ceux accessibles depuis des réseaux non fiables, sont concernés.",
-     "Mitel a publié un script de renforcement pour MiCollab v10.3 et R2.1.0.9 afin de réduire l'exposition aux attaques.",
-     "La CISA a ajouté ces failles (CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324) à son catalogue de vulnérabilités exploitées."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement les mesures de mitigation recommandées par Mitel et la CISA pour limiter l'impact potentiel de ces failles exploitées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:51:34+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension": {
    "fr": {
@@ -2561,20 +2449,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-16T18:05:49+00:00"
   },
-  "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion": {
-   "fr": {
-    "titre": "Cyera : Financement de 1 Milliard et Valorisation à 20 Milliards",
-    "bref": "Cyera a levé 1 milliard de dollars, ce qui a entraîné une augmentation de sa valorisation à 20 milliards de dollars. Cet événement souligne l'intérêt croissant pour les solutions de sécurité axées sur l'analyse du comportement.",
-    "points": [
-     "L'investissement de 1 milliard de dollars concerne Cyera, une entreprise spécialisée dans l'analyse du comportement des utilisateurs. Cette valorisation à 20 milliards de dollars témoigne de la…",
-     "Les discussions autour de la sécurité mettent en avant l'importance de la collecte de données (telemetry), des contrôles testés et une évaluation précise des risques pour éviter les fausses…",
-     "L'adoption croissante de l'IA ouverte soulève des préoccupations concernant les risques associés, nécessitant une attention particulière des organisations."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces et d'investir dans des solutions de sécurité robustes, tout en tenant compte des risques liés à l'utilisation de nouvelles technologies comme l'IA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T18:06:50+00:00"
-  },
   "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots": {
    "fr": {
     "titre": "IBM Accélère la Transition vers la Cryptographie Post-Quantique Face aux Nouvelles Menaces",
@@ -2700,20 +2574,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-16T18:19:04+00:00"
-  },
-  "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu": {
-   "fr": {
-    "titre": "Oracle corrige 797 vulnérabilités avec le CSPU de décembre 2026",
-    "bref": "Oracle a publié un correctif pour 797 vulnérabilités. Ce correctif, lié au CSPU (Common Software Protection Update) de décembre 2026, vise à renforcer la sécurité de ses produits.",
-    "points": [
-     "Les vulnérabilités concernent les produits Oracle. Elles nécessitent l'application du correctif CSPU de décembre 2026.",
-     "L'objectif principal est de prévenir les risques liés aux attaques ciblant les systèmes Oracle.",
-     "La mise en œuvre de ce correctif est essentielle pour maintenir la sécurité des infrastructures et des données."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement ce correctif pour minimiser l'exposition aux risques potentiels et assurer la continuité des activités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T18:19:47+00:00"
   },
   "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": {
    "fr": {
@@ -3106,34 +2966,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T00:26:23+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details": {
-   "fr": {
-    "titre": "Violation de données chez Hostelworld : Informations de réservation compromises",
-    "bref": "Hostelworld a subi une violation de données suite à l'exploitation d'une vulnérabilité dans ses systèmes informatiques. Des informations relatives aux réservations des clients et à leurs coordonnées ont été compromises. La situation a été rapidement maîtrisée.",
-    "points": [
-     "Les données compromises concernent principalement les informations relatives aux réservations des clients, sans impact sur les mots de passe, les photos de profil, les données d'activité ou les…",
-     "L'attaque a débuté le 10 décembre et s'est manifestée par des tentatives de phishing via des messages WhatsApp demandant des informations de réservation et des données de paiement.",
-     "Hostelworld a pris des mesures correctives, notamment la résolution de la vulnérabilité, la notification des clients et le signalement à l'autorité de protection des données irlandaise."
-    ],
-    "enjeu": "Cette violation souligne l'importance de la vigilance des utilisateurs face aux tentatives de phishing et nécessite une surveillance accrue des systèmes et des données sensibles par les entreprises."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:26:48+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident": {
-   "fr": {
-    "titre": "Incident de Sécurité : Service de Réservation Resy Hors Service",
-    "bref": "Resy, service de réservation de restaurants, a subi une panne de plus de sept heures suite à une activité suspecte détectée sur ses systèmes. L'entreprise a pris des mesures pour protéger ses clients et a temporairement mis ses services hors ligne.",
-    "points": [
-     "L'incident a affecté l'application Resy, le site web resy.com et le logiciel ResyOS utilisé par les restaurants partenaires.",
-     "La cause de l'incident est une activité suspecte détectée le 16 décembre, sans explication précise à ce jour.",
-     "Tock, un service de réservation concurrent, est resté opérationnel, tandis que Resy a mis en place des correctifs temporaires et continue d'enquêter."
-    ],
-    "enjeu": "Cette interruption souligne l'importance de la vigilance et des mesures de sécurité robustes pour les entreprises reliant des services en ligne, notamment en matière de protection des données et de continuité des opérations."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:27:12+00:00"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem": {
    "fr": {
@@ -4030,6 +3862,174 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-18T02:29:52+00:00"
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
+   "fr": {
+    "titre": "Exploitation d'une Vulnérabilité Critique dans la Plateforme IA ServiceNow Permet l'Exécution de Code Arbitraire",
+    "bref": "Une faille de sécurité critique dans la plateforme IA de ServiceNow a été exploitée. Elle permet à un utilisateur non authentifié d'exécuter du code arbitraire sur une instance affectée.",
+    "points": [
+     "La vulnérabilité CVE-2026-138442 (score CVSS : 9.3) est une fuite de sandbox. Elle permet de contourner les restrictions de sandbox des scripts.",
+     "ServiceNow a déployé des correctifs pour les instances hébergées et a fourni les mises à jour à ses partenaires et clients auto-hébergés.",
+     "Les clients sont invités à appliquer rapidement les mises à jour ou à passer à une version corrigée afin de limiter les risques."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par ServiceNow pour prévenir l'exploitation de cette vulnérabilité critique et protéger les systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:49:35+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans les Appareils SonicWall SMA1000 : Exploitation Suspectée",
+    "bref": "SonicWall a alerté ses clients concernant une faille critique CVE-2026-102255 dans la console de gestion de ses appareils SMA 1000 Series. Cette faille permet à des attaquants sans privilèges de prendre le contrôle du système d'exploitation.",
+    "points": [
+     "Les appareils SMA 1000 Series (6210, 7210, 8200v) sont ciblés. L'exploitation permet un accès non autorisé au système d'exploitation.",
+     "SonicWall recommande immédiatement la mise à jour vers la version 12.4.3-04052 (platform-hotfix) et les versions de firmware supérieures. La restriction de l'accès à la console de gestion est…",
+     "Shadowserver suit près de 400 appareils SMA1000 exposés. Les organisations utilisant ces appareils, notamment les administrations publiques et les fournisseurs de services, doivent être…"
+    ],
+    "enjeu": "Il est crucial de mettre en œuvre les correctifs de sécurité et de renforcer la sécurité des interfaces de gestion pour prévenir les accès non autorisés et les potentielles intrusions."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:50:36+00:00"
+  },
+  "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november": {
+   "fr": {
+    "titre": "Barracuda Signale une Troisième Vulnérabilité Exploitable dans ESG",
+    "bref": "Barracuda a alerté sur une troisième vulnérabilité exploitée dans le produit ESG de son fabricant. Cette vulnérabilité constitue une menace pour les systèmes protégés par ce logiciel.",
+    "points": [
+     "La vulnérabilité affecte le produit ESG de Barracuda. Elle a été exploitée à plusieurs reprises depuis novembre.",
+     "Les organisations utilisant ESG doivent examiner leur posture de sécurité et envisager des mesures correctives.",
+     "La vigilance est de mise face aux attaques ciblant les systèmes protégés par ESG, en particulier concernant les cyberattaques et les perturbations des opérations."
+    ],
+    "enjeu": "Il est crucial de mettre en œuvre des correctifs et de renforcer la surveillance des systèmes ESG pour minimiser les risques d'exploitation et assurer la continuité des activités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:51:16+00:00"
+  },
+  "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks": {
+   "fr": {
+    "titre": "SonicWall Corrige une Vulnérabilité dans SMA 1000 Suite à des Attaques Suspectées",
+    "bref": "SonicWall a publié un correctif pour une faille de sécurité dans son produit SMA 1000. Cette correction est due à des attaques qui ont été détectées.",
+    "points": [
+     "La faille affecte les systèmes SMA 1000 de SonicWall. Des attaques ont été suspectées avant la publication du correctif.",
+     "Le correctif vise à renforcer la sécurité des systèmes concernés. Il est essentiel de l'appliquer rapidement.",
+     "Les utilisateurs doivent rester vigilants et surveiller les activités suspectes sur leurs réseaux."
+    ],
+    "enjeu": "Il est crucial d'appliquer ce correctif immédiatement pour minimiser le risque d'exploitation de cette vulnérabilité par des attaquants."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:51:54+00:00"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
+   "fr": {
+    "titre": "CISA Signale 21 Vulnérabilités Actives d'Exploitation : PingAM, Barracuda ESG, Drupal",
+    "bref": "CISA a ajouté trois vulnérabilités critiques à son catalogue de vulnérabilités exploitées activement. Ces failles affectent PingAM, Barracuda ESG et Drupal Core, et sont actuellement utilisées par des attaquants.",
+    "points": [
+     "Les vulnérabilités CVE-2026-133146 (PingAM) et CVE-2026-151754 (Barracuda ESG) permettent un accès non autorisé et l'exécution de commandes système, respectivement.",
+     "CISA a retiré CVE-2026-80325 et CVE-2026-80326 (PingIDM) du catalogue après évaluation de l'activité d'exploitation.",
+     "Barracuda confirme l'exploitation de CVE-2026-151754, nécessitant un accès via l'interface web et pouvant mener à l'obtention de privilèges root."
+    ],
+    "enjeu": "Il est impératif de mettre en œuvre des correctifs de sécurité et de renforcer la vigilance face à ces menaces actives, en particulier pour les systèmes utilisant les produits concernés."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:52:57+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview": {
+   "fr": {
+    "titre": "Violation de données 1Password : une attaque via un faux entretien de recrutement",
+    "bref": "Un attaquant a compromis une machine personnelle d'un développeur 1Password en simulant un entretien d'embauche. L'attaquant a ensuite utilisé ce point d'entrée pour accéder aux systèmes 1Password et voler des données clients.",
+    "points": [
+     "Les données volées comprennent les noms et adresses e-mail des clients, ainsi que des identifiants de compte et des tokens de récupération.",
+     "L'attaquant a initialement compromis un compte GitHub de 1Password via un faux entretien de recrutement, puis a utilisé un accès SSH pour accéder au système du développeur.",
+     "La solution a été déployée via un pipeline CI/CD mis en valeur par des règles de protection de tag mal configurées."
+    ],
+    "enjeu": "Cette attaque souligne l'importance de la vigilance face aux tentatives de phishing et des contrôles d'accès stricts, ainsi que la nécessité de sécuriser les environnements de développement et les outils de CI/CD."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:53:43+00:00"
+  },
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
+   "fr": {
+    "titre": "Vol de Données Clients chez 1Password : Point d'Entrée via un Test de Codage Frauduleux",
+    "bref": "Une attaque a débuté via un test de codage frauduleux envoyé par un faux recruteur sur LinkedIn. L'attaquant a utilisé un jeton de développeur volé pour accéder aux données des comptes clients de 1Password.",
+    "points": [
+     "L'attaque a débuté avec un test de codage frauduleux envoyé via LinkedIn, exploitant une vulnérabilité liée à la confiance des développeurs.",
+     "L'attaquant a utilisé un jeton de développeur volé pour accéder aux données des comptes clients, sans compromettre les coffres-forts chiffrés ou les clés de protection.",
+     "Le processus de déploiement de code chez 1Password, avec des lacunes dans les revues et des règles de publication laxistes, a permis l'exécution de la version malveillante."
+    ],
+    "enjeu": "Cette situation souligne l'importance d'une vigilance accrue face aux tests de codage non sollicités et de la mise en œuvre de contrôles de sécurité robustes, notamment des revues de code obligatoires et des processus de déploiement sécurisés."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:54:33+00:00"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
+   "fr": {
+    "titre": "Exploitation de failles Acronis Backup pour cPanel : Escalade de Privilèges",
+    "bref": "Des attaquants ont exploité deux nouvelles vulnérabilités dans le plugin Acronis Backup pour cPanel & WHM, permettant l'escalade de privilèges. Ces failles, identifiées par l'ANSSI et le CCSC, affectent les serveurs hébergés via cPanel et WHM.",
+    "points": [
+     "Les systèmes cPanel & WHM utilisant le plugin Acronis Backup sont vulnérables. L'exploitation permet à un attaquant disposant d'un compte à privilèges limités d'obtenir un accès plus élevé.",
+     "Les failles CVE-2026-152070 et CVE-2026-152079 concernent respectivement une mauvaise autorisation dans les logs système et une injection de commandes système. L'attaque est locale et nécessite un…",
+     "La mise à jour vers la version 1.9.3.1039 corrige ces vulnérabilités. Il est recommandé de vérifier les plans de protection et de remplacer les identifiants de l'API client en cas de suspicion de…"
+    ],
+    "enjeu": "Il est crucial de mettre à jour immédiatement le plugin Acronis Backup pour cPanel & WHM afin de limiter le risque d'escalade de privilèges et d'accès non autorisés aux données hébergées."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:55:32+00:00"
+  },
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
+   "fr": {
+    "titre": "SonicWall : Tentatives d'Exploitation Suspectées via une Vulnérabilité Critique SMA 1000",
+    "bref": "SonicWall a publié des correctifs pour une vulnérabilité critique dans les appareils SMA 1000 Series, exploitée potentiellement en conditions réelles. L'exploitation permettrait la lecture de la configuration et la modification des paramètres de sécurité.",
+    "points": [
+     "La vulnérabilité CVE-2026-152654 affecte les appareils SMA 1000 Series (modèles 6210, 7210, 8200v) avec la version de firmware 12.4.x.",
+     "Un attaquant non authentifié peut accéder à l'interface de gestion et lire la configuration, voire modifier des paramètres de sécurité critiques.",
+     "SonicWall recommande de limiter l'accès à la console de gestion et d'appliquer les correctifs disponibles (versions 12.4.3-04052 et supérieures)."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs et de renforcer la sécurité de l'accès à la console de gestion pour prévenir toute exploitation potentielle des systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:56:22+00:00"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
+   "fr": {
+    "titre": "Quatre Vulnérabilités Critiques dans VMware : Évasion de VM et Exécution de Code Arbitraire",
+    "bref": "Broadcom a publié des mises à jour pour corriger 13 failles de sécurité dans VMware. Quatre vulnérabilités critiques permettent l'exécution de code arbitraire et une évasion de VM. La désactivation des graphiques 3D est une mesure de mitigation partielle.",
+    "points": [
+     "Les produits VMware ESX, vCenter, Workstation, Fusion et Remote Console sont affectés. Une évasion de VM (CVE-2026-149556) peut permettre l'exécution de code arbitraire, atténuée par la désactivation…",
+     "Une faille de type « abus de point de référentiel » (CVE-2026-149559) permet à un attaquant local avec des privilèges non administratifs de lire, écrire et modifier des fichiers sur le système hôte…",
+     "Une injection de commande dans le workflow SMB de VMware vCenter (CVE-2026-149565) permet à un attaquant ayant accès en écriture au référentiel de sauvegarde basé sur fichier de vCenter de modifier…"
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Broadcom pour limiter le risque d'exploitation de ces vulnérabilités et protéger les systèmes VMware contre des attaques potentielles. La restriction de l'accès en écriture au référentiel de…"
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:57:26+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans PHP – Avis de Sécurité CERT-FR",
+    "bref": "Le CERT-FR signale plusieurs vulnérabilités dans PHP, permettant des exécutions de code à distance, des dénis de service et des atteintes à la confidentialité. Une mise à jour rapide est recommandée.",
+    "points": [
+     "Les vulnérabilités CVE-2026-151113, CVE-2026-150630 et CVE-2026-151070 permettent à un attaquant d'exploiter des failles dans la gestion des erreurs et l'échappement des caractères.",
+     "La vulnérabilité CVE-2026-150691 concerne l'utilisation du Just-In-Time (JIT) via Opcode, nécessitant sa désactivation.",
+     "La vulnérabilité CVE-2026-128988 est liée à l'utilisation de la fonction mail() et nécessite l'utilisation de fonctions alternatives pour la gestion des commandes."
+    ],
+    "enjeu": "Il est impératif de mettre à jour immédiatement les versions de PHP affectées pour réduire le risque d'exploitation de ces vulnérabilités et protéger les systèmes contre les attaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:58:24+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744": {
+   "fr": {
+    "titre": "Vulnérabilité dans Keycloak : Contournement de la Politique de Sécurité",
+    "bref": "Une vulnérabilité a été identifiée dans Keycloak, permettant à un attaquant de contourner les politiques de sécurité. L'éditeur, Red Hat, a publié un bulletin de sécurité concernant cette faille.",
+    "points": [
+     "Cette vulnérabilité affecte Keycloak, une solution d'authentification et d'autorisation.",
+     "Un attaquant peut exploiter cette faille pour contourner les mesures de sécurité mises en place.",
+     "Red Hat a publié un bulletin de sécurité (CVE-2026-127227) et propose des correctifs."
+    ],
+    "enjeu": "Il est impératif d'appliquer les correctifs publiés par Red Hat pour pallier cette vulnérabilité et protéger les systèmes utilisant Keycloak."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T09:58:52+00:00"
   }
  },
  "echecs": {},

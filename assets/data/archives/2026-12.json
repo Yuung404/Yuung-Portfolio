@@ -2,6 +2,133 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-18T09:16:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "lien": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-18T09:12:30+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-151754"
+   ],
+   "resume": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "lien": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-18T09:06:31+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T08:56:08+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "1Password links November security breach to fake job interview",
+   "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-18T08:13:51+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "lien": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T06:04:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T06:00:54+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T05:21:43+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-138442"
+   ],
+   "resume": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T05:21:26+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-152654"
+   ],
+   "resume": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T05:18:19+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-149556"
+   ],
+   "resume": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
    "titre": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
    "source": "Dark Reading",
@@ -574,6 +701,32 @@
    "cve": [],
    "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la…",
    "archive_le": "2026-12-17T19:05:39+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-17T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de…",
+   "archive_le": "2026-12-18T09:47:20+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-17T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "archive_le": "2026-12-18T09:47:20+00:00"
   },
   {
    "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
