@@ -42,20 +42,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-03T19:41:27+00:00"
   },
-  "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats": {
-   "fr": {
-    "titre": "Hugging Face : Diffusion de Logiciels Malveillants Faux ‘Cheats’ pour Joueurs",
-    "bref": "Des utilisateurs de Hugging Face ont été induits en erreur en téléchargeant des logiciels malveillants déguisés en ‘cheats’ pour jeux vidéo. Ces programmes volaient des informations personnelles.",
-    "points": [
-     "Les joueurs ont été victimes d'un hameçonnage ciblé.",
-     "Le logiciel malveillant distribué était présenté comme des ‘cheats’ pour jeux populaires.",
-     "La conséquence est le vol d'informations sensibles par les utilisateurs."
-    ],
-    "enjeu": "Il est crucial d'exercer une vigilance accrue face aux téléchargements suspects et de vérifier la source des logiciels proposés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:43:55+00:00"
-  },
   "kev:CVE-2026-125160": {
    "fr": {
     "titre": "CVE-2026-125160 : Vulnérabilité de Divulgation d'Erreur dans TYPO3 CMS",
@@ -433,62 +419,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:24:43+00:00"
   },
-  "kev:CVE-2024-10441": {
-   "fr": {
-    "titre": "CVE-2024-10441 : Vulnérabilité dans Synology DiskStation Manager (DSM)",
-    "bref": "Synology DiskStation Manager (DSM) présente une vulnérabilité d'encodage/décodage de sortie dans le daemon du système plugin. Un attaquant distant pourrait exécuter du code arbitraire via des vecteurs non spécifiés.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes utilisant Synology DiskStation Manager (DSM) et Synology BeeStation OS (BSM).",
-     "Un attaquant pourrait exploiter cette faille pour exécuter du code arbitraire, potentiellement utilisé dans des campagnes de rançongiciel.",
-     "La CISA a classé cette vulnérabilité comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Synology pour minimiser le risque d'exploitation et de compromission des systèmes affectés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:25:01+00:00"
-  },
-  "kev:CVE-2026-40217": {
-   "fr": {
-    "titre": "CVE-2026-40217 : Vulnérabilité dans BerriAI LiteLLM – Exécution de Code Arbitraire",
-    "bref": "BerriAI LiteLLM présente une vulnérabilité dans un canal alternatif non protégé. Un attaquant distant pourrait exécuter du code arbitraire en modifiant le bytecode à l'URI /guardrails/test_custom_code.",
-    "points": [
-     "La vulnérabilité affecte le produit BerriAI LiteLLM.",
-     "Elle permet l'exécution de code arbitraire via la modification du bytecode.",
-     "CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et fixe une date limite de correction."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par BerriAI pour prévenir l'exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:25:18+00:00"
-  },
-  "kev:CVE-2026-90817": {
-   "fr": {
-    "titre": "CVE-2026-90817 : Vulnérabilité d'injection de code dans REDCap Vanderbilt University",
-    "bref": "REDCap, un outil de Vanderbilt University, présente une vulnérabilité d'injection de code. Un attaquant non authentifié pourrait exécuter du code arbitraire sur le serveur via des requêtes HTTP malveillantes.",
-    "points": [
-     "Cette vulnérabilité affecte REDCap, un produit de Vanderbilt University.",
-     "Un attaquant peut exploiter la vulnérabilité en fournissant des paramètres de fichier ou de flux spécialement conçus lors de l'importation de données.",
-     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Vanderbilt University pour prévenir toute exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:25:36+00:00"
-  },
-  "kev:CVE-2026-90436": {
-   "fr": {
-    "titre": "CVE-2026-90436 — Vulnérabilité de Réflexion Non Sécurisée dans Apache Axis",
-    "bref": "Apache Axis présente une vulnérabilité de réflexion non sécurisée. Un attaquant non authentifié pourrait exécuter du code arbitraire via un message SOAP malformé, instaurant une classe spécifiée par l’attaquant.",
-    "points": [
-     "Cette vulnérabilité affecte les versions obsolètes d'Apache Axis. Les utilisateurs doivent vérifier la version de leur système.",
-     "Un attaquant peut exploiter cette faille pour exécuter du code arbitraire sur le serveur.",
-     "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et a fixé une date limite de correction."
-    ],
-    "enjeu": "Il est crucial d'appliquer les correctifs mis à disposition par Apache et les éditeurs pour corriger cette vulnérabilité et prévenir les attaques potentielles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:25:54+00:00"
-  },
   "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": {
    "fr": {
     "titre": "Attaques Ciblant les Infrastructures Hydrauliques : Besoin Urgent d'Expertise et de Financement",
@@ -810,34 +740,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-05T20:45:01+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016": {
-   "fr": {
-    "titre": "Vulnérabilité Java4Shell dans Oracle Java SE – CVE-2026-114938",
-    "bref": "Une vulnérabilité, nommée Java4Shell, a été identifiée dans Oracle Java SE. Elle permet à un attaquant d'exécuter du code arbitraire à distance via le décodeur Base64 d'OpenJDK, en utilisant des processeurs compatibles AVX-512 VBMI.",
-    "points": [
-     "Cette vulnérabilité affecte des produits utilisant OpenJDK, notamment Keycloak, Jira, Confluence et Artifactory. L'exploitation nécessite des données Base64 spécifiques.",
-     "La vulnérabilité peut être contournée temporairement en démarrant OpenJDK avec les options -XX:-UseBASE64Intrinsics ou -XX:UseAVX=2.",
-     "L'ANSSI recommande d'appliquer les correctifs de sécurité fournis par Oracle pour se protéger contre cette menace."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs de sécurité publiés par Oracle pour minimiser le risque d'exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-06T02:27:01+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017": {
-   "fr": {
-    "titre": "Vulnérabilités dans NGINX Open Source et NGINX Plus – F5",
-    "bref": "F5 a publié deux avis de sécurité concernant des vulnérabilités dans NGINX Open Source et NGINX Plus. Ces failles permettent l'exécution de code à distance via HTTP/2.",
-    "points": [
-     "Les produits NGINX Open Source et NGINX Plus sont affectés. Un attaquant peut exécuter du code à distance.",
-     "Le CERT-FR recommande de désactiver HTTP/2 en attendant les correctifs de sécurité.",
-     "Un preuve de concept est disponible pour la vulnérabilité CVE-2026-123007. Les correctifs sont disponibles auprès de l'éditeur."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement les correctifs publiés par F5 et de désactiver HTTP/2 pour limiter les risques d'exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-06T02:27:38+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques": {
    "fr": {
@@ -4114,6 +4016,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T22:58:36+00:00"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": {
+   "fr": {
+    "titre": "Abbott : Violation de Données Affectant Plus de 14 Millions d'Enregistrements",
+    "bref": "Abbott est confronté à deux incidents cybernétiques distincts impactant des millions de données. Cette situation nécessite une attention immédiate.",
+    "points": [
+     "Les données de millions d'utilisateurs sont compromises. L'étendue exacte de la violation n'est pas précisée.",
+     "Abbott a procédé à un rappel de dispositif de classe 1. Les détails de ce rappel restent à déterminer.",
+     "L'ANSSI recommande une évaluation des risques et une vérification des mesures de sécurité."
+    ],
+    "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue dans le secteur de la santé et la mise en œuvre de protocoles de sécurité robustes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-18T02:29:52+00:00"
   }
  },
  "echecs": {},
