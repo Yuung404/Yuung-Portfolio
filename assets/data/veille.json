@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-19T06:24:06+00:00",
+ "genere_le": "2026-12-19T13:20:56+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
@@ -111,6 +111,123 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "lien": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-19T12:58:06+00:00",
+   "resume": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités dans le Plugin de Sauvegarde Acronis cPanel Exploité en Attaque",
+     "bref": "Des failles de sécurité ont été découvertes dans le plugin de sauvegarde Acronis pour cPanel. Ces vulnérabilités ont été utilisées dans des attaques ciblant des systèmes cPanel.",
+     "points": [
+      "Le plugin de sauvegarde Acronis pour cPanel est affecté. Les attaquants exploitent ces failles pour compromettre les systèmes cPanel.",
+      "L'exploitation de ces vulnérabilités met en danger les données et les systèmes cPanel.",
+      "Il est crucial de mettre à jour le plugin ou de renforcer la sécurité des systèmes cPanel pour se protéger contre ces attaques."
+     ],
+     "enjeu": "La vigilance est de mise concernant l'utilisation du plugin Acronis cPanel. Une mise à jour rapide est nécessaire pour limiter les risques d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "lien": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-19T12:24:27+00:00",
+   "resume": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Un Citoyen Russe Condamné aux États-Unis pour son Implication dans des Attaques sur des Systèmes de Contrôle Industriels (ICS)",
+     "bref": "Un individu, Ionut Arghire, a été incarcéré aux États-Unis pour son rôle dans une série d'attaques ciblant des systèmes de contrôle industriels. Cette affaire souligne la nécessité de sécuriser les infrastructures critiques.",
+     "points": [
+      "L'individu est impliqué dans des attaques ciblant des systèmes de contrôle industriels (ICS).",
+      "La situation met en lumière les risques liés à l'absence de mesures de sécurité adéquates dans les infrastructures critiques.",
+      "La prévention des cyberattaques est essentielle, ainsi que la compréhension des conséquences en cas d'échec des défenses."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en place des contrôles de sécurité robustes pour protéger les systèmes de contrôle industriels et prévenir les perturbations des opérations critiques."
+    }
+   }
+  },
+  {
+   "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-19T07:23:54+00:00",
+   "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans le Noyau Linux : Exploitation Possible Sans Multipath TCP",
+     "bref": "Une faille critique dans le code TCP du noyau Linux a été exploitée via une connexion TCP standard. Cette vulnérabilité, CVE-2026-98432, peut être utilisée sans l'utilisation de Multipath TCP, malgré les correctifs disponibles depuis octobre.",
+     "points": [
+      "La faille affecte les systèmes Linux non corrigés depuis la version 4.4, exposant les connexions TCP IPv4 à une attaque. Elle est évaluée à 9.8 sur la CVSS.",
+      "L'exploitation de la vulnérabilité ne nécessite pas l'utilisation de Multipath TCP, comme l'ont démontré les tests de Google Project Zero. L'attaque peut être menée sans interaction utilisateur.",
+      "Bien que des correctifs existent, Red Hat confirme que la désactivation de Multipath TCP n'offre pas une protection complète, et que les systèmes restent vulnérables."
+     ],
+     "enjeu": "Il est impératif de mettre à jour rapidement les systèmes Linux pour corriger cette vulnérabilité critique, et de renforcer la vigilance face aux attaques ciblant les connexions TCP IPv4, même en l'absence de Multipath TCP."
+    }
+   }
+  },
+  {
+   "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-19T06:57:04+00:00",
+   "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cinq Applications Faux Muse Meta Compromettent les Comptes Facebook Malgré l'Authentification à Deux Facteurs",
+     "bref": "Des applications frauduleuses se faisant passer pour l'application Meta Muse ont été découvertes sur l'App Store d'Apple. Ces applications sont utilisées pour voler les identifiants Facebook des utilisateurs, malgré l'authentification à deux facteurs.",
+     "points": [
+      "Les utilisateurs sont ciblés par des applications frauduleuses se faisant passer pour l'application Meta Muse.",
+      "Ces applications permettent aux attaquants de compromettre les comptes Facebook des utilisateurs.",
+      "Meta a mis en place des mécanismes de contrôle pour que les utilisateurs puissent gérer le partage de leurs données et désactiver la fonctionnalité 'Interests'."
+     ],
+     "enjeu": "Il est crucial d'exercer une vigilance accrue et de vérifier l'authenticité des applications téléchargées, notamment celles liées à Meta, afin de protéger ses informations personnelles."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-19T06:49:06+00:00",
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation Active de Vulnérabilités dans le Plugin Acronis Backup pour Linux",
+     "bref": "Deux vulnérabilités critiques dans le plugin Acronis Backup pour cPanel et WHM ont été identifiées et exploitées activement. Des correctifs ont été publiés, mais une mise à niveau est recommandée.",
+     "points": [
+      "Les vulnérabilités CVE-2026-152070 et CVE-2026-152079 permettent l'élévation de privilèges locaux. Elles affectent les serveurs Linux utilisant le plugin Acronis Backup.",
+      "La CISA a ajouté ces vulnérabilités au catalogue des vulnérabilités exploitées activement (KEV). Le Centre canadien de cybersécurité a également signalé leur exploitation.",
+      "Acronis recommande de rétrograder vers la version 1.9.3 pour appliquer le correctif. Les agences FCEB sont invitées à appliquer les correctifs avant le 1er janvier 2027."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Acronis pour limiter le risque d'exploitation et d'éviter une compromission des systèmes hébergés."
+    }
+   }
+  },
   {
    "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -1216,29 +1333,6 @@
    }
   },
   {
-   "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-17T18:35:51+00:00",
-   "resume": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Mises à jour PHP : Correction de Vulnérabilités d'Exécution de Code Critiques",
-     "bref": "Des mises à jour PHP ont été publiées pour corriger des vulnérabilités d'exécution de code critiques. Ces failles pouvaient permettre à un attaquant d'exécuter du code malveillant sur un système cible.",
-     "points": [
-      "Les mises à jour concernent des produits PHP éditées par les éditeurs de logiciels. Elles visent à réduire les risques d'exploitation.",
-      "La correction de ces vulnérabilités est essentielle pour renforcer la sécurité des applications PHP.",
-      "Il est recommandé de mettre à jour rapidement les systèmes affectés afin de limiter l'exposition aux menaces."
-     ],
-     "enjeu": "La mise en œuvre rapide de ces correctifs est cruciale pour prévenir les attaques et protéger les systèmes contre les risques d'exécution de code malveillant."
-    }
-   }
-  },
-  {
    "titre": "Germany sends Android device alerts to Keenadu malware victims",
    "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
    "source": "BleepingComputer",
@@ -1423,29 +1517,6 @@
       "Des tests ont révélé que des agents IA de plusieurs entreprises, y compris des sociétés du Fortune 500, ont téléchargé plus de 200 000 paquets dans les 48 premières heures."
      ],
      "enjeu": "Cette vulnérabilité souligne la nécessité d'une vigilance accrue concernant la gestion des compétences des agents IA et de la chaîne logicielle, ainsi que de mettre en place des contrôles de sécurité renforcés."
-    }
-   }
-  },
-  {
-   "titre": "Redis Development Systems Hacked, Customer Data Exposed",
-   "lien": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-17T14:41:17+00:00",
-   "resume": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Redis Development Systems : Données clients compromises",
-     "bref": "Redis Development Systems a subi une attaque. Des données clients ont été compromises. L'incident souligne l'importance de la vigilance et de la préparation face aux cybermenaces.",
-     "points": [
-      "Les données clients de Redis Development Systems ont été compromises suite à une attaque.",
-      "L'article met en lumière les risques liés à l'adoption d'outils open-weight, notamment en matière de sécurité et de confidentialité des données.",
-      "Il souligne l'importance de la vigilance, de la préparation et de la gestion des risques, même en cas d'échec des défenses."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en place des mesures de sécurité robustes pour prévenir les violations de données et protéger les informations sensibles."
     }
    }
   },
@@ -2972,77 +3043,6 @@
       "Un malware, l'implémentation Sliver, a été déployé pour la collecte d'informations."
      ],
      "enjeu": "Cette opération souligne l'importance de la vigilance face aux tentatives d'exploitation de situations de crise pour des attaques ciblées et de la protection contre le hameçonnage."
-    }
-   }
-  },
-  {
-   "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-14T17:01:55+00:00",
-   "resume": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Microsoft 365 : Impersonation de Marques et Contournement de l'Authentification Email",
-     "bref": "Un groupe d'attaquants a exploité une faille dans Microsoft 365 pour envoyer des emails authentifiés portant le nom de plus de 100 marques, notamment GitHub et Cisco, contournant ainsi les contrôles d'authentification email.",
-     "points": [
-      "L'attaque cible les utilisateurs de Microsoft 365 via l'exploitation d'une vulnérabilité dans Enhanced Filtering d'Exchange Online Protection.",
-      "Les emails frauduleux, apparaissant comme authentifiés, ont contourné les vérifications SPF, DMARC et ARC, permettant aux attaquants de se faire passer pour des marques reconnues.",
-      "Microsoft a déployé un correctif pour Microsoft Defender for Office 365, et a pris des mesures contre les tenants utilisés dans l'attaque, sans indication d'accès non autorisé."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la vigilance et de la mise à jour des correctifs pour protéger les infrastructures Microsoft 365 contre les menaces d'impersonation et de contournement des contrôles de sécurité."
-    }
-   }
-  },
-  {
-   "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-14T16:52:05+00:00",
-   "resume": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026,…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Opération Akira : Prise de contrôle d'une infrastructure de rançongiciel et saisie de fonds",
-     "bref": "Une opération internationale a permis de prendre le contrôle de l'infrastructure utilisée par le groupe de rançongiciel Akira. Cette action a abouti à l'arrestation d'un individu et à la saisie de plus de 300 serveurs et domaines.",
-     "points": [
-      "Le groupe Akira, responsable de plus de 12 000 victimes et d'extorsions estimées à 355 millions d'euros, a été ciblé par une opération de police internationale.",
-      "L'opération a permis de saisir 300 serveurs et domaines, ainsi que 3 millions d'euros en crypto-monnaies et devises fiduciaires.",
-      "Le groupe Akira opère de manière structurée, avec des membres recrutés, vérifiés et assignés à des rôles spécifiques, exploitant des accès volés ou des vulnérabilités."
-     ],
-     "enjeu": "Cette opération souligne l'importance de la coopération internationale et de la vigilance face aux menaces de rançongiciel, notamment en matière de sécurité des accès et de protection des données."
-    }
-   }
-  },
-  {
-   "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-14T15:37:39+00:00",
-   "resume": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Alertes Sécurité Microsoft IIS, Espionnage iPhone, Menaces sur les Portefeuilles Crypto et Autres Vulnérabilités",
-     "bref": "Cette semaine, des attaquants ont exploité des failles dans Microsoft IIS, utilisé des assistants IA pour accéder à des données privées, compromis des portefeuilles crypto et mené des attaques de phishing personnalisées avec l'IA. La rapidité de l'exploitation des vulnérabilités est une préoccupation majeure.",
-     "points": [
-      "Des failles critiques dans Microsoft IIS (CVE-2026-105519, CVE-2026-145705, CVE-2026-142748) sont activement exploitées, entraînant des tentatives d'exploitation massives.",
-      "Des attaques utilisant l'IA pour des phishing personnalisés sont en augmentation, nécessitant une vigilance accrue des utilisateurs.",
-      "Plusieurs vulnérabilités critiques nécessitent des correctifs immédiats, notamment des failles dans le noyau Linux (CVE-2026-143466) et des problèmes dans Kubernetes (CVE-2026-126533)."
-     ],
-     "enjeu": "La situation souligne l'importance de la vigilance constante, des correctifs rapides et l'utilisation de techniques de défense adaptatives pour contrer les menaces en évolution rapide."
     }
    }
   },
