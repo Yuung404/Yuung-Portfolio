@@ -405,20 +405,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:33:07+00:00"
   },
-  "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks": {
-   "fr": {
-    "titre": "Apparition de Dispositifs Consommateurs sur Réseaux Critiques : Risque d'Accès",
-    "bref": "Une étude récente révèle l'existence de dizaines de milliers de dispositifs de consommation connectés sur des réseaux opérationnels et de santé. Cette présence constitue un risque potentiel pour les attaquants.",
-    "points": [
-     "Les dispositifs de consommation, tels que les consoles de jeux et les montres connectées, sont présents sur des réseaux opérationnels et de santé.",
-     "Cette présence crée des points d'entrée potentiels pour les attaquants.",
-     "Il est nécessaire de renforcer la sécurité de ces réseaux pour limiter les risques."
-    ],
-    "enjeu": "La vigilance est de mise concernant l'exposition des dispositifs de consommation sur des réseaux critiques, nécessitant une évaluation des risques et des mesures de protection renforcées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:33:20+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration": {
    "fr": {
     "titre": "La NSA appelle à une migration accélérée vers la cryptographie post-quantique",
@@ -558,34 +544,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-05T02:31:54+00:00"
-  },
-  "kev:CVE-2026-80325": {
-   "fr": {
-    "titre": "CVE-2026-80325 : Vulnérabilité dans PingIDM – Accès Arbitraire aux Scripts",
-    "bref": "PingIDM, produit de Ping Identity, présente une faille de permission incorrecte. Cette vulnérabilité permet à un utilisateur authentifié d'exécuter des scripts arbitraires sur le serveur IDM.",
-    "points": [
-     "Cette faille affecte les utilisateurs authentifiés utilisant PingIDM.",
-     "Un attaquant pourrait obtenir un contrôle non autorisé sur l'application via l'exécution de scripts.",
-     "La CISA a ajouté cette vulnérabilité au catalogue des failles actives. La date limite de correction est fixée au 2026-12-07 pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Ping Identity pour prévenir un accès non autorisé et potentiellement compromettre la sécurité de l'application."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-05T02:32:40+00:00"
-  },
-  "kev:CVE-2026-80326": {
-   "fr": {
-    "titre": "CVE-2026-80326 — Vulnérabilité d'Imprécision dans la Préservation des Permissions PingIDM (Ping Identity PingIDM)",
-    "bref": "PingIDM, produit de Ping Identity, présente une vulnérabilité d'imprécision dans la gestion des permissions. Cette faille permet à un utilisateur moins privilégié de contourner les contrôles d'accès au niveau des champs via la copie d'objets gérés.",
-    "points": [
-     "Cette vulnérabilité affecte les utilisateurs de PingIDM et peut permettre l'obtention de privilèges élevés ou un contrôle non autorisé de l'application.",
-     "La CISA a classé cette vulnérabilité comme activement exploitée au 2026-12-04.",
-     "Une date limite de correction a été fixée pour les agences fédérales américaines : 2026-12-07."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Ping Identity pour atténuer le risque de compromission des systèmes utilisant PingIDM."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-05T02:33:30+00:00"
   },
   "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs": {
    "fr": {
@@ -1790,20 +1748,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-12T06:15:20+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569": {
-   "fr": {
-    "titre": "Vulnérabilités Multiples dans les Produits Mitel – Avis de Sécurité de l'ANSSI",
-    "bref": "L'ANSSI a identifié plusieurs failles de sécurité dans les produits Mitel. Ces failles peuvent permettre à un attaquant d'exécuter du code, de provoquer un déni de service et de compromettre la confidentialité des données.",
-    "points": [
-     "Les produits Mitel sont affectés par des vulnérabilités permettant une exécution de code à distance.",
-     "Ces failles peuvent entraîner un déni de service à distance et une atteinte à la confidentialité des données.",
-     "L'éditeur fournit des correctifs pour ces vulnérabilités. Se référer à son bulletin de sécurité."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour réduire le risque d'exploitation de ces vulnérabilités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T06:15:47+00:00"
   },
   "kev:CVE-2026-140097": {
    "fr": {
@@ -3303,20 +3247,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T19:19:06+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité Critique dans SAP NetWeaver par des Attaquants",
-    "bref": "Des attaquants exploitent une faille de sécurité majeure dans SAP NetWeaver, permettant le contournement de l'authentification et l'impersonation d'utilisateurs. Cette vulnérabilité, CVE-2026-120017, a été corrigée par SAP, mais est toujours activement utilisée.",
-    "points": [
-     "La faille affecte les systèmes SAP NetWeaver AS ABAP et ABAP Platform utilisant le module d'authentification SAML 2.0.",
-     "Les attaquants peuvent se connecter en tant qu'utilisateurs privilégiés sans avoir besoin de privilèges sur les systèmes ciblés.",
-     "Des mesures correctives incluent l'application du correctif SAP Security Note #3849308, la désactivation des endpoints SAML non nécessaires et la surveillance des systèmes."
-    ],
-    "enjeu": "La vigilance est de mise : cette vulnérabilité est un vecteur d'attaque fréquent et représente un risque important pour l'ensemble de l'entreprise, nécessitant une gestion proactive des risques et une priorisation de la correction."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T19:20:02+00:00"
-  },
   "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
    "fr": {
     "titre": "Exploit WeChat Android : Exécution de Code Zero-Click via Demandes d'Amitié – Candiru Impliqué",
@@ -4044,6 +3974,174 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-18T21:20:41+00:00"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption": {
+   "fr": {
+    "titre": "Attaque des Entreprises Énergétiques Polonaises : Perturbation des Services",
+    "bref": "Deux entreprises énergétiques polonaises ont été la cible d'une attaque informatique, entraînant des perturbations de service. Les gouvernements prévoient une augmentation des attaques contre les infrastructures critiques, notamment à l'ère de l'IA.",
+    "points": [
+     "Les entreprises énergétiques polonaises sont les cibles de l'attaque.",
+     "L'attaque provoque des perturbations des services.",
+     "Les gouvernements anticipent une augmentation des attaques contre les infrastructures critiques, amplifiée par l'utilisation de l'IA."
+    ],
+    "enjeu": "Il est crucial d'accroître la vigilance et de renforcer la sécurité des infrastructures critiques face à une menace croissante, particulièrement avec l'essor de l'IA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:41:27+00:00"
+  },
+  "kev:CVE-2026-152070": {
+   "fr": {
+    "titre": "CVE-2026-152070 : Vulnérabilité d'Autorisation Incorrecte dans Acronis Backup",
+    "bref": "Acronis Backup, via son plugin pour cPanel & WHM, présente une vulnérabilité d'autorisation incorrecte. Cette faille permet une élévation de privilèges locale.",
+    "points": [
+     "La vulnérabilité affecte les systèmes utilisant le produit Acronis Backup et son plugin pour cPanel & WHM.",
+     "Elle permet à un attaquant d'accéder à des droits administratifs sur le système.",
+     "La CISA a classé cette faille comme activement exploitée et fixe une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement le correctif fourni par Acronis pour limiter le risque d'exploitation et d'accès non autorisé."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:41:57+00:00"
+  },
+  "kev:CVE-2026-152079": {
+   "fr": {
+    "titre": "CVE-2026-152079 : Vulnérabilité d'Injection de Commande OS dans Acronis Backup",
+    "bref": "Acronis Backup OS présente une vulnérabilité d'injection de commande OS. Cette faille permet une élévation de privilèges locale. CISA a classé cette vulnérabilité comme activement exploitée.",
+    "points": [
+     "La vulnérabilité affecte le produit Acronis Backup.",
+     "Elle permet à un attaquant d'exécuter des commandes sur le système cible.",
+     "L'ANSSI recommande une correction immédiate pour les systèmes impactés."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs mis à disposition par Acronis pour limiter le risque d'exploitation et d'élévation de privilèges."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:42:24+00:00"
+  },
+  "kev:CVE-2026-146888": {
+   "fr": {
+    "titre": "CVE-2026-146888 : Vulnérabilité d'Injection de Commande OS dans Mitel MiCollab",
+    "bref": "Mitel MiCollab présente une vulnérabilité d'injection de commande OS. Un attaquant non authentifié peut exécuter des commandes arbitraires sur le système affecté. Cette vulnérabilité a été identifiée par CISA.",
+    "points": [
+     "Cette vulnérabilité touche les systèmes Mitel MiCollab. Elle permet à un attaquant d'exécuter des commandes sur le système.",
+     "La correction est exigée pour les agences fédérales américaines avant le 2026-12-21.",
+     "Aucun correctif n'est actuellement disponible, ce qui nécessite une action immédiate."
+    ],
+    "enjeu": "Il est crucial d'appliquer une correction urgente pour éviter une compromission potentielle des systèmes Mitel MiCollab."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:42:53+00:00"
+  },
+  "kev:CVE-2026-146879": {
+   "fr": {
+    "titre": "CVE-2026-146879 : Vulnérabilité d'Identifiants Durcis dans Mitel MiCollab",
+    "bref": "Mitel MiCollab présente une vulnérabilité due à l'utilisation d'identifiants durcis dans son composant AWV. Un attaquant non authentifié pourrait ainsi accéder à la fonctionnalité de visioconférence.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Mitel MiCollab utilisant le composant AWV.",
+     "Un attaquant non authentifié peut accéder à la fonctionnalité de visioconférence et créer des conférences.",
+     "La CISA a classé cette faille comme activement exploitée, avec une date limite de correction fixée au 2026-12-21 pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour prévenir l'accès non autorisé et l'utilisation abusive des systèmes MiCollab."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:43:24+00:00"
+  },
+  "kev:CVE-2026-146868": {
+   "fr": {
+    "titre": "CVE-2026-146868 : Vulnérabilité de Téléchargement Non Contrôlé dans Mitel MiCollab et MiVoice",
+    "bref": "Mitel MiCollab et MiVoice sont affectés par une vulnérabilité de téléchargement non contrôlé. Un attaquant authentifié peut télécharger des fichiers malveillants, conduisant potentiellement à l'exécution de code arbitraire.",
+    "points": [
+     "Cette vulnérabilité affecte la solution Mitel MiCollab et MiVoice Business Solution Virtual Instance (MiVB SVI).",
+     "Un attaquant peut exploiter cette faille en téléchargeant un fichier spécialement conçu, sans validation appropriée.",
+     "La CISA a classé cette vulnérabilité comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Mitel pour prévenir l'exécution de code arbitraire et les risques associés à cette vulnérabilité activement exploitée."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:43:58+00:00"
+  },
+  "kev:CVE-2026-146859": {
+   "fr": {
+    "titre": "CVE-2026-146859 : Vulnérabilité d'Injection de Commande OS dans Mitel MiCollab",
+    "bref": "Mitel MiCollab présente une vulnérabilité d'injection de commande OS dans son composant AWV. Un attaquant authentifié disposant de privilèges administratifs pourrait exécuter des commandes arbitraires sur le système.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Mitel MiCollab utilisant le composant AWV.",
+     "L'exploitation réussie pourrait permettre l'exécution de code à distance, avec un impact potentiel sur le système.",
+     "La CISA a ajouté cette faille au catalogue des failles activement exploitées, avec une date limite de correction fixée au 2026-12-21 pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour corriger cette vulnérabilité et prévenir les attaques potentielles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:44:29+00:00"
+  },
+  "kev:CVE-2026-146857": {
+   "fr": {
+    "titre": "CVE-2026-146857 — Vulnérabilité d'Injection SQL dans Mitel MiCollab",
+    "bref": "Mitel MiCollab présente une vulnérabilité d'injection SQL dans son composant AWV. Un attaquant ayant des privilèges administratifs pourrait exploiter cette faille pour lancer une attaque SQL.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Mitel MiCollab utilisant le composant AWV.",
+     "Un attaquant, avec des droits d'administration, peut mener une attaque d'injection SQL.",
+     "La CISA a classé cette faille comme activement exploitée, avec une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour prévenir les potentielles conséquences de cette attaque activement exploitée."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:44:58+00:00"
+  },
+  "kev:CVE-2026-155117": {
+   "fr": {
+    "titre": "CVE-2026-155117 — Vulnérabilité MiCollab de Mitel",
+    "bref": "Une vulnérabilité de type 'chemin d'accès non sécurisé' a été découverte dans Mitel MiCollab, affectant la composante NuPoint Unified Messaging (NPM). Un attaquant local authentifié pourrait exécuter des commandes avec des privilèges élevés.",
+    "points": [
+     "Cette vulnérabilité touche les systèmes utilisant Mitel MiCollab et la composante NuPoint Unified Messaging (NPM).",
+     "Elle permet à un attaquant local authentifié d'exécuter des commandes avec des privilèges accrus, en raison d'une validation insuffisante des fichiers de configuration externes.",
+     "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-12-21."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour corriger cette vulnérabilité et prévenir toute exploitation par des attaquants."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:45:30+00:00"
+  },
+  "kev:CVE-2026-155111": {
+   "fr": {
+    "titre": "CVE-2026-155111 — Vulnérabilité Sécuritaire dans Mitel MiCollab",
+    "bref": "Mitel MiCollab présente une vulnérabilité d'initialisation de ressource avec une configuration web serveur non sécurisée. Un attaquant non authentifié pourrait exécuter du contenu malveillant pré-établi.",
+    "points": [
+     "Cette vulnérabilité affecte le composant Audio, Web et Vidéo de Mitel MiCollab.",
+     "Elle permet une exécution de code arbitraire sur le serveur web, avec des conséquences potentielles.",
+     "La CISA a ajouté cette faille au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour prévenir l'exécution de code malveillant et protéger les systèmes MiCollab."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:46:01+00:00"
+  },
+  "kev:CVE-2026-155112": {
+   "fr": {
+    "titre": "CVE-2026-155112 : Vulnérabilité d'Injection de Commande OS dans Mitel MiCollab",
+    "bref": "Mitel MiCollab présente une vulnérabilité d'injection de commande OS dans son composant AWV. Un attaquant authentifié peut exécuter des commandes arbitraires sur le système, menant à une exécution de code à distance.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Mitel MiCollab utilisant le composant AWV.",
+     "Un attaquant peut réaliser une exécution de code à distance, compromettant la confidentialité et l’intégrité des données.",
+     "La CISA a ajouté cette faille à son catalogue des failles activement exploitées, avec une date limite de correction fixée au 21 décembre 2026 pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Mitel pour corriger cette vulnérabilité critique et prévenir toute exploitation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:46:33+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients": {
+   "fr": {
+    "titre": "Violation de données chez Quest Diagnostics : Informations médicales de 2,45 millions de patients compromises",
+    "bref": "Une violation de données a touché Quest Diagnostics en octobre 2026. Un attaquant a accédé au système Quanum LSM, exposant les données personnelles et médicales d'environ 2,45 millions de personnes.",
+    "points": [
+     "Les personnes affectées sont des patients utilisant les services de Quest Diagnostics. L'accès non autorisé concernait des informations médicales sensibles.",
+     "L'attaquant a utilisé le système Quanum Lab Services Manager (LSM) pour accéder aux données. La notification des personnes concernées est en cours par voie postale.",
+     "Quest Diagnostics a engagé Kroll pour offrir des services de surveillance d'identité gratuits aux personnes affectées. L'impact sur les opérations de l'entreprise est considéré comme mineur."
+    ],
+    "enjeu": "Cette violation souligne l'importance de la sécurité des systèmes de gestion des laboratoires médicaux et nécessite une vigilance accrue pour protéger les données des patients."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T00:47:11+00:00"
   }
  },
  "echecs": {},

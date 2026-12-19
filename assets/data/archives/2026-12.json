@@ -2,6 +2,30 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-18T22:41:27+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…",
+   "archive_le": "2026-12-19T00:39:20+00:00"
+  },
+  {
+   "titre": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-18T21:36:22+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "archive_le": "2026-12-19T00:39:20+00:00"
+  },
+  {
    "titre": "FreshBooks takes accounting platform offline after security threat",
    "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
    "source": "BleepingComputer",
@@ -8271,6 +8295,106 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-152070",
+   "editeur": "Acronis",
+   "produit": "Acronis Backup",
+   "nom": "Acronis Backup Improper Authorization Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "editeur": "Acronis",
+   "produit": "Acronis Backup",
+   "nom": "Acronis Backup OS Command Injection Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "editeur": "Mitel",
+   "produit": "MiCollab and MiVoice",
+   "nom": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab SQL Injection Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "editeur": "Mitel",
+   "produit": "MiCollab",
+   "nom": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date": "2026-12-18T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+  },
   {
    "cve": "CVE-2026-151754",
    "editeur": "Barracuda Networks",
