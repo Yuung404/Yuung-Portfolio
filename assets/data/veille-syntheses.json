@@ -2995,20 +2995,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T13:33:49+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy": {
-   "fr": {
-    "titre": "FTC Demande une Indemnisation de 1 Milliard de Dollars à Google pour Violation de la COPPA et de l'Act de la FTC concernant Gemini et les Mineurs",
-    "bref": "La FTC poursuit Google pour violation de la COPPA et de l'Act de la FTC. Google a activé par défaut Gemini pour les utilisateurs mineurs sans consentement parental ni information.",
-    "points": [
-     "Les utilisateurs mineurs (moins de 13 ans) étaient concernés par cette activation par défaut de Gemini.",
-     "Google a ignoré les avertissements internes et a lancé une version de Gemini sans mesures de protection ni information aux parents.",
-     "La FTC exige une compensation de 1 milliard de dollars, le développement d'une version adaptée aux enfants, et la suppression des données personnelles collectées."
-    ],
-    "enjeu": "Cette affaire souligne l'importance de la protection de la vie privée des mineurs en ligne et la nécessité pour les entreprises de respecter scrupuleusement les réglementations comme la COPPA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T19:07:46+00:00"
-  },
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
    "fr": {
     "titre": "Nouvelle Vecteur d'Attaque via les Compétences d'Agents IA dans la Chaîne Logicielle",
@@ -3148,20 +3134,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T19:16:37+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware": {
-   "fr": {
-    "titre": "NemesIIS : Exploitation et Risques de Ransomware sur IIS",
-    "bref": "Une exploitation de la vulnérabilité NemesIIS (CVE-2026-142748) sur un serveur IIS a mené à des tentatives d'encryption. L'attaque ne s'est pas propagée au réseau, mais a mis en évidence des risques plus larges.",
-    "points": [
-     "La vulnérabilité NemesIIS cible les serveurs IIS exécutant des applications ASP.NET .NET Framework. Elle permet l'exécution de code sans authentification.",
-     "Les premières actions des attaquants se limitaient à la reconnaissance, mais des tentatives de vol de clés ASP.NET et d'autres secrets ont été observées.",
-     "Des cas de ransomware ont été documentés, notamment sur des systèmes Windows Server 2012 R2 non patchés, soulignant l'importance de la mise à jour et de la vigilance."
-    ],
-    "enjeu": "La situation souligne la nécessité d'une action rapide pour corriger les vulnérabilités et de mettre en place des mesures de sécurité renforcées, notamment la surveillance continue des systèmes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T19:17:31+00:00"
   },
   "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
    "fr": {
@@ -4142,6 +4114,34 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-19T13:26:26+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware": {
+   "fr": {
+    "titre": "Attaque par Hameçonnage Ciblant les Développeurs via des Correctifs Faux dans des Projets Open Source",
+    "bref": "Des acteurs malveillants exploitent des rapports de bugs sur GitHub en proposant des correctifs faux qui incitent les utilisateurs à exécuter des commandes PowerShell installant des logiciels malveillants. Cette technique est utilisée dans plusieurs projets open source, dont Codex et Claude Code.",
+    "points": [
+     "Les utilisateurs, notamment les développeurs, sont ciblés par des commentaires sur des rapports de bugs GitHub.",
+     "Ces commentaires proposent des correctifs faux qui induisent l'exécution de commandes PowerShell malveillantes.",
+     "Les correctifs faux sont personnalisés et utilisent des informations spécifiques du rapport de bug original, suggérant une possible utilisation de l'IA."
+    ],
+    "enjeu": "Il est crucial d'exercer une vigilance accrue lors de l'examen de nouveaux correctifs, surtout ceux proposés via des plateformes open source comme GitHub, afin d'éviter d'être victime d'une attaque par hameçonnage."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T18:33:59+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003": {
+   "fr": {
+    "titre": "Violation de données chez Konami : Impact sur 2,24 millions de comptes",
+    "bref": "Konami a révélé qu'un accès non autorisé avait compromis des données d'utilisateurs remontant à 2003. L'incident concerne jusqu'à 2,24 millions de comptes et 6 millions de transactions de livraison.",
+    "points": [
+     "Les données concernées incluent les informations d'enregistrement des comptes et les données de transaction de livraison. Les identifiants de codes de jeux numériques vendus précédemment ont pu être…",
+     "Les identifiants de mots de passe n'ont pas été compromis. Aucune information sur carte de crédit n'a été divulguée.",
+     "Konami a pris des mesures immédiates : blocage des attaquants, suspension du service, maintenance d'urgence et signalement à la Commission de protection de l'information personnelle du Japon."
+    ],
+    "enjeu": "Il est crucial d'être vigilant face aux communications non sollicitées et de ne pas divulguer d'informations personnelles, compte tenu de la sensibilité des données compromises."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-19T18:34:48+00:00"
   }
  },
  "echecs": {},
