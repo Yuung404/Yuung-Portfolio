@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-19T22:15:23+00:00",
+ "genere_le": "2026-12-20T01:08:54+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
   "ia": 58,
-  "kev": 75,
+  "kev": 71,
   "kev_ia": 1,
-  "syntheses": 296
+  "syntheses": 292
  },
  "sources": [
   {
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 75,
+   "nb": 71,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -7169,102 +7169,6 @@
       "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
      ],
      "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par N-able pour limiter le risque d'accès non autorisé à l'infrastructure interne."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-129448",
-   "editeur": "Apache",
-   "produit": "Roller",
-   "nom": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "date": "2026-11-20T00:00:00+00:00",
-   "echeance": "2026-11-23",
-   "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-129448 : Vulnérabilité de Désérialisation dans Apache Roller",
-     "bref": "Apache Roller présente une vulnérabilité de désérialisation de données non fiables. Un attaquant externe non authentifié peut exécuter du code arbitraire via l'endpoint XML-RPC, en désérialisant des types d'extensions fournisseurs.",
-     "points": [
-      "Cette vulnérabilité affecte les utilisateurs d'Apache Roller. Un attaquant peut exploiter l'endpoint XML-RPC pour exécuter du code.",
-      "La vulnérabilité est similaire à CVE-2026-82384, mais concerne un plus grand nombre de versions de Roller.",
-      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-11-23."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Apache pour réduire le risque d'exploitation de cette vulnérabilité critique."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-123890",
-   "editeur": "Broadcom",
-   "produit": "VMware vCenter",
-   "nom": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "date": "2026-11-20T00:00:00+00:00",
-   "echeance": "2026-11-23",
-   "description": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-123890 — Exploitation de VMware vCenter via un Chemin Alternatif",
-     "bref": "Une vulnérabilité d'authentification par contournement a été découverte dans VMware vCenter. Un attaquant non authentifié, avec accès réseau, peut contourner l'authentification et accéder à un système vCenter sans autorisation.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes VMware vCenter. Elle permet un accès non autorisé.",
-      "L'exploitation se fait via un chemin ou un canal alternatif dans le VMware Directory Service.",
-      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction est fixée au 2026-11-23 pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Broadcom pour éviter une compromission des systèmes vCenter et une violation de données."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2025-42884",
-   "editeur": "SAP",
-   "produit": "NetWeaver",
-   "nom": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "date": "2026-11-20T00:00:00+00:00",
-   "echeance": "2026-11-23",
-   "description": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2025-42884 : Vulnérabilité SAP NetWeaver – Divulgation/Modification d'Informations Serveur",
-     "bref": "Une faille de sécurité dans SAP NetWeaver Enterprise Portal permet à un attaquant non authentifié de divulguer ou de modifier des informations sur le serveur. Cette manipulation est effectuée via l'injection de propriétés JNDI ou l'utilisation d'URL lors de recherches JNDI.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes SAP NetWeaver Enterprise Portal.",
-      "Un attaquant peut exploiter cette faille pour accéder à des données sensibles du serveur.",
-      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par SAP pour réduire le risque d'exploitation de cette vulnérabilité critique."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-76466",
-   "editeur": "Cisco",
-   "produit": "Expressway Series",
-   "nom": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "date": "2026-11-20T00:00:00+00:00",
-   "echeance": "2026-11-23",
-   "description": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-76466 : Vulnérabilité d'Identifiants Codés dans Cisco Expressway Series",
-     "bref": "La série Cisco Expressway présente une vulnérabilité d'utilisation d'identifiants codés. Un attaquant non authentifié, avec des cookies persistants et un accès réseau, peut exécuter des commandes en tant que root sur un dispositif cluster via le service de base de données.",
-     "points": [
-      "Cette vulnérabilité affecte les dispositifs Cisco Expressway Series. Un attaquant peut accéder à des fonctions administratives privilégiées.",
-      "L'exploitation nécessite des cookies persistants et un accès réseau au dispositif cluster. La vulnérabilité est activement exploitée.",
-      "La date limite de correction pour les agences fédérales américaines est fixée au 2026-11-23."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Cisco pour éviter une compromission potentielle des systèmes Expressway Series."
     }
    }
   }

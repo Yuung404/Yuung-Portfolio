@@ -335,62 +335,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:23:28+00:00"
   },
-  "kev:CVE-2026-129448": {
-   "fr": {
-    "titre": "CVE-2026-129448 : Vulnérabilité de Désérialisation dans Apache Roller",
-    "bref": "Apache Roller présente une vulnérabilité de désérialisation de données non fiables. Un attaquant externe non authentifié peut exécuter du code arbitraire via l'endpoint XML-RPC, en désérialisant des types d'extensions fournisseurs.",
-    "points": [
-     "Cette vulnérabilité affecte les utilisateurs d'Apache Roller. Un attaquant peut exploiter l'endpoint XML-RPC pour exécuter du code.",
-     "La vulnérabilité est similaire à CVE-2026-82384, mais concerne un plus grand nombre de versions de Roller.",
-     "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est le 2026-11-23."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Apache pour réduire le risque d'exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:23:48+00:00"
-  },
-  "kev:CVE-2026-123890": {
-   "fr": {
-    "titre": "CVE-2026-123890 — Exploitation de VMware vCenter via un Chemin Alternatif",
-    "bref": "Une vulnérabilité d'authentification par contournement a été découverte dans VMware vCenter. Un attaquant non authentifié, avec accès réseau, peut contourner l'authentification et accéder à un système vCenter sans autorisation.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes VMware vCenter. Elle permet un accès non autorisé.",
-     "L'exploitation se fait via un chemin ou un canal alternatif dans le VMware Directory Service.",
-     "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction est fixée au 2026-11-23 pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Broadcom pour éviter une compromission des systèmes vCenter et une violation de données."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:24:06+00:00"
-  },
-  "kev:CVE-2025-42884": {
-   "fr": {
-    "titre": "CVE-2025-42884 : Vulnérabilité SAP NetWeaver – Divulgation/Modification d'Informations Serveur",
-    "bref": "Une faille de sécurité dans SAP NetWeaver Enterprise Portal permet à un attaquant non authentifié de divulguer ou de modifier des informations sur le serveur. Cette manipulation est effectuée via l'injection de propriétés JNDI ou l'utilisation d'URL lors de recherches JNDI.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes SAP NetWeaver Enterprise Portal.",
-     "Un attaquant peut exploiter cette faille pour accéder à des données sensibles du serveur.",
-     "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par SAP pour réduire le risque d'exploitation de cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:24:24+00:00"
-  },
-  "kev:CVE-2026-76466": {
-   "fr": {
-    "titre": "CVE-2026-76466 : Vulnérabilité d'Identifiants Codés dans Cisco Expressway Series",
-    "bref": "La série Cisco Expressway présente une vulnérabilité d'utilisation d'identifiants codés. Un attaquant non authentifié, avec des cookies persistants et un accès réseau, peut exécuter des commandes en tant que root sur un dispositif cluster via le service de base de données.",
-    "points": [
-     "Cette vulnérabilité affecte les dispositifs Cisco Expressway Series. Un attaquant peut accéder à des fonctions administratives privilégiées.",
-     "L'exploitation nécessite des cookies persistants et un accès réseau au dispositif cluster. La vulnérabilité est activement exploitée.",
-     "La date limite de correction pour les agences fédérales américaines est fixée au 2026-11-23."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Cisco pour éviter une compromission potentielle des systèmes Expressway Series."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:24:43+00:00"
-  },
   "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": {
    "fr": {
     "titre": "Attaques Ciblant les Infrastructures Hydrauliques : Besoin Urgent d'Expertise et de Financement",
