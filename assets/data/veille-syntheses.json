@@ -3303,20 +3303,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-18T09:51:16+00:00"
   },
-  "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks": {
-   "fr": {
-    "titre": "SonicWall Corrige une Vulnérabilité dans SMA 1000 Suite à des Attaques Suspectées",
-    "bref": "SonicWall a publié un correctif pour une faille de sécurité dans son produit SMA 1000. Cette correction est due à des attaques qui ont été détectées.",
-    "points": [
-     "La faille affecte les systèmes SMA 1000 de SonicWall. Des attaques ont été suspectées avant la publication du correctif.",
-     "Le correctif vise à renforcer la sécurité des systèmes concernés. Il est essentiel de l'appliquer rapidement.",
-     "Les utilisateurs doivent rester vigilants et surveiller les activités suspectes sur leurs réseaux."
-    ],
-    "enjeu": "Il est crucial d'appliquer ce correctif immédiatement pour minimiser le risque d'exploitation de cette vulnérabilité par des attaquants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:51:54+00:00"
-  },
   "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
    "fr": {
     "titre": "CISA Signale 21 Vulnérabilités Actives d'Exploitation : PingAM, Barracuda ESG, Drupal",
@@ -4086,6 +4072,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-19T18:34:48+00:00"
+  },
+  "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm": {
+   "fr": {
+    "titre": "Mitel Alerte sur Huit Vulnérabilités Exploité dans MiCollab : Alerte CISA",
+    "bref": "Mitel a révélé l'exploitation de huit failles de sécurité dans sa plateforme MiCollab. L'ANSSI a émis une alerte concernant ces vulnérabilités.",
+    "points": [
+     "Les failles affectent la plateforme MiCollab, utilisée par de nombreuses entreprises. L'exploitation de ces vulnérabilités est en cours.",
+     "La CISA a émis une alerte, soulignant la nécessité d'une vigilance accrue et de mesures correctives immédiates.",
+     "Il est crucial de mettre à jour les systèmes MiCollab pour corriger ces failles et réduire les risques d'exploitation."
+    ],
+    "enjeu": "La correction rapide de ces vulnérabilités est essentielle pour prévenir des attaques et assurer la continuité des activités des entreprises utilisant MiCollab."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-20T13:32:12+00:00"
   }
  },
  "echecs": {},

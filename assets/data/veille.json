@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20T06:31:23+00:00",
+ "genere_le": "2026-12-20T13:29:17+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
@@ -111,6 +111,29 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "lien": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-20T11:00:00+00:00",
+   "resume": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Mitel Alerte sur Huit Vulnérabilités Exploité dans MiCollab : Alerte CISA",
+     "bref": "Mitel a révélé l'exploitation de huit failles de sécurité dans sa plateforme MiCollab. L'ANSSI a émis une alerte concernant ces vulnérabilités.",
+     "points": [
+      "Les failles affectent la plateforme MiCollab, utilisée par de nombreuses entreprises. L'exploitation de ces vulnérabilités est en cours.",
+      "La CISA a émis une alerte, soulignant la nécessité d'une vigilance accrue et de mesures correctives immédiates.",
+      "Il est crucial de mettre à jour les systèmes MiCollab pour corriger ces failles et réduire les risques d'exploitation."
+     ],
+     "enjeu": "La correction rapide de ces vulnérabilités est essentielle pour prévenir des attaques et assurer la continuité des activités des entreprises utilisant MiCollab."
+    }
+   }
+  },
   {
    "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -942,29 +965,6 @@
       "La vigilance est de mise face aux attaques ciblant les systèmes protégés par ESG, en particulier concernant les cyberattaques et les perturbations des opérations."
      ],
      "enjeu": "Il est crucial de mettre en œuvre des correctifs et de renforcer la surveillance des systèmes ESG pour minimiser les risques d'exploitation et assurer la continuité des activités."
-    }
-   }
-  },
-  {
-   "titre": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "lien": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-18T09:06:31+00:00",
-   "resume": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "SonicWall Corrige une Vulnérabilité dans SMA 1000 Suite à des Attaques Suspectées",
-     "bref": "SonicWall a publié un correctif pour une faille de sécurité dans son produit SMA 1000. Cette correction est due à des attaques qui ont été détectées.",
-     "points": [
-      "La faille affecte les systèmes SMA 1000 de SonicWall. Des attaques ont été suspectées avant la publication du correctif.",
-      "Le correctif vise à renforcer la sécurité des systèmes concernés. Il est essentiel de l'appliquer rapidement.",
-      "Les utilisateurs doivent rester vigilants et surveiller les activités suspectes sur leurs réseaux."
-     ],
-     "enjeu": "Il est crucial d'appliquer ce correctif immédiatement pour minimiser le risque d'exploitation de cette vulnérabilité par des attaquants."
     }
    }
   },
