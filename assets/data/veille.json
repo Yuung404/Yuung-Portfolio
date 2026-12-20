@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20T13:29:17+00:00",
+ "genere_le": "2026-12-20T18:33:04+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
@@ -111,6 +111,29 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-20T15:26:44+00:00",
+   "resume": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Condamnation d'un Hacker pour Attaques Ciblant le Secteur Énergétique Américain",
+     "bref": "Un hacker a été condamné à 100 mois de prison pour avoir collaboré avec un groupe d'attaque sponsorisé par l'État russe afin de compromettre des infrastructures énergétiques américaines. Il a également été impliqué dans une fraude de réservation d'hôtels.",
+     "points": [
+      "L'attaque visait principalement les systèmes de contrôle industriel (ICS) et les systèmes SCADA, notamment des installations pétrolières et gazières.",
+      "Artem Vladimirovich Revenskii a aidé le groupe Sector16, soutenu par le gouvernement russe, à manipuler des paramètres SCADA pour provoquer des dysfonctionnements et des dommages.",
+      "Des tentatives de fraude de réservation d'hôtels ont été menées en utilisant des identifiants volés et des informations de paiement, impliquant également le groupe 22C."
+     ],
+     "enjeu": "Cette condamnation souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques ciblant les infrastructures critiques et de renforcer la coopération internationale pour contrer les activités des groupes d'attaque sponsorisés par des États…"
+    }
+   }
+  },
   {
    "titre": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
    "lien": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -390,6 +413,29 @@
       "Aucune attribution définitive n'a été établie, bien que le ministre de l'énergie polonais ait évoqué la Russie comme possible responsable pour l'attaque contre Orlen."
      ],
      "enjeu": "Ces incidents soulignent la nécessité d'une vigilance accrue et de mesures de sécurité renforcées dans le secteur énergétique, notamment en ce qui concerne la protection des données et la résilience des infrastructures critiques."
+    }
+   }
+  },
+  {
+   "titre": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-18T20:11:56+00:00",
+   "resume": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Accélération des Plans de Migration Post-Quantique par les CISOs",
+     "bref": "Des alertes récentes concernant les faiblesses cryptographiques poussent les responsables de la sécurité (CISOs) à accélérer leurs plans de migration vers la cryptographie post-quantique. Cependant, une transition rapide sans incidents est un défi majeur.",
+     "points": [
+      "Les responsables de la sécurité (CISOs) réagissent à des avertissements concernant les vulnérabilités cryptographiques.",
+      "L'accélération des plans de migration post-quantique est observée.",
+      "La mise en œuvre rapide présente des difficultés, notamment le risque d'interruption des services."
+     ],
+     "enjeu": "Une vigilance accrue est nécessaire pour gérer les risques liés à la transition vers des méthodes de chiffrement résistantes aux attaques quantiques."
     }
    }
   },
@@ -1423,29 +1469,6 @@
       "Les correctifs sont disponibles via GitHub et permettent de réduire les risques associés à ces vulnérabilités."
      ],
      "enjeu": "Il est crucial d'appliquer rapidement ces correctifs, en particulier pour les systèmes utilisant mod_php, afin de minimiser la surface d'attaque et de se protéger contre d'éventuelles exploitations."
-    }
-   }
-  },
-  {
-   "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-17T16:38:25+00:00",
-   "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Corrections PHP : Deux Vulnérabilités Critiques d'Exécution de Code Remotée dans mod_php",
-     "bref": "Le développement PHP a publié des correctifs pour deux vulnérabilités critiques dans mod_php, permettant à des attaquants non authentifiés d'exécuter du code à distance. Ces failles affectent uniquement les serveurs utilisant PHP comme module Apache avec des configurations spécifiques.",
-     "points": [
-      "Les vulnérabilités critiques concernent les serveurs Apache utilisant PHP en tant que module (mod_php). Les configurations PHP-FPM et PHP-CGI ne sont pas affectées.",
-      "CVE-2026-151113 est une vulnérabilité d'utilisation après libération qui peut entraîner la corruption de la mémoire et l'exécution de code arbitraire via des pages d'erreur HTTP 400.",
-      "Une solution temporaire consiste à utiliser les pages d'erreur intégrées ou statiques d'Apache, mais cela ne couvre pas tous les vecteurs d'attaque. La mitigation nécessite une configuration correcte."
-     ],
-     "enjeu": "Il est crucial de mettre à jour immédiatement les systèmes utilisant mod_php pour corriger ces failles et réduire le risque d'exploitation par des attaquants."
     }
    }
   },
@@ -5343,29 +5366,6 @@
       "Certains investisseurs ont privilégié des cryptoactifs avec des technologies jugées plus résistantes aux menaces quantiques."
      ],
      "enjeu": "Il est crucial de renforcer la vigilance et d'investir dans des solutions de cybersécurité robustes face aux nouvelles menaces potentielles liées à l'IA."
-    }
-   }
-  },
-  {
-   "titre": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "lien": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-03T22:51:31+00:00",
-   "resume": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaques Ciblant les Infrastructures Hydrauliques : Besoin Urgent d'Expertise et de Financement",
-     "bref": "Des attaques récentes sur des réseaux d'eau et d'assainissement mettent la pression sur les autorités. L'accès à l'expertise et au financement nécessaires est cependant lent.",
-     "points": [
-      "Les infrastructures hydrauliques sont désormais ciblées par des attaques.",
-      "Les autorités gouvernementales sont confrontées à la nécessité d'agir rapidement.",
-      "Le manque d'expertise et de ressources financières freine les solutions."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des infrastructures critiques et d'investir dans des solutions adaptées."
     }
    }
   },

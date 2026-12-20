@@ -335,20 +335,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:23:28+00:00"
   },
-  "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": {
-   "fr": {
-    "titre": "Attaques Ciblant les Infrastructures Hydrauliques : Besoin Urgent d'Expertise et de Financement",
-    "bref": "Des attaques récentes sur des réseaux d'eau et d'assainissement mettent la pression sur les autorités. L'accès à l'expertise et au financement nécessaires est cependant lent.",
-    "points": [
-     "Les infrastructures hydrauliques sont désormais ciblées par des attaques.",
-     "Les autorités gouvernementales sont confrontées à la nécessité d'agir rapidement.",
-     "Le manque d'expertise et de ressources financières freine les solutions."
-    ],
-    "enjeu": "Il est crucial de renforcer la sécurité des infrastructures critiques et d'investir dans des solutions adaptées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:33:07+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration": {
    "fr": {
     "titre": "La NSA appelle à une migration accélérée vers la cryptographie post-quantique",
@@ -3051,20 +3037,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T19:14:46+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php": {
-   "fr": {
-    "titre": "Corrections PHP : Deux Vulnérabilités Critiques d'Exécution de Code Remotée dans mod_php",
-    "bref": "Le développement PHP a publié des correctifs pour deux vulnérabilités critiques dans mod_php, permettant à des attaquants non authentifiés d'exécuter du code à distance. Ces failles affectent uniquement les serveurs utilisant PHP comme module Apache avec des configurations spécifiques.",
-    "points": [
-     "Les vulnérabilités critiques concernent les serveurs Apache utilisant PHP en tant que module (mod_php). Les configurations PHP-FPM et PHP-CGI ne sont pas affectées.",
-     "CVE-2026-151113 est une vulnérabilité d'utilisation après libération qui peut entraîner la corruption de la mémoire et l'exécution de code arbitraire via des pages d'erreur HTTP 400.",
-     "Une solution temporaire consiste à utiliser les pages d'erreur intégrées ou statiques d'Apache, mais cela ne couvre pas tous les vecteurs d'attaque. La mitigation nécessite une configuration correcte."
-    ],
-    "enjeu": "Il est crucial de mettre à jour immédiatement les systèmes utilisant mod_php pour corriger ces failles et réduire le risque d'exploitation par des attaquants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T19:15:40+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee": {
    "fr": {
     "titre": "CVE-2026-131524 : Vulnérabilité Critique dans les Pare-Feux Cisco ASA/FTD Activement Exploitée – Alerte CERT-FR",
@@ -4086,6 +4058,34 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-20T13:32:12+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector": {
+   "fr": {
+    "titre": "Condamnation d'un Hacker pour Attaques Ciblant le Secteur Énergétique Américain",
+    "bref": "Un hacker a été condamné à 100 mois de prison pour avoir collaboré avec un groupe d'attaque sponsorisé par l'État russe afin de compromettre des infrastructures énergétiques américaines. Il a également été impliqué dans une fraude de réservation d'hôtels.",
+    "points": [
+     "L'attaque visait principalement les systèmes de contrôle industriel (ICS) et les systèmes SCADA, notamment des installations pétrolières et gazières.",
+     "Artem Vladimirovich Revenskii a aidé le groupe Sector16, soutenu par le gouvernement russe, à manipuler des paramètres SCADA pour provoquer des dysfonctionnements et des dommages.",
+     "Des tentatives de fraude de réservation d'hôtels ont été menées en utilisant des identifiants volés et des informations de paiement, impliquant également le groupe 22C."
+    ],
+    "enjeu": "Cette condamnation souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques ciblant les infrastructures critiques et de renforcer la coopération internationale pour contrer les activités des groupes d'attaque sponsorisés par des États…"
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-20T18:35:44+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans": {
+   "fr": {
+    "titre": "Accélération des Plans de Migration Post-Quantique par les CISOs",
+    "bref": "Des alertes récentes concernant les faiblesses cryptographiques poussent les responsables de la sécurité (CISOs) à accélérer leurs plans de migration vers la cryptographie post-quantique. Cependant, une transition rapide sans incidents est un défi majeur.",
+    "points": [
+     "Les responsables de la sécurité (CISOs) réagissent à des avertissements concernant les vulnérabilités cryptographiques.",
+     "L'accélération des plans de migration post-quantique est observée.",
+     "La mise en œuvre rapide présente des difficultés, notamment le risque d'interruption des services."
+    ],
+    "enjeu": "Une vigilance accrue est nécessaire pour gérer les risques liés à la transition vers des méthodes de chiffrement résistantes aux attaques quantiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-20T18:36:13+00:00"
   }
  },
  "echecs": {},
