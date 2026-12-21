@@ -335,20 +335,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-04T10:23:28+00:00"
   },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration": {
-   "fr": {
-    "titre": "La NSA appelle à une migration accélérée vers la cryptographie post-quantique",
-    "bref": "La NSA, accompagnée de huit géants de la tech, appelle les entreprises à migrer rapidement vers la cryptographie post-quantique. Cette initiative est motivée par des avancées récentes en intelligence artificielle qui pourraient compromettre la sécurité des systèmes cryptographiques actuels.",
-    "points": [
-     "Les entreprises utilisant des systèmes de sécurité nationale (NSS) sont concernées par cet appel.",
-     "La NSA craint que des avancées en intelligence artificielle ne rendent obsolètes certains algorithmes cryptographiques.",
-     "La CISA et l'ONCD confirment la nécessité d'anticiper la modernisation des systèmes, sans pour autant considérer la menace comme immédiate."
-    ],
-    "enjeu": "Il est crucial pour les entreprises de se préparer à la transition vers la cryptographie post-quantique afin de garantir la sécurité de leurs systèmes et de leurs données face aux nouvelles menaces potentielles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:36:36+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030": {
    "fr": {
     "titre": "ANSSI : Accélérer la Transition Post-Quantique Face aux Avancées de l'IA",
@@ -1917,20 +1903,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-15T14:16:00+00:00"
   },
-  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": {
-   "fr": {
-    "titre": "19 Extensions Firefox Malicieuses Ciblant les Données Bancaires de Banco do Brasil",
-    "bref": "Un groupe de 19 extensions pour Firefox a été découvert, conçues pour voler les identifiants bancaires et les codes d'authentification des clients de Banco do Brasil. Les extensions se présentent comme des outils de diagnostic pour tromper les utilisateurs.",
-    "points": [
-     "Les extensions ciblent les comptes bancaires corporatifs de Banco do Brasil via le site 'autoatendimento.bb.com[.]br'.",
-     "Elles collectent des identifiants, des cookies et des codes d'authentification unique, transformant l'extension initiale en un cheval de Troie contrôlé à distance.",
-     "Les attaques se déroulent via des communications frauduleuses (email, SMS, WhatsApp) simulant un support technique, poussant les victimes à installer les extensions."
-    ],
-    "enjeu": "Il est crucial d'exercer une vigilance accrue face aux communications suspectes et de vérifier l'authenticité des demandes d'installation de logiciels, notamment de navigateurs, afin de prévenir les attaques de ce type."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-15T14:17:49+00:00"
-  },
   "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans": {
    "fr": {
     "titre": "StormBamboo : Exploitation des Inondations au Népal pour le Hameçonnage Ciblé des Tibétains",
@@ -3009,20 +2981,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T19:12:22+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims": {
-   "fr": {
-    "titre": "Allemagne : Le BSI alerte les utilisateurs contre le malware Keenadu sur Android",
-    "bref": "Le Bureau Federal allemand de la sécurité de l'information (BSI) a intercepté et neutralisé les communications du backdoor Keenadu sur Android. Il affiche des alertes aux utilisateurs infectés, les informant de la compromission et les incitant à la désinfection.",
-    "points": [
-     "Les utilisateurs d'appareils Android, notamment des tablettes de fabricants moins connus, sont concernés par le malware Keenadu.",
-     "Le BSI interrompt l'infrastructure de commande et de contrôle de Keenadu, empêchant ainsi l'attaquant de contrôler les appareils.",
-     "La désinfection nécessite l'installation d'une image de firmware propre, provenant du fabricant ou de Google, car les méthodes de nettoyage classiques sont inefficaces."
-    ],
-    "enjeu": "La vigilance est de mise face à cette menace, notamment en raison de l'intégration profonde du malware dans le firmware des appareils, rendant sa suppression complexe."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T19:13:51+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6": {
    "fr": {
     "titre": "PHP : Cinq Failles Critiques Corrigees dans les Versions 8.2 à 8.6",
@@ -3261,20 +3219,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-18T09:50:36+00:00"
   },
-  "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november": {
-   "fr": {
-    "titre": "Barracuda Signale une Troisième Vulnérabilité Exploitable dans ESG",
-    "bref": "Barracuda a alerté sur une troisième vulnérabilité exploitée dans le produit ESG de son fabricant. Cette vulnérabilité constitue une menace pour les systèmes protégés par ce logiciel.",
-    "points": [
-     "La vulnérabilité affecte le produit ESG de Barracuda. Elle a été exploitée à plusieurs reprises depuis novembre.",
-     "Les organisations utilisant ESG doivent examiner leur posture de sécurité et envisager des mesures correctives.",
-     "La vigilance est de mise face aux attaques ciblant les systèmes protégés par ESG, en particulier concernant les cyberattaques et les perturbations des opérations."
-    ],
-    "enjeu": "Il est crucial de mettre en œuvre des correctifs et de renforcer la surveillance des systèmes ESG pour minimiser les risques d'exploitation et assurer la continuité des activités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:51:16+00:00"
-  },
   "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
    "fr": {
     "titre": "CISA Signale 21 Vulnérabilités Actives d'Exploitation : PingAM, Barracuda ESG, Drupal",
@@ -3484,20 +3428,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-18T16:26:34+00:00"
-  },
-  "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack": {
-   "fr": {
-    "titre": "Deuxième Vulnérabilité Drupal Anthropic-Found : Attaques en Cours",
-    "bref": "Une seconde faille de sécurité a été exploitée dans Anthropic-Found Drupal. Des attaques sont en cours, soulignant la nécessité d'une vigilance accrue.",
-    "points": [
-     "Cette faille affecte les systèmes Drupal utilisant Anthropic-Found. Elle est activement exploitée par des attaquants.",
-     "Les organisations doivent évaluer leur exposition et appliquer les correctifs disponibles. La prévention des cyberattaques est cruciale.",
-     "La gestion des risques liés à l'adoption de technologies open-weight, comme l'IA, est un enjeu majeur pour les entreprises."
-    ],
-    "enjeu": "Il est impératif de renforcer la sécurité des systèmes Drupal et de mettre en place des mesures de protection adaptées face aux menaces cybernétiques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T16:27:04+00:00"
   },
   "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk": {
    "fr": {
@@ -4086,6 +4016,76 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-20T18:36:13+00:00"
+  },
+  "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations": {
+   "fr": {
+    "titre": "Renforcement des Contrôles d'Exportation de l'IA : Réponse du Congrès aux Enquêtes sur Nvidia",
+    "bref": "Le Congrès s'active pour renforcer les contrôles d'exportation de l'intelligence artificielle suite à des enquêtes sur Nvidia. L'accent est mis sur la nécessité de mettre en place des garde-fous pour limiter les risques liés à l'adoption de l'IA.",
+    "points": [
+     "Les organisations, notamment celles adoptant des solutions d'IA open-weight, doivent évaluer les risques associés à l'autonomie sans mesures de sécurité appropriées.",
+     "Des lacunes en matière de télémétrie, de contrôles non testés et des priorités axées sur l'actualité peuvent induire en erreur les équipes de sécurité.",
+     "La vigilance accrue est nécessaire pour prévenir les cyberattaques et assurer la continuité des activités, en tenant compte des failles potentielles des systèmes de récupération."
+    ],
+    "enjeu": "Il est crucial de mettre en place des protocoles de sécurité robustes pour limiter les risques liés à l'utilisation de l'IA et garantir la protection des données et la continuité des opérations."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-21T09:16:14+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique": {
+   "fr": {
+    "titre": "Microsoft Accélère sa Transition Post-Quantique : Nouvelle Échéance Fixée à 2027",
+    "bref": "Microsoft a réduit de deux ans son calendrier initial pour la transition post-quantique de ses produits et services critiques. Cette décision est motivée par les avancées récentes en intelligence artificielle et les risques associés à la découverte de faiblesses cryptographiques.",
+    "points": [
+     "Les travaux en intelligence artificielle ont accru la vigilance concernant les vulnérabilités des algorithmes classiques.",
+     "Microsoft, avec d'autres acteurs majeurs, accélère la transition post-quantique pour anticiper les risques liés à l'arrivée des ordinateurs quantiques.",
+     "L'Anssi recommande de renforcer les mécanismes cryptographiques RSA et ECC en attendant la mise en œuvre de solutions post-quantiques, utilisant SymCrypt."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information en adoptant des mécanismes cryptographiques robustes et en préparant la transition vers des solutions post-quantiques, compte tenu des avancées technologiques et des risques croissants."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-21T09:17:02+00:00"
+  },
+  "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records": {
+   "fr": {
+    "titre": "Violation de Données chez Konami : 2,2 Millions d'Enregistrements Potentiellement Compromis",
+    "bref": "Une violation de données affecte Konami, susceptible d'impliquer 2,2 millions d'enregistrements. L'incident souligne l'importance de la vigilance et de la préparation face aux cybermenaces.",
+    "points": [
+     "Les données de Konami pourraient être compromises, affectant potentiellement 2,2 millions d'enregistrements.",
+     "L'incident met en lumière les risques liés à l'adoption d'outils d'IA open-weight sans mesures de sécurité appropriées.",
+     "La vigilance et la préparation aux cyberattaques sont essentielles, notamment en matière de gestion des risques et de continuité des activités."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des systèmes et des données, en particulier face aux nouvelles menaces et technologies, pour minimiser les risques et assurer la continuité des opérations."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-21T09:17:45+00:00"
+  },
+  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html": {
+   "fr": {
+    "titre": "Attaque Sociale par TraderTraitor : Compromission de Firmes Blockchain via une Société Fictive",
+    "bref": "L'FBI a dénoncé une campagne de manipulation sociale menée par les acteurs TraderTraitor, liés à la Corée du Nord, ciblant les employés DevOps de sociétés blockchain. Ces acteurs utilisaient une société fictive, CITA Lab, pour installer un malware via des tests de code frauduleux.",
+    "points": [
+     "Les cibles sont des employés DevOps de sociétés blockchain et de cryptomonnaies.",
+     "L'attaque repose sur un hameçonnage (phishing) via des offres d'emploi frauduleuses et des tests de code.",
+     "Un malware a été installé via des dépôts Git fictifs, permettant le vol de données et d'identifiants."
+    ],
+    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux tentatives de manipulation des employés DevOps et de renforcer la sécurité des dépôts de code, notamment via des contrôles d'accès stricts."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-21T09:18:31+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans Keycloak : Prise de Contrôle de Comptes Sans Mot de Passe ni MFA",
+    "bref": "Une faille critique dans Keycloak permet à des attaquants de prendre le contrôle de comptes utilisateurs, y compris les comptes d'administrateurs, sans connaître leurs mots de passe ni utiliser l'authentification multi-facteur. Cette vulnérabilité est activement exploitée.",
+    "points": [
+     "Les comptes d'administrateurs sont particulièrement vulnérables. L'attaque ne nécessite ni mot de passe ni l'accès à un dispositif MFA.",
+     "La faille exploite la manière dont Keycloak gère les connexions via des fournisseurs d'identité externes. Un compte valide auprès d'un fournisseur est suffisant.",
+     "Un correctif (patch) a été publié par Red Hat le 15 décembre 2023, suite à un signalement initial en novembre 2023."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement le correctif publié par Red Hat et de renforcer la vigilance concernant les configurations de Keycloak, notamment l'utilisation des fournisseurs d'identité externes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-21T09:19:18+00:00"
   }
  },
  "echecs": {},
