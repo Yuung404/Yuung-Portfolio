@@ -1917,48 +1917,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-16T18:21:31+00:00"
   },
-  "https://thehackernews.com/2026/12/rebuild-planet.html": {
-   "fr": {
-    "titre": "Prolifération de Vulnérabilités Critique : Un Défi de Modernisation",
-    "bref": "L'article décrit une situation critique caractérisée par une prolifération rapide de vulnérabilités, notamment dans les modèles open source et les logiciels populaires. Les équipes de sécurité sont dépassées et incapables de suivre le rythme.",
-    "points": [
-     "Les vulnérabilités sont découvertes plus rapidement qu'elles ne peuvent être corrigées, touchant notamment PHP, Brotli et GitLab.",
-     "L'approche actuelle de 'RCE ou bust' (Remote Code Execution ou bust) est inefficace et conduit à un déluge de rapports de sécurité de mauvaise qualité.",
-     "Il est nécessaire de repenser l'approche de la sécurité, en privilégiant l'élimination des classes de bugs plutôt que le traitement individuel des vulnérabilités."
-    ],
-    "enjeu": "Une action urgente est nécessaire pour passer d'un modèle de correction continue à un système de sécurité plus résilient, face à une modernisation rapide et incertaine de l'industrie."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T18:23:04+00:00"
-  },
-  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": {
-   "fr": {
-    "titre": "GitLab corrige une faille critique dans Image::ExifTool permettant l'exécution de code arbitraire",
-    "bref": "GitLab a publié des correctifs pour une vulnérabilité critique dans la bibliothèque Image::ExifTool. Cette faille permettrait l'exécution de code arbitraire via des images manipulées. La vulnérabilité est corrigée dans les versions récentes de GitLab.",
-    "points": [
-     "La vulnérabilité CVE-2026-151084 affecte les versions d'Image::ExifTool entre 13.20 et 13.68. Elle est exploitée via des objets JSON malveillants dans les métadonnées des images.",
-     "GitLab a mis à jour les versions 19.6.4, 19.5.11 et 19.4.13 de sa plateforme pour corriger cette faille. Les utilisateurs sont encouragés à mettre à jour immédiatement.",
-     "Pour les installations auto-construites, l'utilisation d'ExifTool 13.68 ou supérieur est recommandée afin de sécuriser le système."
-    ],
-    "enjeu": "Il est crucial de mettre à jour rapidement les systèmes affectés pour éviter une potentielle exécution de code arbitraire et compromettre la sécurité de l'infrastructure."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T18:24:06+00:00"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité SAP NetWeaver : Compromission de Comptes Privilégiés",
-    "bref": "Des attaquants exploitent une faille critique (CVSS 10.0) dans SAP NetWeaver AS ABAP et ABAP Platform. Cette faille, liée à un manque de vérification d'authentification, permet de contourner les protections et de se connecter en tant qu'utilisateur privilégié.",
-    "points": [
-     "La vulnérabilité CVE-2026-120017 affecte SAP NetWeaver AS ABAP et ABAP Platform. Elle est due à un manque de vérification des assertions d'authentification.",
-     "Un attaquant non authentifié peut créer des données spécialement conçues pour contourner l'authentification et se faire passer pour un utilisateur privilégié.",
-     "La correction a été déployée par SAP le mois dernier, mais l'exploitation a été détectée début décembre 2026, un mois après la disponibilité du correctif."
-    ],
-    "enjeu": "La vigilance est de mise. Cette faille critique met en danger les systèmes SAP, notamment en permettant l'accès non autorisé aux comptes privilégiés et une possible compromission de l'ensemble des composants connectés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-16T18:27:25+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients": {
    "fr": {
     "titre": "Fuite de Données Internes chez Floa : IBAN de Clients Compromis",
@@ -2322,20 +2280,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T00:29:11+00:00"
-  },
-  "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html": {
-   "fr": {
-    "titre": "RandReaper : Nouvelle Outil de Suppression de Disques Ciblant une Entreprise Israélienne",
-    "bref": "Un groupe de cybermenaces affilié à l'Iran a ciblé une entreprise israélienne liée à l'industrie de la défense avec un outil de suppression UEFI appelé RandReaper. L'objectif était de rendre les systèmes inopérables en effaçant les données des disques.",
-    "points": [
-     "L'attaque visait une entreprise israélienne du secteur de la construction et de la fabrication d'appareils, avec des liens avec l'industrie de la défense.",
-     "Le malware, RandReaper, utilise l'interface UEFI pour effacer les données des disques en utilisant l'instruction RDRAND, ce qui nécessite un processeur compatible.",
-     "Bien que l'initial access vector soit inconnu, l'attaque souligne la nécessité d'activer UEFI Secure Boot par défaut et de maintenir une vigilance accrue face aux menaces de ce type."
-    ],
-    "enjeu": "Cette attaque met en évidence la sophistication croissante des menaces cybernétiques et la nécessité d'une protection robuste des systèmes, notamment en activant les mécanismes de sécurité UEFI et en restant vigilant face aux activités suspectes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:30:05+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739": {
    "fr": {
@@ -3177,20 +3121,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-18T21:15:58+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales": {
-   "fr": {
-    "titre": "Attaques Cybernétiques Impactent les Géants Énergétiques Polonais",
-    "bref": "Les entreprises énergétiques polonaises Orlen et Tauron ont subi des cyberattaques qui ont perturbé leurs opérations et pourraient avoir compromis des données. Des mesures de crise ont été mises en place.",
-    "points": [
-     "Orlen, le plus grand groupe énergétique d'Europe centrale et orientale, a subi des interruptions de paiement par carte dans ses stations-service et a vu ses systèmes électroniques restaurés…",
-     "Tauron a signalé un accès non autorisé à ses systèmes informatiques utilisés par ses filiales de vente, entraînant la mise hors service de ses opérations de service client pour sécuriser les données.",
-     "Aucune attribution définitive n'a été établie, bien que le ministre de l'énergie polonais ait évoqué la Russie comme possible responsable pour l'attaque contre Orlen."
-    ],
-    "enjeu": "Ces incidents soulignent la nécessité d'une vigilance accrue et de mesures de sécurité renforcées dans le secteur énergétique, notamment en ce qui concerne la protection des données et la résilience des infrastructures critiques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T21:16:55+00:00"
-  },
   "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": {
    "fr": {
     "titre": "Vulnérabilités Critiques chez Cisco et Barracuda : Exploitation en Cours",
@@ -3484,20 +3414,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-19T18:34:48+00:00"
-  },
-  "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm": {
-   "fr": {
-    "titre": "Mitel Alerte sur Huit Vulnérabilités Exploité dans MiCollab : Alerte CISA",
-    "bref": "Mitel a révélé l'exploitation de huit failles de sécurité dans sa plateforme MiCollab. L'ANSSI a émis une alerte concernant ces vulnérabilités.",
-    "points": [
-     "Les failles affectent la plateforme MiCollab, utilisée par de nombreuses entreprises. L'exploitation de ces vulnérabilités est en cours.",
-     "La CISA a émis une alerte, soulignant la nécessité d'une vigilance accrue et de mesures correctives immédiates.",
-     "Il est crucial de mettre à jour les systèmes MiCollab pour corriger ces failles et réduire les risques d'exploitation."
-    ],
-    "enjeu": "La correction rapide de ces vulnérabilités est essentielle pour prévenir des attaques et assurer la continuité des activités des entreprises utilisant MiCollab."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-20T13:32:12+00:00"
   },
   "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector": {
    "fr": {
@@ -4086,6 +4002,90 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T01:38:26+00:00"
+  },
+  "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack": {
+   "fr": {
+    "titre": "Apple corrige une vulnérabilité critique dans iOS liée à une attaque ciblée",
+    "bref": "Une vulnérabilité critique a été découverte dans iOS, exploitée par une attaque ciblée. Apple a publié un correctif pour corriger cette faille.",
+    "points": [
+     "Cette vulnérabilité affecte les appareils iOS. Elle a été exploitée par un attaquant ciblé.",
+     "Apple a mis à disposition un correctif pour remédier à cette faille. Il est recommandé de l'installer.",
+     "La vigilance est nécessaire face aux attaques ciblées, notamment en raison de l'adoption croissante de l'IA."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs mis à disposition par Apple pour minimiser les risques liés à cette vulnérabilité et protéger les données des utilisateurs."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T09:07:47+00:00"
+  },
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": {
+   "fr": {
+    "titre": "Campagne Storm-3429 : Utilisation d'IA par des Acteurs Malveillants Ciblant Ivanti",
+    "bref": "Microsoft a identifié une campagne automatisée, Storm-3429, utilisant l'IA pour cibler les identifiants d'Ivanti. Cette attaque a conduit à l'arrêt temporaire de certains services Ivanti suite à des activités suspectes.",
+    "points": [
+     "Les identifiants d'Ivanti, utilisés pour accéder à Microsoft Graph et effectuer des recherches dans les boîtes aux lettres, ont été compromis.",
+     "L'attaque est orchestrée par des outils d'IA, notamment ARTEX, qui exploite rapidement les faiblesses de sécurité comme les mots de passe exposés.",
+     "Ivanti recommande la rotation immédiate des identifiants pour limiter l'impact de l'attaque et a mis en place des mesures de confinement."
+    ],
+    "enjeu": "La vigilance est de mise face à l'utilisation croissante de l'IA par les acteurs malveillants et la nécessité de renforcer la gestion des identifiants et la sécurité des applications."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T09:08:33+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation": {
+   "fr": {
+    "titre": "Deux Nationals Français Accusés d'Implication dans le Groupe ShinyHunters et l'Exploitation de BreachForums",
+    "bref": "Le Ministère Public Américain a intenté des poursuites contre deux individus français, Adel Zohair El Mainy et Rafael Lenoir, pour leur implication dans le groupe de cybercriminels ShinyHunters et l'exploitation du forum BreachForums. Ils ont été arrêtés en France en 2025.",
+    "points": [
+     "Les deux hommes sont accusés de conspiration et de complot pour fraude informatique, liés aux activités du groupe ShinyHunters.",
+     "Entre janvier 2020 et juin 2021, ils ont participé à des attaques ciblant des entreprises américaines, notamment via des attaques de phishing pour voler des identifiants.",
+     "Ils ont contribué à l'établissement de BreachForums v2, un forum utilisé pour la vente de données volées, et ont continué à extorquer des victimes jusqu'en 2025."
+    ],
+    "enjeu": "Cette affaire souligne l'importance de la vigilance face aux attaques de phishing et de la surveillance des forums de cybercriminalité, ainsi que la nécessité de poursuivre les acteurs impliqués dans ces activités illégales."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T09:09:26+00:00"
+  },
+  "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
+   "fr": {
+    "titre": "Indication des membres du groupe ShinyHunters : Accusations de cybercriminalité et extorsion",
+    "bref": "Deux individus, Adel Zohair El Mainy et Rafael Lenoir, sont inculpés par le DOJ américain pour leur implication dans le groupe de hackers ShinyHunters. Ils sont accusés d'avoir volé des données de plus de 60 entreprises et d'avoir extorqué des victimes.",
+    "points": [
+     "Les accusés, Adel Zohair El Mainy et Rafael Lenoir, ont participé à un schéma visant à compromettre des entreprises et à voler des données sensibles entre 2020 et 2021.",
+     "Adel Zohair El Mainy a également été accusé d'extorrer des victimes de cybercriminalité, recevant plus de 6,9 millions de dollars.",
+     "Ils ont exploité le forum BreachForums pour la vente d'informations volées, en collaboration avec les autorités américaines et françaises."
+    ],
+    "enjeu": "Cette affaire souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques et d'une coopération internationale pour lutter contre les cybercriminels et protéger les entreprises."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T09:10:16+00:00"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
+   "fr": {
+    "titre": "Apple Corrige une Vulnérabilité Zéro-Jour dans iOS et iPadOS – Activité de Hameçonnage Suspectée",
+    "bref": "Apple a publié une mise à jour de sécurité pour iOS et iPadOS afin de corriger une faille de sécurité potentiellement exploitée dans des attaques ciblées. La vulnérabilité, CVE-2026-145459, permettrait l'exécution de code arbitraire via une base de données SQLite malveillante.",
+    "points": [
+     "La vulnérabilité affecte MobileBackup et pourrait être utilisée par des attaquants pour exécuter du code malveillant. Apple a restreint les dossiers où les bases de données SQLite sont traitées…",
+     "Des rapports suggèrent que cette faille a été exploitée dans des attaques sophistiquées ciblant des individus spécifiques, potentiellement dans le cadre d'opérations de surveillance par des acteurs…",
+     "Outre la correction de la vulnérabilité MobileBackup, Apple a également corrigé une faille WebKit (CVE-2026-145443) et une vulnérabilité BoringSSL (CVE-2026-114015)."
+    ],
+    "enjeu": "Il est crucial de mettre à jour immédiatement iOS et iPadOS pour corriger ces vulnérabilités et réduire le risque d'exploitation par des acteurs malveillants, notamment dans le cadre d'opérations de surveillance."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T09:11:18+00:00"
+  },
+  "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html": {
+   "fr": {
+    "titre": "ClickDimensions : Interruption de Service Suite à l'Abus de Secrets d'Application",
+    "bref": "La plateforme ClickDimensions a été temporairement hors service suite à l'exploitation abusive de secrets d'application par un attaquant. Cette situation a été détectée chez 18 clients utilisant Microsoft 365 ou Google Workspace.",
+    "points": [
+     "Les clients utilisant ClickDimensions sont concernés, notamment ceux utilisant Microsoft 365 ou Google Workspace. L'attaquant a utilisé ces secrets pour obtenir des tokens et accéder à des services…",
+     "L'attaquant a compromis l'identité de l'app owner et a ajouté six nouveaux secrets. La société a revu et revocado les secrets compromis.",
+     "Des mesures de sécurité sont recommandées : examen de l'activité de connexion, sécurisation du compte de propriétaire de l'application et activation de l'authentification multifacteur (MFA)."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des applications et des identités pour prévenir les accès non autorisés et les potentielles fuites de données. La vigilance et l'application des bonnes pratiques de sécurité sont essentielles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T09:12:04+00:00"
   }
  },
  "echecs": {},
