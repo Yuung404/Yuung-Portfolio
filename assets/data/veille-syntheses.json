@@ -447,20 +447,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-08T03:42:02+00:00"
   },
-  "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures": {
-   "fr": {
-    "titre": "FBI Alerte : Artex – Nécessité d'une Contention Automatisée",
-    "bref": "L'FBI recommande une action immédiate face à l'exploitation d'Artex. La contention manuelle est jugée insuffisante face à la rapidité des attaques.",
-    "points": [
-     "L'FBI considère que l'exploitation d'Artex se produit à une vitesse qui dépasse les capacités humaines de confinement.",
-     "Des mesures automatisées, telles que la révocation automatique des identifiants et l'isolement des systèmes, sont présentées comme les seules solutions efficaces.",
-     "Cette situation souligne la nécessité d'une approche proactive et automatisée pour la sécurité des systèmes."
-    ],
-    "enjeu": "Il est crucial d'implémenter des solutions de contention automatisées pour limiter l'impact des attaques rapides contre Artex et d'autres vulnérabilités similaires."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-08T03:44:00+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019": {
    "fr": {
     "titre": "Vulnérabilité Critique dans Microsoft Exchange Server Subscription Edition – CVE-2026-145693",
@@ -2099,34 +2085,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T00:27:50+00:00"
   },
-  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": {
-   "fr": {
-    "titre": "Exploitation Dirty Wrap : Accès Root Local dans les Distributions Linux",
-    "bref": "Une faille, nommée Dirty Wrap, permet à un utilisateur local non privilégié d'obtenir les droits root sur des systèmes Linux affectés. L'exploitation a été démontrée avec succès dans des conteneurs Docker et des environnements Kubernetes.",
-    "points": [
-     "La faille CVE-2026-145930 cible le module kTLS du noyau Linux, introduit en décembre 2018.",
-     "Elle permet à un utilisateur local d'accéder aux droits root en manipulant le cache mémoire de fichiers système, notamment /bin/su.",
-     "L'exploitation nécessite une présence préalable de l'utilisateur sur le système, et est particulièrement critique dans des environnements partagés ou avec des conteneurs."
-    ],
-    "enjeu": "Cette vulnérabilité souligne l'importance de la vigilance et des correctifs de sécurité, notamment dans les environnements où des utilisateurs non privilégiés peuvent exécuter du code, et nécessite une vérification des configurations kTLS."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:28:15+00:00"
-  },
-  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
-   "fr": {
-    "titre": "Cisco : Exploitation Actuelle d'une Vulnérabilité Critique dans les Pare-Feux ASA et FTD",
-    "bref": "Une faille critique dans les logiciels Cisco Secure Firewall ASA et FTD a été activement exploitée. Elle permet à un attaquant sans accès initial de faire fonctionner du code ou de planter le dispositif. Un correctif existe depuis septembre.",
-    "points": [
-     "Les dispositifs ASA et FTD vulnérables sont ceux avec le VPN web server activé et SSL VPN ou IKEv2 remote-access VPN avec services client.",
-     "La faille CVE-2026-131524 a été identifiée par l'ANSSI et ajoutée au catalogue des vulnérabilités exploitées par CISA.",
-     "Un correctif a été publié en septembre, mais il est nécessaire d'appliquer les mises à jour les plus récentes pour corriger les autres failles associées."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Cisco, en particulier pour les organisations utilisant les modèles ASA et FTD, afin de limiter les risques d'exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T00:29:11+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739": {
    "fr": {
     "titre": "Vulnérabilité Oracle Database Server (Oracle24Shell) – Exécution de Code Arbitraire à Distance",
@@ -3219,20 +3177,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-21T09:18:31+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans Keycloak : Prise de Contrôle de Comptes Sans Mot de Passe ni MFA",
-    "bref": "Une faille critique dans Keycloak permet à des attaquants de prendre le contrôle de comptes utilisateurs, y compris les comptes d'administrateurs, sans connaître leurs mots de passe ni utiliser l'authentification multi-facteur. Cette vulnérabilité est activement exploitée.",
-    "points": [
-     "Les comptes d'administrateurs sont particulièrement vulnérables. L'attaque ne nécessite ni mot de passe ni l'accès à un dispositif MFA.",
-     "La faille exploite la manière dont Keycloak gère les connexions via des fournisseurs d'identité externes. Un compte valide auprès d'un fournisseur est suffisant.",
-     "Un correctif (patch) a été publié par Red Hat le 15 décembre 2023, suite à un signalement initial en novembre 2023."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement le correctif publié par Red Hat et de renforcer la vigilance concernant les configurations de Keycloak, notamment l'utilisation des fournisseurs d'identité externes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-21T09:19:18+00:00"
-  },
   "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies": {
    "fr": {
     "titre": "Attaque par l'IA ARTEX : Ciblage des Fabricants de Semi et des Organismes Fédéraux Américains",
@@ -3512,20 +3456,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-21T19:31:31+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach": {
-   "fr": {
-    "titre": "Violation de données chez Eurostar : Données de clients compromises",
-    "bref": "Eurostar a révélé une violation de données suite à l'accès non autorisé à une application d'un fournisseur. Les données personnelles des clients ont été compromises, mais aucune information financière ou de voyage n'a été affectée.",
-    "points": [
-     "Les données d'un nombre indéterminé de clients Eurostar ont été compromises via une application d'un fournisseur. L'attaque a eu lieu le jeudi 17 décembre.",
-     "Aucune information financière, identifiant de connexion ou document de voyage n'a été divulgué. L'incident est en cours d'investigation.",
-     "Eurostar conseille aux clients de rester vigilants contre les tentatives de phishing et de signaler toute demande suspecte."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux tentatives de phishing et de suivre les recommandations de Eurostar pour protéger ses données personnelles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-21T19:32:10+00:00"
   },
   "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": {
    "fr": {
@@ -3834,6 +3764,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T17:01:56+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform": {
+   "fr": {
+    "titre": "Allemagne : Un Mineur Suspecté de Exploiter une Plateforme Darknet Alimentée par l'IA",
+    "bref": "Un adolescent, identifié en ligne sous le nom d’« ace », a géré pendant 18 mois une plateforme darknet de vente de drogues, Prime Market. L'enquête révèle l'utilisation de l'IA pour le développement et la maintenance de la plateforme.",
+    "points": [
+     "La plateforme Prime Market, utilisée pour le trafic de drogue international, a compté plus de 500 vendeurs et 11 000 clients. Elle a généré 600 000 euros de ventes.",
+     "L'enquête révèle que l'opérateur a utilisé des agents d'IA pour développer le code, améliorer la plateforme et renforcer son infrastructure technique.",
+     "Les autorités ont saisi des équipements, des données de communication et des fonds, ouvrant une enquête sur d'autres boutiques darknet créées par le suspect."
+    ],
+    "enjeu": "Cette affaire souligne la nécessité d'une vigilance accrue face à l'utilisation de l'IA dans le développement de plateformes illégales et met en lumière les risques liés aux transactions en cryptomonnaies."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-22T22:08:28+00:00"
   }
  },
  "echecs": {},

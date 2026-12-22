@@ -2,6 +2,63 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-22T21:25:12+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and…",
+   "archive_le": "2026-12-22T22:06:20+00:00"
+  },
+  {
+   "titre": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "lien": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-22T19:22:06+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "archive_le": "2026-12-22T22:06:20+00:00"
+  },
+  {
+   "titre": "German police investigate teen behind AI-built Prime Market drug platform",
+   "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-22T18:50:58+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "archive_le": "2026-12-22T22:06:20+00:00"
+  },
+  {
+   "titre": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "lien": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-22T17:42:41+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator…",
+   "archive_le": "2026-12-22T22:06:20+00:00"
+  },
+  {
+   "titre": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "lien": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-22T17:31:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to…",
+   "archive_le": "2026-12-22T22:06:20+00:00"
+  },
+  {
    "titre": "Hackers Accessed Data of 26.5 Million Yazio Users",
    "lien": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
    "source": "SecurityWeek",
@@ -9298,6 +9355,26 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-138442",
+   "editeur": "ServiceNow",
+   "produit": "ServiceNow AI Platform",
+   "nom": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "date": "2026-12-22T00:00:00+00:00",
+   "ia": true,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "editeur": "Apple",
+   "produit": "iOS and iPadOS",
+   "nom": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "date": "2026-12-22T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+  },
   {
    "cve": "CVE-2026-152070",
    "editeur": "Acronis",

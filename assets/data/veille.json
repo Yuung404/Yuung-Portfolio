@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-22T16:54:55+00:00",
+ "genere_le": "2026-12-22T22:06:20+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
-  "ia": 67,
-  "kev": 71,
-  "kev_ia": 1,
-  "syntheses": 274
+  "ia": 68,
+  "kev": 73,
+  "kev_ia": 2,
+  "syntheses": 270
  },
  "sources": [
   {
@@ -105,12 +105,81 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 71,
+   "nb": 73,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-22T21:25:12+00:00",
+   "resume": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "lien": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-22T19:22:06+00:00",
+   "resume": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "German police investigate teen behind AI-built Prime Market drug platform",
+   "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-22T18:50:58+00:00",
+   "resume": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Allemagne : Un Mineur Suspecté de Exploiter une Plateforme Darknet Alimentée par l'IA",
+     "bref": "Un adolescent, identifié en ligne sous le nom d’« ace », a géré pendant 18 mois une plateforme darknet de vente de drogues, Prime Market. L'enquête révèle l'utilisation de l'IA pour le développement et la maintenance de la plateforme.",
+     "points": [
+      "La plateforme Prime Market, utilisée pour le trafic de drogue international, a compté plus de 500 vendeurs et 11 000 clients. Elle a généré 600 000 euros de ventes.",
+      "L'enquête révèle que l'opérateur a utilisé des agents d'IA pour développer le code, améliorer la plateforme et renforcer son infrastructure technique.",
+      "Les autorités ont saisi des équipements, des données de communication et des fonds, ouvrant une enquête sur d'autres boutiques darknet créées par le suspect."
+     ],
+     "enjeu": "Cette affaire souligne la nécessité d'une vigilance accrue face à l'utilisation de l'IA dans le développement de plateformes illégales et met en lumière les risques liés aux transactions en cryptomonnaies."
+    }
+   }
+  },
+  {
+   "titre": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "lien": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-22T17:42:41+00:00",
+   "resume": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and…",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "lien": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-22T17:31:20+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it…",
+   "tags": [],
+   "cve": []
+  },
   {
    "titre": "Hackers Accessed Data of 26.5 Million Yazio Users",
    "lien": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
@@ -685,13 +754,13 @@
    "cve": []
   },
   {
-   "titre": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "titre": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "lien": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "source": "Dark Reading",
    "source_id": "darkreading",
    "langue": "en",
    "date": "2026-12-21T23:18:38+00:00",
-   "resume": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "resume": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "tags": [
     "ia"
    ],
@@ -1195,29 +1264,6 @@
    }
   },
   {
-   "titre": "European railway operator Eurostar discloses data breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-21T11:38:02+00:00",
-   "resume": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Eurostar : Données de clients compromises",
-     "bref": "Eurostar a révélé une violation de données suite à l'accès non autorisé à une application d'un fournisseur. Les données personnelles des clients ont été compromises, mais aucune information financière ou de voyage n'a été affectée.",
-     "points": [
-      "Les données d'un nombre indéterminé de clients Eurostar ont été compromises via une application d'un fournisseur. L'attaque a eu lieu le jeudi 17 décembre.",
-      "Aucune information financière, identifiant de connexion ou document de voyage n'a été divulgué. L'incident est en cours d'investigation.",
-      "Eurostar conseille aux clients de rester vigilants contre les tentatives de phishing et de signaler toute demande suspecte."
-     ],
-     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux tentatives de phishing et de suivre les recommandations de Eurostar pour protéger ses données personnelles."
-    }
-   }
-  },
-  {
    "titre": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
    "lien": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
    "source": "Dark Reading",
@@ -1408,29 +1454,6 @@
       "Un malware a été installé via des dépôts Git fictifs, permettant le vol de données et d'identifiants."
      ],
      "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux tentatives de manipulation des employés DevOps et de renforcer la sécurité des dépôts de code, notamment via des contrôles d'accès stricts."
-    }
-   }
-  },
-  {
-   "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-21T03:53:54+00:00",
-   "resume": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans Keycloak : Prise de Contrôle de Comptes Sans Mot de Passe ni MFA",
-     "bref": "Une faille critique dans Keycloak permet à des attaquants de prendre le contrôle de comptes utilisateurs, y compris les comptes d'administrateurs, sans connaître leurs mots de passe ni utiliser l'authentification multi-facteur. Cette vulnérabilité est activement exploitée.",
-     "points": [
-      "Les comptes d'administrateurs sont particulièrement vulnérables. L'attaque ne nécessite ni mot de passe ni l'accès à un dispositif MFA.",
-      "La faille exploite la manière dont Keycloak gère les connexions via des fournisseurs d'identité externes. Un compte valide auprès d'un fournisseur est suffisant.",
-      "Un correctif (patch) a été publié par Red Hat le 15 décembre 2023, suite à un signalement initial en novembre 2023."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement le correctif publié par Red Hat et de renforcer la vigilance concernant les configurations de Keycloak, notamment l'utilisation des fournisseurs d'identité externes."
     }
    }
   },
@@ -2880,60 +2903,6 @@
       "Le déploiement initial a été mal exécuté, ce qui limite la sophistication de l'attaque."
      ],
      "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue face aux menaces provenant de groupes soutenus par des États, et d'une analyse rigoureuse des déploiements de logiciels."
-    }
-   }
-  },
-  {
-   "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-16T19:26:51+00:00",
-   "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS,…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-145930"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation Dirty Wrap : Accès Root Local dans les Distributions Linux",
-     "bref": "Une faille, nommée Dirty Wrap, permet à un utilisateur local non privilégié d'obtenir les droits root sur des systèmes Linux affectés. L'exploitation a été démontrée avec succès dans des conteneurs Docker et des environnements Kubernetes.",
-     "points": [
-      "La faille CVE-2026-145930 cible le module kTLS du noyau Linux, introduit en décembre 2018.",
-      "Elle permet à un utilisateur local d'accéder aux droits root en manipulant le cache mémoire de fichiers système, notamment /bin/su.",
-      "L'exploitation nécessite une présence préalable de l'utilisateur sur le système, et est particulièrement critique dans des environnements partagés ou avec des conteneurs."
-     ],
-     "enjeu": "Cette vulnérabilité souligne l'importance de la vigilance et des correctifs de sécurité, notamment dans les environnements où des utilisateurs non privilégiés peuvent exécuter du code, et nécessite une vérification des configurations kTLS."
-    }
-   }
-  },
-  {
-   "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-16T18:49:03+00:00",
-   "resume": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server,…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-131524"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Cisco : Exploitation Actuelle d'une Vulnérabilité Critique dans les Pare-Feux ASA et FTD",
-     "bref": "Une faille critique dans les logiciels Cisco Secure Firewall ASA et FTD a été activement exploitée. Elle permet à un attaquant sans accès initial de faire fonctionner du code ou de planter le dispositif. Un correctif existe depuis septembre.",
-     "points": [
-      "Les dispositifs ASA et FTD vulnérables sont ceux avec le VPN web server activé et SSL VPN ou IKEv2 remote-access VPN avec services client.",
-      "La faille CVE-2026-131524 a été identifiée par l'ANSSI et ajoutée au catalogue des vulnérabilités exploitées par CISA.",
-      "Un correctif a été publié en septembre, mais il est nécessaire d'appliquer les mises à jour les plus récentes pour corriger les autres failles associées."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par Cisco, en particulier pour les organisations utilisant les modèles ASA et FTD, afin de limiter les risques d'exploitation."
     }
    }
   },
@@ -4961,29 +4930,6 @@
    }
   },
   {
-   "titre": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-   "lien": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-07T21:35:47+00:00",
-   "resume": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "FBI Alerte : Artex – Nécessité d'une Contention Automatisée",
-     "bref": "L'FBI recommande une action immédiate face à l'exploitation d'Artex. La contention manuelle est jugée insuffisante face à la rapidité des attaques.",
-     "points": [
-      "L'FBI considère que l'exploitation d'Artex se produit à une vitesse qui dépasse les capacités humaines de confinement.",
-      "Des mesures automatisées, telles que la révocation automatique des identifiants et l'isolement des systèmes, sont présentées comme les seules solutions efficaces.",
-      "Cette situation souligne la nécessité d'une approche proactive et automatisée pour la sécurité des systèmes."
-     ],
-     "enjeu": "Il est crucial d'implémenter des solutions de contention automatisées pour limiter l'impact des attaques rapides contre Artex et d'autres vulnérabilités similaires."
-    }
-   }
-  },
-  {
    "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
    "source": "Le Monde Informatique",
@@ -5256,6 +5202,30 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-138442",
+   "editeur": "ServiceNow",
+   "produit": "ServiceNow AI Platform",
+   "nom": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "date": "2026-12-22T00:00:00+00:00",
+   "echeance": "2026-12-25",
+   "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "rancongiciel": false,
+   "ia": true,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "editeur": "Apple",
+   "produit": "iOS and iPadOS",
+   "nom": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "date": "2026-12-22T00:00:00+00:00",
+   "echeance": "2026-12-25",
+   "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+  },
   {
    "cve": "CVE-2026-152070",
    "editeur": "Acronis",
