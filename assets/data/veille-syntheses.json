@@ -2127,20 +2127,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T06:13:46+00:00"
   },
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
-   "fr": {
-    "titre": "Exploitation Active d'une Vulnérabilité Critique dans FortiWeb : Backdoors Installés",
-    "bref": "Une faille critique dans FortiWeb (CVE-2026-142383) est activement exploitée. Un attaquant a utilisé cette faille pour installer des comptes d'administrateur avec des portes dérobées, même après l'application des correctifs.",
-    "points": [
-     "Les systèmes FortiWeb sont affectés, notamment les versions non corrigées. L'attaquant a contourné l'authentification pour exécuter des commandes en tant qu'administrateur.",
-     "L'exploitation a permis au attaquant de voler la configuration du dispositif, récupérer les mots de passe et accéder à une application interne.",
-     "La CISA a ajouté cette vulnérabilité à sa liste des vulnérabilités exploitées, soulignant la nécessité d'une vigilance accrue."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Fortinet et de renforcer la surveillance des accès administratifs pour prévenir toute intrusion."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T06:15:26+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques": {
    "fr": {
     "titre": "I-Tracing Développe Agentic VOC : Accélération de la Qualification des Vulnérabilités Critiques",
@@ -2280,20 +2266,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T13:33:16+00:00"
-  },
-  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans le Module JSON:API de Drupal Permet l'Accès à des Données Restreintes",
-    "bref": "Un attaquant exploite une faille critique dans le module JSON:API de Drupal, exposant des données de site restreintes. La correction a été publiée pour les versions supportées de Drupal.",
-    "points": [
-     "Les sites utilisant le module JSON:API sont affectés. L'exploitation ne nécessite pas de connexion.",
-     "La faille CVE-2026-154269 est une divulgation d'informations : les attaquants peuvent lire des données non publiques.",
-     "L'ANSSI recommande d'installer la correction pour Drupal 10 et de migrer vers une version supportée dès que possible."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement le correctif publié par l'équipe de sécurité Drupal pour limiter l'exposition des données sensibles et prévenir de futures attaques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T13:33:49+00:00"
   },
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
    "fr": {
@@ -3373,20 +3345,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-21T19:27:55+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection": {
-   "fr": {
-    "titre": "Attaque par la Chaîne d'Approvisionnement : Vol de Données d'Identité via SerDia",
-    "bref": "Un attaquant a utilisé une vulnérabilité dans le canal de mise à jour du logiciel de diagnostic DEUTZ AG (SerDia) pour infecter des milliers d'ordinateurs d'entreprises. Le logiciel volait des mots de passe et des informations d'identification.",
-    "points": [
-     "L'attaque cible les données stockées dans le gestionnaire de comptes Windows, les cookies de session, les clés SSH et les configurations VPN.",
-     "Les mots de passe volés par le logiciel restent actifs longtemps après la suppression de l'infection, créant un risque persistant.",
-     "Bien que les infostealers ne soient pas la source principale des fuites de données, les données qu'ils contiennent restent particulièrement dangereuses."
-    ],
-    "enjeu": "La vigilance est nécessaire face aux infostealers, même si les fuites de données sont multiples. La mise à jour des mots de passe et la surveillance des systèmes restent cruciales."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-21T19:29:18+00:00"
-  },
   "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call": {
    "fr": {
     "titre": "L'Appel à la Vigilance en Cybersécurité aux États-Unis",
@@ -3498,20 +3456,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T01:38:26+00:00"
-  },
-  "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack": {
-   "fr": {
-    "titre": "Apple corrige une vulnérabilité critique dans iOS liée à une attaque ciblée",
-    "bref": "Une vulnérabilité critique a été découverte dans iOS, exploitée par une attaque ciblée. Apple a publié un correctif pour corriger cette faille.",
-    "points": [
-     "Cette vulnérabilité affecte les appareils iOS. Elle a été exploitée par un attaquant ciblé.",
-     "Apple a mis à disposition un correctif pour remédier à cette faille. Il est recommandé de l'installer.",
-     "La vigilance est nécessaire face aux attaques ciblées, notamment en raison de l'adoption croissante de l'IA."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement les correctifs mis à disposition par Apple pour minimiser les risques liés à cette vulnérabilité et protéger les données des utilisateurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T09:07:47+00:00"
   },
   "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": {
    "fr": {
@@ -3681,20 +3625,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-22T17:00:48+00:00"
   },
-  "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense": {
-   "fr": {
-    "titre": "Microsoft Alerte sur le Coût Croissant de la Détection des Menaces Ciblant les Laboratoires d'Analyse",
-    "bref": "Satya Nadella, PDG de Microsoft, critique le prix élevé de la détection des vulnérabilités et de la gestion des cybermenaces. Il souligne l'importance de la vigilance et de la mise en place de protections adéquates.",
-    "points": [
-     "Les laboratoires d'analyse de vulnérabilités voient leur coût augmenter, rendant la détection plus difficile.",
-     "Les conseils aux conseils d'administration insistent sur la nécessité de comprendre les conséquences des échecs des défenses.",
-     "Des priorités mal définies et un manque de télémétrie peuvent induire en erreur les équipes de sécurité."
-    ],
-    "enjeu": "Il est crucial de ne pas sous-estimer le coût des failles de sécurité et de mettre en place des mesures de protection robustes pour minimiser les risques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T17:01:19+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet": {
    "fr": {
     "titre": "Cyberattaques Agentiques : Préparation à l'Isolation des Systèmes d'Information",
@@ -3722,6 +3652,440 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T22:08:28+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels": {
+   "fr": {
+    "titre": "CyberStrikeAI : Un Framework IA Exploité par les Cybercriminels",
+    "bref": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un framework d'IA pour automatiser les tests d'intrusion. Cet outil, initialement conçu pour la sécurité, a été utilisé pour accélérer une attaque ciblant un FAI.",
+    "points": [
+     "L'attaque cible un fournisseur d'accès à Internet, via une application PHP exposée.",
+     "CyberStrikeAI a permis d'accélérer les actions de l'attaquant : reconnaissance, collecte d'informations et déploiement de web shells.",
+     "Trois serveurs Linux supplémentaires ont été compromis en moins de 13 minutes suite à la première commande."
+    ],
+    "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue face à l'utilisation détournée des outils de sécurité et de l'IA par les acteurs malveillants. La vigilance est de mise."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:21:39+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement": {
+   "fr": {
+    "titre": "Audits d'IA : Formation pour Vérifier l'Application des Gouvernances",
+    "bref": "Une nouvelle certification forme les auditeurs à demander et évaluer des preuves concrètes que les gouvernances relatives à l'IA ne sont pas simplement des listes de contrôle théoriques.",
+    "points": [
+     "Cette formation cible les professionnels chargés de l'audit des systèmes d'IA.",
+     "L'objectif est de s'assurer que les politiques de gouvernance sont effectivement mises en œuvre.",
+     "Il s'agit de dépasser les approches basées sur des checklists et d'obtenir des preuves tangibles."
+    ],
+    "enjeu": "Il est crucial de garantir que les mesures de gouvernance de l'IA soient opérationnelles et efficaces pour minimiser les risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:21:52+00:00"
+  },
+  "kev:CVE-2026-138442": {
+   "fr": {
+    "titre": "CVE-2026-138442 : Vulnérabilité de Réflexion Non Sécurisée dans ServiceNow AI Platform",
+    "bref": "Une vulnérabilité de réflexion non sécurisée dans ServiceNow AI Platform permet à un attaquant non authentifié d'exécuter du code arbitraire sur une instance affectée. Cette faille a été identifiée par CISA.",
+    "points": [
+     "Cette vulnérabilité touche les instances de ServiceNow AI Platform.",
+     "Un attaquant peut contourner les restrictions du sandbox de script et exécuter du code malveillant.",
+     "CISA a ajouté cette faille au catalogue des failles activement exploitées et fixe une date limite de correction."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par ServiceNow pour atténuer le risque d'exploitation de cette vulnérabilité critique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:22:08+00:00"
+  },
+  "kev:CVE-2026-145459": {
+   "fr": {
+    "titre": "CVE-2026-145459 : Vulnérabilité d'Injection SQL dans iOS et iPadOS",
+    "bref": "Une vulnérabilité d'injection SQL a été découverte dans iOS et iPadOS. Elle permettrait à un attaquant d'exécuter du code arbitraire via un SQLite database malveillant lors du processus de sauvegarde.",
+    "points": [
+     "Cette vulnérabilité affecte les produits iOS et iPadOS.",
+     "L'exploitation se produit via un SQLite database spécialement conçu.",
+     "La correction est exigée pour les agences fédérales américaines avant le 25 décembre 2026."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Apple pour atténuer ce risque d'exécution de code arbitraire."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:22:23+00:00"
+  },
+  "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day": {
+   "fr": {
+    "titre": "CISA Alerte sur l'Urgence de Correctifs pour une Vulnérabilité ServiceNow",
+    "bref": "L'ANSSI (via CISA) appelle à l'application immédiate de correctifs pour une faille critique dans ServiceNow. Cette vulnérabilité est exploitée comme une attaque de jour zéro.",
+    "points": [
+     "La faille affecte ServiceNow, un produit utilisé par de nombreuses organisations. L'exploitation se fait via une attaque de jour zéro, ce qui signifie qu'il n'existe pas de correctif public.",
+     "CISA recommande de mettre en œuvre les correctifs disponibles immédiatement pour réduire le risque d'exploitation.",
+     "La découverte de vulnérabilités est devenue plus accessible, mais l'identification des failles critiques reste coûteuse."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs proposés par CISA pour limiter l'impact potentiel d'une exploitation de cette vulnérabilité critique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:22:44+00:00"
+  },
+  "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands": {
+   "fr": {
+    "titre": "Violation de données chez Voya Financial : Impact sur des milliers d'utilisateurs",
+    "bref": "Voya Financial a révélé avoir subi une violation de données. Cette attaque a affecté un grand nombre d'utilisateurs. Des mesures de sécurité sont nécessaires pour prévenir de telles situations.",
+    "points": [
+     "La violation de données a touché un nombre important d'utilisateurs de Voya Financial.",
+     "La difficulté de priorisation des vulnérabilités est mise en avant, avec un coût croissant pour la découverte des failles.",
+     "La nécessité d'une vigilance accrue et de contrôles de sécurité robustes est soulignée pour minimiser les risques."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information et de mettre en place des stratégies de prévention des cyberattaques pour protéger les données sensibles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:23:03+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist": {
+   "fr": {
+    "titre": "Un Individu Avoue une Culpabilité dans le Blanchiment de Fonds Suite à un Vol de 190 Millions de Dollars",
+    "bref": "Un homme, citoyen israélien et russe, a plaidé coupable de blanchiment de fonds suite à un vol de plus de 190 millions de dollars sur le pont Nomad Bridge. L'attaque a exploité une vulnérabilité dans le contrat intelligent Replica.",
+    "points": [
+     "L'attaque a ciblé le pont Nomad Bridge, une plateforme de finance décentralisée, via une vulnérabilité dans le contrat intelligent Replica.",
+     "L'individu a détourné environ 2,89 millions de dollars en crypto-actifs après avoir exploité la vulnérabilité et converti ces fonds entre différentes cryptomonnaies.",
+     "Le blanchiment a impliqué l'utilisation de courtiers OTC, d'échanges non custodiels et de comptes bancaires offshore, sans respect des normes KYC."
+    ],
+    "enjeu": "Cette affaire souligne l'importance de la sécurité des contrats intelligents et des procédures de blanchiment d'argent dans les environnements de finance décentralisée. Une vigilance accrue est nécessaire."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:23:29+00:00"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
+   "fr": {
+    "titre": "WhatsApp : Déploiement de l'Encrypted Post-Quantique pour les Conversations Privées",
+    "bref": "WhatsApp commence à déployer une protection chiffrée post-quantique pour les conversations privées un-à-un sur mobile et web. Cette mise à jour intègre de nouvelles méthodes résistantes aux futurs ordinateurs quantiques, anticipant les risques de déchiffrement futur des données.",
+    "points": [
+     "Cette évolution concerne les conversations un-à-un sur mobile et web, et non les groupes ou les appels.",
+     "L'objectif est de protéger les données chiffrées de manière permanente, en anticipant les menaces liées aux ordinateurs quantiques.",
+     "Bien que les avancées en IA aient mis en lumière des faiblesses, elles ne représentent pas une menace immédiate pour le chiffrement actuel."
+    ],
+    "enjeu": "Il est crucial de suivre ce déploiement et d'appliquer rapidement les correctifs proposés par WhatsApp et les organismes comme CISA et l’ANSSI, afin de garantir la sécurité des communications privées face aux évolutions futures de la cryptographie."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:23:54+00:00"
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+   "fr": {
+    "titre": "Compte rendu : Attaque Ivanti – Utilisation de Secrets d'Applications par les Hackers",
+    "bref": "Des attaquants, après avoir compromis des environnements Microsoft via des identifiants Ivanti, ont créé leurs propres secrets d'applications et s'y sont connectés. Cette action contourne les correctifs initiaux et permet de nouvelles entrées.",
+    "points": [
+     "Les attaquants ont utilisé des secrets d'applications nouvellement créés pour accéder à d'autres applications et services au sein des environnements Microsoft des clients.",
+     "Ils ont récupéré des clés de stockage et des identifiants administrateurs pour des clusters Azure Kubernetes Service, sans pour autant les utiliser immédiatement.",
+     "Ivanti a suspendu ses environnements ITSM et de gestion des actifs informatiques après la découverte d'un accès non autorisé à une base de données contenant des identifiants clients."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la rotation régulière des identifiants et de la vigilance face à l'ajout non autorisé de secrets d'applications, même après la détection d'une compromission initiale."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:24:18+00:00"
+  },
+  "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks": {
+   "fr": {
+    "titre": "Vulnérabilités Trellix Exploité dans des Attaques Zero-Jour",
+    "bref": "Des vulnérabilités dans le produit Trellix ont été utilisées dans des attaques zero-jour. La découverte de ces failles est devenue plus coûteuse, soulignant l'importance de prioriser la sécurité.",
+    "points": [
+     "Des attaques ont utilisé ces vulnérabilités Trellix, sans qu'un correctif ne soit disponible à l'époque.",
+     "La complexité de la détection des failles critiques a augmenté, nécessitant des investissements plus importants.",
+     "La vigilance accrue est nécessaire pour minimiser les risques liés aux systèmes non contrôlés et aux priorités mal définies."
+    ],
+    "enjeu": "Il est crucial de mettre en place des mesures de sécurité robustes et de surveiller en permanence les systèmes pour prévenir les attaques et assurer la continuité des opérations."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:24:39+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records": {
+   "fr": {
+    "titre": "Violation de données chez Sompo Japan Insurance : 27,6 millions d'enregistrements potentiellement compromis",
+    "bref": "Une violation de données a touché Sompo Japan Insurance, suite à un accès non autorisé à des serveurs hébergeant son système d’enquête ‘i-entry’. Cela a conduit à la divulgation de données de clients, distincte d'une précédente attaque impliquant le système ‘i-ask’ de Scala Communications.",
+    "points": [
+     "Les données potentiellement compromises concernent jusqu'à 27,57 millions d'enregistrements clients. Aucune information bancaire, détail de carte de crédit ou numéro d'identification nationale…",
+     "L'incident a débuté le 4 décembre chez Scala Communications, et Sompo a annoncé le risque le 7 décembre. Une investigation est en cours.",
+     "Sompo a renforcé ses pratiques de sécurité et demandé à Scala de renforcer son cadre de sécurité, mais un autre incident a eu lieu malgré ces mesures."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance et des audits de sécurité auprès des prestataires tiers, ainsi que la nécessité pour les entreprises de réévaluer régulièrement leurs pratiques de sécurité face aux menaces persistantes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:25:07+00:00"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": {
+   "fr": {
+    "titre": "Deux Nationals Français Accusés dans des Schémas d'Extorsion ShinyHunters et Gestion de BreachForums",
+    "bref": "Deux individus de nationalité française sont inculpés pour leur implication dans les activités d'extorsion liées à ShinyHunters et pour avoir géré le cybermarché BreachForums.",
+    "points": [
+     "Les deux individus sont accusés de rôles clés dans les opérations d'extorsion de ShinyHunters.",
+     "Ils sont également liés à la gestion de BreachForums, un marché illégal pour cybercriminalité.",
+     "L'enquête se concentre sur les activités illégales menées via ces plateformes."
+    ],
+    "enjeu": "Cette affaire souligne la nécessité d'une surveillance accrue des marchés illégaux et des activités de cybercriminalité, ainsi que la vigilance face aux menaces persistantes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:25:23+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data": {
+   "fr": {
+    "titre": "Violation de Sécurité chez Dicker Data : Accès Non Autorisé aux Environnements Microsoft CSP",
+    "bref": "Des attaquants ont compromis les environnements de gestion CSP de Dicker Data, un important distributeur australien de technologies. Ils ont utilisé des identifiants volés et des passes d'accès temporaires pour accéder à plusieurs tenancies de clients.",
+    "points": [
+     "Les tenancies compromises concernaient 62 environnements gérés par 53 partenaires, dont des clients de Dicker Data via des revendeurs et des prestataires de services managés (MSP).",
+     "Les attaquants ont exploité des passes d'accès temporaires (TAP) pour contourner l'authentification multifacteur (MFA) et ont ensuite créé des comptes d'utilisateurs avec des privilèges…",
+     "Bien que l'accès ait été constaté, aucune preuve de vol ou de perte de données n'a été identifiée à ce jour. Microsoft propose des mécanismes de détection et d'alerte pour les sign-ins basés sur les…"
+    ],
+    "enjeu": "Cette situation souligne l'importance de l'utilisation sécurisée des passes d'accès temporaires et nécessite une vigilance accrue de la part des partenaires et des clients de Dicker Data concernant la protection de leurs comptes Microsoft."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:25:51+00:00"
+  },
+  "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": {
+   "fr": {
+    "titre": "Chaîne d'exécution de code à distance via Google Messages : une vulnérabilité zero-click exploitée",
+    "bref": "Un chercheur a exploité une faille de parcours de fichiers combinée à d'autres problèmes dans Google Messages pour réaliser une exécution de code à distance sans intervention de l'utilisateur. Cela permet un accès complet aux appareils.",
+    "points": [
+     "Cette attaque cible les utilisateurs de Google Messages. Elle utilise une chaîne de vulnérabilités pour contourner les mesures de sécurité.",
+     "L'exploitation nécessite une faille de parcours de fichiers et d'autres problèmes dans l'application.",
+     "Il n'y a pas de correctif immédiat disponible au moment de l'analyse."
+    ],
+    "enjeu": "Cette découverte souligne l'importance de la vigilance et des tests de sécurité approfondis des applications mobiles, notamment celles utilisant des API tierces."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:26:06+00:00"
+  },
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+   "fr": {
+    "titre": "Violation du Réseau W3C : Exploitation d'une Vulnérabilité dans le Validateur HTML",
+    "bref": "Un attaquant a compromis le réseau de la W3C via une faille dans le validateur HTML open source Nu HTML Checker. Il a volé les hachages de mots de passe des comptes et accédé à des données sensibles.",
+    "points": [
+     "La faille affecte le validateur HTML open source Nu HTML Checker, permettant l'exécution de commandes sur les serveurs sans interaction utilisateur.",
+     "L'attaquant a utilisé cette vulnérabilité pour accéder à des serveurs, des systèmes de gestion de configuration et des dépôts de code source de la W3C.",
+     "Une mise à jour du validateur (version 26.12.22) a été publiée par les mainteneurs pour corriger la vulnérabilité. Une vigilance accrue est recommandée."
+    ],
+    "enjeu": "Cette attaque souligne l'importance de maintenir à jour les logiciels open source et de surveiller l'activité des serveurs pour détecter les intrusions et minimiser les dommages."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:26:32+00:00"
+  },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+   "fr": {
+    "titre": "Nouvelle Kit de Phishing ‘Demon Cookies’ Permet le Prise de Contrôle de Comptes Microsoft 365 Malgré MFA",
+    "bref": "Des chercheurs en cybersécurité ont découvert une nouvelle kit de phishing, ‘Demon Cookies’, utilisée pour voler l’accès aux comptes Microsoft 365, même avec l’authentification multi-facteur (MFA) activée. L’attaque se base sur un faux lien d’Adobe Sign.",
+    "points": [
+     "La kit cible les utilisateurs qui ouvrent un document PDF ou acceptent une invitation à une réunion, les redirigeant vers une page de connexion frauduleuse.",
+     "Le processus de vérification est local, généré par le navigateur, et ne nécessite pas l’intervention de Microsoft, contournant ainsi le MFA.",
+     "La kit utilise une page de connexion Microsoft 365 imitation, et a été associée à une adresse IP française (94.154.32[.]198)."
+    ],
+    "enjeu": "Cette découverte souligne l'importance de la vigilance des utilisateurs face aux tentatives de phishing, même avec des mesures de sécurité robustes comme le MFA. Une vérification rigoureuse des liens et des invitations est essentielle."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:26:59+00:00"
+  },
+  "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users": {
+   "fr": {
+    "titre": "Accès non autorisé à des données d'utilisateurs Yazio",
+    "bref": "Un accès non autorisé a été constaté aux données d'une base de 26,5 millions d'utilisateurs de Yazio. Cette situation souligne l'importance de la vigilance et de la protection des données.",
+    "points": [
+     "Les données d'une base de 26,5 millions d'utilisateurs de Yazio ont été compromises.",
+     "La découverte de vulnérabilités a rendu l'identification des risques plus coûteuse.",
+     "La prévention des cyberattaques et la gestion des risques sont des priorités pour les organisations."
+    ],
+    "enjeu": "Il est crucial de renforcer les mesures de sécurité et de surveillance pour prévenir de futures intrusions et protéger les données sensibles des utilisateurs."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:27:18+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft": {
+   "fr": {
+    "titre": "Cyberattaque contre la Cour des Postes : Vol de données et menace d'extorsion",
+    "bref": "La Cour des Postes a confirmé une cyberattaque. Un groupe d'extorsion, 'The Cabal', a affirmé avoir volé des données confidentielles de clients, d'employés et financières. L'incident est contenu et les systèmes restent opérationnels.",
+    "points": [
+     "La Cour des Postes a pris des mesures pour contenir l'attaque et a mis en place des correctifs. L'incident n'a pas entraîné de perte de données confirmée.",
+     "Le groupe 'The Cabal' a revendiqué le vol de bases de données contenant des informations personnelles et financières sensibles, notamment des identifiants avec des mots de passe en clair.",
+     "Cette attaque s'inscrit dans une tendance plus large d'attaques ciblant les administrations publiques américaines, comme l'attaque récente contre le système de communication d'urgence du Département…"
+    ],
+    "enjeu": "Il est crucial de maintenir une vigilance accrue et de renforcer les mesures de sécurité pour protéger les données sensibles des administrations publiques face aux menaces cybernétiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:27:44+00:00"
+  },
+  "https://www.securityweek.com/game-over-continue": {
+   "fr": {
+    "titre": "Cyberattaques et Résilience des Entreprises : L'Importance de la Préparation aux Défaillances",
+    "bref": "Cet article souligne la nécessité pour les entreprises de se préparer aux cyberattaques, notamment les rançongiciels, et de comprendre les conséquences d'éventuelles défaillances des systèmes. La vigilance est essentielle pour maintenir les opérations critiques.",
+    "points": [
+     "Les entreprises doivent anticiper les cyberattaques, comme les rançongiciels, et évaluer leur impact potentiel sur les opérations.",
+     "Il est crucial de comprendre comment les systèmes peuvent échouer et de déterminer si l'entreprise peut continuer à fonctionner pendant la phase de récupération.",
+     "La maximisation de l'autonomie sans mesures de sécurité adéquates introduit un risque important qui peut dépasser les gains de productivité."
+    ],
+    "enjeu": "La préparation aux défaillances des systèmes est un enjeu majeur pour les entreprises, nécessitant une approche proactive et une évaluation rigoureuse des risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:28:07+00:00"
+  },
+  "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks": {
+   "fr": {
+    "titre": "Australie : Des Groupes Criminels, et Non États, Derrière la Vague d'Attaques Cyber",
+    "bref": "Les autorités australiennes ont déterminé que des groupes criminels, et non des acteurs étatiques, sont responsables d'une récente vague d'attaques cybernétiques. Cette conclusion souligne l'importance de la vigilance et de la mise en place de mesures de sécurité robustes.",
+    "points": [
+     "Les attaques sont menées par des groupes criminels, et non par des États. Cela implique des motivations financières.",
+     "La découverte de vulnérabilités a diminué en coût, ce qui rend les attaques plus accessibles.",
+     "La gestion des risques et la mise en place de contrôles adéquats sont cruciales pour les organisations, malgré les fausses confiances."
+    ],
+    "enjeu": "Il est essentiel de renforcer la vigilance et d'investir dans des solutions de sécurité adaptées pour minimiser les risques d'attaques cybernétiques, notamment en améliorant la gestion des vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:28:29+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple": {
+   "fr": {
+    "titre": "SafePay menace de publier des documents techniques Apple, y compris des rapports de bugs",
+    "bref": "Le groupe cybercriminel SafePay menace de divulguer des schémas techniques, des spécifications matérielles et des milliers de rapports de bugs d'Apple. Il lui reste trois semaines pour agir.",
+    "points": [
+     "Apple est visée par la menace de SafePay concernant des documents techniques sensibles.",
+     "SafePay affirme avoir obtenu plus de 5 000 tickets d'assistance et rapports d'anomalies via le système Radar d'Apple.",
+     "L'authenticité et la provenance des données détenues par SafePay restent à vérifier, ainsi que l'impact de la divulgation."
+    ],
+    "enjeu": "Cette situation souligne la nécessité pour Apple de renforcer la sécurité de ses systèmes de suivi des bugs et de contrôler étroitement l'accès à sa documentation technique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:28:52+00:00"
+  },
+  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach": {
+   "fr": {
+    "titre": "Violation de données chez Nestlé : 1 Million Adresses Email Compromises",
+    "bref": "Une violation de données a affecté environ un million d'adresses email associées à Nestlé. Cette faille met en lumière les risques liés à la collecte et au stockage de données personnelles.",
+    "points": [
+     "Les adresses email de clients Nestlé ont été compromises, sans préciser la cause exacte de la violation.",
+     "Cette situation souligne l'importance de la protection des données personnelles et des mesures de sécurité robustes.",
+     "Il est crucial de maintenir une vigilance accrue face aux menaces cybernétiques et de mettre en œuvre des correctifs pour prévenir de telles violations."
+    ],
+    "enjeu": "Cette violation souligne la nécessité pour les organisations de renforcer leurs systèmes de sécurité et de mettre en place des protocoles de protection des données pour minimiser les risques et assurer la confiance des clients."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:29:12+00:00"
+  },
+  "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners": {
+   "fr": {
+    "titre": "Cyberattaque Perturbe Plateforme de Santé Utilisée par 65 000 Professionnels Américains",
+    "bref": "Une cyberattaque a perturbé une plateforme de santé utilisée par 65 000 praticiens aux États-Unis. L'incident souligne l'importance de la sécurité des systèmes critiques.",
+    "points": [
+     "La plateforme de santé est utilisée par un grand nombre de professionnels de santé. L'attaque a entraîné des perturbations des opérations.",
+     "La découverte de vulnérabilités est devenue plus accessible et coûteuse à identifier. Cela met en évidence les défis de la gestion des risques.",
+     "Les organisations doivent évaluer les risques liés à l'autonomie sans mesures de sécurité adéquates, et se concentrer sur les véritables menaces."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en place des mesures de sécurité robustes pour protéger les systèmes critiques et prévenir les cyberattaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:29:34+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison": {
+   "fr": {
+    "titre": "Condamnation du Fondateur du Marché Noir Archetyp à Neuf Ans de Prison",
+    "bref": "Le fondateur du marché noir Archetyp, le plus grand de son genre avant sa fermeture en juin 2025, a été condamné à neuf ans de prison en Allemagne. Une confiscation de 176 millions d'euros a également été ordonnée.",
+    "points": [
+     "Le marché Archetyp, actif de mai 2020 à juin 2025, a été fermé suite à l'opération 'Deep Sentinel' menée par la police allemande avec le soutien d'Europol et Eurojust.",
+     "Plus de 3 200 vendeurs et 600 000 clients ont été associés au marché, commercialisant des drogues telles que la cocaïne, les amphétamines et le fentanyl.",
+     "L'enquête a révélé que le fondateur avait généré des profits d'environ 20 millions d'euros grâce aux commissions et aux frais facturés aux vendeurs."
+    ],
+    "enjeu": "Cette condamnation souligne la nécessité de renforcer la lutte contre les marchés illégaux opérant sur le darknet et de poursuivre les actions de police et d'enquête."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:30:02+00:00"
+  },
+  "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france": {
+   "fr": {
+    "titre": "Deux Hackers Suspects de l'Attaque ShinyHunter Interpôlés en France",
+    "bref": "Deux individus, Ionut Arghire et d'autres, sont soupçonnés d'être impliqués dans les attaques ShinyHunter. Ces attaques ciblaient des entreprises et des institutions en exploitant des vulnérabilités.",
+    "points": [
+     "Les attaques ShinyHunter exploitaient des vulnérabilités dans des systèmes informatiques. Les attaquants cherchaient à obtenir des informations sensibles.",
+     "La découverte de vulnérabilités est devenue plus accessible financièrement. Cela a facilité les attaques des groupes comme ShinyHunter.",
+     "Il est crucial de mettre en place des mesures de sécurité robustes et de surveiller attentivement les systèmes pour prévenir de telles intrusions."
+    ],
+    "enjeu": "La vigilance accrue est nécessaire face aux menaces cybernétiques, notamment en raison de la facilité d'exploitation des vulnérabilités et de la nécessité d'une évaluation rigoureuse des risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:30:24+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks": {
+   "fr": {
+    "titre": "Apple corrige une vulnérabilité zero-day dans MobileBackup",
+    "bref": "Apple a publié des correctifs pour une faille critique zero-day dans MobileBackup, un système interne utilisé pour les sauvegardes d'iPhone et iPad. Cette faille a été exploitée dans des attaques ciblées de grande sophistication.",
+    "points": [
+     "La vulnérabilité CVE-2026-145459 est due à une faiblesse d'injection SQL découverte par Maddie Stone et Bill Marczak.",
+     "L'exploitation permet aux attaquants de lire et de modifier des données d'application, d'escalader les privilèges et d'exécuter des commandes système.",
+     "Apple a corrigé la faille en restreignant les dossiers où les bases de données SQLite sont traitées lors des sauvegardes, via les versions iOS 27.3.1 et iPadOS 27.3.1."
+    ],
+    "enjeu": "Il est impératif d'installer les correctifs dès que possible pour se protéger contre des attaques ciblées et potentielles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:30:49+00:00"
+  },
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
+   "fr": {
+    "titre": "OpenWrt : Correction d'une Vulnérabilité Permettant l'Accès Root via l'Interface Web",
+    "bref": "OpenWrt a publié une mise à jour pour corriger une faille critique dans uhttpd, le serveur web par défaut de l'interface web LuCI. Cette faille permet à un attaquant d'obtenir un accès root sans authentification.",
+    "points": [
+     "La vulnérabilité affecte toutes les versions d'OpenWrt utilisant uhttpd-mod-ubus, remontant à 2013.",
+     "L'accès à l'attaquant est limité à un réseau local ou à un réseau autorisé à accéder à l'interface web.",
+     "La correction a été intégrée dans la version 25.12.7 et les builds ultérieurs, nécessitant une mise à jour des packages."
+    ],
+    "enjeu": "Il est crucial de mettre à jour rapidement les équipements OpenWrt pour limiter le risque d'exploitation de cette faille critique, potentiellement grave."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:31:15+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747": {
+   "fr": {
+    "titre": "Vulnérabilité dans PingIdentity PingAM : Contournement de Politique de Sécurité",
+    "bref": "Une faille de sécurité a été identifiée dans PingIdentity PingAM. Elle permet à un attaquant de contourner les règles de sécurité définies.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes utilisant PingIdentity PingAM.",
+     "Un attaquant peut exploiter cette faille pour contourner les politiques de sécurité.",
+     "L'éditeur propose des correctifs pour résoudre ce problème (voir bulletin de sécurité)."
+    ],
+    "enjeu": "Il est impératif d'appliquer rapidement les correctifs fournis par l'éditeur pour minimiser les risques liés à cette vulnérabilité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:31:28+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans les Produits Apple – Avis de Sécurité CERT-FR",
+    "bref": "Des failles de sécurité ont été identifiées dans les produits Apple. Ces vulnérabilités permettent une exécution de code à distance et une atteinte à la confidentialité des données.",
+    "points": [
+     "Les utilisateurs d'appareils Apple sont concernés par ces failles.",
+     "Un attaquant peut exploiter ces vulnérabilités pour exécuter du code arbitraire.",
+     "L'éditeur fournit des correctifs pour remédier à ces problèmes (voir documentation)."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par l'éditeur pour minimiser les risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:31:42+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans les Produits Vitejs – Intervention Urgente Recommandée",
+    "bref": "Une faille de sécurité a été identifiée dans les produits Vitejs, permettant à un attaquant d'exécuter du code à distance. L'ANSSI recommande l'application immédiate des correctifs mis à disposition par l'éditeur.",
+    "points": [
+     "Cette vulnérabilité affecte les utilisateurs de Vitejs, exposant leurs systèmes à des risques importants.",
+     "Un attaquant peut exploiter cette faille pour lancer des opérations malveillantes sur les machines compromises.",
+     "L'éditeur a publié des correctifs. Il est impératif de les installer sans délai pour pallier cette menace."
+    ],
+    "enjeu": "La mise en œuvre rapide de ces correctifs est cruciale pour minimiser les risques et protéger les infrastructures contre une exploitation potentielle."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:31:58+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750": {
+   "fr": {
+    "titre": "Vulnérabilité dans les Produits Carel : Contournement de la Politique de Sécurité",
+    "bref": "Le CERT-FR a identifié une vulnérabilité dans les produits Carel. Cette faille permet à un attaquant de contourner les mesures de sécurité. L'éditeur recommande de ne pas exposer les interfaces d'administration sur Internet.",
+    "points": [
+     "Cette vulnérabilité affecte les produits Carel. Elle permet à un attaquant de contourner les politiques de sécurité.",
+     "Le CERT-FR conseille de ne pas exposer les interfaces d'administration sur Internet.",
+     "L'éditeur fournit des correctifs via son bulletin de sécurité (voir Documentation)."
+    ],
+    "enjeu": "Il est crucial de mettre en œuvre les correctifs publiés par l'éditeur pour corriger cette vulnérabilité et limiter les risques d'exploitation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T10:32:14+00:00"
   }
  },
  "echecs": {},
