@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-22T22:06:20+00:00",
+ "genere_le": "2026-12-23T02:31:49+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
   "ia": 68,
-  "kev": 73,
+  "kev": 71,
   "kev_ia": 2,
-  "syntheses": 270
+  "syntheses": 266
  },
  "sources": [
   {
@@ -105,12 +105,34 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 73,
+   "nb": 71,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
  ],
  "articles": [
+  {
+   "titre": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-22T22:32:06+00:00",
+   "resume": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "tags": [],
+   "cve": []
+  },
+  {
+   "titre": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-22T22:27:55+00:00",
+   "resume": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "tags": [],
+   "cve": []
+  },
   {
    "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
    "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
@@ -1187,29 +1209,6 @@
       "Le projet comprend l'AI OVERWATCH Act et le Chip Security Act, qui visent à améliorer la traçabilité des puces et à renforcer la coordination internationale."
      ],
      "enjeu": "Il est crucial de maintenir une vigilance accrue face aux risques de détournement de technologies sensibles et de collaborer avec les alliés pour une gestion efficace des exportations de composants d'IA."
-    }
-   }
-  },
-  {
-   "titre": "Nestlé data breach exposed information of 1 million accounts",
-   "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-21T12:56:24+00:00",
-   "resume": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Nestlé : Plus d'un million de comptes compromis",
-     "bref": "Un groupe criminel a piraté les systèmes de Nestlé, entraînant le vol des adresses e-mail et autres informations personnelles de plus d'un million de comptes. Des données sensibles, incluant des informations financières et des données clients, ont été divulguées.",
-     "points": [
-      "Les personnes touchées sont des employés, des clients et des partenaires de Nestlé.",
-      "Les attaquants ont exploité des failles dans Microsoft Entra ID (anciennement Azure Active Directory) et ont accédé à des données sensibles comme des informations financières et des données clients.",
-      "Nestlé a pris des mesures correctives, notifié les autorités et a informé les individus concernés de l'incident. Un travail avec des spécialistes de la cybersécurité est en cours."
-     ],
-     "enjeu": "Cette violation souligne l'importance de la sécurité des identifiants et de la protection des données sensibles, nécessitant une vigilance accrue et des mesures de sécurité renforcées."
     }
    }
   },
@@ -4907,29 +4906,6 @@
    }
   },
   {
-   "titre": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-   "lien": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-07T22:53:21+00:00",
-   "resume": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "CISA Ajoute une Vulnérabilité Critique dans l'API Azure au Catalogue KEV",
-     "bref": "L’ANSSI (CISA) a ajouté une vulnérabilité critique dans l’API Azure à son catalogue de vulnérabilités connues (KEV). Microsoft a déjà publié un correctif, mais les détails précis restent encore inconnus.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes utilisant l’API Azure. Microsoft a mis en place un correctif initialement.",
-      "Les détails de la vulnérabilité et de son impact sont actuellement limités. L'ANSSI continue de suivre l'évolution de la situation.",
-      "Il est recommandé de consulter le catalogue KEV de l’ANSSI pour se tenir informé des dernières vulnérabilités."
-     ],
-     "enjeu": "Il est crucial de rester vigilant et de suivre les alertes de l’ANSSI pour appliquer rapidement les correctifs disponibles et minimiser les risques."
-    }
-   }
-  },
-  {
    "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
    "source": "Le Monde Informatique",
@@ -6878,54 +6854,6 @@
       "Les agences fédérales américaines ont une date limite de correction fixée au 2026-11-27."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par l'éditeur Drupal pour limiter le risque de compromission des systèmes Drupal Core."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-133968",
-   "editeur": "Project MONAI",
-   "produit": "MONAI Label",
-   "nom": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "date": "2026-11-23T00:00:00+00:00",
-   "echeance": "2026-11-26",
-   "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-133968 : Vulnérabilité de type \"Path Traversal\" dans Project MONAI MONAI Label",
-     "bref": "Project MONAI MONAI Label présente une vulnérabilité de type \"Path Traversal\". Un attaquant externe non authentifié peut écrire des fichiers arbitraires en dehors du répertoire de stockage prévu, menant potentiellement à l'exécution de code à distance.",
-     "points": [
-      "Cette vulnérabilité affecte Project MONAI MONAI Label. Elle permet à un attaquant externe d'écrire des fichiers en dehors du répertoire de stockage prévu.",
-      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées le 2026-11-23. Une date limite de correction est fixée au 2026-11-26 pour les agences fédérales américaines.",
-      "Il n'existe pas de correctif public à ce jour."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs disponibles ou de mettre en œuvre des mesures de protection pour prévenir l'exploitation de cette vulnérabilité par un attaquant externe."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-134624",
-   "editeur": "N-able",
-   "produit": "MailAssure",
-   "nom": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "date": "2026-11-23T00:00:00+00:00",
-   "echeance": "2026-11-26",
-   "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-134624 : Vulnérabilité SSRF dans N-able MailAssure",
-     "bref": "N-able MailAssure présente une vulnérabilité Server-Side Request Forgery (SSRF). Un utilisateur API authentifié peut accéder à des hôtes internes et à des ports, vérifier leur accessibilité et envoyer des données ciblées aux services internes.",
-     "points": [
-      "Cette vulnérabilité affecte les utilisateurs authentifiés via l’API MailAssure.",
-      "Elle permet l'accès à des hôtes internes et à des ports, ouvrant la voie à des tentatives d'exploitation.",
-      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par N-able pour limiter le risque d'accès non autorisé à l'infrastructure interne."
     }
    }
   }
