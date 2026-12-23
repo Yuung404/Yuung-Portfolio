@@ -2,6 +2,205 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T17:40:49+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "lien": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T16:50:51+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "lien": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T16:09:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-155101"
+   ],
+   "resume": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "lien": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T15:43:25+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "lien": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T15:29:06+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T15:00:10+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Game marketplace itch.io discloses data breach affecting early users",
+   "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T13:54:39+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "lien": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-23T13:49:52+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "lien": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T12:56:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T12:16:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "lien": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T12:09:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "lien": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-23T11:49:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Why Helpdesk Verification Has to Work Both Ways",
+   "lien": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T11:43:04+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "lien": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T11:41:17+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Financial services giant Voya discloses data breach affecting advisors",
+   "lien": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T10:40:05+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "lien": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T10:00:46+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to…",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T09:34:17+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
    "titre": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "lien": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
    "source": "SecurityWeek",
@@ -68,6 +267,32 @@
    "archive_le": "2026-12-23T10:19:39+00:00"
   },
   {
+   "titre": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-23T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-23T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
    "titre": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
    "source": "BleepingComputer",
@@ -88,6 +313,19 @@
    "cve": [],
    "resume": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
    "archive_le": "2026-12-23T02:31:49+00:00"
+  },
+  {
+   "titre": "Identity Security 2027: Four Predictions and Recommendations",
+   "lien": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-22T21:30:16+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "archive_le": "2026-12-23T17:56:07+00:00"
   },
   {
    "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
