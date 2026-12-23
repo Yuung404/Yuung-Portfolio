@@ -475,20 +475,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-08T15:43:43+00:00"
   },
-  "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem": {
-   "fr": {
-    "titre": "Vulnérabilités dans les Serveurs MCP : Menace pour l'Écosystème IA",
-    "bref": "Des chercheurs ont identifié plus de 100 failles de sécurité dans des serveurs MCP largement utilisés. Ces failles permettent aux attaquants de manipuler des systèmes d'intelligence artificielle et de compromettre des réseaux d'entreprises.",
-    "points": [
-     "Les serveurs MCP sont touchés, permettant une manipulation des systèmes d'IA.",
-     "Les attaquants peuvent ainsi infiltrer des réseaux d'entreprises.",
-     "Aucun correctif n'est mentionné dans l'article."
-    ],
-    "enjeu": "La vigilance est de mise concernant l'utilisation de ces serveurs et la nécessité d'évaluer les risques pour la sécurité des systèmes d'IA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-09T01:58:34+00:00"
-  },
   "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes": {
    "fr": {
     "titre": "Microsoft Publie une Mise à Jour Record de Plus de 1 300 Correctifs le 26 Décembre",
@@ -502,20 +488,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-09T02:02:14+00:00"
-  },
-  "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months": {
-   "fr": {
-    "titre": "Campagne Massive d'Infestation GitHub Simulée une Légitimité Pendant des Mois",
-    "bref": "Une vaste campagne d'infestation Mops a mis des mois à simuler une activité GitHub légitime avant de déployer plus de 3 500 dépôts malveillants en moins d'un jour.",
-    "points": [
-     "Cette campagne cible les utilisateurs de GitHub, en exploitant des dépôts malveillants.",
-     "L'attaquant a mis en place une stratégie de construction de crédibilité avant le déploiement massif.",
-     "Aucun correctif immédiat n'est disponible ; la vigilance est nécessaire."
-    ],
-    "enjeu": "Il est crucial d'être vigilant face aux nouveaux dépôts GitHub et de vérifier leur provenance avec soin."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-09T02:03:27+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee": {
    "fr": {
@@ -2197,20 +2169,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T19:16:37+00:00"
   },
-  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
-   "fr": {
-    "titre": "Corrections de Sécurité Critiques pour PHP : Vulnérabilités Anciennes dans le Module Apache",
-    "bref": "Le développement PHP a publié des correctifs pour 15 failles de sécurité, dont cinq considérées comme critiques. Deux de ces failles, datant de 2003 et 2005, permettent à un attaquant de provoquer un crash d'un processus serveur.",
-    "points": [
-     "Ces vulnérabilités affectent les serveurs utilisant PHP dans le processus Apache (mod_php).",
-     "L'exploitation nécessite une configuration non standard ou des configurations rares.",
-     "Les correctifs ont été déployés dans les versions PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 et 8.6.1."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement ces correctifs, notamment pour les systèmes utilisant des versions de PHP anciennes et configurées avec mod_php, afin de limiter le risque d'exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T19:18:25+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023": {
    "fr": {
     "titre": "Vulnérabilité RCE dans Cisco ASA et FTD – CVE-2026-131524",
@@ -3191,20 +3149,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-22T09:08:33+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation": {
-   "fr": {
-    "titre": "Deux Nationals Français Accusés d'Implication dans le Groupe ShinyHunters et l'Exploitation de BreachForums",
-    "bref": "Le Ministère Public Américain a intenté des poursuites contre deux individus français, Adel Zohair El Mainy et Rafael Lenoir, pour leur implication dans le groupe de cybercriminels ShinyHunters et l'exploitation du forum BreachForums. Ils ont été arrêtés en France en 2025.",
-    "points": [
-     "Les deux hommes sont accusés de conspiration et de complot pour fraude informatique, liés aux activités du groupe ShinyHunters.",
-     "Entre janvier 2020 et juin 2021, ils ont participé à des attaques ciblant des entreprises américaines, notamment via des attaques de phishing pour voler des identifiants.",
-     "Ils ont contribué à l'établissement de BreachForums v2, un forum utilisé pour la vente de données volées, et ont continué à extorquer des victimes jusqu'en 2025."
-    ],
-    "enjeu": "Cette affaire souligne l'importance de la vigilance face aux attaques de phishing et de la surveillance des forums de cybercriminalité, ainsi que la nécessité de poursuivre les acteurs impliqués dans ces activités illégales."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T09:09:26+00:00"
-  },
   "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
    "fr": {
     "titre": "Indication des membres du groupe ShinyHunters : Accusations de cybercriminalité et extorsion",
@@ -3330,20 +3274,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T17:00:18+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack": {
-   "fr": {
-    "titre": "Ivanti suspend ses services ITSM cloud suite à une attaque cybernétique alimentée par l'IA",
-    "bref": "Ivanti a interrompu l'ensemble de ses services ITSM cloud suite à une attaque cybernétique. L'attaque cibla initialement la région de données WAZ.",
-    "points": [
-     "La cible initiale est la région de données WAZ d'Ivanti.",
-     "L'attaque est alimentée par l'intelligence artificielle.",
-     "Ivanti a suspendu temporairement tous ses environnements ITSM cloud."
-    ],
-    "enjeu": "Cette suspension souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques sophistiquées, notamment celles exploitant l'IA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T17:00:48+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet": {
    "fr": {
@@ -3694,20 +3624,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:30:02+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks": {
-   "fr": {
-    "titre": "Apple corrige une vulnérabilité zero-day dans MobileBackup",
-    "bref": "Apple a publié des correctifs pour une faille critique zero-day dans MobileBackup, un système interne utilisé pour les sauvegardes d'iPhone et iPad. Cette faille a été exploitée dans des attaques ciblées de grande sophistication.",
-    "points": [
-     "La vulnérabilité CVE-2026-145459 est due à une faiblesse d'injection SQL découverte par Maddie Stone et Bill Marczak.",
-     "L'exploitation permet aux attaquants de lire et de modifier des données d'application, d'escalader les privilèges et d'exécuter des commandes système.",
-     "Apple a corrigé la faille en restreignant les dossiers où les bases de données SQLite sont traitées lors des sauvegardes, via les versions iOS 27.3.1 et iPadOS 27.3.1."
-    ],
-    "enjeu": "Il est impératif d'installer les correctifs dès que possible pour se protéger contre des attaques ciblées et potentielles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:30:49+00:00"
   },
   "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
    "fr": {
@@ -4086,6 +4002,146 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T18:12:19+00:00"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks": {
+   "fr": {
+    "titre": "Attaques Cyberalimentées par l'IA : Carnegie Mellon et Duke Ciblées",
+    "bref": "Des attaques cybernétiques, assistées par l'IA, ont ciblé les institutions Carnegie Mellon et Duke. Ces incidents ont nécessité des remaniements importants des mesures de sécurité par défaut.",
+    "points": [
+     "Les institutions touchées ont subi des attaques cyberalimentées par l'IA.",
+     "Ces attaques ont entraîné des remaniements importants des postures de sécurité par défaut.",
+     "Cette situation préfigure des changements potentiels dans la sécurité des établissements d'enseignement supérieur."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et d'adapter les stratégies de défense face aux menaces cyberalimentées par l'IA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:12:10+00:00"
+  },
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+   "fr": {
+    "titre": "Anthropic : Les mainteneurs open source corrigent 21 337 failles détectées par l'OSS Scanner",
+    "bref": "Anthropic a publié une version mise à jour de son outil OSS Scanner. Ce dernier a permis de corriger 21 337 failles signalées par l'outil, suite à son lancement en octobre 2026. L'outil a généré un total de 85 077 rapports de failles.",
+    "points": [
+     "Les mainteneurs open source ont corrigé 25% des failles signalées, dont 36% des failles de criticité élevée ou critique.",
+     "Le temps moyen de correction des failles était de 6,6 jours, avec un délai moyen de 4,7 jours pour les failles de criticité élevée ou critique.",
+     "Plus de 1 800 projets open source ont rejoint le programme, et l'outil OSS Scanner a détecté une augmentation significative du nombre de failles par rapport aux mois précédents."
+    ],
+    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux vulnérabilités dans les logiciels open source, et de collaborer étroitement avec les éditeurs comme Anthropic pour accélérer les corrections."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:13:23+00:00"
+  },
+  "kev:CVE-2026-156442": {
+   "fr": {
+    "titre": "CVE-2026-156442 : Vulnérabilité dans CatDV Server de Quantum",
+    "bref": "CatDV Server de Quantum présente une faille d'injection SQL. Une utilisation malveillante de caractères spéciaux dans une requête SQL permet à un utilisateur authentifié privilégié d'affecter la confidentialité et l'intégrité des données sur le réseau.",
+    "points": [
+     "Cette vulnérabilité affecte les utilisateurs authentifiés disposant de privilèges élevés.",
+     "Elle permet une atteinte à la confidentialité et à l'intégrité des données via des requêtes SQL compromises.",
+     "La CISA a ajouté cette faille au catalogue des failles activement exploitées et a fixé une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Quantum pour éviter toute compromission des données et garantir la sécurité de CatDV Server."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:14:12+00:00"
+  },
+  "kev:CVE-2026-156441": {
+   "fr": {
+    "titre": "CVE-2026-156441 — Vulnérabilité CatDV Server : Accès Non Authentifié",
+    "bref": "Le serveur CatDV de Quantum présente une faille de sécurité. Un attaquant externe non authentifié peut créer un compte utilisateur, y compris un compte administrateur, et obtenir un accès authentifié à l'application.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes CatDV Server de Quantum.",
+     "Un attaquant peut créer un compte utilisateur sans authentification préalable.",
+     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Quantum pour limiter le risque d'accès non autorisé à CatDV Server."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:14:54+00:00"
+  },
+  "kev:CVE-2026-125615": {
+   "fr": {
+    "titre": "CVE-2026-125615 : Vulnérabilité d'Injection de Commande OS dans Movable Type",
+    "bref": "Une vulnérabilité d'injection de commande OS a été découverte dans Movable Type de Six Apart. Un attaquant non authentifié peut exécuter des commandes système arbitraires via une requête spécialement conçue.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Movable Type. Elle permet l'exécution de commandes système.",
+     "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction est fixée.",
+     "Les agences fédérales américaines ont une date limite de 2026-12-26 pour appliquer le correctif."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement le correctif publié par Six Apart pour éviter une compromission potentielle des systèmes Movable Type."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:15:39+00:00"
+  },
+  "kev:CVE-2026-144980": {
+   "fr": {
+    "titre": "CVE-2026-144980 : Vulnérabilité dans Movable Type - Six Apart",
+    "bref": "Six Apart Movable Type présente une vulnérabilité dans son API de données. Un attaquant externe, sans authentification, peut accéder à des informations sensibles via les points d'accès de liste.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes Movable Type de Six Apart.",
+     "Un attaquant non authentifié peut exploiter les points d'accès de liste pour obtenir des données sensibles.",
+     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Six Apart pour éviter l'accès non autorisé à des informations sensibles et limiter les risques de sécurité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:16:22+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records": {
+   "fr": {
+    "titre": "Violation de Données Yotpo : Impact sur les Clients Casio – 1,35 Millions d'Enregistrements Potentiellement Compromis",
+    "bref": "Un accès non autorisé aux systèmes de Yotpo, un fournisseur de services pour l'e-commerce, a exposé les données personnelles de 1,35 million de clients de Casio. L'incident a touché plusieurs entreprises internationales.",
+    "points": [
+     "Les données compromises concernent les clients ayant effectué des achats sur les sites en ligne de Casio au Japon, aux États-Unis et au Royaume-Uni.",
+     "L'incident a affecté des entreprises telles que Kmart, Ledger, Bonds, Barnes & Noble, et d'autres utilisateurs de la plateforme Yotpo.",
+     "Bien que les informations de carte bancaire n'aient pas été compromises, Casio conseille vigilance face aux communications suspectes et recommande de ne jamais partager ses identifiants."
+    ],
+    "enjeu": "Cette violation souligne la nécessité d'une vigilance accrue et d'une évaluation rigoureuse des risques liés à l'utilisation de services tiers, notamment en matière de protection des données personnelles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:17:26+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers": {
+   "fr": {
+    "titre": "Agences Australiennes : Coupure de Services en Ligne pour Prévenir Cyberattaques Durant les Fêtes",
+    "bref": "Suite à une alerte de l'ASD, plusieurs agences fédérales australiennes interrompent temporairement leurs services en ligne pendant les fêtes de fin d'année. Cette mesure vise à réduire la surface d'attaque face à une augmentation significative des incidents de cybersécurité.",
+    "points": [
+     "L'ASD recommande de déconnecter les systèmes internet non essentiels pour limiter les risques. Une augmentation de 70% des incidents signalés entre juillet et décembre 2026 est observée.",
+     "L'ASIC suspendra l'accès à ses registres en ligne, impactant l'enregistrement des entreprises et les transactions. Des mesures d'atténuation sont proposées (waiver des pénalités).",
+     "Le DEWR déconnectera des systèmes liés à l'emploi et à la formation, offrant des alternatives de contact pour les demandes."
+    ],
+    "enjeu": "La vigilance accrue et la limitation temporaire des services en ligne sont essentielles pour minimiser l'impact potentiel d'attaques ciblant des institutions publiques pendant une période de vulnérabilité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:18:21+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems": {
+   "fr": {
+    "titre": "Violation des systèmes W3C : Modification des mots de passe et restauration des données",
+    "bref": "Le World Wide Web Consortium (W3C) a subi une violation de ses systèmes entraînant l'accès non autorisé à des données sensibles. Un attaquant a exploité une vulnérabilité critique dans le Nu HTML Checker, permettant un accès latéral et la modification des mots de passe.",
+    "points": [
+     "La violation a touché les comptes W3C et a permis l'accès à des bases de données internes, des emails et du code source.",
+     "L'attaquant a utilisé des clés SSH compromises et des mots de passe pour se déplacer latéralement dans l'infrastructure W3C.",
+     "W3C a procédé au réinitialisation de tous les mots de passe, au retrait des clés SSH compromises et à la restauration des serveurs affectés."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité renforcées, notamment la gestion des accès et la protection des données sensibles, pour les organisations de normalisation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:19:12+00:00"
+  },
+  "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza": {
+   "fr": {
+    "titre": "Campagne SyncPress : une attaque combinée contre WordPress",
+    "bref": "Une seule campagne combine le vol de crédentiels via des logiciels malveillants, des attaques similaires à ClickFix et le prélèvement frauduleux de paiements. Elle cible les administrateurs, les visiteurs et les acheteurs de sites WordPress.",
+    "points": [
+     "La campagne utilise un logiciel malveillant pour voler les identifiants des administrateurs WordPress.",
+     "Elle exploite des techniques similaires aux attaques ClickFix pour compromettre les sites web.",
+     "Elle inclut des mécanismes de prélèvement frauduleux de paiements sur les transactions des utilisateurs."
+    ],
+    "enjeu": "Cette campagne souligne la nécessité d'une vigilance accrue concernant la sécurité des sites WordPress et l'application des correctifs."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-23T23:19:40+00:00"
   }
  },
  "echecs": {},

@@ -2,6 +2,65 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T20:56:29+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "archive_le": "2026-12-23T23:10:10+00:00"
+  },
+  {
+   "titre": "Australian agencies pause online services over holidays to thwart hackers",
+   "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T20:19:22+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "archive_le": "2026-12-23T23:10:10+00:00"
+  },
+  {
+   "titre": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-23T20:00:16+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "archive_le": "2026-12-23T23:10:10+00:00"
+  },
+  {
+   "titre": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "lien": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-23T19:36:16+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability…",
+   "archive_le": "2026-12-23T23:10:10+00:00"
+  },
+  {
+   "titre": "W3C resets all account passwords after hackers breach its systems",
+   "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-23T18:33:14+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "archive_le": "2026-12-23T23:10:10+00:00"
+  },
+  {
    "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "source": "BleepingComputer",
@@ -11,6 +70,17 @@
    "cve": [],
    "resume": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout…",
    "archive_le": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "titre": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "lien": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-23T17:05:31+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "archive_le": "2026-12-23T23:10:10+00:00"
   },
   {
    "titre": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -9681,6 +9751,46 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-156442",
+   "editeur": "Quantum",
+   "produit": "CatDV",
+   "nom": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "date": "2026-12-23T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "editeur": "Quantum",
+   "produit": "CatDV",
+   "nom": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "date": "2026-12-23T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "editeur": "Six Apart",
+   "produit": "Movable Type",
+   "nom": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "date": "2026-12-23T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "editeur": "Six Apart",
+   "produit": "Movable Type",
+   "nom": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "date": "2026-12-23T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+  },
   {
    "cve": "CVE-2026-138442",
    "editeur": "ServiceNow",
