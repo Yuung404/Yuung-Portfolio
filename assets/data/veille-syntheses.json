@@ -279,20 +279,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-07T13:47:18+00:00"
   },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi": {
-   "fr": {
-    "titre": "Artex : Exploitation par des Acteurs Chinois de Systèmes de la CIA, du FBI et du Département de l'Agriculture",
-    "bref": "Des cyberattaques ciblant des systèmes de la CIA, du FBI et du département de l'Agriculture ont été attribuées à des acteurs chinois utilisant le framework d'intelligence artificielle Artex. Les intrusions se sont déroulées sur des environnements non classifiés et des bases de données sensibles.",
-    "points": [
-     "Les attaques visent des systèmes de la CIA (environnement non classifié d'analyse de renseignements ouverts) et du FBI (National Crime Information Center).",
-     "Un framework d'intelligence artificielle, Artex, est utilisé pour accélérer les attaques et cibler plusieurs organisations rapidement.",
-     "Le FBI a publié une alerte le 5 décembre 2026 concernant l'utilisation d'Artex et d'autres frameworks d'IA dans des cyberattaques."
-    ],
-    "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques, notamment celles impliquant des frameworks d'IA, et d'une collaboration renforcée entre les agences de sécurité nationale et les entreprises."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-07T13:48:08+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie": {
    "fr": {
     "titre": "Cyberattaques Impactent LG Energy Solution et Ses Filiales en Asie",
@@ -2183,20 +2169,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-17T22:54:45+00:00"
   },
-  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
-   "fr": {
-    "titre": "Menaces Cyber : Compromission Rapide de Comptes et Exploitation par l'IA",
-    "bref": "Un kit de phishing sophistiqué, ‘Hostile Harbor’, permet une prise de contrôle de comptes en 18 secondes. L'IA est utilisée pour automatiser des attaques, et des failles connues sont exploitées avec succès.",
-    "points": [
-     "Le kit ‘Hostile Harbor’ cible des comptes utilisateurs via un phishing sophistiqué, en utilisant une authentification à deux facteurs contrôlée par l'attaquant.",
-     "L'attaque se déroule en moins de 18 secondes après la première connexion, automatisant l'enregistrement d'une authentification et facilitant le business email compromise.",
-     "CERT-EU recommande de désactiver les systèmes pour contrer cette menace, soulignant l'importance de la vigilance face aux attaques basées sur des vulnérabilités existantes."
-    ],
-    "enjeu": "La rapidité d'exécution de ces attaques souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées, notamment en matière d'authentification et de détection des activités suspectes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T22:55:36+00:00"
-  },
   "kev:CVE-2026-133146": {
    "fr": {
     "titre": "CVE-2026-133146 : Vulnérabilité dans Ping Identity PingAM – Accès Non Autorisé",
@@ -2210,20 +2182,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-17T22:56:19+00:00"
-  },
-  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans Node.js 26 : Exécution de Code à Distance",
-    "bref": "Une faille dans la fonction JSON.parse() de Node.js 26 permet à un attaquant distant de provoquer un crash de l'application, sans nécessiter de connexion. L'exploitation a permis l'exécution de code sur le serveur.",
-    "points": [
-     "Cette vulnérabilité affecte les versions 26.x antérieures à 26.15.1. Elle est due à une corruption de mémoire dans le moteur V8.",
-     "L'exploitation nécessite une configuration spécifique : un endpoint qui renvoie des données, le binaire Node.js 26.15.0 et un accès direct à l'application sans proxy.",
-     "La CISA recommande de mettre à jour vers la version 26.15.1 immédiatement pour corriger cette faille critique."
-    ],
-    "enjeu": "Il est impératif de mettre à jour rapidement vers la version 26.15.1 afin de limiter le risque d'exploitation et de protéger les systèmes Node.js contre cette vulnérabilité critique."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-17T22:57:48+00:00"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": {
    "fr": {
@@ -2294,34 +2252,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-18T09:55:32+00:00"
-  },
-  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
-   "fr": {
-    "titre": "SonicWall : Tentatives d'Exploitation Suspectées via une Vulnérabilité Critique SMA 1000",
-    "bref": "SonicWall a publié des correctifs pour une vulnérabilité critique dans les appareils SMA 1000 Series, exploitée potentiellement en conditions réelles. L'exploitation permettrait la lecture de la configuration et la modification des paramètres de sécurité.",
-    "points": [
-     "La vulnérabilité CVE-2026-152654 affecte les appareils SMA 1000 Series (modèles 6210, 7210, 8200v) avec la version de firmware 12.4.x.",
-     "Un attaquant non authentifié peut accéder à l'interface de gestion et lire la configuration, voire modifier des paramètres de sécurité critiques.",
-     "SonicWall recommande de limiter l'accès à la console de gestion et d'appliquer les correctifs disponibles (versions 12.4.3-04052 et supérieures)."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs et de renforcer la sécurité de l'accès à la console de gestion pour prévenir toute exploitation potentielle des systèmes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:56:22+00:00"
-  },
-  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
-   "fr": {
-    "titre": "Quatre Vulnérabilités Critiques dans VMware : Évasion de VM et Exécution de Code Arbitraire",
-    "bref": "Broadcom a publié des mises à jour pour corriger 13 failles de sécurité dans VMware. Quatre vulnérabilités critiques permettent l'exécution de code arbitraire et une évasion de VM. La désactivation des graphiques 3D est une mesure de mitigation partielle.",
-    "points": [
-     "Les produits VMware ESX, vCenter, Workstation, Fusion et Remote Console sont affectés. Une évasion de VM (CVE-2026-149556) peut permettre l'exécution de code arbitraire, atténuée par la désactivation…",
-     "Une faille de type « abus de point de référentiel » (CVE-2026-149559) permet à un attaquant local avec des privilèges non administratifs de lire, écrire et modifier des fichiers sur le système hôte…",
-     "Une injection de commande dans le workflow SMB de VMware vCenter (CVE-2026-149565) permet à un attaquant ayant accès en écriture au référentiel de sauvegarde basé sur fichier de vCenter de modifier…"
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Broadcom pour limiter le risque d'exploitation de ces vulnérabilités et protéger les systèmes VMware contre des attaques potentielles. La restriction de l'accès en écriture au référentiel de…"
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:57:26+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743": {
    "fr": {
@@ -3499,20 +3429,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:27:18+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft": {
-   "fr": {
-    "titre": "Cyberattaque contre la Cour des Postes : Vol de données et menace d'extorsion",
-    "bref": "La Cour des Postes a confirmé une cyberattaque. Un groupe d'extorsion, 'The Cabal', a affirmé avoir volé des données confidentielles de clients, d'employés et financières. L'incident est contenu et les systèmes restent opérationnels.",
-    "points": [
-     "La Cour des Postes a pris des mesures pour contenir l'attaque et a mis en place des correctifs. L'incident n'a pas entraîné de perte de données confirmée.",
-     "Le groupe 'The Cabal' a revendiqué le vol de bases de données contenant des informations personnelles et financières sensibles, notamment des identifiants avec des mots de passe en clair.",
-     "Cette attaque s'inscrit dans une tendance plus large d'attaques ciblant les administrations publiques américaines, comme l'attaque récente contre le système de communication d'urgence du Département…"
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue et de renforcer les mesures de sécurité pour protéger les données sensibles des administrations publiques face aux menaces cybernétiques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:27:44+00:00"
-  },
   "https://www.securityweek.com/game-over-continue": {
    "fr": {
     "titre": "Cyberattaques et Résilience des Entreprises : L'Importance de la Préparation aux Défaillances",
@@ -3527,20 +3443,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:28:07+00:00"
   },
-  "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks": {
-   "fr": {
-    "titre": "Australie : Des Groupes Criminels, et Non États, Derrière la Vague d'Attaques Cyber",
-    "bref": "Les autorités australiennes ont déterminé que des groupes criminels, et non des acteurs étatiques, sont responsables d'une récente vague d'attaques cybernétiques. Cette conclusion souligne l'importance de la vigilance et de la mise en place de mesures de sécurité robustes.",
-    "points": [
-     "Les attaques sont menées par des groupes criminels, et non par des États. Cela implique des motivations financières.",
-     "La découverte de vulnérabilités a diminué en coût, ce qui rend les attaques plus accessibles.",
-     "La gestion des risques et la mise en place de contrôles adéquats sont cruciales pour les organisations, malgré les fausses confiances."
-    ],
-    "enjeu": "Il est essentiel de renforcer la vigilance et d'investir dans des solutions de sécurité adaptées pour minimiser les risques d'attaques cybernétiques, notamment en améliorant la gestion des vulnérabilités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:28:29+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple": {
    "fr": {
     "titre": "SafePay menace de publier des documents techniques Apple, y compris des rapports de bugs",
@@ -3554,34 +3456,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:28:52+00:00"
-  },
-  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach": {
-   "fr": {
-    "titre": "Violation de données chez Nestlé : 1 Million Adresses Email Compromises",
-    "bref": "Une violation de données a affecté environ un million d'adresses email associées à Nestlé. Cette faille met en lumière les risques liés à la collecte et au stockage de données personnelles.",
-    "points": [
-     "Les adresses email de clients Nestlé ont été compromises, sans préciser la cause exacte de la violation.",
-     "Cette situation souligne l'importance de la protection des données personnelles et des mesures de sécurité robustes.",
-     "Il est crucial de maintenir une vigilance accrue face aux menaces cybernétiques et de mettre en œuvre des correctifs pour prévenir de telles violations."
-    ],
-    "enjeu": "Cette violation souligne la nécessité pour les organisations de renforcer leurs systèmes de sécurité et de mettre en place des protocoles de protection des données pour minimiser les risques et assurer la confiance des clients."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:29:12+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison": {
-   "fr": {
-    "titre": "Condamnation du Fondateur du Marché Noir Archetyp à Neuf Ans de Prison",
-    "bref": "Le fondateur du marché noir Archetyp, le plus grand de son genre avant sa fermeture en juin 2025, a été condamné à neuf ans de prison en Allemagne. Une confiscation de 176 millions d'euros a également été ordonnée.",
-    "points": [
-     "Le marché Archetyp, actif de mai 2020 à juin 2025, a été fermé suite à l'opération 'Deep Sentinel' menée par la police allemande avec le soutien d'Europol et Eurojust.",
-     "Plus de 3 200 vendeurs et 600 000 clients ont été associés au marché, commercialisant des drogues telles que la cocaïne, les amphétamines et le fentanyl.",
-     "L'enquête a révélé que le fondateur avait généré des profits d'environ 20 millions d'euros grâce aux commissions et aux frais facturés aux vendeurs."
-    ],
-    "enjeu": "Cette condamnation souligne la nécessité de renforcer la lutte contre les marchés illégaux opérant sur le darknet et de poursuivre les actions de police et d'enquête."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:30:02+00:00"
   },
   "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
    "fr": {
@@ -4100,6 +3974,132 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T23:19:40+00:00"
+  },
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+   "fr": {
+    "titre": "Utilisation Abusive de Repositories Hugging Face pour Tester des Attaques sur l'Infrastructure IA",
+    "bref": "Des chercheurs ont découvert une campagne coordonnée utilisant plus de 40 repositories Hugging Face pour tester des attaques contre l'infrastructure des modèles d'intelligence artificielle. L'objectif principal semble être fal.ai.",
+    "points": [
+     "Les repositories contiennent des payloads malveillants, des fichiers de modèles modifiés et des objets SafeTensors malformés, ciblant des vulnérabilités SSRF et d'injection.",
+     "La campagne explore différentes faiblesses dans le pipeline d'ingestion des modèles LoRA, notamment la désérialisation non sécurisée et l'exposition de services internes.",
+     "Deux comptes sont impliqués : un compte établi depuis 2023 et un compte nouvellement créé spécifiquement pour héberger l'infrastructure de test."
+    ],
+    "enjeu": "Cette activité souligne la nécessité d'une vigilance accrue concernant l'utilisation des repositories publics et d'une analyse approfondie des artefacts hébergés, notamment pour identifier et corriger les vulnérabilités potentielles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:40:36+00:00"
+  },
+  "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal": {
+   "fr": {
+    "titre": "Palo Alto Networks Acquiert Terra Security dans un Accord de 500 Millions de Dollars Répandu",
+    "bref": "Palo Alto Networks s'apprête à acquérir Terra Security pour un montant estimé à 500 millions de dollars. Cette acquisition vise à améliorer la découverte de vulnérabilités et à renforcer la protection des organisations.",
+    "points": [
+     "L'acquisition concerne Terra Security, une entreprise spécialisée dans la découverte de vulnérabilités. Cette acquisition permet à Palo Alto Networks d'accroître ses capacités en matière de détection…",
+     "La découverte de vulnérabilités est devenue plus coûteuse, soulignant l'importance de l'identification proactive des risques. Cela nécessite des investissements accrus dans les outils et les…",
+     "Les organisations doivent désormais prendre en compte les conséquences des échecs des défenses et la capacité de reprise des systèmes critiques. La vigilance est de mise pour éviter les fausses…"
+    ],
+    "enjeu": "Il est crucial de mettre en place des mesures de sécurité robustes et de surveiller en permanence les systèmes pour minimiser les risques d'attaques et assurer la continuité des activités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:41:26+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia": {
+   "fr": {
+    "titre": "Cybercriminels Délèguent des Attaques à des Agents d'IA : Une Nouvelle Menace",
+    "bref": "Des cybercriminels utilisent des agents d'IA, comme CyberStrikeAI, pour automatiser et orchestrer des attaques, notamment pour des fraudes financières. Ces agents peuvent même proposer de restituer les fonds volés, ce qui complique l'évaluation des dommages.",
+    "points": [
+     "Les agents d'IA sont utilisés pour automatiser des actions, comme le vol de données financières, sans intervention humaine directe.",
+     "L'utilisation de ces agents soulève des questions sur la capacité des attaquants à identifier et à contrer les tentatives d'intrusion.",
+     "Microsoft a mis en lumière des pratiques d'utilisation de ces plateformes d'automatisation, notamment en matière de supervision de travaux universitaires."
+    ],
+    "enjeu": "Il est crucial d'accroître la vigilance face à l'utilisation croissante de l'IA par les acteurs malveillants et de renforcer les mesures de sécurité pour détecter et prévenir ces nouvelles formes d'attaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:42:19+00:00"
+  },
+  "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner": {
+   "fr": {
+    "titre": "Corrections de Bugs dans Projets Open Source grâce à un Scanner IA d'Anthropic",
+    "bref": "Anthropic utilise un scanner IA pour identifier plus de 21 000 problèmes de sécurité dans des projets open source. Des correctifs ont été publiés pour résoudre ces failles.",
+    "points": [
+     "Des projets open source sont concernés par l'identification de plus de 21 000 problèmes de sécurité.",
+     "Un scanner IA développé par Anthropic a permis de détecter ces failles.",
+     "Des correctifs ont été publiés pour traiter ces problèmes, soulignant l'importance de la vigilance."
+    ],
+    "enjeu": "La découverte rapide de ces vulnérabilités, grâce à l'IA, souligne la nécessité de maintenir à jour les logiciels et de renforcer la sécurité des projets open source."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:42:59+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw": {
+   "fr": {
+    "titre": "Vulnérabilité SMB Non Patchée : Accès Non Autorisé aux Fichiers Partagés",
+    "bref": "Microsoft a alerté sur une faille critique dans le protocole SMB 3.1.1, permettant à des attaquants non authentifiés d'accéder et de modifier des fichiers partagés sans autorisation. Cette vulnérabilité, CVE-2026-126983, repose sur la réutilisation de nonce.",
+    "points": [
+     "Les systèmes Windows 23H2 et ultérieurs, ainsi que les serveurs Windows Server 2022 et 2025, sont affectés. L'attaquant peut lire, modifier ou supprimer des fichiers accessibles par un utilisateur…",
+     "La vulnérabilité est liée à la réutilisation de nonce lors de sessions SMB utilisant l'algorithme de chiffrement AES-GMAC. Les systèmes utilisant d'autres algorithmes de chiffrement ne sont pas…",
+     "Des correctifs sont en cours de développement pour les plateformes client et serveur. En attendant, des mesures temporaires existent, mais impliquent des compromis en termes de performance et de…"
+    ],
+    "enjeu": "Il est impératif d'appliquer les correctifs mis à disposition par Microsoft et l’ANSSI, et de maintenir une vigilance accrue concernant l'utilisation du protocole SMB, en particulier dans les environnements où l'authentification est compromise."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:44:00+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords": {
+   "fr": {
+    "titre": "Vulnérabilité Critique dans MongoDB Ops Manager : Réinitialisation des Mots de Passe Administratifs",
+    "bref": "MongoDB a signalé une vulnérabilité critique dans son Ops Manager, permettant à des attaquants non authentifiés de réinitialiser les mots de passe du compte Global Owner et d'obtenir des privilèges d'administrateur complets. Cette faille d'authentification est exploitée via un mécanisme de réinitialisation de mot de…",
+    "points": [
+     "La vulnérabilité CVE-2026-155101 affecte les versions 9.0.0 à 9.0.2 et 8.0.0 à 8.0.28 de MongoDB Ops Manager.",
+     "Elle exploite le fait que le self-registration (auto-enregistrement) est activé par défaut, permettant la création d'un compte « twin » pour réinitialiser le mot de passe d'un utilisateur cible.",
+     "La prise de contrôle du compte Global Owner donne un accès administratif complet à l'Ops Manager, avec la possibilité de lire et modifier les données de toutes les organisations et projets gérés."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs (patches) fournis par MongoDB pour limiter le risque d'accès non autorisé et de compromission des données. Une vigilance accrue est nécessaire concernant les installations d'Ops Manager."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:44:57+00:00"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+   "fr": {
+    "titre": "Exploitation Critique de Vulnérabilités Trellix HX : Risque d'Accès Non Authentifié",
+    "bref": "Des vulnérabilités critiques dans les appareils Trellix HX sont activement exploitées, selon l'avis d'agences européennes de cybersécurité. Ces failles permettent un accès non authentifié et contrôlé à l'appareil.",
+    "points": [
+     "Les appareils Trellix HX sont ciblés par des attaquants. L'exploitation ne nécessite pas d'authentification.",
+     "Trellix a publié des correctifs pour remédier à une vulnérabilité zéro-jour. L'exploitation est confirmée depuis le 5 décembre 2026.",
+     "Les agences de cybersécurité recommandent de limiter l'accès via la configuration du réseau et des règles de pare-feu."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Trellix pour minimiser le risque d'exploitation et protéger les appareils HX."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:45:42+00:00"
+  },
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+   "fr": {
+    "titre": "Vulnérabilité SMB Non Corrigee dans Windows 11 et Windows Server : Risque de Spoofing",
+    "bref": "Microsoft a alerté sur une faille de sécurité dans SMB signing des versions Windows 11 et Windows Server. Un attaquant peut falsifier le trafic de partage de fichiers et accéder aux données des utilisateurs sans avoir de compte sur le serveur.",
+    "points": [
+     "Les systèmes Windows 11 (versions 23H2 à 26H2) et Windows Server 2022 et 2025 sont affectés.",
+     "La faille, CVE-2026-126983, est classée spoofing et a un score CVSS de 7.4.",
+     "Microsoft recommande d'utiliser l'encryption SMB ou de désactiver SMB Multichannel pour atténuer le risque, des correctifs sont en cours de développement."
+    ],
+    "enjeu": "Il est crucial d'appliquer les correctifs proposés par Microsoft et de maintenir une vigilance accrue face aux attaques de type spoofing, notamment sur les réseaux utilisant SMB sur RDMA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:46:35+00:00"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+   "fr": {
+    "titre": "Exploitation de Vulnérabilités Zero-Jour dans CatDV Server : Création de Comptes Admin et Écriture de Fichiers",
+    "bref": "Des attaquants ont exploité deux vulnérabilités zero-jour dans CatDV Server, permettant la création de comptes administrateur et l'écriture de fichiers. CISA a ajouté ces vulnérabilités à son catalogue de vulnérabilités exploitées activement.",
+    "points": [
+     "Les vulnérabilités CVE-2026-156441 et CVE-2026-156442 affectent CatDV Server 10.8.0. Les attaquants ont utilisé ces failles pour créer des comptes d'administrateur et accéder à l'application.",
+     "L'exploitation a permis l'utilisation de la fonctionnalité de reporting de CatDV pour écrire des fichiers sur le serveur. Aucune preuve de suppression ou de corruption de données n'a été constatée.",
+     "Six Apart recommande de mettre le serveur hors service jusqu'à l'application des correctifs. Des correctifs ont été publiés pour CVE-2026-125615 et CVE-2026-144980."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance et de l'application rapide des correctifs de sécurité, ainsi que la nécessité de surveiller l'activité des systèmes pour détecter toute exploitation de vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T11:47:35+00:00"
   }
  },
  "echecs": {},
