@@ -3177,20 +3177,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:25:23+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data": {
-   "fr": {
-    "titre": "Violation de Sécurité chez Dicker Data : Accès Non Autorisé aux Environnements Microsoft CSP",
-    "bref": "Des attaquants ont compromis les environnements de gestion CSP de Dicker Data, un important distributeur australien de technologies. Ils ont utilisé des identifiants volés et des passes d'accès temporaires pour accéder à plusieurs tenancies de clients.",
-    "points": [
-     "Les tenancies compromises concernaient 62 environnements gérés par 53 partenaires, dont des clients de Dicker Data via des revendeurs et des prestataires de services managés (MSP).",
-     "Les attaquants ont exploité des passes d'accès temporaires (TAP) pour contourner l'authentification multifacteur (MFA) et ont ensuite créé des comptes d'utilisateurs avec des privilèges…",
-     "Bien que l'accès ait été constaté, aucune preuve de vol ou de perte de données n'a été identifiée à ce jour. Microsoft propose des mécanismes de détection et d'alerte pour les sign-ins basés sur les…"
-    ],
-    "enjeu": "Cette situation souligne l'importance de l'utilisation sécurisée des passes d'accès temporaires et nécessite une vigilance accrue de la part des partenaires et des clients de Dicker Data concernant la protection de leurs comptes Microsoft."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:25:51+00:00"
-  },
   "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": {
    "fr": {
     "titre": "Chaîne d'exécution de code à distance via Google Messages : une vulnérabilité zero-click exploitée",
@@ -4114,6 +4100,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-24T19:05:41+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people": {
+   "fr": {
+    "titre": "Violation de données impactant 1,1 million de personnes chez NHG Health à Singapour",
+    "bref": "Un cyberattaque a compromis les données de 1,1 million de personnes chez NHG Health à Singapour. Les attaquants ont exploité une faiblesse dans un système CRM via un sondage patient, potentiellement avec l'aide de l'IA.",
+    "points": [
+     "Les personnes affectées sont des patients et résidents du groupe NHG Health, un organisme de santé publique de Singapour.",
+     "L'attaque a ciblé le système CRM via un sondage patient, exploitant une faiblesse de l'application et l'utilisation d'une clé de session.",
+     "Aucune modification ou exfiltration de données n'a été constatée, et aucun chantage n'a été reçu, suggérant une attaque opportuniste potentielle utilisant des outils d'IA."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures correctives pour prévenir de futures attaques, notamment en améliorant la sécurité des applications CRM et en surveillant l'utilisation potentielle de l'IA dans les cyberattaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T23:35:26+00:00"
   }
  },
  "echecs": {},
