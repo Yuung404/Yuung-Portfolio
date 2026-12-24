@@ -321,34 +321,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-07T13:58:25+00:00"
   },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite": {
-   "fr": {
-    "titre": "Standard Chartered : Suspension Temporaire de ses Services Numériques pour Renforcer la Cybersécurité",
-    "bref": "Standard Chartered a suspendu temporairement ses services bancaires en ligne et mobile dans plusieurs pays suite à des mesures de précaution. Cette décision a perturbé l'accès de ses clients aux services numériques pendant le week-end.",
-    "points": [
-     "Les clients de Standard Chartered ont été temporairement privés d'accès à ses services bancaires en ligne et mobile dans des pays spécifiques.",
-     "La banque a mis en place une remise en service progressive de ses plateformes, tout en offrant des alternatives telles que les centres de contact et les agences physiques.",
-     "L'autorité monétaire de Singapour (MAS) enquête sur les causes de ces perturbations et les établissements financiers renforcent leurs défenses face aux cybermenaces."
-    ],
-    "enjeu": "Cette suspension souligne l'importance de la vigilance et des mesures de sécurité renforcées par les institutions financières face aux menaces cybernétiques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-07T13:59:43+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations": {
-   "fr": {
-    "titre": "Campagne de Phishing Ciblant Microsoft 365 : 305 Organisations Compromises",
-    "bref": "Une campagne de phishing sophistiquée a affecté 305 organisations en novembre 2026. Les attaquants exploitent l'authentification par code d'appareil pour obtenir des jetons d'authentification et accéder aux applications Microsoft 365.",
-    "points": [
-     "Les organisations touchées sont compromises via une attaque de phishing ciblant l'authentification par code d'appareil.",
-     "Les attaquants récupèrent des jetons d'authentification, leur permettant d'accéder aux applications professionnelles sans connaître les mots de passe.",
-     "La campagne est active et complique les remédiations post-compromission, nécessitant une vigilance accrue."
-    ],
-    "enjeu": "Cette attaque souligne l'importance de renforcer la sensibilisation des utilisateurs aux tentatives de phishing et de mettre en œuvre des mesures de sécurité robustes autour de l'authentification multi-facteurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-07T14:00:26+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019": {
    "fr": {
     "titre": "Vulnérabilité Critique dans Microsoft Exchange Server Subscription Edition – CVE-2026-145693",
@@ -419,20 +391,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-08T15:43:43+00:00"
   },
-  "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes": {
-   "fr": {
-    "titre": "Microsoft Publie une Mise à Jour Record de Plus de 1 300 Correctifs le 26 Décembre",
-    "bref": "Le 26 décembre, Microsoft a publié une mise à jour importante contenant plus de 1 300 correctifs de sécurité. Cette publication incluait des correctifs pour deux vulnérabilités actives sous exploitation et une faille critique dans .Net.",
-    "points": [
-     "Cette mise à jour concerne les utilisateurs de produits Microsoft, notamment ceux utilisant .Net.",
-     "Deux vulnérabilités critiques étaient sous exploitation active au moment de la publication.",
-     "Une faille critique dans .Net a été corrigée, nommée 'NemesIIS'."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement ces correctifs pour réduire le risque d'exploitation de ces vulnérabilités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-09T02:02:14+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee": {
    "fr": {
     "titre": "Meta : Le Tribunal de l'Union Européenne confirme l'interdiction de la publicité comportementale",
@@ -461,20 +419,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-09T15:10:48+00:00"
   },
-  "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches": {
-   "fr": {
-    "titre": "Fraudes Financières : Réaction des Régulateurs en Asie",
-    "bref": "Des acteurs malveillants ont ciblé trois centres financiers asiatiques en quelques jours. Les régulateurs appellent les banques et les consommateurs à renforcer leurs mesures de sécurité.",
-    "points": [
-     "Les institutions financières de Corée du Sud, Singapour et Hong Kong ont été affectées.",
-     "Les attaques ont conduit à des violations de données et des atteintes à des comptes financiers.",
-     "Les autorités réglementaires recommandent des audits de sécurité et une vigilance accrue."
-    ],
-    "enjeu": "Cette situation souligne la nécessité d'une vigilance renforcée et d'une coopération internationale face aux menaces financières croissantes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-09T15:12:57+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020": {
    "fr": {
     "titre": "Vulnérabilité NemesIIS dans Microsoft .NET – CVE-2026-142748",
@@ -502,34 +446,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-10T05:49:00+00:00"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images": {
-   "fr": {
-    "titre": "Nouvelle Menace : 'Dolos' – Discrétion des Instructions Malveillantes dans les Images via Steganographie",
-    "bref": "Une nouvelle technique d'attaque, nommée 'Dolos', utilise la stéganographie pour cacher des instructions malveillantes au sein d'images. Cela permet de contourner les défenses des agents d'IA.",
-    "points": [
-     "Cette approche s'inscrit dans une évolution des attaques par injection de prompts, visant à manipuler les agents d'IA.",
-     "La stéganographie permet de dissimuler des commandes malveillantes dans des fichiers images.",
-     "Cette technique représente une menace émergente pour la sécurité des systèmes d'IA."
-    ],
-    "enjeu": "Il est crucial d'accroître la vigilance face à ces nouvelles méthodes d'attaque et de renforcer la sécurité des agents d'IA contre la manipulation via des techniques de stéganographie."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T05:50:37+00:00"
-  },
-  "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork": {
-   "fr": {
-    "titre": "Vulnérabilité Linux Claude Cowork : Évasion du Sandbox Possible",
-    "bref": "Une faille dans le code de Claude Cowork permet à un attaquant d'échapper à l'environnement sandbox. Cela ouvre la voie à l'exécution de code malveillant sur le système hôte.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes utilisant Claude Cowork.",
-     "Un attaquant peut exploiter cette faille pour contourner les mesures de sécurité.",
-     "Il n'existe pas de correctif immédiat connu pour cette vulnérabilité."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue et de mettre en œuvre des contrôles d'accès renforcés pour prévenir les accès non autorisés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T05:51:04+00:00"
   },
   "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation": {
    "fr": {
@@ -852,20 +768,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-11T12:25:43+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716": {
-   "fr": {
-    "titre": "Vulnérabilités Multiples dans les Produits Palo Alto Networks – Action Immédiate",
-    "bref": "CERT-FR signale la découverte de multiples vulnérabilités dans les produits Palo Alto Networks. Certaines de ces failles permettent à un attaquant d'exécuter du code à distance, de provoquer un déni de service ou de compromettre la confidentialité des données. La CVE-2026-0342 est activement exploitée.",
-    "points": [
-     "Les produits Palo Alto Networks sont affectés, notamment via les CVE-2026-0332, CVE-2026-0333, CVE-2026-0334, CVE-2026-0335, CVE-2026-0336, CVE-2026-0337, CVE-2026-0338, CVE-2026-0339, CVE-2026-0340,…",
-     "Ces vulnérabilités peuvent conduire à l'exécution de code arbitraire, un déni de service à distance et une atteinte à la confidentialité des données.",
-     "Palo Alto Networks a publié des bulletins de sécurité (CVE-2026-0332 à CVE-2026-0343 et PAN-SA-2026-0016) contenant les correctifs nécessaires. Il est impératif de les appliquer sans délai."
-    ],
-    "enjeu": "La CVE-2026-0342 étant activement exploitée, une mise à jour immédiate des produits Palo Alto Networks est essentielle pour réduire le risque d'exploitation et protéger les systèmes contre des attaques potentielles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-11T12:28:58+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717": {
    "fr": {
@@ -2197,20 +2099,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-18T02:29:52+00:00"
   },
-  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité Critique dans la Plateforme IA ServiceNow Permet l'Exécution de Code Arbitraire",
-    "bref": "Une faille de sécurité critique dans la plateforme IA de ServiceNow a été exploitée. Elle permet à un utilisateur non authentifié d'exécuter du code arbitraire sur une instance affectée.",
-    "points": [
-     "La vulnérabilité CVE-2026-138442 (score CVSS : 9.3) est une fuite de sandbox. Elle permet de contourner les restrictions de sandbox des scripts.",
-     "ServiceNow a déployé des correctifs pour les instances hébergées et a fourni les mises à jour à ses partenaires et clients auto-hébergés.",
-     "Les clients sont invités à appliquer rapidement les mises à jour ou à passer à une version corrigée afin de limiter les risques."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par ServiceNow pour prévenir l'exploitation de cette vulnérabilité critique et protéger les systèmes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:49:35+00:00"
-  },
   "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
    "fr": {
     "titre": "CISA Signale 21 Vulnérabilités Actives d'Exploitation : PingAM, Barracuda ESG, Drupal",
@@ -2224,34 +2112,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-18T09:52:57+00:00"
-  },
-  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
-   "fr": {
-    "titre": "Vol de Données Clients chez 1Password : Point d'Entrée via un Test de Codage Frauduleux",
-    "bref": "Une attaque a débuté via un test de codage frauduleux envoyé par un faux recruteur sur LinkedIn. L'attaquant a utilisé un jeton de développeur volé pour accéder aux données des comptes clients de 1Password.",
-    "points": [
-     "L'attaque a débuté avec un test de codage frauduleux envoyé via LinkedIn, exploitant une vulnérabilité liée à la confiance des développeurs.",
-     "L'attaquant a utilisé un jeton de développeur volé pour accéder aux données des comptes clients, sans compromettre les coffres-forts chiffrés ou les clés de protection.",
-     "Le processus de déploiement de code chez 1Password, avec des lacunes dans les revues et des règles de publication laxistes, a permis l'exécution de la version malveillante."
-    ],
-    "enjeu": "Cette situation souligne l'importance d'une vigilance accrue face aux tests de codage non sollicités et de la mise en œuvre de contrôles de sécurité robustes, notamment des revues de code obligatoires et des processus de déploiement sécurisés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:54:33+00:00"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
-   "fr": {
-    "titre": "Exploitation de failles Acronis Backup pour cPanel : Escalade de Privilèges",
-    "bref": "Des attaquants ont exploité deux nouvelles vulnérabilités dans le plugin Acronis Backup pour cPanel & WHM, permettant l'escalade de privilèges. Ces failles, identifiées par l'ANSSI et le CCSC, affectent les serveurs hébergés via cPanel et WHM.",
-    "points": [
-     "Les systèmes cPanel & WHM utilisant le plugin Acronis Backup sont vulnérables. L'exploitation permet à un attaquant disposant d'un compte à privilèges limités d'obtenir un accès plus élevé.",
-     "Les failles CVE-2026-152070 et CVE-2026-152079 concernent respectivement une mauvaise autorisation dans les logs système et une injection de commandes système. L'attaque est locale et nécessite un…",
-     "La mise à jour vers la version 1.9.3.1039 corrige ces vulnérabilités. Il est recommandé de vérifier les plans de protection et de remplacer les identifiants de l'API client en cas de suspicion de…"
-    ],
-    "enjeu": "Il est crucial de mettre à jour immédiatement le plugin Acronis Backup pour cPanel & WHM afin de limiter le risque d'escalade de privilèges et d'accès non autorisés aux données hébergées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-18T09:55:32+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743": {
    "fr": {
@@ -3079,20 +2939,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-22T09:12:04+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials": {
-   "fr": {
-    "titre": "Attaque par Métaprogrammation : 9 100 Compétences Malveillantes Injectées sur Vercel",
-    "bref": "Des attaquants ont inondé la plateforme de compétences Vercel (skills.sh) avec des compétences d'agents d'IA malveillantes. Ces compétences, conçues pour installer des logiciels malveillants, volaient des données sensibles des utilisateurs Windows.",
-    "points": [
-     "Les utilisateurs Windows étaient ciblés par des logiciels malveillants capables de voler des mots de passe de navigateurs, des sessions Steam et Roblox, ainsi que des données de portefeuilles…",
-     "La campagne impliquait 9 100 compétences malveillantes distribuées via des sites web (surge.sh) et des référentiels GitHub, exploitant la popularité de la plateforme skills.sh.",
-     "Vercel a rapidement retiré les compétences malveillantes et conseille aux utilisateurs de vérifier les URLs sources dans les commandes d'installation."
-    ],
-    "enjeu": "Cette attaque souligne l'importance de la vigilance et des contrôles de sécurité lors de l'utilisation de compétences tierces, notamment sur des plateformes de partage de compétences comme skills.sh."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T16:57:16+00:00"
-  },
   "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
    "fr": {
     "titre": "Attaque via PyMilvus : Vol de Données d'Identité des Développeurs IA",
@@ -3120,20 +2966,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T16:58:31+00:00"
-  },
-  "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code": {
-   "fr": {
-    "titre": "OpenAI Développe Correctifs pour Vulnérabilités dans GPT-6.2",
-    "bref": "OpenAI a publié des correctifs pour des failles de sécurité détectées dans sa version GPT-6.2. Ces correctifs visent à renforcer la protection de ses systèmes contre des attaques potentielles.",
-    "points": [
-     "Les correctifs concernent spécifiquement la version GPT-6.2 d'OpenAI.",
-     "La découverte de failles de sécurité est devenue plus accessible et coûteuse.",
-     "La publication de correctifs est une démarche proactive pour minimiser les risques."
-    ],
-    "enjeu": "Il est crucial de rester vigilant face aux nouvelles vulnérabilités et d'appliquer rapidement les correctifs mis à disposition par les éditeurs pour protéger les systèmes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T16:58:58+00:00"
   },
   "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
    "fr": {
@@ -3176,20 +3008,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-22T17:01:56+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform": {
-   "fr": {
-    "titre": "Allemagne : Un Mineur Suspecté de Exploiter une Plateforme Darknet Alimentée par l'IA",
-    "bref": "Un adolescent, identifié en ligne sous le nom d’« ace », a géré pendant 18 mois une plateforme darknet de vente de drogues, Prime Market. L'enquête révèle l'utilisation de l'IA pour le développement et la maintenance de la plateforme.",
-    "points": [
-     "La plateforme Prime Market, utilisée pour le trafic de drogue international, a compté plus de 500 vendeurs et 11 000 clients. Elle a généré 600 000 euros de ventes.",
-     "L'enquête révèle que l'opérateur a utilisé des agents d'IA pour développer le code, améliorer la plateforme et renforcer son infrastructure technique.",
-     "Les autorités ont saisi des équipements, des données de communication et des fonds, ouvrant une enquête sur d'autres boutiques darknet créées par le suspect."
-    ],
-    "enjeu": "Cette affaire souligne la nécessité d'une vigilance accrue face à l'utilisation de l'IA dans le développement de plateformes illégales et met en lumière les risques liés aux transactions en cryptomonnaies."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-22T22:08:28+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels": {
    "fr": {
@@ -3414,34 +3232,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:26:59+00:00"
-  },
-  "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users": {
-   "fr": {
-    "titre": "Accès non autorisé à des données d'utilisateurs Yazio",
-    "bref": "Un accès non autorisé a été constaté aux données d'une base de 26,5 millions d'utilisateurs de Yazio. Cette situation souligne l'importance de la vigilance et de la protection des données.",
-    "points": [
-     "Les données d'une base de 26,5 millions d'utilisateurs de Yazio ont été compromises.",
-     "La découverte de vulnérabilités a rendu l'identification des risques plus coûteuse.",
-     "La prévention des cyberattaques et la gestion des risques sont des priorités pour les organisations."
-    ],
-    "enjeu": "Il est crucial de renforcer les mesures de sécurité et de surveillance pour prévenir de futures intrusions et protéger les données sensibles des utilisateurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:27:18+00:00"
-  },
-  "https://www.securityweek.com/game-over-continue": {
-   "fr": {
-    "titre": "Cyberattaques et Résilience des Entreprises : L'Importance de la Préparation aux Défaillances",
-    "bref": "Cet article souligne la nécessité pour les entreprises de se préparer aux cyberattaques, notamment les rançongiciels, et de comprendre les conséquences d'éventuelles défaillances des systèmes. La vigilance est essentielle pour maintenir les opérations critiques.",
-    "points": [
-     "Les entreprises doivent anticiper les cyberattaques, comme les rançongiciels, et évaluer leur impact potentiel sur les opérations.",
-     "Il est crucial de comprendre comment les systèmes peuvent échouer et de déterminer si l'entreprise peut continuer à fonctionner pendant la phase de récupération.",
-     "La maximisation de l'autonomie sans mesures de sécurité adéquates introduit un risque important qui peut dépasser les gains de productivité."
-    ],
-    "enjeu": "La préparation aux défaillances des systèmes est un enjeu majeur pour les entreprises, nécessitant une approche proactive et une évaluation rigoureuse des risques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:28:07+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple": {
    "fr": {
@@ -4100,6 +3890,230 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-24T11:47:35+00:00"
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+   "fr": {
+    "titre": "Attaque Ciblé de Print Management NG/MF par l'IA – PaperCut Alerte",
+    "bref": "PaperCut signale une nouvelle menace : des attaquants utilisent l'IA pour orchestrer des attaques complexes ciblant les serveurs internet de son logiciel NG/MF. Des correctifs sont en cours de publication.",
+    "points": [
+     "Les serveurs internet de PaperCut NG/MF sont ciblés par des attaques multi-étapes générées par l'IA.",
+     "Des correctifs sont prévus pour les versions 26.0.8 et 25.0.15, à déployer avant le 28 décembre 2026.",
+     "Les utilisateurs sont invités à bloquer l'accès public aux serveurs affectés et à surveiller les activités suspectes (création/suppression de comptes, scans anormaux)."
+    ],
+    "enjeu": "La vigilance est de mise pour prévenir les intrusions. L'application rapide des correctifs est essentielle pour sécuriser les systèmes NG/MF et limiter les risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:55:21+00:00"
+  },
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+   "fr": {
+    "titre": "Cybermenaces en Australie : Hijacking de Tip Lines, Botnets et Utilisation de l'IA",
+    "bref": "Plusieurs sites web gouvernementaux australiens prévoient des périodes de hors-service pour les fêtes de fin d'année, suite à des incidents de sécurité. L'utilisation croissante de l'IA par les cybercriminels est identifiée comme un facteur aggravant.",
+    "points": [
+     "Les services en ligne de l'Australian Securities and Investments Commission (ASIC) seront temporairement hors service pour réduire la surface d'attaque et se protéger contre les menaces.",
+     "L'Australian Signals Directorate (ASD) recommande la déconnexion des systèmes non essentiels et la restriction de l'accès en dehors des heures de bureau.",
+     "Le nombre de cyberincidents signalés a augmenté significativement, en partie à cause de l'utilisation de l'IA par les attaquants."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de protection renforcées pour minimiser l'exposition aux cyberattaques, notamment en réduisant l'accès aux systèmes et en surveillant l'utilisation de l'IA par les acteurs malveillants."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:56:13+00:00"
+  },
+  "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
+   "fr": {
+    "titre": "L'IA Augmente le Nombre de Vulnérabilités : Débats sur le Risque de Breach",
+    "bref": "L'utilisation de l'intelligence artificielle a significativement accru le nombre de vulnérabilités signalées. La question de savoir si cela entraînera davantage de breaches est actuellement débattue.",
+    "points": [
+     "L'IA est identifiée comme un facteur majeur dans l'augmentation du nombre de vulnérabilités.",
+     "Les assureurs examinent l'impact de ces vulnérabilités sur le risque de breaches.",
+     "Il n'existe actuellement pas de solution ou de correctif spécifique lié à cette situation."
+    ],
+    "enjeu": "La vigilance est de mise face à l'augmentation des vulnérabilités, notamment celles exacerbées par l'IA, afin d'évaluer et de gérer efficacement les risques de breaches."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:56:43+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks": {
+   "fr": {
+    "titre": "Attaques Ciblant PaperCut NG et MF avec l'IA : Nouveaux Correctifs Nécessaires",
+    "bref": "PaperCut signale l'utilisation de l'IA par des attaquants pour exploiter des vulnérabilités complexes dans ses logiciels NG et MF. Des correctifs sont déployés pour contrer ces attaques, nécessitant une mise à jour rapide des systèmes.",
+    "points": [
+     "Les logiciels PaperCut NG et MF sont ciblés par des attaques sophistiquées utilisant l'IA pour exploiter des failles. L'exploitation est détectée par des groupes de renseignement et Anthropic.",
+     "PaperCut a publié des correctifs (versions 26.0.8 et 25.0.15) pour remédier aux vulnérabilités exploitées. Ces correctifs ne peuvent pas être appliqués aux versions antérieures.",
+     "La société utilise l'IA pour simuler des attaques et identifier les faiblesses, soulignant l'importance de rester à jour avec les versions les plus récentes."
+    ],
+    "enjeu": "Il est crucial de mettre à jour rapidement les systèmes PaperCut NG et MF pour se protéger contre ces nouvelles attaques, compte tenu de la rapidité avec laquelle des bots automatisés peuvent reverse-engineer et weaponiser les correctifs."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:57:35+00:00"
+  },
+  "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control": {
+   "fr": {
+    "titre": "F5 Acquiert Zenity pour Contrôler l'Intention des Agents d'IA : Nouvelle Défense Clé",
+    "bref": "F5 Networks a racheté Zenity, une startup spécialisée dans la gestion de l'intention des agents d'IA. Cette acquisition marque un tournant stratégique face à la montée en puissance des agents d'IA et à la nécessité de contrôler leur accès et leurs actions.",
+    "points": [
+     "Cette acquisition concerne la gestion des droits et des permissions accordés aux agents d'IA, un aspect crucial pour la sécurité.",
+     "F5 mise sur l'intention des agents d'IA comme un élément de contrôle de sécurité essentiel, contrairement à d'autres entreprises qui se concentrent sur l'acquisition de technologies similaires.",
+     "La stratégie de F5 se distingue par un investissement direct dans la technologie de Zenity, soulignant l'importance accordée à ce domaine émergent."
+    ],
+    "enjeu": "Il est impératif de renforcer la sécurité des systèmes en intégrant des mécanismes de contrôle de l'intention des agents d'IA, compte tenu de leur potentiel impact sur la sécurité des infrastructures."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:58:16+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks": {
+   "fr": {
+    "titre": "Santé : Lancement de Playbooks pour la Défense contre les Attaques IA",
+    "bref": "La Coalition pour l'IA Santé a publié deux nouveaux playbooks. Ces documents visent à aider les organisations de santé à se protéger contre les attaques ciblant l'IA et à améliorer leurs opérations de sécurité.",
+    "points": [
+     "Ces playbooks sont destinés aux organisations du secteur de la santé.",
+     "Ils fournissent des directives pour contrer les menaces liées à l'utilisation de l'IA.",
+     "L'objectif est de renforcer la sécurité opérationnelle des systèmes de santé."
+    ],
+    "enjeu": "Il est crucial pour les établissements de santé de renforcer leur posture de sécurité face à l'essor des attaques ciblant l'IA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:58:42+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires": {
+   "fr": {
+    "titre": "Fuite de Données d'Amendes : Un Pirate Révendique l'Extraction de 2,7 Millions de Dossiers",
+    "bref": "Un pirate, identifié comme Angel_Batista, a divulgué une archive contenant 2,7 millions de références d'amendes et des données bancaires issues de amendes.gouv.fr. Cette fuite met en lumière une vulnérabilité persistante sur le portail.",
+    "points": [
+     "Les données compromises incluent les références des amendes, leurs montants, leurs dates, leur statut et des informations sur les transactions bancaires. Environ 1,126 millions de dossiers…",
+     "L'ANTAI et FrenchBreaches alertent sur le risque d'hameçonnage ciblant les usagers. La DGFiP gère le portail amendes.gouv.fr.",
+     "La faille semble toujours active et pourrait permettre des attaques. L'ANTAI émet des avertissements concernant de faux avis de contravention."
+    ],
+    "enjeu": "Cette fuite souligne la nécessité d'une vigilance accrue concernant la sécurité des portails gouvernementaux et des systèmes de paiement en ligne. Une vérification indépendante des données et une investigation approfondie sont indispensables."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T18:59:39+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles": {
+   "fr": {
+    "titre": "BNP Paribas Factor : Suspension du Portail Suite à des Opérations Inhabituelles",
+    "bref": "BNP Paribas Factor a suspendu son portail de gestion des opérations suite à la détection d'opérations suspectes. L'établissement assure que des mesures sont prises pour rétablir le service, sans fournir de détails sur l'incident.",
+    "points": [
+     "Les clients de BNP Paribas Factor ne peuvent plus accéder au portail de gestion des opérations. L'accès a été suspendu par précaution.",
+     "Aucune information n'est communiquée concernant la nature des anomalies, leur origine ou le nombre de clients concernés.",
+     "BNP Paribas Factor assure poursuivre le traitement des opérations via les canaux habituels, tout en se engageant à informer ses clients de l'évolution de la situation."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité pour les entreprises utilisant des plateformes de gestion de créances, ainsi que la nécessité d'une communication transparente de la part des fournisseurs de services financiers."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:00:24+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting": {
+   "fr": {
+    "titre": "La Valeur de la Cybersécurité Sobre : Pourquoi les Bases Font le Travail Principal",
+    "bref": "Cet article souligne l'importance des pratiques de cybersécurité fondamentales. La sécurité de l'information fonctionne mieux lorsque les tâches routinières et essentielles deviennent les plus simples à réaliser.",
+    "points": [
+     "La sécurité de l'information repose sur l'exécution régulière des tâches de base.",
+     "L'accent doit être mis sur la simplification des routines de sécurité.",
+     "Une culture de sécurité efficace est construite autour de ces pratiques élémentaires."
+    ],
+    "enjeu": "Il est crucial de maintenir une vigilance constante et d'intégrer les bonnes pratiques de base dans les processus de sécurité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:00:50+00:00"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+   "fr": {
+    "titre": "Opération PartyLine : Installation de Chargeurs de Fraude sur Plus de 300 Sites de Paiement",
+    "bref": "Un groupe d'attaquants a installé des chargeurs de fraude sur plus de 300 sites de paiement répartis dans huit pays. Cette opération, nommée PartyLine, exploite des vulnérabilités pour voler des informations de paiement.",
+    "points": [
+     "Les sites ciblés incluent des portails de paiement pour des services publics, des taxes, des crédits téléphoniques et des sites de vente au détail.",
+     "Les attaquants utilisent des techniques variées, notamment l'injection de scripts via jsDelivr et l'utilisation de widgets d'accessibilité comme UserWay pour dissimuler le code malveillant.",
+     "Bien que des mesures aient été prises pour supprimer le code initial, l'opération a continué à s'étendre en exploitant de nouvelles méthodes et des sites web supplémentaires."
+    ],
+    "enjeu": "Il est crucial d'accroître la vigilance et de mettre en œuvre des contrôles de sécurité renforcés pour prévenir les attaques ciblant les sites de paiement et protéger les données des utilisateurs."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:01:40+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers": {
+   "fr": {
+    "titre": "Violation de données chez KFC Japon : Informations personnelles de clients compromises",
+    "bref": "Un attaquant a compromis un service d'analyse de données cloud utilisé par KFC Japon, exposant les données personnelles d'environ 17,45 millions d'utilisateurs de l'application. L'incident a été découvert après une détection d'extractions de données non autorisées.",
+    "points": [
+     "Les clients de l'application KFC Japon sont concernés, avec un nombre potentiel d'impactées estimé à 17,45 millions d'utilisateurs.",
+     "Les données compromises incluent des informations personnelles des clients et des employés, mais aucune donnée financière (numéros de carte bancaire) n'a été affectée.",
+     "KFC Japon a bloqué l'accès non autorisé, suspendu certaines fonctions de cartes prépayées et signalé l'incident à la Japan’s Personal Information Protection Commission."
+    ],
+    "enjeu": "Il est crucial de maintenir une vigilance accrue et de renforcer la sécurité des services tiers utilisés par les entreprises, notamment en matière de protection des données personnelles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:02:28+00:00"
+  },
+  "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days": {
+   "fr": {
+    "titre": "CISA Ordonne des Corrections Urgentes pour Deux Vulnérabilités Zero-Jour dans CatDV Quantum",
+    "bref": "La CISA a ordonné des correctifs urgents pour deux failles de sécurité critiques dans le logiciel CatDV Quantum. Ces vulnérabilités pourraient permettre des accès non autorisés.",
+    "points": [
+     "Les vulnérabilités affectent le logiciel CatDV Quantum, utilisé pour la gestion de données vidéo.",
+     "La CISA a émis une alerte et recommande l'application immédiate des correctifs disponibles.",
+     "La découverte de failles est devenue plus accessible, mais l'évaluation de leur importance reste coûteuse."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs recommandés par la CISA pour minimiser le risque d'exploitation de ces vulnérabilités et protéger les systèmes exposés."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:03:05+00:00"
+  },
+  "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks": {
+   "fr": {
+    "titre": "Exploitation de Vulnérabilités Movable Type : Trois Attaques Signalées",
+    "bref": "Trois vulnérabilités dans le logiciel Movable Type ont été exploitées dans des attaques. L'article souligne l'importance de la découverte et de la priorisation des failles de sécurité.",
+    "points": [
+     "Les vulnérabilités concernent le logiciel Movable Type, utilisé pour la gestion de sites web.",
+     "L'exploitation de ces failles a conduit à des attaques, sans détails sur leur nature ou leur impact.",
+     "La difficulté croissante de la détection des failles de sécurité est mise en avant, soulignant la nécessité d'une vigilance accrue."
+    ],
+    "enjeu": "Cette situation illustre la nécessité pour les organisations de mettre en place des mesures de sécurité robustes et de surveiller activement les logiciels utilisés pour prévenir les attaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:03:43+00:00"
+  },
+  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code": {
+   "fr": {
+    "titre": "Violation de Sécurité chez ScyllaDB : Fuite de Données Clients et Code Source",
+    "bref": "Une violation de sécurité a touché ScyllaDB, entraînant la divulgation de données clients et du code source associé. Cette situation souligne l'importance de la sécurité des données et des systèmes.",
+    "points": [
+     "Les données des clients ont été compromises, ce qui représente une menace pour leur confidentialité.",
+     "Le code source de ScyllaDB a également été rendu accessible, augmentant les risques d'exploitation.",
+     "La difficulté croissante de la découverte des vulnérabilités et la nécessité d'une vigilance accrue sont mises en évidence."
+    ],
+    "enjeu": "Cette violation souligne la nécessité pour les entreprises d'évaluer et de renforcer leurs mesures de sécurité, notamment en matière de gestion des vulnérabilités et de protection des données sensibles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:04:20+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025": {
+   "fr": {
+    "titre": "Alertes : Vulnérabilités Multiples dans les Produits PaperCut – Mise à Jour Urgente Recommandée",
+    "bref": "PaperCut a annoncé la découverte de multiples vulnérabilités dans ses produits NG et MF, exploitées actuellement par des attaques assistées par intelligence artificielle. Une mise à jour corrective est prévue le 29 décembre 2026.",
+    "points": [
+     "Les produits PaperCut NG et MF sont ciblés par des attaques multi-étapes, potentiellement générées par l'IA, et des exploitations ciblées depuis Internet ont été observées.",
+     "Les versions 26.0.7 et 25.0.14 ne contiennent pas les correctifs nécessaires. Une mise à jour vers les versions 26.0.8 et 25.0.15 est obligatoire.",
+     "PaperCut recommande de bloquer immédiatement les connexions entrantes depuis Internet vers les serveurs exposés et d'utiliser un VPN pour l'administration à distance."
+    ],
+    "enjeu": "La vigilance est de mise pour minimiser les risques d'exploitation de ces vulnérabilités. L'application rapide du correctif est essentielle pour protéger les systèmes PaperCut."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:05:13+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753": {
+   "fr": {
+    "titre": "Vulnérabilité dans Apache Tomcat : Contournement de Politique de Sécurité",
+    "bref": "Une vulnérabilité a été identifiée dans Apache Tomcat. Elle permet à un attaquant de contourner les mesures de sécurité en place.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes utilisant Apache Tomcat. Elle est due à un défaut de gestion des autorisations.",
+     "L'attaquant peut exploiter cette faille pour accéder à des ressources non autorisées. Une vigilance accrue est nécessaire.",
+     "L'éditeur recommande l'application des correctifs disponibles dans son bulletin de sécurité."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour minimiser le risque d'exploitation de cette vulnérabilité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-24T19:05:41+00:00"
   }
  },
  "echecs": {},
