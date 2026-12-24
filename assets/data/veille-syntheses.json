@@ -223,48 +223,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-03T20:00:21+00:00"
   },
-  "kev:CVE-2026-132224": {
-   "fr": {
-    "titre": "CVE-2026-132224 : Vulnérabilité dans Optimizely Web Experimentation – Modification de Données Critiques",
-    "bref": "Optimizely Web Experimentation présente une vulnérabilité d'accès externe aux données critiques dans son processus d'inscription. Un attaquant pourrait ainsi modifier le code JavaScript des projets et diffuser du code malveillant.",
-    "points": [
-     "Cette vulnérabilité affecte les utilisateurs lors de l'inscription. Un attaquant peut modifier le code JavaScript des projets.",
-     "L'exploitation réussie permet la diffusion de code JavaScript contrôlé par l'attaquant via des ressources hébergées par Optimizely.",
-     "La CISA a ajouté cette faille à son catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par Optimizely pour limiter le risque de compromission et de diffusion de logiciels malveillants via cette vulnérabilité."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T20:01:04+00:00"
-  },
-  "kev:CVE-2026-131914": {
-   "fr": {
-    "titre": "CVE-2026-131914 — Vulnérabilité d'injection d'objets dans Idunno AntiCsrf",
-    "bref": "Idunno AntiCsrf présente une vulnérabilité d'injection d'objets. Un attaquant non authentifié peut exécuter du code arbitraire à distance. Le produit est obsolète.",
-    "points": [
-     "Cette vulnérabilité affecte les versions obsolètes d'Idunno AntiCsrf.",
-     "Un attaquant peut exploiter cette faille pour exécuter du code arbitraire.",
-     "Les utilisateurs sont conseillés d'arrêter d'utiliser le produit et de migrer vers une version supportée."
-    ],
-    "enjeu": "Il est impératif de corriger immédiatement cette vulnérabilité, notamment pour les agences fédérales américaines, afin d'éviter toute exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T20:01:44+00:00"
-  },
-  "kev:CVE-2026-132165": {
-   "fr": {
-    "titre": "CVE-2026-132165 — Vulnérabilité d'Exécution de Code à Distance dans Drupal Core",
-    "bref": "Drupal Core présente une vulnérabilité d'exécution de code à distance. Un attaquant non authentifié peut prendre le contrôle d'un site existant ou exécuter du code arbitraire via l'installateur Drupal.",
-    "points": [
-     "Cette vulnérabilité affecte les installations de Drupal Core. Un attaquant peut tenter de réinstaller Drupal via install.php.",
-     "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées le 2026-11-24.",
-     "Les agences fédérales américaines ont une date limite de correction fixée au 2026-11-27."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par l'éditeur Drupal pour limiter le risque de compromission des systèmes Drupal Core."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T20:02:25+00:00"
-  },
   "kev:CVE-2026-87887": {
    "fr": {
     "titre": "CVE-2026-87887 : Vulnérabilité d'Autorisation Incorrecte dans Acronis Backup",
