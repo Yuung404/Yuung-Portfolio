@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-25T06:19:42+00:00",
+ "genere_le": "2026-12-25T14:51:00+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
-  "ia": 66,
+  "ia": 64,
   "kev": 62,
   "kev_ia": 2,
   "syntheses": 283
@@ -131,6 +131,148 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "lien": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-25T12:33:46+00:00",
+   "resume": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaques ciblant des entreprises énergétiques polonaises et vulnérabilité SMB non corrigée sur Windows",
+     "bref": "Des entreprises énergétiques polonaises ont été compromises, probablement via une vulnérabilité non corrigée dans Windows SMB. La découverte de failles de sécurité est devenue plus accessible financièrement.",
+     "points": [
+      "Des opérateurs énergétiques polonais sont touchés par une attaque. La cause est une vulnérabilité non corrigée dans Windows SMB.",
+      "Le coût de la découverte de failles de sécurité a diminué, rendant l'exploitation de ces vulnérabilités plus accessible.",
+      "La vigilance est accrue concernant les systèmes non mis à jour et l'importance de la détection des risques."
+     ],
+     "enjeu": "Il est crucial de maintenir les systèmes informatiques à jour avec les derniers correctifs de sécurité pour prévenir les attaques et assurer la continuité des activités."
+    }
+   }
+  },
+  {
+   "titre": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "lien": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T10:01:01+00:00",
+   "resume": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Groupe Lazarus Déploie BLINDINGCAN Réécrit avec Capacités de Déchiffrement de Mots de Passe Chrome et Edge",
+     "bref": "Le groupe Lazarus, lié à la Corée du Nord, a déployé une nouvelle version de son outil de rétrogradation BLINDINGCAN. Cette version utilise des techniques de chiffrement avancées et cible les mots de passe Chrome et Edge. Une intrusion a été détectée au Japon en novembre 2026.",
+     "points": [
+      "Le groupe Lazarus cible des machines via des attaques de phishing, notamment par des documents se présentant comme des offres d'emploi.",
+      "BLINDINGCAN, également connu sous les noms AIRDRY et ZetaNile, est un cheval de Troie distant offrant un accès complet au système, y compris le vol de mots de passe.",
+      "Le groupe utilise des techniques d'exécution de code arbitraire et des connexions HTTPS POST pour communiquer avec son serveur de commande et contrôle (C2)."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance face aux attaques de phishing et d'appliquer les correctifs de sécurité pour prévenir l'installation de logiciels malveillants, notamment ceux utilisés par des groupes cybercriminels comme Lazarus."
+    }
+   }
+  },
+  {
+   "titre": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "lien": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T09:15:38+00:00",
+   "resume": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Trois Failles d'Authentification par Certificat Client WolfSSL Découvertes",
+     "bref": "Un chercheur a identifié trois méthodes permettant de contourner l'authentification par certificat client dans la bibliothèque WolfSSL. Ces failles ont été corrigées par des mises à jour de la bibliothèque, mais n'ont pas reçu d'identifiants CVE.",
+     "points": [
+      "Les failles affectent les serveurs et appareils embarqués utilisant WolfSSL pour l'authentification mutuelle TLS (mTLS).",
+      "L'un des contournements concernait la persistance de la confiance dans une autorité de certification après une tentative d'authentification infructueuse.",
+      "Deux correctifs ont été publiés (versions 5.9.4 et 5.9.6) corrigeant les comportements erronés, mais sans identification CVE."
+     ],
+     "enjeu": "Il est crucial de maintenir à jour les versions de WolfSSL et de vérifier la configuration des paramètres d'authentification TLS, notamment `ssl_verify_client`, pour prévenir les accès non autorisés."
+    }
+   }
+  },
+  {
+   "titre": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "lien": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T06:53:34+00:00",
+   "resume": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The…",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-114015"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité iOS AirDrop : Possibilité d'ouverture automatique de fichiers PDF par un attaquant voisin",
+     "bref": "Une faille de certificat dans iOS permet à un attaquant voisin de se faire passer pour le propriétaire d'un iPhone via AirDrop et d'ouvrir des fichiers PDF sans interaction de l'utilisateur, même avec les paramètres de réception restreints.",
+     "points": [
+      "Cette vulnérabilité affecte les iPhones utilisant AirDrop et permet à un attaquant de contourner les protections habituelles.",
+      "L'exploitation nécessite une proximité physique, l'activation d'AirDrop sur l'iPhone cible et la possession de deux enregistrements liés au compte Apple de l'utilisateur.",
+      "La correction de la faille réside dans une modification de la bibliothèque BoringSSL, sans impact sur la version upstream de la bibliothèque."
+     ],
+     "enjeu": "Il est crucial de maintenir les systèmes iOS à jour avec les derniers correctifs pour minimiser le risque d'exploitation de cette vulnérabilité et protéger les données des utilisateurs."
+    }
+   }
+  },
+  {
+   "titre": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "lien": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T06:09:38+00:00",
+   "resume": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Manipulation de l'URL de Téléchargement Temurin 17 via l'Account Adoptium-Bot",
+     "bref": "Un compte bot Adoptium a temporairement redirigé l'URL de téléchargement d'une version Linux de Temurin 17 sur le marketplace vers un hébergeur externe. Cette manipulation a été rapidement annulée, mais a mis en lumière des secrets compromis.",
+     "points": [
+      "L'incident a concerné l'account Adoptium-Bot, utilisé pour modifier l'URL de téléchargement de Temurin 17 sur le marketplace.",
+      "La manipulation a permis de falsifier les signatures numériques associées au marketplace, révélant des secrets CI précédemment divulgués sur GitHub.",
+      "L'Adoptium a mis hors service son API de téléchargement pour vérifier ses systèmes de build et les versions de Temurin, entraînant des interruptions temporaires."
+     ],
+     "enjeu": "Cet événement souligne l'importance de la vigilance et des contrôles d'accès aux systèmes de build et aux API, ainsi que la nécessité d'une gestion rigoureuse des secrets."
+    }
+   }
+  },
+  {
+   "titre": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "lien": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T05:46:28+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Backdoor Cachée dans Anacron : Menace pour Debian et Ubuntu",
+     "bref": "Des chercheurs en cybersécurité ont découvert une porte dérobée insérée dans le paquet Anacron de Debian, permettant l'exécution d'un payload avec des privilèges root. Cette modification, détectée en décembre 2025, affecte des versions spécifiques du logiciel.",
+     "points": [
+      "La porte dérobée cible les versions 2.3-46 à 2.3-53 de l'Anacron, un planificateur de tâches Linux.",
+      "Elle permet l'exécution d'un payload de 4 Ko, dont l'objectif précis est inconnu, mais pourrait servir de point d'entrée pour un logiciel malveillant.",
+      "La correction de bug initiale, ajoutée en décembre 2025, a involontairement introduit la porte dérobée via des modifications dans les fichiers readtab.c et main.c."
+     ],
+     "enjeu": "Cette découverte souligne l'importance d'audits de sécurité réguliers des logiciels open source et nécessite une vigilance accrue concernant les modifications apportées aux composants critiques du système."
     }
    }
   },
@@ -1419,29 +1561,6 @@
       "Ivanti a suspendu ses environnements ITSM et de gestion des actifs informatiques après la découverte d'un accès non autorisé à une base de données contenant des identifiants clients."
      ],
      "enjeu": "Cette situation souligne l'importance de la rotation régulière des identifiants et de la vigilance face à l'ajout non autorisé de secrets d'applications, même après la détection d'une compromission initiale."
-    }
-   }
-  },
-  {
-   "titre": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "lien": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-23T06:47:22+00:00",
-   "resume": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Trellix Exploité dans des Attaques Zero-Jour",
-     "bref": "Des vulnérabilités dans le produit Trellix ont été utilisées dans des attaques zero-jour. La découverte de ces failles est devenue plus coûteuse, soulignant l'importance de prioriser la sécurité.",
-     "points": [
-      "Des attaques ont utilisé ces vulnérabilités Trellix, sans qu'un correctif ne soit disponible à l'époque.",
-      "La complexité de la détection des failles critiques a augmenté, nécessitant des investissements plus importants.",
-      "La vigilance accrue est nécessaire pour minimiser les risques liés aux systèmes non contrôlés et aux priorités mal définies."
-     ],
-     "enjeu": "Il est crucial de mettre en place des mesures de sécurité robustes et de surveiller en permanence les systèmes pour prévenir les attaques et assurer la continuité des opérations."
     }
    }
   },
@@ -2884,125 +3003,6 @@
       "L'Anssi justifie cette action par les avancées récentes de l'IA, notamment l'identification de faiblesses dans la cryptographie ECC."
      ],
      "enjeu": "Il est crucial d'agir rapidement pour sécuriser les systèmes et données, compte tenu des progrès de l'IA et de la menace croissante pour la cryptographie classique."
-    }
-   }
-  },
-  {
-   "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "lien": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T12:02:23+00:00",
-   "resume": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans LiteLLM Proxy : Prise de Contrôle Administrative et Vol de Clés API",
-     "bref": "Des failles de sécurité dans le proxy LiteLLM permettent à un attaquant, même avec une clé valide, de prendre le contrôle total du gateway et de voler des clés API, y compris celles des fournisseurs d'IA.",
-     "points": [
-      "Les applications de type entreprise sont concernées par cette vulnérabilité. L'attaquant peut accéder aux clés des fournisseurs d'IA et à la clé maîtresse du proxy.",
-      "L'exploitation se fait en contournant les contrôles d'authentification du proxy, qui sont mal configurés. Cela permet de lire le corps des requêtes et d'accéder à des informations sensibles.",
-      "Les versions 1.108.33, 1.112.9, 1.113.7 et 1.114.1 corrigent ces failles. Des correctifs antérieurs ont également été publiés."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par les mainteneurs de LiteLLM et de renforcer la surveillance des accès au proxy afin de prévenir toute compromission des clés API et des données sensibles."
-    }
-   }
-  },
-  {
-   "titre": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "lien": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T11:37:38+00:00",
-   "resume": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Campagne d'espionnage cybernétique iranienne : utilisation de sites web frauduleux pour installer des portes dérobées",
-     "bref": "Une campagne d'espionnage cybernétique suspecte, attribuée à des acteurs iraniens, utilise des sites web imitant l'Atlantic Council et CBS News pour héberger des portes dérobées pour macOS et Windows. L'objectif est de cibler des experts et des anciens responsables.",
-     "points": [
-      "Les cibles visées sont des experts, des anciens responsables et des consultants externes, notamment ceux travaillant pour des think-tanks.",
-      "Les sites web frauduleux, imitant l'Atlantic Council et CBS News, utilisent des techniques de phishing pour inciter les utilisateurs à télécharger un logiciel malveillant (RandApp).",
-      "Deux portes dérobées distinctes sont utilisées : DotNetAgent (pour macOS) et umpdc.dll (pour Windows), permettant l'exécution de tâches à distance et le transfert de données."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance face aux tentatives de phishing et de vérifier l'authenticité des sites web avant de télécharger des fichiers ou d'entrer des informations personnelles. La mise en place de correctifs et de mesures de protection est…"
-    }
-   }
-  },
-  {
-   "titre": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "lien": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T11:25:19+00:00",
-   "resume": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Évaluation des Garde-fous IA : Au-Delà de la Configuration Initiale",
-     "bref": "Les contrôles autour des applications IA sont encore en développement. L'activation des garde-fous ne garantit pas leur efficacité réelle. Il est crucial de tester activement ces systèmes face à des attaques simulées.",
-     "points": [
-      "Les applications IA sont souvent déployées sans tests approfondis, ce qui laisse des failles potentielles. Les tests initiaux (QA fonctionnel, évaluation du modèle) ne reproduisent pas les attaques…",
-      "Un test efficace nécessite de simuler une attaque motivée, avec des prompts variés et des rephrasages. Cela permet de vérifier la robustesse des garde-fous.",
-      "Il est nécessaire de corriger les failles identifiées et de valider les changements après chaque modification, afin d'assurer une protection continue."
-     ],
-     "enjeu": "La validation des contrôles IA est essentielle pour prévenir les actions non autorisées des modèles, conformément aux recommandations de l'OWASP."
-    }
-   }
-  },
-  {
-   "titre": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "lien": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T11:13:35+00:00",
-   "resume": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Corrections de Sécurité pour Apache Traffic Server : 39 Vulnérabilités Résolues",
-     "bref": "L'Apache Software Foundation a publié des correctifs pour 39 failles de sécurité dans Apache Traffic Server. Deux de ces failles, avec un score CVSS 3.1 de 10.0, permettaient de contourner les règles d'accès.",
-     "points": [
-      "Les failles affectent Apache Traffic Server, un proxy de cache utilisé devant des sites web et des réseaux de diffusion de contenu. Les versions 9.2.17 et 10.2.2 sont concernées.",
-      "Deux vulnérabilités (CVE-2026-150577 et CVE-2026-150543) permettent le \"smuggling\" de requêtes, c'est-à-dire de contourner les contrôles de sécurité.",
-      "Une troisième vulnérabilité (CVE-2026-150536) affecte davantage de versions et permet de sauter les règles de filtrage basées sur l'adresse IP."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement ces correctifs pour réduire le risque d'exploitation de ces failles par des attaquants et protéger les systèmes devant Apache Traffic Server."
-    }
-   }
-  },
-  {
-   "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T08:56:08+00:00",
-   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "CISA Signale 21 Vulnérabilités Actives d'Exploitation : PingAM, Barracuda ESG, Drupal",
-     "bref": "CISA a ajouté trois vulnérabilités critiques à son catalogue de vulnérabilités exploitées activement. Ces failles affectent PingAM, Barracuda ESG et Drupal Core, et sont actuellement utilisées par des attaquants.",
-     "points": [
-      "Les vulnérabilités CVE-2026-133146 (PingAM) et CVE-2026-151754 (Barracuda ESG) permettent un accès non autorisé et l'exécution de commandes système, respectivement.",
-      "CISA a retiré CVE-2026-80325 et CVE-2026-80326 (PingIDM) du catalogue après évaluation de l'activité d'exploitation.",
-      "Barracuda confirme l'exploitation de CVE-2026-151754, nécessitant un accès via l'interface web et pouvant mener à l'obtention de privilèges root."
-     ],
-     "enjeu": "Il est impératif de mettre en œuvre des correctifs de sécurité et de renforcer la vigilance face à ces menaces actives, en particulier pour les systèmes utilisant les produits concernés."
     }
    }
   },

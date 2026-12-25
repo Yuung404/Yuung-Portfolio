@@ -2,6 +2,76 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "lien": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-25T12:33:46+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post…",
+   "archive_le": "2026-12-25T14:51:00+00:00"
+  },
+  {
+   "titre": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "lien": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T10:01:01+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra),…",
+   "archive_le": "2026-12-25T14:51:00+00:00"
+  },
+  {
+   "titre": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "lien": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T09:15:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server…",
+   "archive_le": "2026-12-25T14:51:00+00:00"
+  },
+  {
+   "titre": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "lien": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T06:53:34+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-114015"
+   ],
+   "resume": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts,…",
+   "archive_le": "2026-12-25T14:51:00+00:00"
+  },
+  {
+   "titre": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "lien": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T06:09:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at…",
+   "archive_le": "2026-12-25T14:51:00+00:00"
+  },
+  {
+   "titre": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "lien": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T05:46:28+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The…",
+   "archive_le": "2026-12-25T14:51:00+00:00"
+  },
+  {
    "titre": "Singapore healthcare data breach impacts 1.1 million people",
    "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "source": "BleepingComputer",
