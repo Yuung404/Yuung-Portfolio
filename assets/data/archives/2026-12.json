@@ -2,6 +2,61 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T18:28:52+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack…",
+   "archive_le": "2026-12-25T20:36:53+00:00"
+  },
+  {
+   "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T17:19:21+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of…",
+   "archive_le": "2026-12-25T20:36:53+00:00"
+  },
+  {
+   "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-25T15:53:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the…",
+   "archive_le": "2026-12-25T20:36:53+00:00"
+  },
+  {
+   "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-25T15:27:38+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez…",
+   "archive_le": "2026-12-25T20:36:53+00:00"
+  },
+  {
+   "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-25T15:21:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their…",
+   "archive_le": "2026-12-25T20:36:53+00:00"
+  },
+  {
    "titre": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
    "lien": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
    "source": "SecurityWeek",

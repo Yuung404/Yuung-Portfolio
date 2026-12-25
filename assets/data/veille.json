@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-25T14:51:00+00:00",
+ "genere_le": "2026-12-25T20:36:53+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
-  "ia": 64,
+  "ia": 63,
   "kev": 62,
   "kev_ia": 2,
   "syntheses": 283
@@ -131,6 +131,121 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T18:28:52+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Ciblant des Sites WordPress via un Pare-feu Universitaire Indonésien",
+     "bref": "Un attaquant a utilisé le pare-feu d'une université indonésienne comme infrastructure d'attaque pour scanner et compromettre des sites WordPress. L'attaque visait des vulnérabilités dans des plugins populaires.",
+     "points": [
+      "L'attaque cible des sites WordPress utilisant le plugin Drag and Drop Multiple File Upload for Contact Form 7, ainsi que les plugins Forminator et File Manager.",
+      "L'attaquant a installé un web shell nommé Alfa Team pour obtenir un accès persistant et a exploité 14 vulnérabilités connues de 2026.",
+      "Six sites ont été compromis, appartenant à cinq organisations différentes, incluant une entreprise de tests ADN et une société de conseil."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue concernant la sécurité des plugins WordPress et l'importance de maintenir les systèmes de pare-feu à jour."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T17:19:21+00:00",
+   "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de Fonds Corporatifs de Coinbase : Exploitation d'une Vulnérabilité dans le Traitement des Dépôts",
+     "bref": "Des attaquants ont exploité une faille dans le traitement des dépôts de Coinbase pour dérober des fonds de l'entreprise. La faille a été corrigée et aucune donnée des clients n'a été compromise.",
+     "points": [
+      "La faille affectait le traitement des dépôts, permettant aux attaquants de retirer des fonds de la trésorerie de Coinbase.",
+      "Aucune des données des comptes clients n'a été compromise, contrairement à ce que suggéraient certaines informations initiales.",
+      "Coinbase poursuit les personnes responsables de cette attaque et a mis en place un correctif pour la vulnérabilité."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et des contrôles de sécurité robustes, notamment dans les systèmes de traitement des transactions financières, afin d'éviter des pertes financières et de protéger les actifs de l'entreprise."
+    }
+   }
+  },
+  {
+   "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T15:53:47+00:00",
+   "resume": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Adminer : Vulnérabilité Critique RCE Pré-Authentification Corrigee, Mais Image Docker Toujours Affectée",
+     "bref": "Une faille critique dans Adminer permettait à un utilisateur non connecté d'exécuter du code sur le serveur web via la page de connexion. Une version corrigée a été publiée, mais l'image Docker officielle continue de distribuer une version vulnérable.",
+     "points": [
+      "La faille affecte les utilisateurs qui n'ont pas de compte, en exploitant une vulnérabilité dans le code de connexion PostgreSQL de l'outil de gestion de base de données.",
+      "La correction a été apportée dans la version 6.3.4, mais l'image Docker officielle continue de distribuer la version 6.3.2, qui est affectée. Une mise à jour n'est pas suffisante.",
+      "Un proof of concept a été publié, démontrant la possibilité d'exécuter des commandes en tant qu'utilisateur adminer via le téléchargement d'un fichier malveillant."
+     ],
+     "enjeu": "Il est crucial de mettre à jour immédiatement l'image Docker Adminer et de renforcer la vigilance face aux attaques exploitant des vulnérabilités dans les outils de gestion de base de données. L'ANSSI recommande de suivre les correctifs publiés."
+    }
+   }
+  },
+  {
+   "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-25T15:27:38+00:00",
+   "resume": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'aéroport de Nice. Parmi les incidents révélés autour de…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cyberattaques Multiples : Impact sur l'État et Entreprises",
+     "bref": "Plusieurs attaques informatiques, dont certaines liées à des prestataires, ont ciblé des systèmes du ministère de l'Intérieur, Suez, TotalEnergies et La Poste. Des données personnelles ont été compromises, et une enquête de la DGSI est en cours.",
+     "points": [
+      "Les attaques affectent des systèmes du ministère de l'Intérieur (Hesperis), des prestataires de services (Suez, TotalEnergies, gestion de stationnement) et des filiales d'entreprises (La Poste).",
+      "Des données personnelles ont été compromises, notamment à Versailles, Lyon, Dijon et à l'aéroport de Nice, impactant des clients et des agents administratifs.",
+      "Des mesures correctives ont été prises, telles que l'interruption de Hesperis, le renouvellement des certificats de sécurité et l'enquête menée par la DGSI."
+     ],
+     "enjeu": "La vigilance accrue est nécessaire face à ces attaques, soulignant la vulnérabilité des systèmes d'information de l'État et des entreprises, ainsi que la nécessité d'une collaboration étroite entre les services de sécurité et les opérateurs."
+    }
+   }
+  },
+  {
+   "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-25T15:21:32+00:00",
+   "resume": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Backdoor Cachée dans Anacron Affecte Debian, Ubuntu et Kali Linux",
+     "bref": "Des chercheurs de Google ont découvert une porte dérobée (backdoor) insérée il y a un an dans les paquets Anacron pour Debian, Ubuntu et Kali Linux. Cette porte dérobée permettait à des attaquants d'accéder à des privilèges root sur un système Linux.",
+     "points": [
+      "L'affectation touche les versions 2.3-46 à 2.3-53 des paquets Anacron, utilisés par Debian (branches instable, test et expérimentale), Ubuntu 26.10 et Kali Linux.",
+      "La porte dérobée, identifiée par CVE-2026-159651, a été introduite par un utilisateur nommé \"Henri P\" via un commit prétendant corriger un bug signalé par la même personne.",
+      "Bien que Debian 13 (Trixie) soit affectée, la version stable (2.3-43) n'est pas compromise. La correction est disponible dans les versions ultérieures d'Anacron."
+     ],
+     "enjeu": "Cette découverte souligne l'importance des audits de sécurité réguliers des logiciels open source et la nécessité d'une vigilance accrue face aux modifications de code, même celles présentées comme des corrections de bugs."
     }
    }
   },
@@ -1615,29 +1730,6 @@
    }
   },
   {
-   "titre": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-22T22:32:06+00:00",
-   "resume": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Sompo Japan Insurance : 27,6 millions d'enregistrements potentiellement compromis",
-     "bref": "Une violation de données a touché Sompo Japan Insurance, suite à un accès non autorisé à des serveurs hébergeant son système d’enquête ‘i-entry’. Cela a conduit à la divulgation de données de clients, distincte d'une précédente attaque impliquant le système ‘i-ask’ de Scala Communications.",
-     "points": [
-      "Les données potentiellement compromises concernent jusqu'à 27,57 millions d'enregistrements clients. Aucune information bancaire, détail de carte de crédit ou numéro d'identification nationale…",
-      "L'incident a débuté le 4 décembre chez Scala Communications, et Sompo a annoncé le risque le 7 décembre. Une investigation est en cours.",
-      "Sompo a renforcé ses pratiques de sécurité et demandé à Scala de renforcer son cadre de sécurité, mais un autre incident a eu lieu malgré ces mesures."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la vigilance et des audits de sécurité auprès des prestataires tiers, ainsi que la nécessité pour les entreprises de réévaluer régulièrement leurs pratiques de sécurité face aux menaces persistantes."
-    }
-   }
-  },
-  {
    "titre": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
    "source": "Dark Reading",
@@ -2748,29 +2840,6 @@
    }
   },
   {
-   "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-19T06:49:06+00:00",
-   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation Active de Vulnérabilités dans le Plugin Acronis Backup pour Linux",
-     "bref": "Deux vulnérabilités critiques dans le plugin Acronis Backup pour cPanel et WHM ont été identifiées et exploitées activement. Des correctifs ont été publiés, mais une mise à niveau est recommandée.",
-     "points": [
-      "Les vulnérabilités CVE-2026-152070 et CVE-2026-152079 permettent l'élévation de privilèges locaux. Elles affectent les serveurs Linux utilisant le plugin Acronis Backup.",
-      "La CISA a ajouté ces vulnérabilités au catalogue des vulnérabilités exploitées activement (KEV). Le Centre canadien de cybersécurité a également signalé leur exploitation.",
-      "Acronis recommande de rétrograder vers la version 1.9.3 pour appliquer le correctif. Les agences FCEB sont invitées à appliquer les correctifs avant le 1er janvier 2027."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Acronis pour limiter le risque d'exploitation et d'éviter une compromission des systèmes hébergés."
-    }
-   }
-  },
-  {
    "titre": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
    "source": "Dark Reading",
@@ -2838,52 +2907,6 @@
       "Il est impératif de mettre à jour ou de remplacer rapidement ces appareils."
      ],
      "enjeu": "Une action immédiate est nécessaire pour prévenir les attaques et protéger les systèmes critiques."
-    }
-   }
-  },
-  {
-   "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T17:45:31+00:00",
-   "resume": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Nouvelle Porte Dérobée SUOMIRAT Basée sur Rust Déployée via Attaques ClickFix",
-     "bref": "Un nouveau logiciel malveillant, SUOMIRAT, est déployé via des attaques ClickFix ciblant des sites WordPress compromis. Ce logiciel utilise un agent Rust pour manipuler les profils de navigateur et communiquer avec des serveurs de commande et contrôle.",
-     "points": [
-      "Les victimes sont des sites WordPress compromis, ciblés par des attaques ClickFix.",
-      "SUOMIRAT utilise un agent Rust pour effectuer la manipulation des profils de navigateur et la communication C2.",
-      "Le logiciel intègre un composant de surveillance pour détecter et gérer d'autres logiciels malveillants, notamment NodeSnake et Interlock RAT, associés à une menace d'extorsion."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance face aux attaques ClickFix et de mettre en œuvre des mesures de sécurité robustes pour protéger les sites WordPress contre les logiciels malveillants et les menaces associées."
-    }
-   }
-  },
-  {
-   "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-18T17:44:35+00:00",
-   "resume": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below -…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation de Vulnérabilités Mitel MiCollab et MiVoice : Impact Potentiel",
-     "bref": "Des acteurs malveillants exploitent huit failles de sécurité dans les solutions MiCollab et MiVoice de Mitel. Mitel a publié des correctifs et recommande une mise à jour immédiate des systèmes.",
-     "points": [
-      "Les vulnérabilités concernent les produits MiCollab et MiVoice Business Solution Virtual Instance (MiVB SVI).",
-      "Les failles exploitées incluent des injections de commandes, des web shells et des fuites de données, notamment la collecte de noms de domaine et de données.",
-      "Mitel recommande de mettre à jour les versions affectées et de mettre en œuvre des mesures de renforcement de sécurité supplémentaires."
-     ],
-     "enjeu": "Il est crucial de mettre à jour rapidement les systèmes Mitel pour réduire le risque d'exploitation et protéger les données sensibles. La vigilance est de mise face à ces menaces."
     }
    }
   },
@@ -5349,31 +5372,6 @@
       "L'adoption massive de P-256 rend la migration complexe, avec plus de la moitié des certificats numériques émis en novembre 2026 utilisant cette courbe."
      ],
      "enjeu": "Il est crucial de renforcer la sécurité des infrastructures PKI en migrant vers des courbes cryptographiques plus robustes, compte tenu des vulnérabilités potentielles identifiées."
-    }
-   }
-  },
-  {
-   "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-07T08:00:00+00:00",
-   "resume": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises renforcent leurs protections et avancent au…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Anthropic et OpenAI : Découvertes Cryptographiques Accélèrent la Transition Post-Quantique",
-     "bref": "Anthropic et OpenAI ont identifié des faiblesses dans des mécanismes cryptographiques utilisés sur Internet, confirmant ainsi les alertes de la NSA. Elles accélèrent la migration vers des algorithmes post-quantiques afin de sécuriser les communications.",
-     "points": [
-      "Les faiblesses concernent les fondements mathématiques de systèmes cryptographiques, mais ne représentent pas une menace immédiate pour le public.",
-      "Anthropic et OpenAI ont collaboré avec le gouvernement américain pour évaluer et communiquer ces découvertes.",
-      "Ces résultats justifient l'appel de la NSA à accélérer la transition vers la cryptographie post-quantique selon les standards du NIST."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des communications en adoptant rapidement des algorithmes post-quantiques pour contrer les menaces potentielles liées à l'évolution des techniques cryptographiques."
     }
    }
   },
