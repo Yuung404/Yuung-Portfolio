@@ -2281,20 +2281,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-21T09:17:02+00:00"
   },
-  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html": {
-   "fr": {
-    "titre": "Attaque Sociale par TraderTraitor : Compromission de Firmes Blockchain via une Société Fictive",
-    "bref": "L'FBI a dénoncé une campagne de manipulation sociale menée par les acteurs TraderTraitor, liés à la Corée du Nord, ciblant les employés DevOps de sociétés blockchain. Ces acteurs utilisaient une société fictive, CITA Lab, pour installer un malware via des tests de code frauduleux.",
-    "points": [
-     "Les cibles sont des employés DevOps de sociétés blockchain et de cryptomonnaies.",
-     "L'attaque repose sur un hameçonnage (phishing) via des offres d'emploi frauduleuses et des tests de code.",
-     "Un malware a été installé via des dépôts Git fictifs, permettant le vol de données et d'identifiants."
-    ],
-    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux tentatives de manipulation des employés DevOps et de renforcer la sécurité des dépôts de code, notamment via des contrôles d'accès stricts."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-21T09:18:31+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia": {
    "fr": {
     "titre": "L'IA Accélère les Attaques Informatiques : Alerte de Microsoft",
@@ -2784,20 +2770,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:23:03+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist": {
-   "fr": {
-    "titre": "Un Individu Avoue une Culpabilité dans le Blanchiment de Fonds Suite à un Vol de 190 Millions de Dollars",
-    "bref": "Un homme, citoyen israélien et russe, a plaidé coupable de blanchiment de fonds suite à un vol de plus de 190 millions de dollars sur le pont Nomad Bridge. L'attaque a exploité une vulnérabilité dans le contrat intelligent Replica.",
-    "points": [
-     "L'attaque a ciblé le pont Nomad Bridge, une plateforme de finance décentralisée, via une vulnérabilité dans le contrat intelligent Replica.",
-     "L'individu a détourné environ 2,89 millions de dollars en crypto-actifs après avoir exploité la vulnérabilité et converti ces fonds entre différentes cryptomonnaies.",
-     "Le blanchiment a impliqué l'utilisation de courtiers OTC, d'échanges non custodiels et de comptes bancaires offshore, sans respect des normes KYC."
-    ],
-    "enjeu": "Cette affaire souligne l'importance de la sécurité des contrats intelligents et des procédures de blanchiment d'argent dans les environnements de finance décentralisée. Une vigilance accrue est nécessaire."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T10:23:29+00:00"
   },
   "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
    "fr": {
@@ -3960,6 +3932,34 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-26T07:28:12+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51": {
+   "fr": {
+    "titre": "Kali Linux 2026.4 : Nouvelle Version avec Outils et Améliorations GNOME",
+    "bref": "Kali Linux a publié la version 2026.4, sa dernière mise à jour de l'année. Cette version inclut cinq nouveaux outils de piratage, une mise à jour du bureau GNOME 51 et des améliorations pour Kali NetHunter.",
+    "points": [
+     "Cette version cible les professionnels de la cybersécurité et les éthiciens souhaitant effectuer des tests d'intrusion et des évaluations de sécurité.",
+     "Elle comprend 148 mises à jour de paquets et une mise à niveau du noyau Linux de 7.1.5 à 7.2.15, ainsi qu'une mise à jour du bureau GNOME 51.",
+     "Les nouveaux outils de piratage ajoutent des capacités pour des engagements de test d'intrusion et Kali NetHunter prend désormais en charge les montres intelligentes."
+    ],
+    "enjeu": "Il est important de rester informé des dernières versions de Kali Linux pour bénéficier des correctifs de sécurité et des nouvelles fonctionnalités, contribuant ainsi à une meilleure protection des systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-26T14:59:21+00:00"
+  },
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+   "fr": {
+    "titre": "Violation de Nexi : Données de Paiement Volées à Partir de 42 000 Transactions",
+    "bref": "Nexi a détecté une intrusion dans ses systèmes, permettant à des attaquants de voler des données de transactions bancaires. Certains clients ont également vu leurs CVV volés.",
+    "points": [
+     "L'incident a concerné environ 42 000 transactions, représentant 0,0001% des transactions annuelles de Nexi.",
+     "Les données volées incluaient des détails de cartes bancaires et, dans un nombre limité de cas, les codes CVV et les coordonnées des clients.",
+     "Nexi a mis en place des mesures de confinement, notifié les autorités italiennes et les réseaux de paiement, et demandé aux clients de surveiller les transactions suspectes."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et de signaler immédiatement toute transaction suspecte afin de minimiser les risques liés à cette violation de données."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-26T14:59:57+00:00"
   }
  },
  "echecs": {},

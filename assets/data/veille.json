@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T07:25:35+00:00",
+ "genere_le": "2026-12-26T14:57:04+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
@@ -131,6 +131,52 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-26T14:31:40+00:00",
+   "resume": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Kali Linux 2026.4 : Nouvelle Version avec Outils et Améliorations GNOME",
+     "bref": "Kali Linux a publié la version 2026.4, sa dernière mise à jour de l'année. Cette version inclut cinq nouveaux outils de piratage, une mise à jour du bureau GNOME 51 et des améliorations pour Kali NetHunter.",
+     "points": [
+      "Cette version cible les professionnels de la cybersécurité et les éthiciens souhaitant effectuer des tests d'intrusion et des évaluations de sécurité.",
+      "Elle comprend 148 mises à jour de paquets et une mise à niveau du noyau Linux de 7.1.5 à 7.2.15, ainsi qu'une mise à jour du bureau GNOME 51.",
+      "Les nouveaux outils de piratage ajoutent des capacités pour des engagements de test d'intrusion et Kali NetHunter prend désormais en charge les montres intelligentes."
+     ],
+     "enjeu": "Il est important de rester informé des dernières versions de Kali Linux pour bénéficier des correctifs de sécurité et des nouvelles fonctionnalités, contribuant ainsi à une meilleure protection des systèmes."
+    }
+   }
+  },
+  {
+   "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "lien": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-26T08:47:44+00:00",
+   "resume": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de Nexi : Données de Paiement Volées à Partir de 42 000 Transactions",
+     "bref": "Nexi a détecté une intrusion dans ses systèmes, permettant à des attaquants de voler des données de transactions bancaires. Certains clients ont également vu leurs CVV volés.",
+     "points": [
+      "L'incident a concerné environ 42 000 transactions, représentant 0,0001% des transactions annuelles de Nexi.",
+      "Les données volées incluaient des détails de cartes bancaires et, dans un nombre limité de cas, les codes CVV et les coordonnées des clients.",
+      "Nexi a mis en place des mesures de confinement, notifié les autorités italiennes et les réseaux de paiement, et demandé aux clients de surveiller les transactions suspectes."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance et de signaler immédiatement toute transaction suspecte afin de minimiser les risques liés à cette violation de données."
     }
    }
   },
@@ -1657,29 +1703,6 @@
    }
   },
   {
-   "titre": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "lien": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T08:30:49+00:00",
-   "resume": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Un Individu Avoue une Culpabilité dans le Blanchiment de Fonds Suite à un Vol de 190 Millions de Dollars",
-     "bref": "Un homme, citoyen israélien et russe, a plaidé coupable de blanchiment de fonds suite à un vol de plus de 190 millions de dollars sur le pont Nomad Bridge. L'attaque a exploité une vulnérabilité dans le contrat intelligent Replica.",
-     "points": [
-      "L'attaque a ciblé le pont Nomad Bridge, une plateforme de finance décentralisée, via une vulnérabilité dans le contrat intelligent Replica.",
-      "L'individu a détourné environ 2,89 millions de dollars en crypto-actifs après avoir exploité la vulnérabilité et converti ces fonds entre différentes cryptomonnaies.",
-      "Le blanchiment a impliqué l'utilisation de courtiers OTC, d'échanges non custodiels et de comptes bancaires offshore, sans respect des normes KYC."
-     ],
-     "enjeu": "Cette affaire souligne l'importance de la sécurité des contrats intelligents et des procédures de blanchiment d'argent dans les environnements de finance décentralisée. Une vigilance accrue est nécessaire."
-    }
-   }
-  },
-  {
    "titre": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
    "lien": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
    "source": "The Hacker News",
@@ -2811,29 +2834,6 @@
       "L'Anssi recommande de renforcer les mécanismes cryptographiques RSA et ECC en attendant la mise en œuvre de solutions post-quantiques, utilisant SymCrypt."
      ],
      "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information en adoptant des mécanismes cryptographiques robustes et en préparant la transition vers des solutions post-quantiques, compte tenu des avancées technologiques et des risques croissants."
-    }
-   }
-  },
-  {
-   "titre": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "lien": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T07:27:23+00:00",
-   "resume": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Sociale par TraderTraitor : Compromission de Firmes Blockchain via une Société Fictive",
-     "bref": "L'FBI a dénoncé une campagne de manipulation sociale menée par les acteurs TraderTraitor, liés à la Corée du Nord, ciblant les employés DevOps de sociétés blockchain. Ces acteurs utilisaient une société fictive, CITA Lab, pour installer un malware via des tests de code frauduleux.",
-     "points": [
-      "Les cibles sont des employés DevOps de sociétés blockchain et de cryptomonnaies.",
-      "L'attaque repose sur un hameçonnage (phishing) via des offres d'emploi frauduleuses et des tests de code.",
-      "Un malware a été installé via des dépôts Git fictifs, permettant le vol de données et d'identifiants."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux tentatives de manipulation des employés DevOps et de renforcer la sécurité des dépôts de code, notamment via des contrôles d'accès stricts."
     }
    }
   },
