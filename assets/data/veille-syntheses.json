@@ -2253,20 +2253,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-19T00:46:33+00:00"
   },
-  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans le Noyau Linux : Exploitation Possible Sans Multipath TCP",
-    "bref": "Une faille critique dans le code TCP du noyau Linux a été exploitée via une connexion TCP standard. Cette vulnérabilité, CVE-2026-98432, peut être utilisée sans l'utilisation de Multipath TCP, malgré les correctifs disponibles depuis octobre.",
-    "points": [
-     "La faille affecte les systèmes Linux non corrigés depuis la version 4.4, exposant les connexions TCP IPv4 à une attaque. Elle est évaluée à 9.8 sur la CVSS.",
-     "L'exploitation de la vulnérabilité ne nécessite pas l'utilisation de Multipath TCP, comme l'ont démontré les tests de Google Project Zero. L'attaque peut être menée sans interaction utilisateur.",
-     "Bien que des correctifs existent, Red Hat confirme que la désactivation de Multipath TCP n'offre pas une protection complète, et que les systèmes restent vulnérables."
-    ],
-    "enjeu": "Il est impératif de mettre à jour rapidement les systèmes Linux pour corriger cette vulnérabilité critique, et de renforcer la vigilance face aux attaques ciblant les connexions TCP IPv4, même en l'absence de Multipath TCP."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-19T13:25:35+00:00"
-  },
   "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans": {
    "fr": {
     "titre": "Accélération des Plans de Migration Post-Quantique par les CISOs",
@@ -3960,6 +3946,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-26T01:18:55+00:00"
+  },
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": {
+   "fr": {
+    "titre": "Attaque de type « Skimmer » WebRTC : Données Bancaires de Clients Supré Compromises",
+    "bref": "Le détaillant australien Supré a révélé que plus de 32 000 clients ont pu voir leurs informations bancaires volées suite à une attaque de type « skimmer » WebRTC. L'attaque a eu lieu sur son site web entre novembre 2026 et décembre 2026.",
+    "points": [
+     "Les clients Supré ont vu leurs données bancaires compromises par un logiciel malveillant via une attaque de type « skimmer » WebRTC.",
+     "L'attaque s'est déroulée sur le site web de Supré en exploitant des CDN open source, notamment jsDelivr, pour diffuser le logiciel malveillant.",
+     "Le logiciel malveillant a utilisé le protocole WebRTC pour établir une connexion chiffrée et voler les informations bancaires des clients, sans laisser de trace dans les logs web classiques."
+    ],
+    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux vulnérabilités des CDN et des widgets d'accessibilité, ainsi qu'une surveillance constante des scripts tiers pour prévenir de futures intrusions."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-26T07:28:12+00:00"
   }
  },
  "echecs": {},

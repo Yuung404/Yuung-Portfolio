@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T01:16:41+00:00",
+ "genere_le": "2026-12-26T07:25:35+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
@@ -131,6 +131,29 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-26T06:46:11+00:00",
+   "resume": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque de type « Skimmer » WebRTC : Données Bancaires de Clients Supré Compromises",
+     "bref": "Le détaillant australien Supré a révélé que plus de 32 000 clients ont pu voir leurs informations bancaires volées suite à une attaque de type « skimmer » WebRTC. L'attaque a eu lieu sur son site web entre novembre 2026 et décembre 2026.",
+     "points": [
+      "Les clients Supré ont vu leurs données bancaires compromises par un logiciel malveillant via une attaque de type « skimmer » WebRTC.",
+      "L'attaque s'est déroulée sur le site web de Supré en exploitant des CDN open source, notamment jsDelivr, pour diffuser le logiciel malveillant.",
+      "Le logiciel malveillant a utilisé le protocole WebRTC pour établir une connexion chiffrée et voler les informations bancaires des clients, sans laisser de trace dans les logs web classiques."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux vulnérabilités des CDN et des widgets d'accessibilité, ainsi qu'une surveillance constante des scripts tiers pour prévenir de futures intrusions."
     }
    }
   },
@@ -2811,29 +2834,6 @@
       "Un malware a été installé via des dépôts Git fictifs, permettant le vol de données et d'identifiants."
      ],
      "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux tentatives de manipulation des employés DevOps et de renforcer la sécurité des dépôts de code, notamment via des contrôles d'accès stricts."
-    }
-   }
-  },
-  {
-   "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-19T07:23:54+00:00",
-   "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans le Noyau Linux : Exploitation Possible Sans Multipath TCP",
-     "bref": "Une faille critique dans le code TCP du noyau Linux a été exploitée via une connexion TCP standard. Cette vulnérabilité, CVE-2026-98432, peut être utilisée sans l'utilisation de Multipath TCP, malgré les correctifs disponibles depuis octobre.",
-     "points": [
-      "La faille affecte les systèmes Linux non corrigés depuis la version 4.4, exposant les connexions TCP IPv4 à une attaque. Elle est évaluée à 9.8 sur la CVSS.",
-      "L'exploitation de la vulnérabilité ne nécessite pas l'utilisation de Multipath TCP, comme l'ont démontré les tests de Google Project Zero. L'attaque peut être menée sans interaction utilisateur.",
-      "Bien que des correctifs existent, Red Hat confirme que la désactivation de Multipath TCP n'offre pas une protection complète, et que les systèmes restent vulnérables."
-     ],
-     "enjeu": "Il est impératif de mettre à jour rapidement les systèmes Linux pour corriger cette vulnérabilité critique, et de renforcer la vigilance face aux attaques ciblant les connexions TCP IPv4, même en l'absence de Multipath TCP."
     }
    }
   },
