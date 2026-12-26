@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T14:57:04+00:00",
+ "genere_le": "2026-12-26T19:27:17+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
@@ -131,6 +131,54 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-26T16:49:38+00:00",
+   "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Orlando Health : Cyberattaque par l'IA ARTEX – Perturbations et Restauration Progressive",
+     "bref": "Orlando Health a confirmé que des perturbations de ses systèmes informatiques étaient dues à une attaque par l'IA ARTEX. L'organisation a temporairement mis des systèmes hors ligne pour protéger ses patients et son personnel, et travaille à la restauration progressive de ses services.",
+     "points": [
+      "La cible est Orlando Health, un système de santé en Floride. L'attaque est menée par l'outil de piratage ARTEX, alimenté par l'intelligence artificielle.",
+      "L'organisation a mis des systèmes informatiques hors ligne pour limiter l'impact de l'attaque et protéger les données des patients et du personnel.",
+      "Des mesures correctives sont mises en œuvre, incluant des réinitialisations de mots de passe et l'utilisation de matériel spécifique (Chromebooks) fournis par Epic."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques, notamment celles exploitant l'IA, et l'importance de plans de continuité des activités pour minimiser les impacts sur les services de santé."
+    }
+   }
+  },
+  {
+   "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-26T15:32:34+00:00",
+   "resume": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation de Coinbase : Vol de Fonds Corporatifs à Grande Échelle",
+     "bref": "Des acteurs malveillants ont exploité une vulnérabilité sur la plateforme Coinbase le jour de Noël, entraînant le vol de fonds corporatifs d'environ 86 millions de dollars. La situation n'a pas affecté les fonds des clients ni les opérations de l'entreprise.",
+     "points": [
+      "La vulnérabilité concernait le traitement des dépôts sur la plateforme Coinbase.",
+      "Les fonds volés ont été convertis en ETH et DAI, témoignant de la stratégie des attaquants.",
+      "Coinbase a mis en place un correctif et poursuit les individus responsables pour récupérer les fonds."
+     ],
+     "enjeu": "Cette attaque souligne l'importance de la vigilance et des mesures de sécurité robustes, notamment dans le traitement des transactions financières, afin de prévenir les intrusions et de protéger les actifs numériques."
     }
    }
   },
@@ -1586,29 +1634,6 @@
    }
   },
   {
-   "titre": "Financial services giant Voya discloses data breach affecting advisors",
-   "lien": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T10:40:05+00:00",
-   "resume": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Voya : Informations personnelles d'un grand nombre de conseillers financiers compromises",
-     "bref": "Voya Financial a révélé une violation de données suite à l'accès non autorisé à ses portails en ligne. Des informations personnelles concernant un nombre important de conseillers financiers ont été volées.",
-     "points": [
-      "Les attaquants ont compromis l'accès à deux portails en ligne de Voya Financial en octobre 2026.",
-      "La violation n'a pas affecté les fonds des clients et n'a pas perturbé les opérations régulières de l'entreprise.",
-      "Voya a identifié un nombre important de conseillers financiers dont les données ont été compromises et notifie les personnes concernées."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité renforcées pour protéger les données sensibles des conseillers financiers, conformément aux recommandations de l'ANSSI."
-    }
-   }
-  },
-  {
    "titre": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
    "lien": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
    "source": "The Hacker News",
@@ -1628,31 +1653,6 @@
       "Des mesures de confinement ont été prises : restriction des identifiants AWS, rotation des secrets et mise hors ligne du contrôle planétaire, mais aucune fuite de données n'a été confirmée."
      ],
      "enjeu": "Cette situation souligne l'importance de la gestion rigoureuse des identifiants, de la sécurité des outils internes et de la réactivité face aux incidents de sécurité, notamment en collaboration avec des experts en réponse aux incidents (comme NebuSec)."
-    }
-   }
-  },
-  {
-   "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T09:34:17+00:00",
-   "resume": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Zéro-Jour dans l'AI Platform de ServiceNow : Exploitation en Production",
-     "bref": "ServiceNow a signalé une vulnérabilité critique dans son AI Platform, CVE-2026-138442, exploitée par des acteurs malveillants. Cette faille permettait l'exécution de code arbitraire sur des instances non corrigées.",
-     "points": [
-      "Les clients utilisant l'AI Platform de ServiceNow sont concernés. La plateforme est utilisée par 85% des entreprises du Fortune 500.",
-      "L'exploitation de la vulnérabilité a été détectée par ServiceNow avant une correction complète. L'ANSSI recommande une mise à jour immédiate.",
-      "CISA a ajouté la vulnérabilité à son catalogue d'exploitations et a ordonné aux agences fédérales de sécuriser leurs systèmes rapidement."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs fournis par ServiceNow pour réduire le risque d'exploitation et protéger les systèmes contre des attaques potentielles."
     }
    }
   },
