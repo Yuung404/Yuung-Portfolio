@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-25T20:36:53+00:00",
+ "genere_le": "2026-12-26T01:16:41+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
-  "ia": 63,
+  "ia": 62,
   "kev": 62,
   "kev_ia": 2,
   "syntheses": 283
@@ -131,6 +131,29 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "lien": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-25T22:10:54+00:00",
+   "resume": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Opération HAECHI-VII : Blocage de 163 000 Comptes Bancaires et Seizure de 142 Millions de Dollars",
+     "bref": "Une opération mondiale menée par l'INTERPOL a permis d'identifier plus de 5 760 suspects et de saisir environ 142 millions de dollars dans le cadre de la lutte contre la cybercriminalité financière. L'opération, nommée HAECHI-VII, a ciblé diverses formes de fraudes.",
+     "points": [
+      "L'opération a ciblé des fraudes telles que le phishing vocal, les arnaques romantique, l'extorsion en ligne, les fraudes d'investissement et le blanchiment d'argent lié au jeu en ligne.",
+      "Des mesures ont été prises pour bloquer 163 000 comptes bancaires et geler 50 portefeuilles virtuels. Les actifs saisis comprennent des devises et des biens immobiliers.",
+      "Des centaines de victimes ont subi des pertes financières importantes, estimées à plusieurs dizaines de millions de dollars."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance face aux techniques de manipulation sociale et de surveillance des activités financières suspectes pour prévenir les pertes financières et protéger les individus."
     }
    }
   },
@@ -2811,31 +2834,6 @@
       "Bien que des correctifs existent, Red Hat confirme que la désactivation de Multipath TCP n'offre pas une protection complète, et que les systèmes restent vulnérables."
      ],
      "enjeu": "Il est impératif de mettre à jour rapidement les systèmes Linux pour corriger cette vulnérabilité critique, et de renforcer la vigilance face aux attaques ciblant les connexions TCP IPv4, même en l'absence de Multipath TCP."
-    }
-   }
-  },
-  {
-   "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-19T06:57:04+00:00",
-   "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cinq Applications Faux Muse Meta Compromettent les Comptes Facebook Malgré l'Authentification à Deux Facteurs",
-     "bref": "Des applications frauduleuses se faisant passer pour l'application Meta Muse ont été découvertes sur l'App Store d'Apple. Ces applications sont utilisées pour voler les identifiants Facebook des utilisateurs, malgré l'authentification à deux facteurs.",
-     "points": [
-      "Les utilisateurs sont ciblés par des applications frauduleuses se faisant passer pour l'application Meta Muse.",
-      "Ces applications permettent aux attaquants de compromettre les comptes Facebook des utilisateurs.",
-      "Meta a mis en place des mécanismes de contrôle pour que les utilisateurs puissent gérer le partage de leurs données et désactiver la fonctionnalité 'Interests'."
-     ],
-     "enjeu": "Il est crucial d'exercer une vigilance accrue et de vérifier l'authenticité des applications téléchargées, notamment celles liées à Meta, afin de protéger ses informations personnelles."
     }
    }
   },

@@ -2253,20 +2253,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-19T00:46:33+00:00"
   },
-  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
-   "fr": {
-    "titre": "Cinq Applications Faux Muse Meta Compromettent les Comptes Facebook Malgré l'Authentification à Deux Facteurs",
-    "bref": "Des applications frauduleuses se faisant passer pour l'application Meta Muse ont été découvertes sur l'App Store d'Apple. Ces applications sont utilisées pour voler les identifiants Facebook des utilisateurs, malgré l'authentification à deux facteurs.",
-    "points": [
-     "Les utilisateurs sont ciblés par des applications frauduleuses se faisant passer pour l'application Meta Muse.",
-     "Ces applications permettent aux attaquants de compromettre les comptes Facebook des utilisateurs.",
-     "Meta a mis en place des mécanismes de contrôle pour que les utilisateurs puissent gérer le partage de leurs données et désactiver la fonctionnalité 'Interests'."
-    ],
-    "enjeu": "Il est crucial d'exercer une vigilance accrue et de vérifier l'authenticité des applications téléchargées, notamment celles liées à Meta, afin de protéger ses informations personnelles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-19T13:23:31+00:00"
-  },
   "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
    "fr": {
     "titre": "Vulnérabilité Critique dans le Noyau Linux : Exploitation Possible Sans Multipath TCP",
@@ -3960,6 +3946,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-25T20:41:56+00:00"
+  },
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
+   "fr": {
+    "titre": "Opération HAECHI-VII : Blocage de 163 000 Comptes Bancaires et Seizure de 142 Millions de Dollars",
+    "bref": "Une opération mondiale menée par l'INTERPOL a permis d'identifier plus de 5 760 suspects et de saisir environ 142 millions de dollars dans le cadre de la lutte contre la cybercriminalité financière. L'opération, nommée HAECHI-VII, a ciblé diverses formes de fraudes.",
+    "points": [
+     "L'opération a ciblé des fraudes telles que le phishing vocal, les arnaques romantique, l'extorsion en ligne, les fraudes d'investissement et le blanchiment d'argent lié au jeu en ligne.",
+     "Des mesures ont été prises pour bloquer 163 000 comptes bancaires et geler 50 portefeuilles virtuels. Les actifs saisis comprennent des devises et des biens immobiliers.",
+     "Des centaines de victimes ont subi des pertes financières importantes, estimées à plusieurs dizaines de millions de dollars."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance face aux techniques de manipulation sociale et de surveillance des activités financières suspectes pour prévenir les pertes financières et protéger les individus."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-26T01:18:55+00:00"
   }
  },
  "echecs": {},
