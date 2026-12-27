@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-27T13:31:22+00:00",
+ "genere_le": "2026-12-27T18:55:19+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
-  "ia": 62,
+  "ia": 61,
   "kev": 59,
   "kev_ia": 2,
   "syntheses": 280
@@ -131,6 +131,52 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Vodafone data breach exposes banking details of some UK customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-27T16:40:59+00:00",
+   "resume": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de données chez Vodafone : Informations bancaires de clients britanniques compromises",
+     "bref": "Une violation de données a touché moins de 25 000 clients Vodafone au Royaume-Uni. Des informations personnelles, des détails de comptes bancaires et des informations partieles sur des cartes bancaires ont pu être compromises. Vodafone a pris des mesures immédiates pour isoler les systèmes affectés.",
+     "points": [
+      "Moins de 25 000 clients britanniques ont été affectés. Les données compromises incluent des informations personnelles et des détails de comptes bancaires.",
+      "L'incident a été détecté le 22 décembre 2026 et a conduit à l'isolement immédiat des systèmes concernés par une tierce partie.",
+      "Les données PIN, les identifiants de connexion bancaire en ligne ou les mots de passe n'ont pas été compromis. Vodafone collabore avec les autorités et conseille les clients sur les mesures de…"
+     ],
+     "enjeu": "Il est crucial de rester vigilant et de suivre les conseils de protection fournis par Vodafone pour minimiser les risques de fraude financière suite à cette violation de données."
+    }
+   }
+  },
+  {
+   "titre": "Rogers warns of data breach impacting internet and TV customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-27T15:37:46+00:00",
+   "resume": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de Données Affectant les Clients de Rogers Communications",
+     "bref": "Rogers Communications a signalé une violation de données suite à un accès non autorisé à un système interne contenant des informations clients. L'incident a été découvert le 20 décembre et a entraîné la notification des clients.",
+     "points": [
+      "Les informations compromises incluent des noms, adresses, adresses e-mail, numéros de téléphone et numéros de compte Rogers.",
+      "Des informations financières sensibles, telles que les numéros de carte de crédit, les dates de naissance et les mots de passe, n'ont pas été compromises.",
+      "Rogers a pris des mesures pour sécuriser la plateforme et a notifié les clients, recommandant vigilance face aux tentatives de phishing et l'utilisation de mots de passe forts."
+     ],
+     "enjeu": "Il est crucial pour les clients de Rogers d'être vigilants et de renforcer leur sécurité en ligne, notamment en étant attentifs aux tentatives de phishing, afin de minimiser les risques liés à cette violation."
     }
    }
   },
@@ -1419,54 +1465,6 @@
       "La CISA et l'ANSSI sont susceptibles d'être alertées concernant cette activité et les mesures de vigilance doivent être renforcées face aux attaques utilisant l'IA."
      ],
      "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces informatiques, notamment celles exploitant l'IA, et d'une surveillance constante des sites de téléchargement pour prévenir la diffusion de logiciels malveillants."
-    }
-   }
-  },
-  {
-   "titre": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T15:00:10+00:00",
-   "resume": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Exploité dans des Appareils Réseau : Utilisation Croissante de l'IA par les Attaquants",
-     "bref": "Un rapport d'InfraTrust met en lumière des failles de sécurité dans des équipements réseau de fabricants tels que Fortinet, F5, Cisco et Palo Alto Networks. Les attaquants utilisent désormais l'intelligence artificielle pour identifier et exploiter ces vulnérabilités.",
-     "points": [
-      "Les attaques ciblent des appareils réseau de plusieurs éditeurs, notamment Fortinet, F5, Cisco et Palo Alto Networks.",
-      "L'utilisation de l'IA permet aux attaquants de découvrir et d'exploiter des vulnérabilités avec une intervention humaine minimale, comme illustré par l'attaque sur MONAI Label.",
-      "Des correctifs existent, mais les entreprises doivent attendre les mises à jour des fabricants pour les intégrer, ce qui peut engendrer un délai de sécurité."
-     ],
-     "enjeu": "Il est crucial de mettre en œuvre des mesures de vigilance et de prioriser les correctifs pour réduire les risques liés à ces vulnérabilités exploitées, notamment en s'appuyant sur les mises à jour de sécurité des fournisseurs."
-    }
-   }
-  },
-  {
-   "titre": "Game marketplace itch.io discloses data breach affecting early users",
-   "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T13:54:39+00:00",
-   "resume": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données sur itch.io : Informations personnelles de certains utilisateurs compromises",
-     "bref": "Le marché de jeux indépendants itch.io a révélé une violation de données. Des hackers ont accédé à des informations concernant des comptes créés avant avril 2015 et au code source du site web.",
-     "points": [
-      "Les données compromises concernent principalement les comptes créés avant avril 2015, incluant des informations telles que les noms d'utilisateur, les adresses e-mail et l'historique d'achat.",
-      "Les attaquants ont pu accéder à des données de profil, des listes de jeux et des informations sur les revenus pour un nombre limité de comptes, sans modifier ces derniers.",
-      "itch.io a pris des mesures correctives : annulation des clés API, remplacement des liens de téléchargement et modification des mots de passe pour environ 43 000 comptes."
-     ],
-     "enjeu": "Il est crucial de changer les mots de passe, notamment s'ils sont faibles ou courants, afin de minimiser les risques liés à la compromission des identifiants."
     }
    }
   },
