@@ -42,47 +42,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-03T19:51:41+00:00"
   },
-  "kev:CVE-2026-120705": {
-   "fr": {
-    "titre": "CVE-2026-120705 : Vulnérabilité d'Injection XML dans OSGeo GeoServer",
-    "bref": "OSGeo GeoServer présente une vulnérabilité d'injection XML. Un attaquant non authentifié peut lire des fichiers locaux ou récupérer des URLs via un paramètre ID malveillant dans les requêtes WFS 2.0.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes OSGeo GeoServer. Un attaquant peut exploiter cette faille pour accéder à des fichiers locaux.",
-     "L'exploitation est possible via des requêtes WFS 2.0 GetFeatureById avec un paramètre ID spécialement conçu.",
-     "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et fixe une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer les correctifs disponibles immédiatement pour prévenir les accès non autorisés et les potentielles fuites d'informations."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:52:23+00:00"
-  },
-  "kev:CVE-2026-129243": {
-   "fr": {
-    "titre": "CVE-2026-129243 : Vulnérabilité d'Autorisation Incorrecte dans GeoServer",
-    "bref": "GeoServer présente une faille d'autorisation qui permet à un attaquant externe non authentifié de contourner les contrôles de rôle et d'exécuter des opérations protégées. Cette vulnérabilité peut être combinée à d'autres CVE pour permettre l'exécution de code non authentifié.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes GeoServer. Un attaquant peut exploiter cette faille pour exécuter des opérations protégées.",
-     "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction est fixée pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par OSGeo pour corriger cette vulnérabilité critique et prévenir toute exploitation par des attaquants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:53:05+00:00"
-  },
-  "kev:CVE-2026-136716": {
-   "fr": {
-    "titre": "Vulnérabilité Drupal Core : Prise de Contrôle Non Authentifiée",
-    "bref": "Drupal Core présente une faille d'exécution de code due à un contrôle inadéquat des conditions inhabituelles. Un attaquant externe non authentifié peut prendre le contrôle d'un site Drupal via l'installateur exposé, en cas d'installation incomplète ou inhabituelle.",
-    "points": [
-     "Cette vulnérabilité affecte les installations de Drupal Core dans des états d'installation inhabituels ou incomplets.",
-     "Un attaquant non authentifié peut prendre le contrôle d'un site Drupal via l'installateur exposé.",
-     "La CISA a ajouté cette faille au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Drupal pour éviter une prise de contrôle non autorisée des systèmes Drupal."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:53:43+00:00"
-  },
   "kev:CVE-2026-87887": {
    "fr": {
     "titre": "CVE-2026-87887 : Vulnérabilité d'Autorisation Incorrecte dans Acronis Backup",

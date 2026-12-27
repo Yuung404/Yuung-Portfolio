@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-26T23:44:09+00:00",
+ "genere_le": "2026-12-27T05:56:01+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
   "ia": 62,
-  "kev": 62,
+  "kev": 59,
   "kev_ia": 2,
-  "syntheses": 283
+  "syntheses": 280
  },
  "sources": [
   {
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 62,
+   "nb": 59,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -6865,77 +6865,6 @@
       "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Rejetto pour prévenir toute compromission des systèmes utilisant Rejetto HTTP File Server (HFS)."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-120705",
-   "editeur": "OSGeo",
-   "produit": "GeoServer",
-   "nom": "OSGeo GeoServer XML Injection Vulnerability",
-   "date": "2026-11-27T00:00:00+00:00",
-   "echeance": "2026-11-30",
-   "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and…",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-120705 : Vulnérabilité d'Injection XML dans OSGeo GeoServer",
-     "bref": "OSGeo GeoServer présente une vulnérabilité d'injection XML. Un attaquant non authentifié peut lire des fichiers locaux ou récupérer des URLs via un paramètre ID malveillant dans les requêtes WFS 2.0.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes OSGeo GeoServer. Un attaquant peut exploiter cette faille pour accéder à des fichiers locaux.",
-      "L'exploitation est possible via des requêtes WFS 2.0 GetFeatureById avec un paramètre ID spécialement conçu.",
-      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et fixe une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est impératif d'appliquer les correctifs disponibles immédiatement pour prévenir les accès non autorisés et les potentielles fuites d'informations."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-129243",
-   "editeur": "OSGeo",
-   "produit": "GeoServer",
-   "nom": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "date": "2026-11-27T00:00:00+00:00",
-   "echeance": "2026-11-30",
-   "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-129243 : Vulnérabilité d'Autorisation Incorrecte dans GeoServer",
-     "bref": "GeoServer présente une faille d'autorisation qui permet à un attaquant externe non authentifié de contourner les contrôles de rôle et d'exécuter des opérations protégées. Cette vulnérabilité peut être combinée à d'autres CVE pour permettre l'exécution de code non authentifié.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes GeoServer. Un attaquant peut exploiter cette faille pour exécuter des opérations protégées.",
-      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction est fixée pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par OSGeo pour corriger cette vulnérabilité critique et prévenir toute exploitation par des attaquants."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-136716",
-   "editeur": "Drupal",
-   "produit": "Core",
-   "nom": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "date": "2026-11-27T00:00:00+00:00",
-   "echeance": "2026-11-30",
-   "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Drupal Core : Prise de Contrôle Non Authentifiée",
-     "bref": "Drupal Core présente une faille d'exécution de code due à un contrôle inadéquat des conditions inhabituelles. Un attaquant externe non authentifié peut prendre le contrôle d'un site Drupal via l'installateur exposé, en cas d'installation incomplète ou inhabituelle.",
-     "points": [
-      "Cette vulnérabilité affecte les installations de Drupal Core dans des états d'installation inhabituels ou incomplets.",
-      "Un attaquant non authentifié peut prendre le contrôle d'un site Drupal via l'installateur exposé.",
-      "La CISA a ajouté cette faille au catalogue des failles activement exploitées, avec une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Drupal pour éviter une prise de contrôle non autorisée des systèmes Drupal."
     }
    }
   }
