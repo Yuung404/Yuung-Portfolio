@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-28T11:45:52+00:00",
+ "genere_le": "2026-12-28T22:37:21+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 221,
-  "ia": 58,
+  "articles": 222,
+  "ia": 62,
   "kev": 59,
   "kev_ia": 2,
-  "syntheses": 280
+  "syntheses": 281
  },
  "sources": [
   {
@@ -131,6 +131,438 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Blackboard confirms security breach behind global LMS outage",
+   "lien": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T21:37:41+00:00",
+   "resume": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Blackboard : Incident de Sécurité Affecte le Système de Gestion Pédagogique",
+     "bref": "Blackboard a interrompu son système de gestion pédagogique (LMS) suite à une intrusion. L'accès non autorisé provenait d'un problème de configuration de l'authentification unique (SSO). La mesure a permis de limiter l'accès et d'améliorer la sécurité.",
+     "points": [
+      "Des établissements d'enseignement (un nombre limité) ont vu leurs données compromises et ont été informés directement par Blackboard.",
+      "Blackboard a procédé au changement des identifiants compromis et renforcé la sécurité du processus d'authentification.",
+      "Des mesures de surveillance renforcées et des contrôles d'accès améliorés ont été mis en place pour prévenir de futures attaques."
+     ],
+     "enjeu": "Il est crucial d'être vigilant face aux tentatives de phishing et de suivre les instructions de Blackboard pour restaurer l'accès au service et sécuriser les comptes."
+    }
+   }
+  },
+  {
+   "titre": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T19:59:35+00:00",
+   "resume": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation Critique de HaloPSA : Urgence de Désactivation des Instances Auto-Hébergées",
+     "bref": "Des attaquants exploitent une vulnérabilité critique dans HaloPSA auto-hébergé, rendue publique. L'exploitation permet l'exécution de code à distance avec des privilèges SYSTEM, menaçant les données des clients et des systèmes intégrés.",
+     "points": [
+      "Les MSP et les équipes IT utilisant HaloPSA auto-hébergé sont concernés. L'exploitation contourne l'authentification et permet l'élévation de privilèges.",
+      "Une attaque réussie peut compromettre les données clients, les identifiants et les clés API des plateformes intégrées (Microsoft 365, RMM).",
+      "Halo recommande de désactiver les instances auto-hébergées et d'appliquer le correctif, après avoir mis en place des mesures de protection contre les tentatives d'exploitation."
+     ],
+     "enjeu": "La vigilance est de mise : la désactivation immédiate des instances vulnérables est essentielle pour limiter l'impact potentiel d'une attaque et protéger les données sensibles."
+    }
+   }
+  },
+  {
+   "titre": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "lien": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T17:00:39+00:00",
+   "resume": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilités iOS, Attaque Coinbase et Autres Menaces Majeures - Synthèse Hebdomadaire",
+     "bref": "Cette semaine, Apple a publié un correctif pour une vulnérabilité critique dans MobileBackup sur iPhone, exploitée potentiellement dans des attaques ciblées. Des failles de sécurité ont également été découvertes dans d'autres logiciels et outils.",
+     "points": [
+      "La vulnérabilité CVE-2026-145459 affecte MobileBackup, permettant l'exécution de code arbitraire via une base de données SQLite malveillante. Apple a restreint les dossiers de traitement des bases de…",
+      "Des failles ont été identifiées dans OpenWrt, httpx, Prefab UI et d'autres outils, nécessitant des correctifs immédiats.",
+      "Une enquête est en cours concernant une attaque ciblant des données bancaires, potentiellement liée à l'utilisation d'outils de suivi de développement logiciel."
+     ],
+     "enjeu": "La vigilance est de mise face à l'exploitation rapide des vulnérabilités. La mise à jour des logiciels et des systèmes est cruciale pour minimiser les risques d'attaques."
+    }
+   }
+  },
+  {
+   "titre": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "lien": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T16:27:40+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Ciblant l'Infrastructure IA : Vol de Clés LiteLLM et Utilisation de React2Shell",
+     "bref": "Un attaquant a tenté de compromettre des infrastructures d'IA en utilisant React2Shell, notamment en volant des clés LiteLLM et en créant des clés virtuelles. Cette activité a été détectée entre le 10 et le 16 octobre 2026.",
+     "points": [
+      "L'attaque cible les déploiements de LiteLLM proxy et les interfaces d'appel d'outils du Protocole de Contexte de Modèle (MCP).",
+      "L'attaquant a utilisé des techniques d'injection de code MCP, d'injection SQL et le vol de métadonnées cloud, mais sans succès.",
+      "L'activité a été précédée d'une phase de reconnaissance, incluant la recherche d'AI gateways exposés et l'identification des modèles IA supportés."
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue concernant les AI gateways, qui sont devenus des cibles privilégiées, et d'une sécurisation renforcée des clés de gestion."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "lien": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T16:09:24+00:00",
+   "resume": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "AdalFlow : Nouvelle Variante Malveillante Déploiée sur PyPI avec Stealer",
+     "bref": "Des acteurs malveillants ont publié sur PyPI neuf versions modifiées d'une bibliothèque Python (AdalFlow) contenant un logiciel malveillant capable de voler des identifiants, notamment pour les API d'intelligence artificielle. La bibliothèque a été retirée de PyPI et quarantined.",
+     "points": [
+      "La bibliothèque AdalFlow, développée par SylphAI, est une bibliothèque Python pour optimiser les prompts des grands modèles de langage (LLM).",
+      "L'attaque consiste à importer la version modifiée de la bibliothèque, déclenchant le téléchargement et l'exécution d'un logiciel malveillant qui vole des identifiants sensibles (API, cloud, SSH).",
+      "La bibliothèque a été retirée de PyPI et quarantined, empêchant sa diffusion. La méthode d'accès à PyPI par les attaquants reste indéterminée."
+     ],
+     "enjeu": "Il est crucial d'être vigilant face aux bibliothèques tierces et de vérifier leur provenance avant de les utiliser, afin d'éviter l'installation de logiciels malveillants et la compromission des données sensibles."
+    }
+   }
+  },
+  {
+   "titre": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "lien": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T16:04:50+00:00",
+   "resume": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Campagne CryRaster : Installation de RAT Discrètement via des Paquets npm",
+     "bref": "Une campagne de malware, nommée CryRaster, utilise trois paquets npm pour diffuser un RAT Windows. Le malware est divisé en plusieurs étapes pour éviter la détection. La publication du code est contrôlée par un mécanisme de staging.",
+     "points": [
+      "Les paquets npm 'raster-svg', 'raster-decode' et 'raster-run' sont utilisés pour distribuer le RAT. Aucun des paquets ne contient directement de code malveillant.",
+      "Le 'raster-svg' contient un logo SVG contenant un installateur Windows crypté de 64 Mo. 'raster-decode' déchiffre le payload et 'raster-run' sert de lanceur.",
+      "Le RAT est déployé via un Electron app avec un loader obscurci et une signature de certificat fausse. Le contrôle de publication est assuré par un mécanisme de staging."
+     ],
+     "enjeu": "Cette opération souligne l'importance de la vigilance lors de l'utilisation de paquets npm et de l'analyse approfondie du code, notamment via des mécanismes de staging. Une attention particulière doit être portée aux signatures de certificats et à la…"
+    }
+   }
+  },
+  {
+   "titre": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "lien": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T15:47:05+00:00",
+   "resume": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Google Restreint l'Utilisation de Gemini pour la Cryptanalyse",
+     "bref": "Google a mis en place des mesures de sécurité dans ses derniers modèles Gemini afin d'empêcher leur utilisation pour casser des algorithmes de chiffrement. Cette action s'inscrit dans une démarche similaire d'OpenAI et Anthropic.",
+     "points": [
+      "Les modèles Gemini Carbon et Neon sont désormais limités dans leur capacité à déchiffrer des systèmes cryptographiques ou à affaiblir leur sécurité.",
+      "Google autorise l'utilisation de Gemini pour des tâches de sécurité défensives, telles que la portage de code vers la cryptographie post-quantique ou la revue de code.",
+      "Des garde-fous sont mis en place pour éviter des refus injustifiés, tout en continuant à soutenir l'étude de la cryptographie et la génération de preuves mathématiques."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux capacités des IA et de s'assurer que leur utilisation respecte les normes de sécurité et de confidentialité des données."
+    }
+   }
+  },
+  {
+   "titre": "Mistral AI discloses breach, asks users to rotate credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T15:45:22+00:00",
+   "resume": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Mistral AI : Breach de Sécurité Affectant les Sandboxes Vibe – Rotation des Identifiants Recommandée",
+     "bref": "Mistral AI a révélé une violation de sécurité après que des attaquants aient accédé à des sandboxes Vibe. L'entreprise demande aux utilisateurs de changer leurs identifiants et de vérifier leur activité.",
+     "points": [
+      "Les sandboxes Vibe de Mistral AI ont été compromises en novembre 2026. L'accès était limité aux sandboxes actives à cette date.",
+      "Les attaquants ont pu accéder à du code source (GitHub), des fichiers et l'historique des sessions Vibe. Ces données pourraient contenir des informations sensibles.",
+      "Mistral AI a contenu l'attaque en quelques heures, a revu et décommissionné les sandboxes compromises et a notifié les clients concernés."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la sécurité des environnements de développement et de la vigilance des utilisateurs face aux risques d'accès non autorisés, nécessitant une rotation régulière des identifiants."
+    }
+   }
+  },
+  {
+   "titre": "Anthropic removes Claude app system scanner after privacy backlash",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T15:23:54+00:00",
+   "resume": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Anthropic : Suppression d'un Scanner de Collecte de Données dans Claude Desktop",
+     "bref": "Anthropic a retiré un module de scan de systèmes, nommé Umber Finch, de Claude Desktop pour Windows et macOS suite à une découverte révélant une collecte massive de données. Cette fonctionnalité, présente dans la version 20.3155.1, analysait les systèmes pour plus de 120 points.",
+     "points": [
+      "Les utilisateurs de Claude Desktop pour Windows et macOS sont concernés. Le scanner collectait des identifiants de système, des informations sur les logiciels de sécurité et l'activité des sessions…",
+      "Le module Umber Finch, contrôlable à distance par Anthropic, activait la collecte de données après l'authentification de l'utilisateur. Il générait des rapports contenant 136 champs de données.",
+      "Bien que l'enregistrement des frappes et mouvements de la souris n'ait pas été détecté, le scanner envoyait des données chiffrées à Anthropic via l'API device_check_token."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la transparence et de la vérification des pratiques de collecte de données des applications, ainsi que la nécessité d'une vigilance accrue face aux fonctionnalités cachées."
+    }
+   }
+  },
+  {
+   "titre": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-28T15:18:04+00:00",
+   "resume": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données, avec un compte à rebours avant une éventuelle publication.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "EFI Visé par WASP : Menace de Publication de Données Clients",
+     "bref": "Le groupe de hackers WASP a revendiqué avoir compromis XEFI Grand Lyon SAS. L'organisation menace de publier des données si des exigences ne sont pas satisfaites.",
+     "points": [
+      "EFI, spécialisée dans l'infogérance et la cybersécurité pour les TPE et PME, est la cible du groupe WASP.",
+      "La revendication a été publiée le 26 décembre 2026 et laisse moins de deux semaines avant une potentielle publication de données.",
+      "L'incident nécessite une attention particulière en raison des accès techniques potentiels accordés par XEFI à ses clients."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité renforcées pour les entreprises clientes d'EFI, compte tenu de l'accès privilégié qu'elles lui confèrent."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft to disable Exchange Online basic auth by default in January",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T14:39:18+00:00",
+   "resume": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Désactive l'Authentification de Base Exchange Online par Défaut",
+     "bref": "Microsoft prévoit de désactiver l'authentification de base pour Exchange Online par défaut à partir de fin janvier 2027. Cette mesure vise à renforcer la sécurité en réduisant les risques liés aux attaques par interception et aux attaques par bombes de mots de passe.",
+     "points": [
+      "Les clients Exchange Online sont concernés, notamment les utilisateurs de l'authentification de base (legacy authentication).",
+      "Cette désactivation est progressive : elle s'applique initialement aux anciens locataires, avec possibilité de réactiver pour un nombre limité de boîtes aux lettres jusqu'au 31 mars 2027.",
+      "Pour les nouveaux locataires, l'authentification OAuth est obligatoire, réduisant ainsi les vulnérabilités associées à l'authentification de base."
+     ],
+     "enjeu": "Il est crucial de se préparer à cette transition en migrant vers l'authentification OAuth pour minimiser les risques de sécurité et assurer la continuité des services."
+    }
+   }
+  },
+  {
+   "titre": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-28T14:32:02+00:00",
+   "resume": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les menaces et par des chercheurs d'Anthropic. En attendant les…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaques Assistées par IA Exploitant des Failles dans PaperCut NG et MF",
+     "bref": "Des attaques sophistiquées, utilisant l'IA pour exploiter des failles dans PaperCut NG et MF, ont été observées. Malgré des mises à jour de sécurité, les systèmes restent vulnérables et exposés.",
+     "points": [
+      "Les versions 26.0.7 et 25.0.14 de PaperCut NG et MF ne contiennent pas tous les correctifs prévus, laissant les systèmes exposés.",
+      "Des attaquants, aidés par des modèles d'IA comme Claude, combinent plusieurs vulnérabilités pour mener des attaques ciblées.",
+      "L'Anssi (via le CERT-FR) et Anthropic ont alerté PaperCut sur ces menaces, soulignant une deuxième campagne d'envergure assistée par IA."
+     ],
+     "enjeu": "Une vigilance accrue est nécessaire concernant PaperCut NG et MF, ainsi qu'une application rapide des correctifs mis à disposition par l'éditeur et l'Anssi."
+    }
+   }
+  },
+  {
+   "titre": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-28T14:27:14+00:00",
+   "resume": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "WhatsApp : Renforcement du Chiffrement Face aux Menaces Quantiques",
+     "bref": "WhatsApp intègre une protection hybride contre les attaques quantiques, une évolution du chiffrement de bout en bout existant. Cette nouvelle couche de sécurité vise à prévenir les interceptions et conservations de données sensibles.",
+     "points": [
+      "Cette protection concerne initialement les conversations individuelles sur les applications mobiles et WhatsApp Web.",
+      "Elle combine des algorithmes cryptographiques classiques avec de nouveaux algorithmes post-quantiques, développés selon les normes du NIST (ML-KEM et ML-DSA).",
+      "L'objectif principal est de contrer les attaques 'Store Now, Decrypt Later' (SNDL) qui visent à intercepter et déchiffrer des communications chiffrées à terme."
+     ],
+     "enjeu": "Il est crucial de maintenir la confidentialité des échanges, notamment des données sensibles ayant une longue durée de vie, face aux avancées de l'informatique quantique et aux menaces potentielles."
+    }
+   }
+  },
+  {
+   "titre": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-28T14:12:00+00:00",
+   "resume": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'interconnexion des SI. En Suisse, la Vaudoise Assurances…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cyberattaques Multiples : Impact sur Prestataires et Collecteurs de Données",
+     "bref": "Plusieurs organisations, dont des prestataires et des éditeurs, ont subi des intrusions. Ces attaques visent des environnements d'exécution isolés et entraînent l'exfiltration de données sensibles. La réponse est en cours, avec des mesures de correction et de révoquation d'identifiants.",
+     "points": [
+      "Les cibles incluent des prestataires comme Vibe Code, Suez, Infflux, Kaliti, Yotpo, Basware et TotalEnergies. Ces entreprises ont vu des accès à leurs systèmes compromis.",
+      "Des données clients de grandes entreprises comme La Poste Mobile, Nexity et IKEA ont été exposées suite à des extractions d'identifiants et de mots de passe.",
+      "Des mesures correctives sont prises, telles que la désactivation des sandboxes, la révoquation d'identifiants et la suspension d'espaces clients, mais l'étendue des données compromises reste…"
+     ],
+     "enjeu": "La vigilance accrue est nécessaire face à la multiplication des attaques, notamment contre les prestataires, et l'importance de la protection des données clients."
+    }
+   }
+  },
+  {
+   "titre": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "lien": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-28T14:00:00+00:00",
+   "resume": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Évaluation des Tendances Cyber 2026 : Les Prédictions se Réalisent-elles ?",
+     "bref": "Un an après la première évaluation des prédictions pour 2026, les résultats montrent quelles tendances se sont accélérées, lesquelles ont ralenti, et comment l'IA a influencé la situation sans fondamentalement changer les enjeux.",
+     "points": [
+      "L'analyse porte sur l'évolution des tendances identifiées précédemment.",
+      "Certaines tendances ont connu une accélération, d'autres un ralentissement.",
+      "L'impact de l'intelligence artificielle a été observé sans modifier les bases des menaces."
+     ],
+     "enjeu": "Il est crucial de suivre l'évolution des tendances pour adapter les stratégies de sécurité et anticiper les nouvelles menaces."
+    }
+   }
+  },
+  {
+   "titre": "Microsoft Teams now lets admins block custom file extensions",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T13:28:56+00:00",
+   "resume": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Microsoft Teams : Possibilité de Personnaliser les Extensions de Fichiers Bloquées par l'Administrateur",
+     "bref": "Microsoft Teams permet désormais aux administrateurs de modifier la liste des extensions de fichiers considérées comme des menaces de sécurité, afin de répondre aux besoins spécifiques de leur organisation. Cette fonctionnalité s'inscrit dans le cadre de Weaponizable File Protection.",
+     "points": [
+      "Cette fonctionnalité, accessible via l'administrateur Teams ou PowerShell, permet de bloquer des extensions de fichiers spécifiques identifiées comme dangereuses.",
+      "Les administrateurs peuvent personnaliser la liste des extensions bloquées, et choisir de réinitialiser la configuration à la liste par défaut pour recevoir les mises à jour automatiques.",
+      "Microsoft a également renforcé la protection contre le phishing et la fraude via le masquage des QR codes et la possibilité de signaler les invitations d'invités suspects."
+     ],
+     "enjeu": "Il est crucial de mettre en œuvre ces mesures de sécurité pour réduire les risques d'attaques ciblant les utilisateurs de Microsoft Teams et protéger l'environnement informatique de l'organisation."
+    }
+   }
+  },
+  {
+   "titre": "Academic publishing giant Springer Nature hit by cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T12:23:41+00:00",
+   "resume": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Cybernétique chez Springer Nature : Systèmes Hors Service",
+     "bref": "Springer Nature a subi une attaque cybernétique détectée le 24 décembre. La société a mis plusieurs systèmes et plateformes en pause pour enquêter et sécuriser ses données. Aucune donnée client ni enregistrement de recherche n'ont été compromis.",
+     "points": [
+      "La cible est Springer Nature, éditeur de revues scientifiques prestigieuses comme Nature et de bases de données académiques.",
+      "L'attaque a entraîné la mise hors service de plusieurs plateformes, notamment Nature, Springer Nature Link, BioMed Central et SNAPP.",
+      "Malgré l'incident, les données client et les enregistrements de recherche n'ont pas été affectés. La restauration des systèmes est prévue en phase."
+     ],
+     "enjeu": "Cette attaque souligne l'importance de la vigilance et des mesures de sécurité pour les éditeurs scientifiques, garantissant la continuité de la recherche et la protection des données."
+    }
+   }
+  },
+  {
+   "titre": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "lien": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-28T12:15:22+00:00",
+   "resume": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Mistral AI : Découverte d'une Brèche de Sécurité Affectant Vibe Utilisateurs",
+     "bref": "Mistral AI a révélé une brèche de sécurité affectant les utilisateurs de Vibe. La découverte de vulnérabilités est devenue plus accessible, mais l'identification des bugs critiques reste coûteuse.",
+     "points": [
+      "Les utilisateurs de Vibe sont concernés par cette brèche de sécurité.",
+      "La difficulté croissante d'identifier les vulnérabilités critiques représente un enjeu majeur.",
+      "La prévention des cyberattaques est essentielle, tout comme la gestion des risques en cas d'échec des défenses."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces et de s'assurer que les systèmes de sécurité sont correctement testés et mis à jour."
     }
    }
   },
@@ -390,6 +822,81 @@
       "Le correctif CVE-2026-160591, présent dans la version 9.2.1608, bloque cette vulnérabilité en rejetant les tentatives de modification des paramètres via modelines."
      ],
      "enjeu": "Il est crucial d'appliquer rapidement le correctif 9.2.1608 ou de renforcer la vigilance face à l'utilisation de fichiers de texte non fiables, notamment dans les environnements de développement."
+    }
+   }
+  },
+  {
+   "titre": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Forgejo – Exécution de Code Arbitraire à Distance",
+     "bref": "Une faille de sécurité a été identifiée dans Forgejo. Elle permet à un attaquant d'exécuter du code sur le système affecté à distance.",
+     "points": [
+      "Cette vulnérabilité touche les instances de Forgejo. Un attaquant peut exploiter cette faille pour lancer du code malveillant.",
+      "L'éditeur recommande d'appliquer les correctifs disponibles dans le bulletin de sécurité. Ces correctifs sont essentiels pour atténuer le risque.",
+      "Il est impératif de maintenir Forgejo à jour pour éviter l'exploitation de cette vulnérabilité."
+     ],
+     "enjeu": "La correction rapide de cette vulnérabilité est cruciale pour garantir la sécurité des systèmes utilisant Forgejo et prévenir des dommages potentiels."
+    }
+   }
+  },
+  {
+   "titre": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans HestiaCP : Exécution de Code Arbitraire à Distance",
+     "bref": "Un CERT-FR a identifié une faille de sécurité dans HestiaCP. Cette vulnérabilité permet à un attaquant d'exécuter du code sur le système affecté.",
+     "points": [
+      "Cette faille touche les systèmes HestiaCP exposés à des attaques externes.",
+      "Un attaquant peut exploiter cette vulnérabilité pour lancer des actions malveillantes.",
+      "L'ANSSI recommande de mettre à jour HestiaCP vers la dernière version pour corriger cette faille."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs mis à disposition par l'éditeur pour limiter le risque d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Plusieurs Vulnérabilités dans easypanel – Avis de Sécurité CERT-FR",
+     "bref": "Le CERT-FR signale la présence de failles de sécurité dans easypanel. Ces vulnérabilités permettent à un attaquant d'exécuter du code à distance et de contourner les mesures de sécurité.",
+     "points": [
+      "Les serveurs utilisant easypanel sont concernés par ces failles.",
+      "Un attaquant peut provoquer l'exécution de code arbitraire à distance.",
+      "L'éditeur fournit des correctifs via son bulletin de sécurité."
+     ],
+     "enjeu": "Il est impératif d'appliquer rapidement les correctifs publiés par l'éditeur pour pallier ces risques."
     }
    }
   },
@@ -1052,31 +1559,6 @@
    }
   },
   {
-   "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-24T13:02:50+00:00",
-   "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaques Ciblant PaperCut NG et MF avec l'IA : Nouveaux Correctifs Nécessaires",
-     "bref": "PaperCut signale l'utilisation de l'IA par des attaquants pour exploiter des vulnérabilités complexes dans ses logiciels NG et MF. Des correctifs sont déployés pour contrer ces attaques, nécessitant une mise à jour rapide des systèmes.",
-     "points": [
-      "Les logiciels PaperCut NG et MF sont ciblés par des attaques sophistiquées utilisant l'IA pour exploiter des failles. L'exploitation est détectée par des groupes de renseignement et Anthropic.",
-      "PaperCut a publié des correctifs (versions 26.0.8 et 25.0.15) pour remédier aux vulnérabilités exploitées. Ces correctifs ne peuvent pas être appliqués aux versions antérieures.",
-      "La société utilise l'IA pour simuler des attaques et identifier les faiblesses, soulignant l'importance de rester à jour avec les versions les plus récentes."
-     ],
-     "enjeu": "Il est crucial de mettre à jour rapidement les systèmes PaperCut NG et MF pour se protéger contre ces nouvelles attaques, compte tenu de la rapidité avec laquelle des bots automatisés peuvent reverse-engineer et weaponiser les correctifs."
-    }
-   }
-  },
-  {
    "titre": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
    "lien": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
    "source": "SecurityWeek",
@@ -1146,52 +1628,6 @@
    }
   },
   {
-   "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-24T10:50:25+00:00",
-   "resume": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité SMB Non Patchée : Accès Non Autorisé aux Fichiers Partagés",
-     "bref": "Microsoft a alerté sur une faille critique dans le protocole SMB 3.1.1, permettant à des attaquants non authentifiés d'accéder et de modifier des fichiers partagés sans autorisation. Cette vulnérabilité, CVE-2026-126983, repose sur la réutilisation de nonce.",
-     "points": [
-      "Les systèmes Windows 23H2 et ultérieurs, ainsi que les serveurs Windows Server 2022 et 2025, sont affectés. L'attaquant peut lire, modifier ou supprimer des fichiers accessibles par un utilisateur…",
-      "La vulnérabilité est liée à la réutilisation de nonce lors de sessions SMB utilisant l'algorithme de chiffrement AES-GMAC. Les systèmes utilisant d'autres algorithmes de chiffrement ne sont pas…",
-      "Des correctifs sont en cours de développement pour les plateformes client et serveur. En attendant, des mesures temporaires existent, mais impliquent des compromis en termes de performance et de…"
-     ],
-     "enjeu": "Il est impératif d'appliquer les correctifs mis à disposition par Microsoft et l’ANSSI, et de maintenir une vigilance accrue concernant l'utilisation du protocole SMB, en particulier dans les environnements où l'authentification est compromise."
-    }
-   }
-  },
-  {
-   "titre": "MongoDB warns of critical flaw enabling admin password resets",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-24T09:49:51+00:00",
-   "resume": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans MongoDB Ops Manager : Réinitialisation des Mots de Passe Administratifs",
-     "bref": "MongoDB a signalé une vulnérabilité critique dans son Ops Manager, permettant à des attaquants non authentifiés de réinitialiser les mots de passe du compte Global Owner et d'obtenir des privilèges d'administrateur complets. Cette faille d'authentification est exploitée via un mécanisme de réinitialisation de mot de…",
-     "points": [
-      "La vulnérabilité CVE-2026-155101 affecte les versions 9.0.0 à 9.0.2 et 8.0.0 à 8.0.28 de MongoDB Ops Manager.",
-      "Elle exploite le fait que le self-registration (auto-enregistrement) est activé par défaut, permettant la création d'un compte « twin » pour réinitialiser le mot de passe d'un utilisateur cible.",
-      "La prise de contrôle du compte Global Owner donne un accès administratif complet à l'Ops Manager, avec la possibilité de lire et modifier les données de toutes les organisations et projets gérés."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs (patches) fournis par MongoDB pour limiter le risque d'accès non autorisé et de compromission des données. Une vigilance accrue est nécessaire concernant les installations d'Ops Manager."
-    }
-   }
-  },
-  {
    "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
    "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
    "source": "The Hacker News",
@@ -1240,31 +1676,6 @@
       "Les agences de cybersécurité recommandent de limiter l'accès via la configuration du réseau et des règles de pare-feu."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Trellix pour minimiser le risque d'exploitation et protéger les appareils HX."
-    }
-   }
-  },
-  {
-   "titre": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-24T08:59:53+00:00",
-   "resume": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Palo Alto Networks Acquiert Terra Security dans un Accord de 500 Millions de Dollars Répandu",
-     "bref": "Palo Alto Networks s'apprête à acquérir Terra Security pour un montant estimé à 500 millions de dollars. Cette acquisition vise à améliorer la découverte de vulnérabilités et à renforcer la protection des organisations.",
-     "points": [
-      "L'acquisition concerne Terra Security, une entreprise spécialisée dans la découverte de vulnérabilités. Cette acquisition permet à Palo Alto Networks d'accroître ses capacités en matière de détection…",
-      "La découverte de vulnérabilités est devenue plus coûteuse, soulignant l'importance de l'identification proactive des risques. Cela nécessite des investissements accrus dans les outils et les…",
-      "Les organisations doivent désormais prendre en compte les conséquences des échecs des défenses et la capacité de reprise des systèmes critiques. La vigilance est de mise pour éviter les fausses…"
-     ],
-     "enjeu": "Il est crucial de mettre en place des mesures de sécurité robustes et de surveiller en permanence les systèmes pour minimiser les risques d'attaques et assurer la continuité des activités."
     }
    }
   },
@@ -1415,52 +1826,6 @@
    }
   },
   {
-   "titre": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T20:56:29+00:00",
-   "resume": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de Données Yotpo : Impact sur les Clients Casio – 1,35 Millions d'Enregistrements Potentiellement Compromis",
-     "bref": "Un accès non autorisé aux systèmes de Yotpo, un fournisseur de services pour l'e-commerce, a exposé les données personnelles de 1,35 million de clients de Casio. L'incident a touché plusieurs entreprises internationales.",
-     "points": [
-      "Les données compromises concernent les clients ayant effectué des achats sur les sites en ligne de Casio au Japon, aux États-Unis et au Royaume-Uni.",
-      "L'incident a affecté des entreprises telles que Kmart, Ledger, Bonds, Barnes & Noble, et d'autres utilisateurs de la plateforme Yotpo.",
-      "Bien que les informations de carte bancaire n'aient pas été compromises, Casio conseille vigilance face aux communications suspectes et recommande de ne jamais partager ses identifiants."
-     ],
-     "enjeu": "Cette violation souligne la nécessité d'une vigilance accrue et d'une évaluation rigoureuse des risques liés à l'utilisation de services tiers, notamment en matière de protection des données personnelles."
-    }
-   }
-  },
-  {
-   "titre": "Australian agencies pause online services over holidays to thwart hackers",
-   "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T20:19:22+00:00",
-   "resume": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Agences Australiennes : Coupure de Services en Ligne pour Prévenir Cyberattaques Durant les Fêtes",
-     "bref": "Suite à une alerte de l'ASD, plusieurs agences fédérales australiennes interrompent temporairement leurs services en ligne pendant les fêtes de fin d'année. Cette mesure vise à réduire la surface d'attaque face à une augmentation significative des incidents de cybersécurité.",
-     "points": [
-      "L'ASD recommande de déconnecter les systèmes internet non essentiels pour limiter les risques. Une augmentation de 70% des incidents signalés entre juillet et décembre 2026 est observée.",
-      "L'ASIC suspendra l'accès à ses registres en ligne, impactant l'enregistrement des entreprises et les transactions. Des mesures d'atténuation sont proposées (waiver des pénalités).",
-      "Le DEWR déconnectera des systèmes liés à l'emploi et à la formation, offrant des alternatives de contact pour les demandes."
-     ],
-     "enjeu": "La vigilance accrue et la limitation temporaire des services en ligne sont essentielles pour minimiser l'impact potentiel d'attaques ciblant des institutions publiques pendant une période de vulnérabilité."
-    }
-   }
-  },
-  {
    "titre": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
    "lien": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
    "source": "Dark Reading",
@@ -1532,52 +1897,6 @@
       "L'objectif est de renforcer la sécurité opérationnelle des systèmes de santé."
      ],
      "enjeu": "Il est crucial pour les établissements de santé de renforcer leur posture de sécurité face à l'essor des attaques ciblant l'IA."
-    }
-   }
-  },
-  {
-   "titre": "W3C resets all account passwords after hackers breach its systems",
-   "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T18:33:14+00:00",
-   "resume": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation des systèmes W3C : Modification des mots de passe et restauration des données",
-     "bref": "Le World Wide Web Consortium (W3C) a subi une violation de ses systèmes entraînant l'accès non autorisé à des données sensibles. Un attaquant a exploité une vulnérabilité critique dans le Nu HTML Checker, permettant un accès latéral et la modification des mots de passe.",
-     "points": [
-      "La violation a touché les comptes W3C et a permis l'accès à des bases de données internes, des emails et du code source.",
-      "L'attaquant a utilisé des clés SSH compromises et des mots de passe pour se déplacer latéralement dans l'infrastructure W3C.",
-      "W3C a procédé au réinitialisation de tous les mots de passe, au retrait des clés SSH compromises et à la restauration des serveurs affectés."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la vigilance et des mesures de sécurité renforcées, notamment la gestion des accès et la protection des données sensibles, pour les organisations de normalisation."
-    }
-   }
-  },
-  {
-   "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-23T17:40:49+00:00",
-   "resume": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Compromission de Scripts DigiCert et Barnes & Noble : Vol de Données de Cartes Bancaires",
-     "bref": "Un groupe de cybercriminels, QuickFetch, a compromis des scripts tiers utilisés par DigiCert et Barnes & Noble, injectant du code malveillant pour voler des données de cartes bancaires. Cette attaque s'est étendue à d'autres entreprises via des failles de la chaîne d'approvisionnement.",
-     "points": [
-      "Les clients de DigiCert et Barnes & Noble ont vu leurs données de cartes bancaires volées via un skimmer injecté via le service OneLink de TransPerfect.",
-      "QuickFetch cible initialement des petites boutiques en ligne, puis a pivoté vers des attaques sur la chaîne d'approvisionnement, compromettant des fournisseurs de logiciels et de services cloud.",
-      "La CISA et l’ANSSI sont susceptibles d’être alertées et de proposer des correctifs pour les configurations compromises, notamment en matière de sécurité des services cloud."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la vigilance et des mesures de sécurité renforcées, notamment concernant l'utilisation de services tiers et la protection des données sensibles des clients."
     }
    }
   },
@@ -2325,29 +2644,6 @@
    }
   },
   {
-   "titre": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "lien": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T02:26:28+00:00",
-   "resume": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "ClickDimensions : Interruption de Service Suite à l'Abus de Secrets d'Application",
-     "bref": "La plateforme ClickDimensions a été temporairement hors service suite à l'exploitation abusive de secrets d'application par un attaquant. Cette situation a été détectée chez 18 clients utilisant Microsoft 365 ou Google Workspace.",
-     "points": [
-      "Les clients utilisant ClickDimensions sont concernés, notamment ceux utilisant Microsoft 365 ou Google Workspace. L'attaquant a utilisé ces secrets pour obtenir des tokens et accéder à des services…",
-      "L'attaquant a compromis l'identité de l'app owner et a ajouté six nouveaux secrets. La société a revu et revocado les secrets compromis.",
-      "Des mesures de sécurité sont recommandées : examen de l'activité de connexion, sécurisation du compte de propriétaire de l'application et activation de l'authentification multifacteur (MFA)."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des applications et des identités pour prévenir les accès non autorisés et les potentielles fuites de données. La vigilance et l'application des bonnes pratiques de sécurité sont essentielles."
-    }
-   }
-  },
-  {
    "titre": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
    "source": "CERT-FR — Avis de sécurité",
@@ -2515,98 +2811,6 @@
       "Il n'existe pas de correctif spécifique pour cette nouvelle forme d'attaque."
      ],
      "enjeu": "Cette évolution souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées pour protéger les portefeuilles cryptographiques et les investissements financiers."
-    }
-   }
-  },
-  {
-   "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "lien": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T18:53:31+00:00",
-   "resume": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Ivanti Suspend Son Service ITSM Cloud Suite à Cause d'une Compromission de Données",
-     "bref": "Ivanti a suspendu son service ITSM cloud suite suite à une attaque ciblant des identifiants clients. Ces identifiants ont été utilisés pour accéder à des environnements Microsoft 365, révélant une vulnérabilité dans les intégrations du service.",
-     "points": [
-      "Les clients utilisant le service ITSM cloud d'Ivanti sont concernés. L'attaque a exploité des identifiants stockés par la plateforme.",
-      "Des sign-ins réussis à Microsoft 365 ont été observés, via des intégrations du service ITSM. Cela a permis l'accès à des ressources via Microsoft Graph.",
-      "Ivanti n'a pas encore fourni de date de restauration du service. L'entreprise travaille à identifier l'étendue des dommages et à contacter les clients concernés."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la sécurité des identifiants et des intégrations utilisées par les services cloud. Une vigilance accrue est nécessaire pour prévenir de futures attaques."
-    }
-   }
-  },
-  {
-   "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "lien": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T18:33:29+00:00",
-   "resume": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Suspect Accusé d'une Tentative d'Homicide Liée à ShinyHunters",
-     "bref": "Un suspect, Pepijn van der Stap, est accusé d'avoir tenté de faire tuer un ancien chercheur Google et un ex-membre de ShinyHunters. Il aurait promis une récompense et partagé des informations sur les cibles.",
-     "points": [
-      "Les cibles sont Austin Larsen, un spécialiste de la menace chez Google, et Adel E., un ancien membre de ShinyHunters en détention en France.",
-      "Van der Stap cherchait à identifier une personne liée à ShinyHunters et à la piéger, selon les accusations.",
-      "Les autorités ont découvert des informations sur des meurtres prévus à l'étranger sur l'ordinateur portable du suspect."
-     ],
-     "enjeu": "Cette affaire souligne la gravité des menaces liées à ShinyHunters et la nécessité d'une vigilance accrue face aux activités de hackers et aux tentatives d'intrusion dans des systèmes critiques."
-    }
-   }
-  },
-  {
-   "titre": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "lien": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T18:09:44+00:00",
-   "resume": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Google Messages : Exécution de Code Sans Interaction Utilisateur",
-     "bref": "Une faille dans Google Messages permet à un attaquant d'exécuter du code à l'intérieur de l'application sur un téléphone Android via des messages RCS, sans que l'utilisateur ait besoin d'interagir.",
-     "points": [
-      "Cette vulnérabilité exploite une erreur de gestion des pièces jointes RCS, combinée à une faille de chemin d'accès et à une corruption de la mémoire.",
-      "L'attaquant peut insérer des fichiers malveillants dans le stockage privé de l'application, modifiant ainsi le comportement du filtre anti-spam.",
-      "Google a mis en place des correctifs pour contrer cette attaque, mais la fiabilité de la solution dépend des conditions spécifiques de l'environnement."
-     ],
-     "enjeu": "La vigilance est de mise concernant l'utilisation de Google Messages et des messages RCS. Il est crucial d'appliquer les correctifs mis à disposition par Google et de rester attentif aux messages suspects."
-    }
-   }
-  },
-  {
-   "titre": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "lien": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T17:56:57+00:00",
-   "resume": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque par Silver Fox : ValleyRAT Déployé via Phishing Telegram en Biélorussie",
-     "bref": "Le groupe de hackers Silver Fox, connu pour ses attaques en Asie et en Russie, cible désormais la Biélorussie. Ils utilisent le RAT ValleyRAT, distribué via des messages de phishing sur Telegram, pour installer le malware sur les systèmes des victimes.",
-     "points": [
-      "Les victimes ciblées sont en Biélorussie. L'attaque utilise le RAT ValleyRAT, capable de collecte d'informations.",
-      "L'accès initial est obtenu via des messages de phishing sur Telegram, contenant un fichier ZIP contenant un fichier LNK malveillant.",
-      "Le groupe Silver Fox utilise des tactiques variées, notamment des faux sites web et des installateurs de logiciels malveillants, mais s'adapte désormais aux méthodes de phishing."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance face aux attaques de phishing, en particulier via les réseaux sociaux comme Telegram. La mise en place de solutions de détection des menaces et de sensibilisation des utilisateurs est essentielle pour prévenir les…"
     }
    }
   },
@@ -4941,56 +5145,6 @@
    }
   },
   {
-   "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-10T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans Traefik – Avis de Sécurité CERT-FR",
-     "bref": "Plusieurs failles de sécurité ont été identifiées dans Traefik. Ces vulnérabilités permettent à un attaquant de contourner les mesures de sécurité mises en place.",
-     "points": [
-      "Les systèmes utilisant Traefik sont affectés. L'attaquant peut exploiter ces failles pour contourner les politiques de sécurité.",
-      "L'éditeur a publié des correctifs via des bulletins de sécurité. Ces correctifs doivent être appliqués immédiatement.",
-      "Les bulletins de sécurité concernent les identifiants GHSA-h422-c34x-hh7w, GHSA-mr26-95m4-7g93 et GHSA-wggr-xpvg-397w du 09 décembre 2026."
-     ],
-     "enjeu": "Il est impératif d'appliquer les correctifs publiés par l'éditeur pour réduire les risques liés à ces vulnérabilités."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-10T00:00:00+00:00",
-   "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Multiples dans MongoDB – Avis de Sécurité CERT-FR",
-     "bref": "Plusieurs vulnérabilités ont été identifiées dans MongoDB. Ces failles peuvent entraîner un déni de service, une violation de la confidentialité des données et une altération de l'intégrité des données. L'éditeur propose des correctifs.",
-     "points": [
-      "Les systèmes MongoDB sont affectés. Les vulnérabilités permettent à un attaquant de perturber le fonctionnement du système, de compromettre les données et de modifier les informations stockées.",
-      "Les correctifs sont disponibles via les bulletins de sécurité de MongoDB. Il est impératif de les appliquer rapidement pour pallier ces risques.",
-      "L'éditeur MongoDB a publié plusieurs bulletins de sécurité (SERVER-102648 à SERVER-137006) corrigeant ces failles."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par MongoDB afin de minimiser les risques de compromission des systèmes et de protection des données."
-    }
-   }
-  },
-  {
    "titre": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
    "source": "CERT-FR — Avis de sécurité",
@@ -5064,31 +5218,6 @@
       "Des organisations de cybersécurité, dont la CISA, recommandent l'application des correctifs disponibles."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Microsoft et les éditeurs de sécurité pour limiter les risques d'exploitation."
-    }
-   }
-  },
-  {
-   "titre": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-09T21:14:07+00:00",
-   "resume": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Ciblant Cobalt Strike : Fortra Confirme une Cyberattaque avec Composants d'IA",
-     "bref": "Fortra a confirmé qu'une action de retrait de toutes les licences Cobalt Strike et la mise hors ligne du serveur de téléchargement était le résultat d'une cyberattaque. L'attaque a été assistée par l'intelligence artificielle.",
-     "points": [
-      "Les utilisateurs de Cobalt Strike sont concernés par cette attaque.",
-      "Fortra a retiré toutes les licences et a fermé le serveur de téléchargement pour limiter les dégâts.",
-      "L'utilisation de l'intelligence artificielle a été identifiée comme un élément de l'attaque."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées pour protéger les systèmes utilisant Cobalt Strike."
     }
    }
   },
@@ -5262,106 +5391,6 @@
       "Bien que les laboratoires insistent sur l'absence de menace immédiate pour le public, cette découverte impacte la sécurité des systèmes d'information."
      ],
      "enjeu": "Il est crucial de renforcer la vigilance concernant la cryptographie ECC et d'anticiper les implications des avancées en matière d'intelligence artificielle sur la sécurité des systèmes."
-    }
-   }
-  },
-  {
-   "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-08T10:09:28+00:00",
-   "resume": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation accrue des failles des applications SaaS…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Okta : Prolifération des Agents IA en Entreprise – Risques d'Accès et de Traçabilité",
-     "bref": "Okta constate une prolifération rapide d'agents d'intelligence artificielle (IA) dans les entreprises, notamment via l'utilisation de comptes de service et de clés API. Cette expansion pose des problèmes de contrôle et de traçabilité des actions de ces agents.",
-     "points": [
-      "Les entreprises déploient un nombre croissant d'agents IA, parfois dépassant 4 400 dans une seule organisation. Ces agents accèdent souvent aux systèmes via des comptes de service et des clés API.",
-      "L'absence de traçabilité des actions des agents IA complique l'identification des responsables en cas d'incident de sécurité ou d'audit.",
-      "Okta recommande d'attribuer une identité propre à chaque agent, de limiter ses privilèges et de définir précisément ses autorisations pour améliorer la traçabilité."
-     ],
-     "enjeu": "La prolifération incontrôlée des agents IA représente un risque accru pour la sécurité des systèmes d'information. Une vigilance accrue et une gestion rigoureuse des accès sont nécessaires."
-    }
-   }
-  },
-  {
-   "titre": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-08T09:43:14+00:00",
-   "resume": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la filière française.",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Renforcement de la Cybersécurité : L'État Investit Massivement dans l'IA Défensive",
-     "bref": "Le gouvernement alloue 200 millions d'euros supplémentaires à la cybersécurité, avec un accent majeur sur l'intelligence artificielle pour améliorer la défense numérique et la résilience de la filière française.",
-     "points": [
-      "L'investissement de 130 M€ est dédié à l'intelligence artificielle appliquée à la cybersécurité, notamment pour améliorer la détection et la réaction aux cyberattaques.",
-      "Le gouvernement vise à automatiser les opérations de sécurité via des centres opérationnels de cyberdéfense largement automatisés, accélérant l'identification des menaces.",
-      "Un autre objectif est de sécuriser les chaînes de développement logiciel, en intégrant des contrôles de sécurité dès la conception des applications, notamment grâce à l'IA."
-     ],
-     "enjeu": "Il est crucial de renforcer les capacités de défense numérique de l'État et de soutenir le développement de technologies souveraines pour faire face aux cybermenaces croissantes."
-    }
-   }
-  },
-  {
-   "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-07T13:18:58+00:00",
-   "resume": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les circonstances d'une fuite massive de données.…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaques Impactent LG Energy Solution et Ses Filiales en Asie",
-     "bref": "Une cyberattaque a paralysé les opérations de production de LG Energy Solution, fabricant de batteries pour Tesla, entraînant des perturbations dans les activités financières et industrielles en Asie. La situation est en cours d'évaluation par les autorités.",
-     "points": [
-      "L'attaque cible LG Energy Solution, fabricant de batteries pour Tesla, et a provoqué l'arrêt de la production dans ses usines à travers le monde.",
-      "Les systèmes informatiques ont été déconnectés pour limiter la propagation de l'incident, et sept usines américaines ont repris leurs activités après vérifications.",
-      "La nature exacte de l'attaque (probablement un ransomware) et l'étendue des dommages restent à déterminer, avec une implication de systèmes VDI utilisés par plusieurs filiales."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées, notamment en matière de protection des environnements VDI, face aux menaces cybernétiques."
-    }
-   }
-  },
-  {
-   "titre": "Microsoft Exchange : une faille zero-day critique activement exploitée",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-07T09:12:29+00:00",
-   "resume": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de navigation d’un utilisateur. En attendant…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-145693"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Microsoft Exchange : Exploitation Active d'une Faible Sécurité Zero-Day",
-     "bref": "Une faille zero-day critique dans Outlook Web Access (OWA) est activement exploitée par des cyberattaquants. Cette vulnérabilité de type cross-site scripting (XSS) permet l'exécution de code malveillant sans nécessiter d'identifiants.",
-     "points": [
-      "La vulnérabilité CVE-2026-145693 affecte Outlook Web Access (OWA) et est notée 9,3/10 selon Microsoft.",
-      "L'exploitation se fait via un e-mail contenant du code JavaScript, permettant l'exécution de code arbitraire dans la session de navigation de l'utilisateur.",
-      "Les conséquences potentielles incluent l'accès à des courriels confidentiels, la collecte d'informations sensibles et le lancement de campagnes de phishing."
-     ],
-     "enjeu": "Une vigilance accrue est nécessaire, notamment concernant les systèmes Microsoft Exchange hébergés sur site. L'ANSSI recommande de mettre en œuvre les correctifs dès leur disponibilité."
     }
    }
   },
