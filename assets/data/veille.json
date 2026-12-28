@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-28T02:54:22+00:00",
+ "genere_le": "2026-12-28T11:45:52+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 221,
-  "ia": 61,
+  "ia": 58,
   "kev": 59,
   "kev_ia": 2,
   "syntheses": 280
@@ -131,6 +131,265 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-28T10:33:47+00:00",
+   "resume": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "États-Unis : Renforcement des Restrictions d'Exportation de Semi-conducteurs vers la Chine",
+     "bref": "Le président Donald Trump est sur le point de signer une loi du Congrès visant à renforcer les contrôles d'exportation de semi-conducteurs avancés vers la Chine. Cette mesure vise à limiter l'accès de la Chine à ces technologies stratégiques.",
+     "points": [
+      "Cette loi, intitulée Export Controls Modernization Act of 2026, a été adoptée par le Congrès américain avec un soutien bipartisan.",
+      "Elle cible les semi-conducteurs les plus performants, utilisés notamment dans les infrastructures d'intelligence artificielle et les centres de données.",
+      "Les entreprises devront renforcer le suivi de leurs puces pour prévenir le détournement et la réexportation vers des entités chinoises non autorisées."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue concernant les exportations de semi-conducteurs afin de limiter l'accès de la Chine à des technologies stratégiques et de préserver la sécurité des infrastructures critiques."
+    }
+   }
+  },
+  {
+   "titre": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "lien": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-28T09:57:23+00:00",
+   "resume": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Cybernétique Affecte la Division Numérique de Vodafone au Royaume-Uni",
+     "bref": "Vodafone a signalé qu'une attaque cybernétique avait touché sa division numérique. L'incident souligne la nécessité de renforcer les défenses face aux cybermenaces, notamment en matière de ransomware.",
+     "points": [
+      "La division numérique de Vodafone est la cible d'une attaque cybernétique.",
+      "L'importance de la prévention des attaques est soulignée, ainsi que la nécessité de comprendre les conséquences des échecs des défenses.",
+      "Des facteurs tels que l'incomplete telemetry et les priorités orientées par le titre peuvent induire en erreur les équipes de sécurité."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue et de mettre en place des contrôles robustes pour minimiser les risques et assurer la continuité des opérations, malgré les failles de sécurité."
+    }
+   }
+  },
+  {
+   "titre": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "lien": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-28T09:04:53+00:00",
+   "resume": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Panne Mondiale de la Plateforme d'Apprentissage Blackboard Due à une Breach",
+     "bref": "Une violation de données a provoqué une panne majeure de la plateforme d'apprentissage Blackboard, affectant des utilisateurs à l'échelle mondiale. La difficulté croissante d'identification des vulnérabilités critiques est également soulignée.",
+     "points": [
+      "La panne a affecté les utilisateurs de la plateforme d'apprentissage Blackboard, sans spécifier le nombre exact.",
+      "La découverte de vulnérabilités est devenue plus accessible financièrement, mais l'identification des vulnérabilités prioritaires reste coûteuse.",
+      "La confiance des équipes de sécurité peut être faussée par des données incomplètes et des priorités mal définies."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces et de s'assurer que les mesures de sécurité sont complètes et régulièrement testées pour minimiser les risques de perturbations."
+    }
+   }
+  },
+  {
+   "titre": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "lien": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-28T07:50:08+00:00",
+   "resume": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Jugement Néerlandais : Vente des Lunettes Meta Interdite en raison de Préoccupations de Confidentialité",
+     "bref": "Une cour néerlandaise a interdit la vente des lunettes Meta (ray-ban Meta) dans le pays. Cette décision a été prise suite à des inquiétudes concernant la protection de la vie privée.",
+     "points": [
+      "Les lunettes Meta sont concernées par des problèmes de confidentialité.",
+      "La décision a été prise par une cour néerlandaise.",
+      "Cette affaire souligne l'importance de la conformité aux réglementations sur la protection des données."
+     ],
+     "enjeu": "Cette décision met en lumière la nécessité pour les entreprises de garantir la conformité de leurs produits et services aux réglementations en matière de protection de la vie privée, notamment en Europe."
+    }
+   }
+  },
+  {
+   "titre": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "lien": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-28T07:27:09+00:00",
+   "resume": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation de Vulnérabilités Zero-Jour dans PaperCut NG/MF par des Attaques Assistées par l'IA",
+     "bref": "Des vulnérabilités zero-jour dans les produits PaperCut NG/MF ont été exploitées. Ces attaques sont facilitées par l'utilisation de l'intelligence artificielle. La situation nécessite une vigilance accrue.",
+     "points": [
+      "Les vulnérabilités concernent les produits PaperCut NG/MF, utilisés pour la gestion d'impression.",
+      "L'exploitation de ces vulnérabilités est assistée par l'intelligence artificielle, augmentant potentiellement l'efficacité des attaques.",
+      "Il n'existe actuellement pas de correctif spécifique pour ces vulnérabilités. La priorité est d'identifier et de corriger les systèmes affectés."
+     ],
+     "enjeu": "La reconnaissance de ces vulnérabilités et l'exploitation par l'IA soulignent la nécessité d'une vigilance constante et d'une évaluation rigoureuse des risques, notamment en matière de sécurité des systèmes d'impression."
+    }
+   }
+  },
+  {
+   "titre": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "lien": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T05:46:55+00:00",
+   "resume": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Cacti Permet la Création d'Accounts Administrateurs",
+     "bref": "Une faille critique dans Cacti permet à un attaquant sans identifiants de créer un compte administrateur permanent. Cette faille exploite un problème dans la gestion des requêtes par Nginx et PHP-FPM.",
+     "points": [
+      "La vulnérabilité affecte les versions 1.2.0 à 1.2.31 de Cacti.",
+      "Elle se manifeste lorsque Nginx transmet des requêtes à PHP-FPM sans vérifier l'existence du fichier demandé.",
+      "Des configurations spécifiques de Nginx, PHP-FPM et l'EPEL package ont permis de bloquer l'attaque."
+     ],
+     "enjeu": "Il est crucial de mettre à jour Cacti vers les versions corrigées ou de mettre en œuvre des mesures de sécurité pour empêcher l'exploitation de cette vulnérabilité, notamment en vérifiant l'existence des fichiers demandés par Nginx."
+    }
+   }
+  },
+  {
+   "titre": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "lien": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-28T05:41:08+00:00",
+   "resume": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Deuxième Incident de Sécurité pour Rogers : Nouvelle Violation de Données en 2026",
+     "bref": "Rogers Communications a subi une deuxième violation de données en 2026. L'article souligne l'augmentation du coût de la découverte de vulnérabilités et la nécessité pour les entreprises de comprendre les conséquences des échecs des défenses.",
+     "points": [
+      "Rogers est touchée par une nouvelle violation de données, soulignant la persistance des menaces cybernétiques.",
+      "La découverte de vulnérabilités devient plus coûteuse, nécessitant une évaluation plus approfondie des risques.",
+      "Les entreprises doivent anticiper les conséquences des failles de sécurité et assurer la continuité des opérations critiques."
+     ],
+     "enjeu": "La vigilance accrue est essentielle. Les organisations doivent prioriser la sécurité et s'assurer que les contrôles sont testés et que la télémétrie est complète pour éviter des fausses confidences."
+    }
+   }
+  },
+  {
+   "titre": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "lien": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T04:34:56+00:00",
+   "resume": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Compromission d'un Environnement de Développement Mistral AI : Accès Non Autorisé aux Sandboxes Vibe",
+     "bref": "Un intrus a accédé à un nombre limité de sandboxes Vibe de Mistral AI en novembre. Les sandboxes, utilisées pour le développement de l'assistant Vibe, contenaient potentiellement du code source client et des données de session. L'incident a été contenu rapidement par l'entreprise.",
+     "points": [
+      "Les sandboxes créées entre le 3 et le 4 novembre étaient affectées. Les sessions actives après le 4 novembre ne sont pas concernées.",
+      "Les sandboxes contenaient potentiellement du code source provenant de GitHub, des fichiers téléchargés et l'historique des sessions.",
+      "Mistral AI a revu les accès, supprimé les identifiants compromis et fermé les sandboxes affectées. Une enquête indépendante a été menée avec les autorités."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la sécurité des environnements de développement et de la protection des données sensibles, notamment via des mesures de vigilance accrue et la mise en œuvre de correctifs de sécurité."
+    }
+   }
+  },
+  {
+   "titre": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "lien": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T04:16:20+00:00",
+   "resume": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend,…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité Critique dans Apache ActiveMQ : Accès Remote Commandé via WebSockets",
+     "bref": "Une faille critique dans Apache ActiveMQ permet à un attaquant d'exécuter du code sur un broker avec WebSocket activé, sans authentification. Les versions 5.19.13 et 6.4.1 corrigent cette vulnérabilité.",
+     "points": [
+      "La vulnérabilité CVE-2026-149118 affecte les versions 5.14.0 à 5.19.12 et 6.0.0 à 6.4.0. Elle nécessite l'activation et l'accessibilité des connecteurs WebSocket.",
+      "Un attaquant peut charger une configuration contrôlée et exécuter du code avec les privilèges du processus broker, contournant les mécanismes d'authentification et de contrôle d'accès.",
+      "Les correctifs 5.19.13 et 6.4.1 sont disponibles. La configuration du broker, et non seulement la version, est déterminante pour la sécurité."
+     ],
+     "enjeu": "Il est impératif de mettre à jour immédiatement les brokers ActiveMQ vers les versions 5.19.13 ou 6.4.1 et de vérifier l'état des connecteurs WebSocket pour minimiser le risque d'exploitation."
+    }
+   }
+  },
+  {
+   "titre": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "lien": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T03:49:24+00:00",
+   "resume": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "HaloPSA : Plateforme Hébergée Hors Service Suite à une Vulnérabilité d'Accès Sans Authentification",
+     "bref": "Une vulnérabilité d'accès sans authentification a été découverte et rendue publique, permettant aux attaquants d'exécuter du code sur les serveurs HaloPSA. La société HaloPSA a pris la décision de mettre hors service l'intégralité de sa plateforme hébergée pour sécuriser les données.",
+     "points": [
+      "Les MSP et équipes IT utilisant HaloPSA sont concernés, notamment en raison du stockage de données d'accès aux systèmes clients sur les serveurs de la plateforme.",
+      "L'exploit, nommé Halo2Shell, permet la création d'une application API avec des privilèges administrateur via une requête SQL non sécurisée.",
+      "La société HaloPSA a mis en œuvre un correctif et conseillé aux utilisateurs de bloquer les points d'accès affectés ou de désactiver les serveurs pour limiter l'impact."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue et d'appliquer les correctifs mis à disposition par le fournisseur pour prévenir les accès non autorisés et protéger les données sensibles des clients."
+    }
+   }
+  },
+  {
+   "titre": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "lien": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-28T03:04:29+00:00",
+   "resume": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité dans Vim : Exécution de Commandes via Fichiers de Texte",
+     "bref": "Une faille de sécurité dans Vim permet d'exécuter des commandes système en ouvrant un fichier de texte spécialement conçu. Cette vulnérabilité affecte les versions antérieures à 9.2.1608.",
+     "points": [
+      "La faille touche les utilisateurs de Vim exécutant l'éditeur dans un terminal sur un système Unix-like.",
+      "L'attaquant utilise un fichier de texte malveillant pour modifier l'interprétation des données reçues du terminal, permettant l'exécution de commandes.",
+      "Le correctif CVE-2026-160591, présent dans la version 9.2.1608, bloque cette vulnérabilité en rejetant les tentatives de modification des paramètres via modelines."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement le correctif 9.2.1608 ou de renforcer la vigilance face à l'utilisation de fichiers de texte non fiables, notamment dans les environnements de développement."
     }
    }
   },
@@ -1058,31 +1317,6 @@
    }
   },
   {
-   "titre": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "lien": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-24T06:29:15+00:00",
-   "resume": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Corrections de Bugs dans Projets Open Source grâce à un Scanner IA d'Anthropic",
-     "bref": "Anthropic utilise un scanner IA pour identifier plus de 21 000 problèmes de sécurité dans des projets open source. Des correctifs ont été publiés pour résoudre ces failles.",
-     "points": [
-      "Des projets open source sont concernés par l'identification de plus de 21 000 problèmes de sécurité.",
-      "Un scanner IA développé par Anthropic a permis de détecter ces failles.",
-      "Des correctifs ont été publiés pour traiter ces problèmes, soulignant l'importance de la vigilance."
-     ],
-     "enjeu": "La découverte rapide de ces vulnérabilités, grâce à l'IA, souligne la nécessité de maintenir à jour les logiciels et de renforcer la sécurité des projets open source."
-    }
-   }
-  },
-  {
    "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
    "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
    "source": "The Hacker News",
@@ -1469,31 +1703,6 @@
    }
   },
   {
-   "titre": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "lien": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-23T13:49:52+00:00",
-   "resume": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Campagne d'Attaque Ciblant les Secteurs Aéronautique et Défense – Utilisation de l'IA",
-     "bref": "Une campagne d'attaque ciblant des entreprises du secteur aéronautique et de la défense a été détectée aux États-Unis et en Europe. L'attaque utilise l'intelligence artificielle pour identifier les cibles.",
-     "points": [
-      "Les cibles sont des entreprises du secteur aéronautique et de la défense, aux États-Unis et en Europe.",
-      "L'attaque utilise l'intelligence artificielle pour faciliter la découverte de vulnérabilités.",
-      "La priorité est de prévenir les cyberattaques et de préparer les organisations aux disruptions, notamment les rançongiciels."
-     ],
-     "enjeu": "La découverte rapide des vulnérabilités et la mise en place de mesures de sécurité robustes sont essentielles pour protéger les systèmes critiques et assurer la continuité des activités."
-    }
-   }
-  },
-  {
    "titre": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
    "lien": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
    "source": "The Hacker News",
@@ -1563,29 +1772,6 @@
    }
   },
   {
-   "titre": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "lien": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-23T11:49:58+00:00",
-   "resume": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Compromission d'un Fournisseur : Jusqu'à 27,57 Millions de Dossiers Sompo Menacés",
-     "bref": "Un incident de sécurité a compromis un fournisseur, mettant potentiellement à risque jusqu'à 27,57 millions de dossiers appartenant à Sompo. L'événement souligne l'importance de la vigilance face aux menaces et aux failles de sécurité.",
-     "points": [
-      "La compromission concerne des données appartenant à Sompo, une entreprise susceptible d'être affectée.",
-      "Le coût de la découverte de vulnérabilités augmente, rendant l'identification des failles critiques plus coûteuse.",
-      "Des lacunes en matière de télémétrie, de contrôles non testés et de priorités axées sur l'actualité peuvent induire en erreur les équipes de sécurité."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de mettre en place des mesures de sécurité robustes pour prévenir les attaques et protéger les données sensibles, en particulier face à l'augmentation du coût de la détection des vulnérabilités."
-    }
-   }
-  },
-  {
    "titre": "Why Helpdesk Verification Has to Work Both Ways",
    "lien": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
    "source": "The Hacker News",
@@ -1651,52 +1837,6 @@
       "Des mesures de confinement ont été prises : restriction des identifiants AWS, rotation des secrets et mise hors ligne du contrôle planétaire, mais aucune fuite de données n'a été confirmée."
      ],
      "enjeu": "Cette situation souligne l'importance de la gestion rigoureuse des identifiants, de la sécurité des outils internes et de la réactivité face aux incidents de sécurité, notamment en collaboration avec des experts en réponse aux incidents (comme NebuSec)."
-    }
-   }
-  },
-  {
-   "titre": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "lien": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-23T09:22:29+00:00",
-   "resume": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "CISA Alerte sur l'Urgence de Correctifs pour une Vulnérabilité ServiceNow",
-     "bref": "L'ANSSI (via CISA) appelle à l'application immédiate de correctifs pour une faille critique dans ServiceNow. Cette vulnérabilité est exploitée comme une attaque de jour zéro.",
-     "points": [
-      "La faille affecte ServiceNow, un produit utilisé par de nombreuses organisations. L'exploitation se fait via une attaque de jour zéro, ce qui signifie qu'il n'existe pas de correctif public.",
-      "CISA recommande de mettre en œuvre les correctifs disponibles immédiatement pour réduire le risque d'exploitation.",
-      "La découverte de vulnérabilités est devenue plus accessible, mais l'identification des failles critiques reste coûteuse."
-     ],
-     "enjeu": "Il est crucial d'appliquer rapidement les correctifs proposés par CISA pour limiter l'impact potentiel d'une exploitation de cette vulnérabilité critique."
-    }
-   }
-  },
-  {
-   "titre": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "lien": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-23T09:15:10+00:00",
-   "resume": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Voya Financial : Impact sur des milliers d'utilisateurs",
-     "bref": "Voya Financial a révélé avoir subi une violation de données. Cette attaque a affecté un grand nombre d'utilisateurs. Des mesures de sécurité sont nécessaires pour prévenir de telles situations.",
-     "points": [
-      "La violation de données a touché un nombre important d'utilisateurs de Voya Financial.",
-      "La difficulté de priorisation des vulnérabilités est mise en avant, avec un coût croissant pour la découverte des failles.",
-      "La nécessité d'une vigilance accrue et de contrôles de sécurité robustes est soulignée pour minimiser les risques."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information et de mettre en place des stratégies de prévention des cyberattaques pour protéger les données sensibles."
     }
    }
   },
@@ -2542,31 +2682,6 @@
    }
   },
   {
-   "titre": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "lien": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T15:10:41+00:00",
-   "resume": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Alertes Sécurité : Vulnérabilités Critiques et Menaces Émergentes",
-     "bref": "Plusieurs vulnérabilités critiques ont été découvertes, allant d'une faille persistante depuis 24 ans à des attaques sophistiquées ciblant Microsoft 365. La rapidité d'exploitation des failles est un facteur majeur de risque.",
-     "points": [
-      "Des vulnérabilités anciennes, comme une faille dans une base de données, sont exploitées. Cela souligne l'importance de l'audit et de la maintenance régulière des systèmes.",
-      "Des attaques de spoofing de marques, comme celles ciblant Microsoft 365, permettent de contourner les contrôles d'authentification. La vigilance est essentielle face aux emails suspects.",
-      "Le délai entre la publication d'un correctif et son application est réduit, augmentant le risque d'exploitation. Une action rapide est nécessaire."
-     ],
-     "enjeu": "La vigilance accrue et l'application rapide des correctifs sont indispensables pour limiter l'impact des attaques. La réactivité est un facteur clé de la sécurité informatique."
-    }
-   }
-  },
-  {
    "titre": "America's Cybersecurity Wake-Up Call",
    "lien": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
    "source": "Dark Reading",
@@ -2615,56 +2730,6 @@
    }
   },
   {
-   "titre": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T12:29:54+00:00",
-   "resume": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Manipulation des Classements skills.sh : Propagation d'un Windows Infostealer via des Compétences Artificielles",
-     "bref": "Un groupe d'attaquants a injecté près de 5 000 compétences artificielles frauduleuses sur skills.sh, un répertoire de compétences géré par Vercel. Ces compétences installent un logiciel espion sur les machines Windows.",
-     "points": [
-      "L'attaque cible les utilisateurs de Windows en installant un logiciel espion via des compétences artificielles.",
-      "Le site skills.sh a subi une manipulation de ses classements, augmentant artificiellement le nombre d'installations des compétences malveillantes.",
-      "Aucune victime n'a été identifiée à ce jour, mais l'opération est en cours et nécessite une vigilance accrue."
-     ],
-     "enjeu": "Il est crucial de vérifier l'origine et la validité des compétences installées, notamment via des sources de classement, afin de prévenir l'installation de logiciels malveillants et de protéger les systèmes informatiques."
-    }
-   }
-  },
-  {
-   "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "lien": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T12:21:36+00:00",
-   "resume": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Ciblant les Builds de Projet Gemini CLI via Pull Requests Non Fusionnées",
-     "bref": "Des attaquants ont injecté du code malveillant dans les builds de projets open source, dont Gemini CLI, en exploitant des pull requests non fusionnées. L'objectif était de voler des clés API sensibles.",
-     "points": [
-      "Les projets touchés incluent Gemini CLI, Genesis, tRPC, et des composants open source utilisés par divers éditeurs.",
-      "L'attaque consistait à exécuter du code malveillant via des commandes modifiées dans les builds automatisés, sans fusionner les pull requests.",
-      "Une clé API du Gemini CLI a été extraite, bien qu'aucune fuite de données confirmée n'ait été signalée. Les mainteneurs sont appelés à vérifier l'utilisation de la clé."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la gestion rigoureuse des pull requests et de la surveillance des builds automatisés pour prévenir les intrusions et protéger les clés API sensibles."
-    }
-   }
-  },
-  {
    "titre": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
    "lien": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
    "source": "Dark Reading",
@@ -2686,54 +2751,6 @@
       "Une gestion des identités inadéquate et une visibilité insuffisante laissent des portes ouvertes."
      ],
      "enjeu": "Il est crucial de réévaluer les stratégies de sécurité des SOT et d'adopter une approche plus proactive et intégrée."
-    }
-   }
-  },
-  {
-   "titre": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "lien": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T11:30:25+00:00",
-   "resume": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Escama d'Investissement : Propagation de Malware Android et iOS via la Plateforme AuroraEx",
-     "bref": "Une plateforme d'investissement frauduleuse, AuroraEx, distribue des logiciels malveillants Android (GhostBroker) et iOS (DarkSwordBroker) pour accéder aux données des portefeuilles cryptographiques. L'opération est liée à une escroquerie de type « pig butchering ».",
-     "points": [
-      "Les victimes sont induites en erreur en leur promettant des opportunités d'investissement en cryptomonnaies, forex, etc., via la plateforme AuroraEx.",
-      "GhostBroker obtient des privilèges root sur les appareils Android en exploitant des failles du noyau, permettant l'activation de fonctionnalités sensibles sans intervention de l'utilisateur.",
-      "DarkSwordBroker se présente comme une application VPN (AuraTunnel) et cible les données des clés de chiffrement de plus de 150 applications de portefeuilles cryptographiques."
-     ],
-     "enjeu": "La vigilance est de mise face à ce type d'escroqueries et à l'exploitation des vulnérabilités des appareils mobiles. Des mesures de sécurité renforcées et une sensibilisation accrue des utilisateurs sont nécessaires pour prévenir les attaques."
-    }
-   }
-  },
-  {
-   "titre": "Your Post-Quantum Migration Needs Five Deadlines",
-   "lien": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-21T11:30:00+00:00",
-   "resume": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Délais pour la Migration Post-Quantique : Nécessité d'Agir Rapidement",
-     "bref": "NIST a fixé une date limite de migration vers la cryptographie post-quantique à Mars 15, 2027, suite à des avancées récentes en matière de cryptographie assistée par l'IA. Cette date est plus précoce que les estimations initiales.",
-     "points": [
-      "Les systèmes à forte valeur et à fort impact des agences fédérales sont concernés par des exigences plus strictes.",
-      "La migration post-quantique est une question d'identité et de gestion des clés, distincte de la simple dégradation des données chiffrées.",
-      "Des organismes comme la CISA, l'NSA et le National Cyber Director recommandent une mise à niveau rapide de l'infrastructure numérique."
-     ],
-     "enjeu": "Il est crucial d'adopter une stratégie de migration proactive pour garantir la sécurité des systèmes et des données face aux menaces cryptographiques futures."
     }
    }
   },
@@ -5345,29 +5362,6 @@
       "Les conséquences potentielles incluent l'accès à des courriels confidentiels, la collecte d'informations sensibles et le lancement de campagnes de phishing."
      ],
      "enjeu": "Une vigilance accrue est nécessaire, notamment concernant les systèmes Microsoft Exchange hébergés sur site. L'ANSSI recommande de mettre en œuvre les correctifs dès leur disponibilité."
-    }
-   }
-  },
-  {
-   "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-07T08:15:00+00:00",
-   "resume": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de certification utilisant des clés ECDSA…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Google et Mozilla Abandonnent P-256 Suite à l'Avertissement de la NSA",
-     "bref": "Google et Mozilla accélèrent leur démarche pour abandonner la courbe elliptique P-256, largement utilisée en cryptographie web. Cette décision est motivée par des alertes de la NSA concernant des faiblesses potentielles dans certains systèmes cryptographiques.",
-     "points": [
-      "Les sites web utilisant des certificats basés sur P-256 afficheront une page d'avertissement de sécurité. Cela concerne les connexions HTTPS.",
-      "Google a fixé une échéance au 15 mars 2027 pour la suppression de ces clés, tandis que Mozilla évalue des mesures transitoires.",
-      "L'adoption massive de P-256 rend la migration complexe, avec plus de la moitié des certificats numériques émis en novembre 2026 utilisant cette courbe."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des infrastructures PKI en migrant vers des courbes cryptographiques plus robustes, compte tenu des vulnérabilités potentielles identifiées."
     }
    }
   },
