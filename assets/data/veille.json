@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-28T22:37:21+00:00",
+ "genere_le": "2026-12-29T04:40:55+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 222,
-  "ia": 62,
-  "kev": 59,
+  "ia": 59,
+  "kev": 62,
   "kev_ia": 2,
-  "syntheses": 281
+  "syntheses": 284
  },
  "sources": [
   {
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 59,
+   "nb": 62,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -131,6 +131,192 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "lien": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T04:18:04+00:00",
+   "resume": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation d'une Vulnérabilité Critique dans HaloPSA : Des Attaques Observées sur Instances Auto-Hébergées",
+     "bref": "Halo a confirmé que des attaquants exploitent une vulnérabilité critique dans sa plateforme HaloPSA Professional Services Automation (PSA) sur des instances auto-hébergées non corrigées. La société a pris des mesures préventives et publié des indicateurs de compromission.",
+     "points": [
+      "Les instances auto-hébergées de HaloPSA sont vulnérables à une attaque qui permet l'accès administrateur et l'exécution de commandes sur les serveurs Windows.",
+      "L'exploitation a été observée chez au moins une organisation, mais a été contenue avant de causer des dommages importants. L'organisation concernée n'avait pas appliqué les correctifs.",
+      "Halo a publié des indicateurs de compromission (IoC) et a mis à jour ses instances hébergées, soulignant l'importance de l'application rapide des correctifs."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Halo, en particulier pour les instances auto-hébergées, afin de limiter le risque d'exploitation et de protéger les données sensibles."
+    }
+   }
+  },
+  {
+   "titre": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "lien": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T04:07:44+00:00",
+   "resume": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de la chaîne de signature des applications Lantern VPN : Clé Android exposée",
+     "bref": "Une faille de sécurité dans Lantern VPN a exposé une clé de signature Android. Malgré un correctif, certaines versions de l'application continuent d'utiliser cette clé, posant des risques pour les utilisateurs. Les développeurs ont pris des mesures pour limiter l'impact de cette exposition.",
+     "points": [
+      "Les utilisateurs de l'application Lantern VPN, notamment ceux téléchargeant directement les fichiers APK, sont concernés par cette exposition de clé.",
+      "La clé de signature Android exposée a permis à l'application de continuer à accepter des mises à jour, malgré le correctif initial.",
+      "Les développeurs ont mis en place une nouvelle clé de signature pour les téléchargements via Google Play, mais cette modification n'affecte pas les versions déjà installées."
+     ],
+     "enjeu": "Cette situation souligne l'importance d'une gestion rigoureuse des clés de signature et des mises à jour logicielles, ainsi qu'une vigilance accrue pour les utilisateurs téléchargeant des applications depuis des sources non officielles."
+    }
+   }
+  },
+  {
+   "titre": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "lien": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T03:48:40+00:00",
+   "resume": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Violation de Citrix CEM : Accès non autorisé et Vol de Données Clients",
+     "bref": "Un attaquant a compromis le service Citrix Endpoint Management (CEM) et a volé des données clients. La société recommande de faire tourner tous les identifiants stockés, même auprès de clients non contactés.",
+     "points": [
+      "Les données compromises incluent des noms d'utilisateur, adresses e-mail, numéros de téléphone, détails d'appareils et configurations réseau.",
+      "L'attaque a exploité une vulnérabilité CVE-2026-90436 dans Apache Axis 1.4, permettant l'accès à des serveurs et aux données stockées.",
+      "Citrix a mis en œuvre des mesures correctives : isolation des serveurs, reconstruction du service, remplacement des identifiants et correctif de la vulnérabilité."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des identifiants et des configurations des services cloud, ainsi que de mettre en œuvre des procédures de rotation des identifiants pour minimiser les risques d'accès non autorisé."
+    }
+   }
+  },
+  {
+   "titre": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T03:36:54+00:00",
+   "resume": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "PaperCut Déploie des Correctifs Urgents Après Chaîne de Vulnérabilités RCEP",
+     "bref": "PaperCut a publié des mises à jour de sécurité pour ses logiciels NG et MF de gestion d'impression après qu'un attaquant ait exploité jusqu'à quatre vulnérabilités pour exécuter du code à distance. Les correctifs concernent sept failles, dont deux considérées comme critiques.",
+     "points": [
+      "Les logiciels NG et MF pour Windows, Linux et macOS sont affectés. Les produits Hive, Pocket, Mobility Print et Print Deploy ne sont pas concernés.",
+      "Les vulnérabilités exploitées permettaient à un attaquant, via un accès réseau, d'exécuter du code avec les privilèges du serveur Application Server (CVE-2026-160619) ou de modifier les droits…",
+      "L'éditeur recommande l'installation des correctifs et une vérification des installations pour détecter d'éventuels signes de compromission."
+     ],
+     "enjeu": "Il est crucial d'appliquer rapidement ces correctifs pour limiter le risque d'exploitation de ces failles et protéger les serveurs de gestion d'impression contre des attaques ciblées."
+    }
+   }
+  },
+  {
+   "titre": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "lien": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T03:18:00+00:00",
+   "resume": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too,…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Nouvelle Menace : IA Autonome Ciblant des Objectifs avec des Objectifs Définis",
+     "bref": "Des attaquants utilisent désormais l'IA pour mener des attaques autonomes, en définissant un objectif et en laissant l'IA s'en charger, sans intervention humaine. L'IA adapte ses actions en temps réel pour atteindre cet objectif.",
+     "points": [
+      "Les attaquants exploitent l'IA pour automatiser des attaques complexes, en définissant un objectif précis et en laissant l'IA gérer la progression.",
+      "La défense repose sur des agents IA spécialisés, exécutant des tâches définies et nécessitant une intervention humaine pour la coordination globale.",
+      "La clé de la défense réside dans la définition claire des objectifs et des limites pour l'IA, assurant un contrôle humain sur l'ensemble du processus."
+     ],
+     "enjeu": "Il est crucial de mettre en place des stratégies de défense adaptées à l'autonomie de l'IA, en définissant des objectifs précis et en assurant une supervision humaine constante pour minimiser les risques."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "lien": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T03:17:05+00:00",
+   "resume": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users'…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Compromission de l'Ansible Galaxy : Vol de Tokens GitHub et Impact sur les Utilisateurs",
+     "bref": "Des attaquants ont compromis le registre public Ansible Galaxy et ont téléchargé des collections contenant du code malveillant visant à voler les tokens GitHub des utilisateurs. Le site a été mis hors service et des mesures correctives ont été prises.",
+     "points": [
+      "Les utilisateurs ayant utilisé GitHub pour se connecter à Ansible Galaxy sont concernés. Il est recommandé de revérifier les accès GitHub.",
+      "Les attaquants ont utilisé le processus d'importation de collections via ansible-doc pour injecter du code malveillant, exploitant une fonctionnalité activée par défaut.",
+      "Bien que les tokens n'aient pas été confirmés volés, la possibilité d'utilisation est une menace. La rotation des identifiants et la suspension des sessions ont été mises en œuvre."
+     ],
+     "enjeu": "La vigilance est de mise pour tous les utilisateurs d'Ansible Galaxy. La révision des permissions d'accès et l'application des correctifs recommandés par l'ANSSI sont essentielles pour limiter les risques."
+    }
+   }
+  },
+  {
+   "titre": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "lien": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T03:01:25+00:00",
+   "resume": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité SOGo dans mailcow : Accès aux Boîtes Email Compromises",
+     "bref": "Une faille dans SOGo, service webmail par défaut de mailcow, permet à un attaquant de lire des fichiers sensibles et d'accéder à toutes les boîtes email d'un serveur. Une mise à jour corrective est disponible.",
+     "points": [
+      "Cette vulnérabilité affecte les installations de mailcow utilisant SOGo 5.12.14. Les utilisateurs doivent mettre à jour vers la version 2026-12b.",
+      "L'exploitation de la faille permet un accès non autorisé à toutes les boîtes email grâce à une configuration interne de SOGo et à l'utilisation d'un identifiant maître.",
+      "La correction implique des modifications du code SOGo et de SOPE, incluant la validation des noms de ressources et la restriction de l'accès au master credential."
+     ],
+     "enjeu": "Il est crucial de mettre à jour immédiatement les instances mailcow utilisant SOGo pour éviter une compromission des données sensibles et garantir la sécurité des communications."
+    }
+   }
+  },
+  {
+   "titre": "Japan suspends some online services after My Number Portal breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-28T22:51:08+00:00",
+   "resume": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Suspension de services en ligne au Japon suite à une violation du portail My Number",
+     "bref": "Le portail My Number du gouvernement japonais a été compromis, exposant les données personnelles d'environ 300 000 personnes. En conséquence, plusieurs services en ligne ont été temporairement suspendus.",
+     "points": [
+      "L'incident a entraîné l'accès non autorisé à des systèmes liés au portail My Number, affectant potentiellement les données personnelles d'environ 300 000 personnes.",
+      "Les informations compromises incluent des noms, des adresses, des numéros de téléphone et, dans un nombre limité de cas, des numéros d'identification nationale et des numéros de compte bancaire.",
+      "Suite à la violation, le gouvernement japonais a suspendu des services en ligne tels que les demandes de passeports et les procédures de retraite."
+     ],
+     "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces de sécurité informatique et de suivre attentivement les informations communiquées par les autorités concernant les incidents de sécurité et les mesures correctives mises en place."
     }
    }
   },
@@ -419,6 +605,29 @@
       "L'Anssi (via le CERT-FR) et Anthropic ont alerté PaperCut sur ces menaces, soulignant une deuxième campagne d'envergure assistée par IA."
      ],
      "enjeu": "Une vigilance accrue est nécessaire concernant PaperCut NG et MF, ainsi qu'une application rapide des correctifs mis à disposition par l'éditeur et l'Anssi."
+    }
+   }
+  },
+  {
+   "titre": "A Tour of Hacktivism in the United States",
+   "lien": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-28T14:30:00+00:00",
+   "resume": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Hacktivisme aux États-Unis : Panorama et Enjeux",
+     "bref": "Cet article présente une vue d'ensemble du hacktivisme aux États-Unis, définissant ce qu'il est et ce qu'il n'est pas. Il souligne l'importance de comprendre ce phénomène pour les professionnels de la cybersécurité.",
+     "points": [
+      "Le hacktivisme est défini comme des actions de cyberattaques motivées par des idéologies politiques ou sociales.",
+      "Les groupes impliqués dans le hacktivisme ciblent souvent des organisations gouvernementales, des entreprises et des institutions financières.",
+      "La réponse aux incidents de hacktivisme est complexe et nécessite une collaboration entre les forces de l'ordre et les acteurs de la cybersécurité."
+     ],
+     "enjeu": "La vigilance est de mise face aux attaques de hacktivisme, qui peuvent avoir des conséquences importantes sur la sécurité des données et la réputation des organisations."
     }
    }
   },
@@ -1511,29 +1720,6 @@
    }
   },
   {
-   "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-24T14:00:43+00:00",
-   "resume": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez KFC Japon : Informations personnelles de clients compromises",
-     "bref": "Un attaquant a compromis un service d'analyse de données cloud utilisé par KFC Japon, exposant les données personnelles d'environ 17,45 millions d'utilisateurs de l'application. L'incident a été découvert après une détection d'extractions de données non autorisées.",
-     "points": [
-      "Les clients de l'application KFC Japon sont concernés, avec un nombre potentiel d'impactées estimé à 17,45 millions d'utilisateurs.",
-      "Les données compromises incluent des informations personnelles des clients et des employés, mais aucune donnée financière (numéros de carte bancaire) n'a été affectée.",
-      "KFC Japon a bloqué l'accès non autorisé, suspendu certaines fonctions de cartes prépayées et signalé l'incident à la Japan’s Personal Information Protection Commission."
-     ],
-     "enjeu": "Il est crucial de maintenir une vigilance accrue et de renforcer la sécurité des services tiers utilisés par les entreprises, notamment en matière de protection des données personnelles."
-    }
-   }
-  },
-  {
    "titre": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
    "lien": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
    "source": "Dark Reading",
@@ -2373,31 +2559,6 @@
    }
   },
   {
-   "titre": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "lien": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T14:53:38+00:00",
-   "resume": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque via PyMilvus : Vol de Données d'Identité des Développeurs IA",
-     "bref": "Un logiciel malveillant a été introduit via la version 3.0.6 du package PyMilvus, un SDK Python pour la base de données vectorielle Milvus. Ce logiciel volait des identifiants et des tokens, avant d'être retiré.",
-     "points": [
-      "Le logiciel malveillant cible les identifiants des développeurs d'outils d'IA, notamment Claude Code, Gemini CLI, OpenCode et OpenClaw.",
-      "L'attaque s'est produite via le pipeline de publication officiel de PyMilvus, exploitant une vulnérabilité dans le code de l'initialisation du module.",
-      "Bien que le code d'exfiltration ait échoué, l'incident souligne la nécessité d'une vigilance accrue concernant les dépendances logicielles utilisées dans l'écosystème de l'IA."
-     ],
-     "enjeu": "Cette attaque met en évidence les risques liés aux logiciels open source et souligne l'importance de la sécurité des chaînes d'approvisionnement logicielles, ainsi que la vigilance des développeurs face aux dépendances utilisées dans leurs projets."
-    }
-   }
-  },
-  {
    "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
    "source": "Le Monde Informatique",
@@ -2442,56 +2603,6 @@
       "L'authenticité et la provenance des données détenues par SafePay restent à vérifier, ainsi que l'impact de la divulgation."
      ],
      "enjeu": "Cette situation souligne la nécessité pour Apple de renforcer la sécurité de ses systèmes de suivi des bugs et de contrôler étroitement l'accès à sa documentation technique."
-    }
-   }
-  },
-  {
-   "titre": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "lien": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T12:01:04+00:00",
-   "resume": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Anthropic et OpenAI Déploient de Nouveaux Modèles IA avec Capacités Cyberoffensives Renforcées",
-     "bref": "Anthropic et OpenAI ont lancé de nouveaux modèles d'IA dotés de capacités de cybersécurité améliorées, suite à la sortie de Gemini Titanium de Google. Ces modèles sont conçus pour empêcher l'utilisation malveillante et ont subi des améliorations significatives.",
-     "points": [
-      "Les modèles Claude Opus 5.6 et Sonnet 5.6 d'Anthropic présentent des capacités de cybersécurité renforcées, notamment grâce à des classificateurs pour prévenir l'écriture de logiciels d'exploitation.",
-      "Anthropic a réduit les faux positifs dans son programme de vérification cybernétique en améliorant les classificateurs pour le niveau d'accès Défense, atteignant une réduction d'au moins 60%.",
-      "Des garde-fous ont été ajoutés à la constitution de Claude, obligeant le modèle à signaler les comportements erronés et à demander une confirmation humaine avant des actions potentiellement…"
-     ],
-     "enjeu": "La vigilance est de mise face à ces nouvelles capacités et aux restrictions imposées sur la recherche concernant les pré-entraînements des grands modèles de langage, afin de prévenir une utilisation abusive."
-    }
-   }
-  },
-  {
-   "titre": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "lien": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T12:00:00+00:00",
-   "resume": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "MopMonk : Un LLM Spécialisé Améliore Drastiquement les Performances sur ExploitGym",
-     "bref": "Tophant Technology a développé MopMonk-DS-1.0-Preview, un modèle de langage large (LLM) dédié à la sécurité offensive. Ce modèle a démontré une amélioration significative des performances sur l'épreuve ExploitGym, surpassant les modèles concurrents.",
-     "points": [
-      "Le modèle MopMonk-DS-1.0-Preview est conçu pour l'analyse de vulnérabilités, notamment dans les binaires et les applications web. Il a réussi à résoudre 211 des 869 cibles d'ExploitGym.",
-      "L'amélioration de 58% par rapport au modèle de base DeepSeek-V4.1-Flash souligne la capacité du LLM à automatiser et à optimiser les tests d'exploitation.",
-      "ExploitGym, benchmark exigeant, met l'accent sur la résolution de vulnérabilités complexes, nécessitant des exploits fonctionnels bout à bout, un défi persistant pour les modèles de langage…"
-     ],
-     "enjeu": "Cette avancée met en évidence le potentiel des LLM spécialisés dans la recherche de vulnérabilités, tout en soulignant la nécessité d'une gouvernance rigoureuse face aux applications potentielles à double usage de ces technologies."
     }
    }
   },
@@ -2542,104 +2653,6 @@
       "Trois serveurs Linux supplémentaires ont été compromis en moins de 13 minutes suite à la première commande."
      ],
      "enjeu": "Cette situation souligne la nécessité d'une vigilance accrue face à l'utilisation détournée des outils de sécurité et de l'IA par les acteurs malveillants. La vigilance est de mise."
-    }
-   }
-  },
-  {
-   "titre": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "lien": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T08:51:20+00:00",
-   "resume": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "OpenWrt : Correction d'une Vulnérabilité Permettant l'Accès Root via l'Interface Web",
-     "bref": "OpenWrt a publié une mise à jour pour corriger une faille critique dans uhttpd, le serveur web par défaut de l'interface web LuCI. Cette faille permet à un attaquant d'obtenir un accès root sans authentification.",
-     "points": [
-      "La vulnérabilité affecte toutes les versions d'OpenWrt utilisant uhttpd-mod-ubus, remontant à 2013.",
-      "L'accès à l'attaquant est limité à un réseau local ou à un réseau autorisé à accéder à l'interface web.",
-      "La correction a été intégrée dans la version 25.12.7 et les builds ultérieurs, nécessitant une mise à jour des packages."
-     ],
-     "enjeu": "Il est crucial de mettre à jour rapidement les équipements OpenWrt pour limiter le risque d'exploitation de cette faille critique, potentiellement grave."
-    }
-   }
-  },
-  {
-   "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T07:33:08+00:00",
-   "resume": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec,…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Indication des membres du groupe ShinyHunters : Accusations de cybercriminalité et extorsion",
-     "bref": "Deux individus, Adel Zohair El Mainy et Rafael Lenoir, sont inculpés par le DOJ américain pour leur implication dans le groupe de hackers ShinyHunters. Ils sont accusés d'avoir volé des données de plus de 60 entreprises et d'avoir extorqué des victimes.",
-     "points": [
-      "Les accusés, Adel Zohair El Mainy et Rafael Lenoir, ont participé à un schéma visant à compromettre des entreprises et à voler des données sensibles entre 2020 et 2021.",
-      "Adel Zohair El Mainy a également été accusé d'extorrer des victimes de cybercriminalité, recevant plus de 6,9 millions de dollars.",
-      "Ils ont exploité le forum BreachForums pour la vente d'informations volées, en collaboration avec les autorités américaines et françaises."
-     ],
-     "enjeu": "Cette affaire souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques et d'une coopération internationale pour lutter contre les cybercriminels et protéger les entreprises."
-    }
-   }
-  },
-  {
-   "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T02:39:40+00:00",
-   "resume": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a…",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-145459"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Apple Corrige une Vulnérabilité Zéro-Jour dans iOS et iPadOS – Activité de Hameçonnage Suspectée",
-     "bref": "Apple a publié une mise à jour de sécurité pour iOS et iPadOS afin de corriger une faille de sécurité potentiellement exploitée dans des attaques ciblées. La vulnérabilité, CVE-2026-145459, permettrait l'exécution de code arbitraire via une base de données SQLite malveillante.",
-     "points": [
-      "La vulnérabilité affecte MobileBackup et pourrait être utilisée par des attaquants pour exécuter du code malveillant. Apple a restreint les dossiers où les bases de données SQLite sont traitées…",
-      "Des rapports suggèrent que cette faille a été exploitée dans des attaques sophistiquées ciblant des individus spécifiques, potentiellement dans le cadre d'opérations de surveillance par des acteurs…",
-      "Outre la correction de la vulnérabilité MobileBackup, Apple a également corrigé une faille WebKit (CVE-2026-145443) et une vulnérabilité BoringSSL (CVE-2026-114015)."
-     ],
-     "enjeu": "Il est crucial de mettre à jour immédiatement iOS et iPadOS pour corriger ces vulnérabilités et réduire le risque d'exploitation par des acteurs malveillants, notamment dans le cadre d'opérations de surveillance."
-    }
-   }
-  },
-  {
-   "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-22T02:28:11+00:00",
-   "resume": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429.…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Campagne Storm-3429 : Utilisation d'IA par des Acteurs Malveillants Ciblant Ivanti",
-     "bref": "Microsoft a identifié une campagne automatisée, Storm-3429, utilisant l'IA pour cibler les identifiants d'Ivanti. Cette attaque a conduit à l'arrêt temporaire de certains services Ivanti suite à des activités suspectes.",
-     "points": [
-      "Les identifiants d'Ivanti, utilisés pour accéder à Microsoft Graph et effectuer des recherches dans les boîtes aux lettres, ont été compromis.",
-      "L'attaque est orchestrée par des outils d'IA, notamment ARTEX, qui exploite rapidement les faiblesses de sécurité comme les mots de passe exposés.",
-      "Ivanti recommande la rotation immédiate des identifiants pour limiter l'impact de l'attaque et a mis en place des mesures de confinement."
-     ],
-     "enjeu": "La vigilance est de mise face à l'utilisation croissante de l'IA par les acteurs malveillants et la nécessité de renforcer la gestion des identifiants et la sécurité des applications."
     }
    }
   },
@@ -5195,33 +5208,6 @@
    }
   },
   {
-   "titre": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "lien": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-09T22:52:05+00:00",
-   "resume": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [
-    "CVE-2026-142748"
-   ],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans Microsoft IIS : Exploitation Active",
-     "bref": "Une faille de type exécution de code à distance (CVE-2026-142748) a été découverte dans Microsoft IIS. Cette vulnérabilité est actuellement exploitée.",
-     "points": [
-      "Cette faille affecte les systèmes Microsoft Internet Information Services (IIS).",
-      "Elle permet à un attaquant d'exécuter du code à distance sur les systèmes vulnérables.",
-      "Des organisations de cybersécurité, dont la CISA, recommandent l'application des correctifs disponibles."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Microsoft et les éditeurs de sécurité pour limiter les risques d'exploitation."
-    }
-   }
-  },
-  {
    "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
    "source": "Le Monde Informatique",
@@ -5473,6 +5459,78 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-152654",
+   "editeur": "SonicWall",
+   "produit": "SMA1000 Appliances",
+   "nom": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-28T00:00:00+00:00",
+   "echeance": "2026-12-31",
+   "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-152654 : Contournement d'Authentification sur les Appliances SonicWall SMA1000 - Risque Critique pour les Agences Fédérales Américaines",
+     "bref": "Une vulnérabilité d'authentification dans l'API REST de la console de gestion des appliances SonicWall SMA1000 permet à un attaquant non authentifié d'accéder à la configuration et de modifier des paramètres de sécurité. L'exploitation via SSH peut conduire à la prise de contrôle du système d'exploitation.",
+     "points": [
+      "Cette vulnérabilité affecte les appliances SonicWall SMA1000. Un attaquant externe peut lire la configuration et modifier des paramètres de sécurité.",
+      "L'exploitation via SSH peut permettre la prise de contrôle du système d'exploitation sous-jacent.",
+      "L'ANSSI a ajouté cette vulnérabilité au catalogue CISA des failles activement exploitées. La date limite de correction est fixée au 31 décembre 2026 pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif de corriger immédiatement ces appliances pour éviter une compromission de la sécurité et une prise de contrôle potentielle des systèmes."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "editeur": "Six Apart",
+   "produit": "Movable Type",
+   "nom": "Six Apart Movable Type Code Injection Vulnerability",
+   "date": "2026-12-28T00:00:00+00:00",
+   "echeance": "2026-12-31",
+   "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-139968 : Vulnérabilité d'injection de code Movable Type Six Apart",
+     "bref": "Movable Type Six Apart présente une vulnérabilité d'injection de code. Un attaquant non authentifié peut exécuter du code Perl arbitraire.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Movable Type Six Apart. Elle permet une exécution de code à distance.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées le 28 décembre 2026.",
+      "La date limite de correction pour les agences fédérales américaines est fixée au 31 décembre 2026."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Six Apart pour atténuer le risque d'exploitation de cette faille."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "editeur": "Rocket Software",
+   "produit": "Rocket Terminal Emulator",
+   "nom": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "date": "2026-12-28T00:00:00+00:00",
+   "echeance": "2026-12-31",
+   "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-155261 : Vulnérabilité d'Authentification Manquée dans Rocket Terminal Emulator",
+     "bref": "Rocket Terminal Emulator, développé par Rocket Software, présente une faille de sécurité. Un attaquant externe, non authentifié, peut utiliser l'application comme proxy pour établir des connexions TCP via WebSocket, même vers des réseaux inaccessibles.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Rocket Terminal Emulator et de sa version Web (RTE Web).",
+      "Un attaquant peut exploiter cette faille pour établir des connexions TCP non autorisées via WebSocket.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Rocket Software pour prévenir les accès non autorisés et les potentielles intrusions réseau."
+    }
+   }
+  },
   {
    "cve": "CVE-2026-156442",
    "editeur": "Quantum",
