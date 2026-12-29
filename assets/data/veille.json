@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-29T13:38:56+00:00",
+ "genere_le": "2026-12-29T21:17:06+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 223,
-  "ia": 63,
-  "kev": 62,
+  "ia": 70,
+  "kev": 66,
   "kev_ia": 2,
-  "syntheses": 285
+  "syntheses": 289
  },
  "sources": [
   {
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 62,
+   "nb": 66,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -131,6 +131,372 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-29T20:36:45+00:00",
+   "resume": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "PaperCut : Correctifs Urgents pour Sept Vulnérabilités Exploités en Attaques Zéro-Jour",
+     "bref": "PaperCut a publié des correctifs de sécurité d'urgence pour ses logiciels NG et MF de gestion d'impression, corrigeant sept failles de sécurité. Ces failles ont été exploitées dans des attaques contre des serveurs exposés à Internet.",
+     "points": [
+      "Les attaques ont consisté à chaîner jusqu'à quatre failles en plusieurs étapes pour obtenir l'exécution de code à distance sur les systèmes cibles.",
+      "Les versions 24.x et antérieures des produits PaperCut NG et MF sont affectées et doivent être mises à niveau vers une version prise en charge de la branche 25.x ou 26.x.",
+      "PaperCut recommande de bloquer l'accès Internet entrant jusqu'à l'installation des mises à jour, de prioriser les installations orientées Internet et de vérifier les serveurs pour détecter les signes…"
+     ],
+     "enjeu": "Il est crucial de mettre en œuvre ces correctifs immédiatement pour limiter les risques d'exploitation des failles de sécurité et protéger les systèmes PaperCut contre les attaques."
+    }
+   }
+  },
+  {
+   "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-29T19:17:32+00:00",
+   "resume": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-81735"
+   ],
+   "synthese": {
+    "fr": {
+     "titre": "Exploitation d'une Vulnérabilité Critique dans l'Agent IA de ByteDance",
+     "bref": "Un attaquant exploite une faille critique (CVE-2026-81735) dans l'agent IA UI-TARS de ByteDance, lui permettant d'exécuter des commandes sans authentification. La correction n'a pas été déployée pour le package npm.",
+     "points": [
+      "L'exploitation cible les serveurs MCP qui écoutent sur toutes les interfaces réseau en mode HTTP, malgré la documentation qui indique un binding par défaut à localhost.",
+      "Un utilisateur malveillant peut exécuter des commandes arbitraires avec les privilèges de l'utilisateur exécutant le serveur, ainsi que lire et écrire des fichiers dans les répertoires configurés.",
+      "Bien que ByteDance ait corrigé le code sur GitHub, la correction n'a pas été intégrée au package npm, laissant la version 1.2.4 vulnérable."
+     ],
+     "enjeu": "La vigilance est de mise concernant l'utilisation de l'agent UI-TARS et des versions npm associées. Une mise à jour du package est nécessaire pour corriger cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "titre": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "lien": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "langue": "en",
+   "date": "2026-12-29T17:58:28+00:00",
+   "resume": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Google enquête sur le vol de code source de l'IA Gemini",
+     "bref": "Google est en train d'identifier un pirate informatique ayant accédé au code source de son système d'IA Gemini. Cette situation souligne l'importance de la sécurité des sources de code des systèmes d'intelligence artificielle.",
+     "points": [
+      "L'incident concerne le code source d'une IA développée par Google.",
+      "L'enquête vise à déterminer l'origine de l'accès non autorisé au code.",
+      "Cette affaire met en lumière les risques liés à la sécurité des systèmes d'IA et nécessite une vigilance accrue."
+     ],
+     "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'IA et de mettre en place des mesures de protection robustes pour prévenir les accès non autorisés et les potentielles fuites de données."
+    }
+   }
+  },
+  {
+   "titre": "Wyoming declares state of emergency after flood of cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-29T16:32:43+00:00",
+   "resume": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Wyoming Déclare l'État d'Urgence Suite d'Attaques Informatiques Multiples",
+     "bref": "L'État du Wyoming a déclaré l'état d'urgence après une série d'attaques informatiques ciblant ses systèmes gouvernementaux et des infrastructures publiques. Des données personnelles ont été compromises, entraînant des perturbations de services.",
+     "points": [
+      "Les attaques ont touché les systèmes gouvernementaux et des services publics, incluant les sites web de l'office du gouverneur et les portails d'enregistrement des entreprises.",
+      "Des vulnérabilités dans les serveurs et applications ont été exploitées pour voler des informations personnelles des employés et des citoyens.",
+      "Une évaluation complète de l'infrastructure technologique de l'État est ordonnée pour identifier et corriger les failles de sécurité. La vigilance est recommandée face aux tentatives de phishing."
+     ],
+     "enjeu": "La situation souligne l'importance d'une sécurité informatique robuste et d'une vigilance accrue face aux menaces cybernétiques, nécessitant une action rapide pour la protection des données et la restauration des services."
+    }
+   }
+  },
+  {
+   "titre": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T16:11:48+00:00",
+   "resume": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Attaque Cybernelle : Vol de Code du Modèle d'IA Gemini 4 par Google",
+     "bref": "Google a confirmé qu'un attaquant avait exploité une faille liée à un identifiant d'employé pour accéder à un environnement de test et voler des copies du code des modèles Gemini 4 Hydrogen et Carbon. L'incident s'est produit le 24 et 25 décembre 2026.",
+     "points": [
+      "L'attaque visait un environnement de test cloud indépendant hébergeant les modèles Gemini 4.",
+      "L'attaquant a utilisé une vulnérabilité liée à un identifiant d'employé pour obtenir des copies du code des modèles Gemini 4 Hydrogen et Carbon.",
+      "Google a pris des mesures pour bloquer l'accès de l'attaquant et n'a détecté aucune modification des modèles, aucune implication interne ni accès non autorisé aux données des clients ou des…"
+     ],
+     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue et de mesures de sécurité renforcées face aux tentatives de vol de code des modèles d'IA, nécessitant une collaboration au niveau de l'industrie."
+    }
+   }
+  },
+  {
+   "titre": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "lien": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T16:11:45+00:00",
+   "resume": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Anthropic Retire un Module de Fingerprinting Caché dans Claude Desktop",
+     "bref": "Anthropic a retiré un module secret dans l'application Claude Desktop, initialement conçu comme un test de prévention de la fraude. Cette action a été révélée par un développeur chinois, WildVariable01, et s'accompagne de la suppression des données collectées.",
+     "points": [
+      "Le module, identifié comme 'Umber Finch', effectuait des requêtes système et collectait des données sur les utilisateurs des versions Free, Pro, Max et Ultra de Claude.",
+      "L'objectif initial était d'identifier les comptes frauduleux et de renforcer la sécurité des comptes, mais la méthode était considérée comme intrusive.",
+      "Anthropic supprime le code et les données collectées, suite à la divulgation par WildVariable01 et à la recommandation du chercheur en sécurité Patrick Wardle."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la transparence et de la protection de la vie privée des utilisateurs, même lors de tests de sécurité. Une vigilance accrue est nécessaire concernant les fonctionnalités cachées et les pratiques de collecte de données…"
+    }
+   }
+  },
+  {
+   "titre": "Google confirme le vol de code de deux modèles Gemini 4",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-29T16:07:58+00:00",
+   "resume": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des deux modèles d’IA ont également été dérobés.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de Code de Modèles Gemini 4 : Google Confirme l'Incident",
+     "bref": "Un attaquant a compromis un environnement cloud de test de Google et a volé du code des modèles Gemini 4 Hydrogen et Carbon. L'intrusion a été possible grâce à une faille d'authentification d'un salarié.",
+     "points": [
+      "Les modèles Gemini 4 Hydrogen et Carbon ont été affectés. Le code a été extrait d'un environnement cloud de test.",
+      "Une vulnérabilité liée à l'authentification d'un salarié a permis l'intrusion. L'attaquant a copié le code des versions commercialisées.",
+      "Google n'a pas détecté d'altération des modèles, d'implication interne ou d'accès aux données clients. Une enquête est en cours."
+     ],
+     "enjeu": "Cet incident souligne la nécessité d'une sécurité renforcée des environnements de test et de vigilance accrue face aux menaces ciblant les modèles d'IA, notamment via des failles d'authentification."
+    }
+   }
+  },
+  {
+   "titre": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "lien": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2026-12-29T16:07:53+00:00",
+   "resume": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité QEMU : Nécessité de redémarrage complet des serveurs virtuels chez netcup",
+     "bref": "Un défaut de sécurité dans QEMU permet à un utilisateur ayant des droits d'administrateur sur une machine virtuelle d'exécuter du code sur le serveur hôte. Le redémarrage de la machine virtuelle ne suffit pas à corriger le problème.",
+     "points": [
+      "Les clients de netcup doivent éteindre et redémarrer leurs serveurs virtuels pour appliquer le correctif. Ce redémarrage est obligatoire.",
+      "La vulnérabilité CVE-2026-137688 est un défaut de gestion de la mémoire (use-after-free) dans le composant vhost-net de QEMU.",
+      "netcup procédera au redémarrage des serveurs si le délai n'est pas respecté, et peut intervenir plus tôt en cas de signes d'exploitation."
+     ],
+     "enjeu": "Il est crucial de respecter les délais de mise à jour pour éviter une compromission potentielle des systèmes, en particulier pour les serveurs virtuels hébergés."
+    }
+   }
+  },
+  {
+   "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-29T15:00:16+00:00",
+   "resume": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de code source du modèle d'IA Gemini 4 : Google victime d'une intrusion",
+     "bref": "Google a confirmé le vol de code source de deux modèles d'IA Gemini 4 suite à une intrusion dans un environnement de test cloud. L'attaque a été détectée le 24 et 25 décembre.",
+     "points": [
+      "L'attaque a ciblé un environnement de test cloud accessible via une vulnérabilité liée à un identifiant employé.",
+      "Le code des modèles Gemini 4 Hydrogen et Gemini 4 Carbon a été volé. Aucune altération des modèles ni accès aux données des utilisateurs n'a été constatée.",
+      "Google travaille avec les autorités et met en œuvre des mesures de sécurité renforcées, notamment via son Secure AI Framework (SAIF), pour contrer les tentatives de vol de code."
+     ],
+     "enjeu": "Cette intrusion souligne la nécessité d'une vigilance accrue et de mesures de sécurité robustes pour protéger les modèles d'IA, ainsi que la nécessité d'une collaboration entre les entreprises du secteur pour lutter contre les menaces."
+    }
+   }
+  },
+  {
+   "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-29T14:56:49+00:00",
+   "resume": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cyberattaque contre le Cadastre : Vol de Données Financières et Cadastrales",
+     "bref": "Le site cadastre.gouv.fr a subi une cyberattaque le 23 décembre 2026, entraînant le vol de données comptables et cadastrales. L'incident met en lumière les vulnérabilités des services publics numériques.",
+     "points": [
+      "Les données compromises incluent les comptes utilisateurs du service cadastre et des informations cadastrales concernant les parcelles, locaux et leurs propriétaires.",
+      "L'attaque a été détectée par la DGFiP, qui a temporairement suspendu l'accès au portail pour limiter les dégâts.",
+      "Cet incident pourrait faciliter des tentatives de phishing ciblant les propriétaires, nécessitant une vigilance accrue des utilisateurs face aux communications frauduleuses."
+     ],
+     "enjeu": "Il est impératif de renforcer la sécurité des services numériques de l'administration fiscale, compte tenu des incidents récurrents et de la centralisation d'informations sensibles."
+    }
+   }
+  },
+  {
+   "titre": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-29T14:45:00+00:00",
+   "resume": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès GitHub. Les entreprises sont invitées à contrôler l'intégrité des composants téléchargés depuis le 7 décembre, y compris…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Ansible Galaxy : Compromission du Registre via Documentation Python",
+     "bref": "Une attaque a compromis le registre Ansible Galaxy, permettant l'exécution de code à distance sur les serveurs. Red Hat a mis le service hors ligne et met en œuvre des mesures de confinement.",
+     "points": [
+      "L'attaque a exploité une vulnérabilité dans le processus d'importation des collections Ansible Galaxy via l'utilitaire `ansible-doc`.",
+      "Des fichiers Python malveillants, intégrés dans la documentation des modules, ont déclenché une exécution de code à distance (RCE) sur les serveurs.",
+      "Red Hat a mis le registre hors ligne, renouvelé les secrets d'authentification et invalidé les sessions Galaxy, sans communiquer de date de rétablissement."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance face aux vulnérabilités dans les outils d'automatisation et la nécessité d'une analyse rigoureuse de la documentation des composants."
+    }
+   }
+  },
+  {
+   "titre": "Hidden Claude Code data collector used on less than 10% of users",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-29T14:43:10+00:00",
+   "resume": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Collecte de Données par Claude Desktop : Correction et Suppression des Codes",
+     "bref": "Anthropic a révélé l'utilisation d'un module de collecte de données, nommé 'Umber Finch', dans Claude Desktop. Ce module, initialement destiné à prévenir la fraude, a affecté moins de 10% des utilisateurs. La société a pris des mesures correctives et supprime les données collectées.",
+     "points": [
+      "Les utilisateurs des plans Free, Pro, Max et Ultra de Claude Desktop ont été affectés par ce module de collecte de données. L'impact était limité à moins de 10% des utilisateurs.",
+      "Le module 'Umber Finch' collectait des informations sur les caractéristiques des appareils (device-fingerprinting) pour lutter contre l'abus de compte. Il ne permettait pas la lecture de…",
+      "Anthropic a mis à jour Claude Code pour supprimer le code inactif et supprime désormais toutes les données collectées, sauf si cela est légalement requis."
+     ],
+     "enjeu": "La vigilance est de mise pour tous les utilisateurs de Claude Desktop et des applications mobiles. Il est crucial de maintenir les logiciels à jour pour se protéger contre les fonctionnalités non intentionnelles et les risques potentiels liés à la collecte de…"
+    }
+   }
+  },
+  {
+   "titre": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-29T14:30:00+00:00",
+   "resume": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Risques d'Adoption de l'IA : Actions Immédiates Recommandées",
+     "bref": "Le déploiement rapide de l'IA augmente les surfaces d'attaque des entreprises. Des serveurs MCP non sécurisés et des agents sur-privilégiés sont exploités par les attaquants.",
+     "points": [
+      "Les entreprises sont touchées par l'exploitation de vulnérabilités liées à l'utilisation de l'IA.",
+      "Les attaquants profitent de configurations incorrectes des systèmes d'IA, notamment des serveurs MCP et des agents sur-privilégiés.",
+      "Des mesures correctives doivent être mises en œuvre rapidement pour réduire ces risques."
+     ],
+     "enjeu": "La vigilance et l'action immédiate sont nécessaires pour sécuriser l'adoption de l'IA et limiter les risques d'attaques."
+    }
+   }
+  },
+  {
+   "titre": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+   "lien": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "source": "Dark Reading",
+   "source_id": "darkreading",
+   "langue": "en",
+   "date": "2026-12-29T14:00:00+00:00",
+   "resume": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Panique, Préparation et Rien ne Se Passe : Le Paradoxe de la Prévention des Crises",
+     "bref": "L'expérience Y2K a montré que l'action précoce contenait les conséquences d'éventuels problèmes. La transition post-quantique exige la même approche disciplinée.",
+     "points": [
+      "Cette situation concerne toutes les organisations confrontées à des menaces évolutives.",
+      "La préparation proactive est essentielle pour limiter l'impact des nouvelles menaces.",
+      "Il est crucial d'agir avant que les vulnérabilités ne soient exploitées."
+     ],
+     "enjeu": "La vigilance et la planification préventive sont indispensables face aux évolutions des risques cybernétiques."
+    }
+   }
+  },
+  {
+   "titre": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "source": "Le Monde Informatique",
+   "source_id": "lmi",
+   "langue": "fr",
+   "date": "2026-12-29T14:00:00+00:00",
+   "resume": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés. Dans deux entretiens accordés à LMI, Benoît Grunemwald, expert en cybersécurité chez ESET, et Pascal Baratoux, RSSI de…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Accélération des Attaques par IA : Jamespot et l'Importance de la Préparation",
+     "bref": "Jamespot a détecté des activités suspectes, liées potentiellement à l'utilisation de l'IA, après Noël. Les équipes ont réagi rapidement pour isoler les environnements et analyser les logs.",
+     "points": [
+      "Les activités inhabituelles observées par Jamespot concernaient la création de plateformes de démonstration, probablement automatisées grâce à l'IA.",
+      "L'éditeur souligne l'évolution des conditions de son métier face à l'accélération des attaques, notamment l'utilisation de l'IA agentique pour automatiser les processus.",
+      "La situation met en évidence la nécessité d'une organisation proactive et d'une mobilisation rapide des équipes, même en période de vacances."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et de la préparation des RSSI face à l'évolution des menaces cybernétiques, notamment l'utilisation croissante de l'IA par les attaquants."
     }
    }
   },
@@ -304,7 +670,7 @@
    }
   },
   {
-   "titre": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "titre": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
    "lien": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
    "source": "The Hacker News",
    "source_id": "thn",
@@ -1189,52 +1555,6 @@
    }
   },
   {
-   "titre": "Microsoft Teams now lets admins block custom file extensions",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-28T13:28:56+00:00",
-   "resume": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Microsoft Teams : Possibilité de Personnaliser les Extensions de Fichiers Bloquées par l'Administrateur",
-     "bref": "Microsoft Teams permet désormais aux administrateurs de modifier la liste des extensions de fichiers considérées comme des menaces de sécurité, afin de répondre aux besoins spécifiques de leur organisation. Cette fonctionnalité s'inscrit dans le cadre de Weaponizable File Protection.",
-     "points": [
-      "Cette fonctionnalité, accessible via l'administrateur Teams ou PowerShell, permet de bloquer des extensions de fichiers spécifiques identifiées comme dangereuses.",
-      "Les administrateurs peuvent personnaliser la liste des extensions bloquées, et choisir de réinitialiser la configuration à la liste par défaut pour recevoir les mises à jour automatiques.",
-      "Microsoft a également renforcé la protection contre le phishing et la fraude via le masquage des QR codes et la possibilité de signaler les invitations d'invités suspects."
-     ],
-     "enjeu": "Il est crucial de mettre en œuvre ces mesures de sécurité pour réduire les risques d'attaques ciblant les utilisateurs de Microsoft Teams et protéger l'environnement informatique de l'organisation."
-    }
-   }
-  },
-  {
-   "titre": "Academic publishing giant Springer Nature hit by cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-28T12:23:41+00:00",
-   "resume": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Cybernétique chez Springer Nature : Systèmes Hors Service",
-     "bref": "Springer Nature a subi une attaque cybernétique détectée le 24 décembre. La société a mis plusieurs systèmes et plateformes en pause pour enquêter et sécuriser ses données. Aucune donnée client ni enregistrement de recherche n'ont été compromis.",
-     "points": [
-      "La cible est Springer Nature, éditeur de revues scientifiques prestigieuses comme Nature et de bases de données académiques.",
-      "L'attaque a entraîné la mise hors service de plusieurs plateformes, notamment Nature, Springer Nature Link, BioMed Central et SNAPP.",
-      "Malgré l'incident, les données client et les enregistrements de recherche n'ont pas été affectés. La restauration des systèmes est prévue en phase."
-     ],
-     "enjeu": "Cette attaque souligne l'importance de la vigilance et des mesures de sécurité pour les éditeurs scientifiques, garantissant la continuité de la recherche et la protection des données."
-    }
-   }
-  },
-  {
    "titre": "Mistral AI Discloses Security Breach Affecting Vibe Users",
    "lien": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
    "source": "SecurityWeek",
@@ -1327,29 +1647,6 @@
       "La confiance des équipes de sécurité peut être faussée par des données incomplètes et des priorités mal définies."
      ],
      "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces et de s'assurer que les mesures de sécurité sont complètes et régulièrement testées pour minimiser les risques de perturbations."
-    }
-   }
-  },
-  {
-   "titre": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "lien": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "langue": "en",
-   "date": "2026-12-28T07:50:08+00:00",
-   "resume": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Jugement Néerlandais : Vente des Lunettes Meta Interdite en raison de Préoccupations de Confidentialité",
-     "bref": "Une cour néerlandaise a interdit la vente des lunettes Meta (ray-ban Meta) dans le pays. Cette décision a été prise suite à des inquiétudes concernant la protection de la vie privée.",
-     "points": [
-      "Les lunettes Meta sont concernées par des problèmes de confidentialité.",
-      "La décision a été prise par une cour néerlandaise.",
-      "Cette affaire souligne l'importance de la conformité aux réglementations sur la protection des données."
-     ],
-     "enjeu": "Cette décision met en lumière la nécessité pour les entreprises de garantir la conformité de leurs produits et services aux réglementations en matière de protection de la vie privée, notamment en Europe."
     }
    }
   },
@@ -1471,31 +1768,6 @@
    }
   },
   {
-   "titre": "Vulnérabilité dans Forgejo (28 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
-   "source": "CERT-FR — Avis de sécurité",
-   "source_id": "certfr-avis",
-   "langue": "fr",
-   "date": "2026-12-28T00:00:00+00:00",
-   "resume": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilité Critique dans Forgejo – Exécution de Code Arbitraire à Distance",
-     "bref": "Une faille de sécurité a été identifiée dans Forgejo. Elle permet à un attaquant d'exécuter du code sur le système affecté à distance.",
-     "points": [
-      "Cette vulnérabilité touche les instances de Forgejo. Un attaquant peut exploiter cette faille pour lancer du code malveillant.",
-      "L'éditeur recommande d'appliquer les correctifs disponibles dans le bulletin de sécurité. Ces correctifs sont essentiels pour atténuer le risque.",
-      "Il est impératif de maintenir Forgejo à jour pour éviter l'exploitation de cette vulnérabilité."
-     ],
-     "enjeu": "La correction rapide de cette vulnérabilité est cruciale pour garantir la sécurité des systèmes utilisant Forgejo et prévenir des dommages potentiels."
-    }
-   }
-  },
-  {
    "titre": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
    "source": "CERT-FR — Avis de sécurité",
@@ -1546,73 +1818,27 @@
    }
   },
   {
-   "titre": "Vodafone data breach exposes banking details of some UK customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-27T16:40:59+00:00",
-   "resume": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de données chez Vodafone : Informations bancaires de clients britanniques compromises",
-     "bref": "Une violation de données a touché moins de 25 000 clients Vodafone au Royaume-Uni. Des informations personnelles, des détails de comptes bancaires et des informations partieles sur des cartes bancaires ont pu être compromises. Vodafone a pris des mesures immédiates pour isoler les systèmes affectés.",
-     "points": [
-      "Moins de 25 000 clients britanniques ont été affectés. Les données compromises incluent des informations personnelles et des détails de comptes bancaires.",
-      "L'incident a été détecté le 22 décembre 2026 et a conduit à l'isolement immédiat des systèmes concernés par une tierce partie.",
-      "Les données PIN, les identifiants de connexion bancaire en ligne ou les mots de passe n'ont pas été compromis. Vodafone collabore avec les autorités et conseille les clients sur les mesures de…"
-     ],
-     "enjeu": "Il est crucial de rester vigilant et de suivre les conseils de protection fournis par Vodafone pour minimiser les risques de fraude financière suite à cette violation de données."
-    }
-   }
-  },
-  {
-   "titre": "Rogers warns of data breach impacting internet and TV customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-27T15:37:46+00:00",
-   "resume": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de Données Affectant les Clients de Rogers Communications",
-     "bref": "Rogers Communications a signalé une violation de données suite à un accès non autorisé à un système interne contenant des informations clients. L'incident a été découvert le 20 décembre et a entraîné la notification des clients.",
-     "points": [
-      "Les informations compromises incluent des noms, adresses, adresses e-mail, numéros de téléphone et numéros de compte Rogers.",
-      "Des informations financières sensibles, telles que les numéros de carte de crédit, les dates de naissance et les mots de passe, n'ont pas été compromises.",
-      "Rogers a pris des mesures pour sécuriser la plateforme et a notifié les clients, recommandant vigilance face aux tentatives de phishing et l'utilisation de mots de passe forts."
-     ],
-     "enjeu": "Il est crucial pour les clients de Rogers d'être vigilants et de renforcer leur sécurité en ligne, notamment en étant attentifs aux tentatives de phishing, afin de minimiser les risques liés à cette violation."
-    }
-   }
-  },
-  {
-   "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-26T16:49:38+00:00",
-   "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "titre": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "source": "CERT-FR — Avis de sécurité",
+   "source_id": "certfr-avis",
+   "langue": "fr",
+   "date": "2026-12-28T00:00:00+00:00",
+   "resume": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "tags": [
-    "ia"
+    "faille"
    ],
    "cve": [],
    "synthese": {
     "fr": {
-     "titre": "Orlando Health : Cyberattaque par l'IA ARTEX – Perturbations et Restauration Progressive",
-     "bref": "Orlando Health a confirmé que des perturbations de ses systèmes informatiques étaient dues à une attaque par l'IA ARTEX. L'organisation a temporairement mis des systèmes hors ligne pour protéger ses patients et son personnel, et travaille à la restauration progressive de ses services.",
+     "titre": "Vulnérabilité Critique dans Forgejo – Exécution de Code Arbitraire à Distance",
+     "bref": "Une faille de sécurité a été identifiée dans Forgejo. Elle permet à un attaquant d'exécuter du code sur le système affecté à distance.",
      "points": [
-      "La cible est Orlando Health, un système de santé en Floride. L'attaque est menée par l'outil de piratage ARTEX, alimenté par l'intelligence artificielle.",
-      "L'organisation a mis des systèmes informatiques hors ligne pour limiter l'impact de l'attaque et protéger les données des patients et du personnel.",
-      "Des mesures correctives sont mises en œuvre, incluant des réinitialisations de mots de passe et l'utilisation de matériel spécifique (Chromebooks) fournis par Epic."
+      "Cette vulnérabilité touche les instances de Forgejo. Un attaquant peut exploiter cette faille pour lancer du code malveillant.",
+      "L'éditeur recommande d'appliquer les correctifs disponibles dans le bulletin de sécurité. Ces correctifs sont essentiels pour atténuer le risque.",
+      "Il est impératif de maintenir Forgejo à jour pour éviter l'exploitation de cette vulnérabilité."
      ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces cybernétiques, notamment celles exploitant l'IA, et l'importance de plans de continuité des activités pour minimiser les impacts sur les services de santé."
+     "enjeu": "La correction rapide de cette vulnérabilité est cruciale pour garantir la sécurité des systèmes utilisant Forgejo et prévenir des dommages potentiels."
     }
    }
   },
@@ -2187,13 +2413,13 @@
    }
   },
   {
-   "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "titre": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
    "source": "CERT-FR — Alertes",
    "source_id": "certfr-alerte",
    "langue": "fr",
    "date": "2026-12-24T00:00:00+00:00",
-   "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+   "resume": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées...",
    "tags": [
     "faille"
    ],
@@ -2500,75 +2726,6 @@
       "L'attribution des CVEs est une pratique prudente, basée sur la publication des correctifs dans les branches stables, et non sur la date de découverte des bugs."
      ],
      "enjeu": "Il est crucial de maintenir à jour les noyaux Linux, en particulier les systèmes exposés à des attaques locales, afin de minimiser le risque d'exploitation de vulnérabilités connues."
-    }
-   }
-  },
-  {
-   "titre": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "lien": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-23T12:09:21+00:00",
-   "resume": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Incident de Sécurité chez Redis : Accès Non Autorisé Suite à la Fuite de Données",
-     "bref": "Un accès non autorisé a été constaté chez Redis suite à la fuite de données de ses systèmes de développement. Les identifiants volés ont permis à un attaquant de pénétrer dans le système.",
-     "points": [
-      "Les systèmes Redis de développement ont été compromis, entraînant la fuite d'identifiants.",
-      "L'attaquant a utilisé ces identifiants pour accéder à des systèmes internes et récupérer des données de sauvegarde.",
-      "Redis a mis en place des restrictions d'accès et bloque des tentatives d'intrusion, mais l'enquête est toujours en cours."
-     ],
-     "enjeu": "Cette situation souligne l'importance de la sécurité des identifiants et des systèmes de test. Une vigilance accrue est nécessaire pour prévenir les accès non autorisés et protéger les données des clients."
-    }
-   }
-  },
-  {
-   "titre": "Why Helpdesk Verification Has to Work Both Ways",
-   "lien": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-23T11:43:04+00:00",
-   "resume": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque par Hameçonnage Ciblant les Services Informatiques : Nécessité de Vérification Bidirectionnelle",
-     "bref": "Des attaquants exploitent la confiance des employés envers les services informatiques en se faisant passer pour le support technique. Ils incitent les utilisateurs à effectuer des actions compromettantes, contournant ainsi les contrôles de sécurité.",
-     "points": [
-      "Les employés sont ciblés via des messages Teams, simulant des demandes d'assistance informatique.",
-      "Les attaquants manipulent les agents du service informatique pour obtenir des informations sensibles ou l'accès à des systèmes.",
-      "Des organisations comme MGM Resorts et Marks & Spencer ont subi des atteintes à la sécurité de cette manière."
-     ],
-     "enjeu": "Il est crucial de mettre en place une vérification rigoureuse des demandes provenant du service informatique, ainsi que de sensibiliser les employés aux tentatives de hameçonnage."
-    }
-   }
-  },
-  {
-   "titre": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "lien": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-23T11:41:17+00:00",
-   "resume": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque Ciblant des Sites d'Information : Utilisation de DarkSword et Coruna",
-     "bref": "Un groupe d'attaquants utilise les exploits DarkSword et Coruna pour cibler des sites d'information dans plusieurs pays, notamment des journaux et des écoles. L'objectif est de voler des mots de passe, des messages et des portefeuilles crypto des utilisateurs iOS.",
-     "points": [
-      "Les sites ciblés incluent des titres de presse et une école internationale, situés dans l'UE, au Moyen-Orient, en Amérique du Sud et en Afrique. L'attaque exploite des vulnérabilités dans les…",
-      "L'attaque utilise un kit d'exploitation iOS pour injecter du code malveillant via des iframes, permettant de voler des données sensibles des appareils iOS des utilisateurs.",
-      "Bien que la plupart des sites aient été débarrassés du code malveillant, un site restait affecté au moment de la publication. La vigilance est nécessaire pour les utilisateurs d'iOS."
-     ],
-     "enjeu": "Il est crucial de maintenir les systèmes iOS à jour et de renforcer la vigilance des utilisateurs face aux tentatives de vol de données, en particulier sur les sites web visités."
     }
    }
   },
@@ -4676,52 +4833,6 @@
    }
   },
   {
-   "titre": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-11T10:14:15+00:00",
-   "resume": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision. Parmi les 2 677 enregistreurs environnementaux identifiés, 63 % exposent leur…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Télémétrie Industrielle : Exposition Massive d'Équipements sur Internet",
-     "bref": "Une étude de Flare révèle l'exposition de milliers d'équipements de télémétrie industrielle sur Internet. Ces appareils, souvent sans authentification, divulguent des informations sensibles sur leur fonctionnement et leur configuration.",
-     "points": [
-      "Les équipements concernés incluent des systèmes de surveillance des niveaux d'eau, des collecteurs de données environnementales et des systèmes de guidage agricole.",
-      "L'analyse révèle que de nombreux équipements exposent des informations techniques telles que l'identité des stations, la structure des données collectées et les versions de micrologiciel.",
-      "Bien que l'étude ne démontre pas de compromission effective, elle souligne un risque d'exposition important et appelle à une vigilance accrue."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité de ces équipements exposés, notamment en implémentant des mesures d'authentification et en limitant l'accès aux informations sensibles."
-    }
-   }
-  },
-  {
-   "titre": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-11T08:12:30+00:00",
-   "resume": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des réserves persistantes sur la sécurité, y compris dans les pays où le…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Conduite Assistée Tesla : Partage d'Opinions Européennes Avant Vote Clé",
-     "bref": "Une enquête révèle une opinion publique divisée sur le déploiement de la conduite assistée Tesla en Europe. Un vote européen est prévu le 15 décembre pour autoriser le logiciel.",
-     "points": [
-      "L'enquête Caliber révèle 52% de soutien et 33% d'opposition à la technologie, avec 14% d'indécis.",
-      "Des écarts significatifs existent entre les pays, avec un soutien plus faible aux Pays-Bas et en Belgique (42% et 44% favorables respectivement).",
-      "Les opposants soulignent principalement des préoccupations liées à la sécurité, tandis que les partisans mettent en avant le progrès technologique."
-     ],
-     "enjeu": "La vigilance est de mise face à une opinion publique partagée, nécessitant une évaluation rigoureuse des risques et des bénéfices potentiels de cette technologie avant son déploiement."
-    }
-   }
-  },
-  {
    "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
    "source": "CERT-FR — Avis de sécurité",
@@ -5172,100 +5283,6 @@
    }
   },
   {
-   "titre": "Emperador Ransomware Attack Spills From One Company to Another",
-   "lien": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-10T16:33:02+00:00",
-   "resume": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque de Ransomware Emperador : Propagation entre Entreprises",
-     "bref": "Le groupe de menaces Imperialis a utilisé des identifiants obtenus lors d'une intrusion initiale pour cibler une société sœur dans une attaque coordonnée.",
-     "points": [
-      "Cette attaque illustre la propagation des menaces via des réseaux d'entreprises reliées.",
-      "L'utilisation de données d'identification compromises est une technique d'attaque courante.",
-      "La coordination entre les attaques souligne la nécessité d'une sécurité étendue."
-     ],
-     "enjeu": "Cette situation met en évidence l'importance d'une sécurité intégrée et d'une gestion des identités rigoureuse pour prévenir les attaques multi-plage."
-    }
-   }
-  },
-  {
-   "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-10T15:18:32+00:00",
-   "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Cyberattaques contre le Fisc : La CNIL Soulève des Faiblesses de Sécurité",
-     "bref": "Deux violations de données au sein de la DGFiP, impliquant des données personnelles de centaines de milliers de personnes, ont conduit la CNIL à mettre le ministère en demeure de corriger des manquements.",
-     "points": [
-      "Les violations concernent les applications e-contacts et le serveur professionnel des données cadastrales (SPDC).",
-      "Les attaquants ont exploité des comptes d'agents compromis et utilisé le portail ADER via des requêtes automatisées (scraping).",
-      "Environ 600 000 personnes et plus de 430 000 personnes ont vu leurs données fiscales, personnelles et cadastrales compromises."
-     ],
-     "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information de l'administration fiscale pour protéger les données personnelles des contribuables et garantir la confiance dans les services publics."
-    }
-   }
-  },
-  {
-   "titre": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-   "lien": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-   "source": "Dark Reading",
-   "source_id": "darkreading",
-   "langue": "en",
-   "date": "2026-12-10T11:20:00+00:00",
-   "resume": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Glucosesmètres : Vulnérabilités Potentielles Risquent des Doses Fatales",
-     "bref": "Des vulnérabilités dans les glucosesmètres peuvent être exploitées. Certains fournisseurs chinois d'IoT ne prennent pas les mesures correctives nécessaires, créant un risque, bien que faible, pour les patients diabétiques utilisant des pompes à insuline automatiques.",
-     "points": [
-      "Les patients diabétiques, en particulier ceux utilisant des pompes à insuline automatiques, sont concernés par cette vulnérabilité.",
-      "L'exploitation de ces failles pourrait entraîner des doses excessives de médicaments, avec des conséquences potentiellement graves.",
-      "Certains fabricants chinois d'IoT ne mettent pas en œuvre rapidement des correctifs pour ces problèmes."
-     ],
-     "enjeu": "Il est crucial d'accroître la vigilance et de mettre en place des mesures de sécurité renforcées pour protéger les patients diabétiques contre ce risque émergent."
-    }
-   }
-  },
-  {
-   "titre": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-   "source": "Le Monde Informatique",
-   "source_id": "lmi",
-   "langue": "fr",
-   "date": "2026-12-10T06:42:44+00:00",
-   "resume": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute britannique, il parvient à compromettre des…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Modèle Ouvert Kimi K3.1 Pro : Performances Émergentes Face aux Attaques Ciblant des Réseaux d'Entreprise",
-     "bref": "Un modèle d'IA à poids ouverts, Kimi K3.1 Pro, développé par Moonshot AI, affiche des performances comparables à Claude Mythos 5 dans des simulations d'attaques sur des réseaux d'entreprise. Cette avancée soulève des questions sur la sécurité des modèles d'IA ouverts.",
-     "points": [
-      "Les modèles Kimi K3.1 Pro et Claude Mythos 5 sont évalués par l'AI Security Institute (AISI) dans des environnements de simulation de réseaux d'entreprise.",
-      "Kimi K3.1 Pro a réussi à compromettre l'environnement Doing Life (23 étapes d'attaque) lors de trois tentatives sur dix, surpassant Claude Mythos 5 (deux tentatives sur dix).",
-      "L'AISI a désactivé les protections de Claude Mythos 5 pour réaliser la comparaison, soulignant la nécessité d'évaluer les modèles d'IA sans restrictions."
-     ],
-     "enjeu": "Cette évolution souligne l'importance de la vigilance face aux capacités croissantes des modèles d'IA à poids ouverts et nécessite une évaluation rigoureuse de leurs vulnérabilités et de leurs protections."
-    }
-   }
-  },
-  {
    "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
    "source": "CERT-FR — Alertes",
@@ -5500,6 +5517,102 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-161211",
+   "editeur": "Validator",
+   "produit": "Nu.Validator",
+   "nom": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "echeance": "2027-01-01",
+   "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-161211 : Vulnérabilité de Génération de Code dans Nu.Validator",
+     "bref": "Nu.Validator présente une vulnérabilité de contrôle incorrect de la génération de code. Un attaquant non authentifié peut fournir un schéma malveillant à un service de vérification web, entraînant l'exécution d'ordres arbitraires.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Nu.Validator qui utilisent des services de vérification web.",
+      "Un attaquant peut exploiter cette faille pour exécuter des commandes sur le système où le service de vérification est en cours d'exécution.",
+      "La CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées et fixe une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur Validator pour prévenir l'exécution d'ordres arbitraires et protéger les services de vérification web."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "editeur": "pluginsGLPI",
+   "produit": "GenericObject",
+   "nom": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "echeance": "2027-01-01",
+   "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-52728 : Vulnérabilité d'Exécution de Code Arbitraire dans pluginsGLPI GenericObject",
+     "bref": "Le plugin GLPI GenericObject présente une faille d'exécution de code arbitraire. Un utilisateur authentifié peut injecter du code PHP dans des fichiers de localisation, entraînant une exécution de code sur le serveur web.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes utilisant le plugin GLPI GenericObject. Un utilisateur ayant les droits de mise à jour peut exploiter la faille.",
+      "L'exploitation nécessite une faiblesse d'autorisation supplémentaire. L'injection de code PHP permet une exécution de code arbitraire.",
+      "La CISA a classé cette faille comme activement exploitée. La date limite de correction pour les agences fédérales américaines est le 2027-01-01."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pluginsGLPI pour éviter une compromission potentielle du système."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "editeur": "GLPI Project / Teclib",
+   "produit": "GLPI",
+   "nom": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "echeance": "2027-01-01",
+   "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "synthese": {
+    "fr": {
+     "titre": "Vulnérabilité GLPI : Accès non autorisé aux fichiers et répertoires",
+     "bref": "GLPI, développé par GLPI Project / Teclib, présente une faille de sécurité. Un attaquant externe non authentifié peut manipuler des paramètres pour supprimer la protection .htaccess, exposant des fichiers sensibles.",
+     "points": [
+      "Cette vulnérabilité affecte les instances de GLPI. Elle permet à un attaquant de compromettre l’accès à des fichiers sensibles comme les logs et les sessions utilisateur.",
+      "La manipulation des paramètres via l’endpoint pluginimage.send.php peut conduire au vol de données d’identification d’administrateurs.",
+      "CISA a classé cette vulnérabilité comme activement exploitée. Les agences fédérales américaines ont une date limite de correction au 2027-01-01."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par GLPI Project / Teclib pour limiter le risque de compromission des données et des sessions utilisateur."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "editeur": "CAREL",
+   "produit": "boss Supervisors",
+   "nom": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "echeance": "2027-01-01",
+   "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-149358 : Vulnérabilité d'Utilisation de Critères Faibles dans CAREL boss Supervisors",
+     "bref": "CAREL boss Supervisors est exposé à une vulnérabilité d'utilisation de critères faibles. Un attaquant distant, ayant accès à l'interface de gestion web, peut utiliser des identifiants prévisibles pour un compte privilégié intégré. Cela donne accès à des données de supervision et permet des modifications des paramètres.",
+     "points": [
+      "Les systèmes CAREL boss Supervisors sont affectés. L'exploitation permet l'accès administrateur et la divulgation de données de supervision.",
+      "Un attaquant peut modifier des paramètres tels que les points de consigne, les plannings et les alarmes.",
+      "La CISA a ajouté cette faille à son catalogue des vulnérabilités actives. La date limite de correction pour les agences fédérales américaines est fixée au 2027-01-01."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par CAREL pour limiter le risque d'accès non autorisé et de perturbations des systèmes supervisés."
+    }
+   }
+  },
   {
    "cve": "CVE-2026-152654",
    "editeur": "SonicWall",

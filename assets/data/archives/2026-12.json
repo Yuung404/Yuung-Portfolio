@@ -2,6 +2,192 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T20:36:45+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T19:17:32+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-81735"
+   ],
+   "resume": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "lien": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T17:58:28+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Wyoming declares state of emergency after flood of cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T16:32:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T16:11:48+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "lien": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T16:11:45+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Google confirme le vol de code de deux modèles Gemini 4",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T16:07:58+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "lien": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T16:07:53+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T15:00:16+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T14:56:49+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr,…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T14:45:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Hidden Claude Code data collector used on less than 10% of users",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T14:43:10+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-29T14:30:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+   "lien": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-29T14:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
+   "titre": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T14:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés.…",
+   "archive_le": "2026-12-29T21:17:06+00:00"
+  },
+  {
    "titre": "CISO Conversations: James Blake, CISO of CISOs",
    "lien": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
    "source": "SecurityWeek",
@@ -11009,6 +11195,46 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-161211",
+   "editeur": "Validator",
+   "produit": "Nu.Validator",
+   "nom": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "editeur": "pluginsGLPI",
+   "produit": "GenericObject",
+   "nom": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "editeur": "GLPI Project / Teclib",
+   "produit": "GLPI",
+   "nom": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "editeur": "CAREL",
+   "produit": "boss Supervisors",
+   "nom": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "date": "2026-12-29T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+  },
   {
    "cve": "CVE-2026-152654",
    "editeur": "SonicWall",
