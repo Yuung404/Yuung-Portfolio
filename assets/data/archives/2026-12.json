@@ -2,6 +2,250 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "CISO Conversations: James Blake, CISO of CISOs",
+   "lien": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T13:02:30+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Red Hat Investigating Ansible Galaxy Hack",
+   "lien": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T13:00:19+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "lien": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T12:46:39+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-157642"
+   ],
+   "resume": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "lien": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T12:31:15+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Red Hat takes Ansible Galaxy offline following security breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T12:28:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "A Defensive Framework to Mitigate Agentic Attacks",
+   "lien": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T12:15:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T12:10:15+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T12:03:05+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T11:32:24+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs. Anthropic…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Microsoft Defender fails to block malicious sites on iPhones",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T10:56:50+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "lien": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T10:50:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "lien": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T10:25:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T09:16:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T09:14:34+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Google DeepMind déploie de nouvelles protections sur ses modèles Gemini Carbon et Neon afin d'empêcher leur utilisation pour affaiblir les systèmes de chiffrement. Cette décision…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "lien": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T08:42:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "lien": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-29T08:22:46+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Citrix discloses breach, urges customers to rotate credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-29T08:14:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-29T08:06:34+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Le PDG de Microsoft préconise de dissocier les capacités des agents d'intelligence artificielle de leurs droits d'action sur les systèmes informatiques. Il plaide également pour…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-29T07:50:25+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-81735"
+   ],
+   "resume": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability,…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
+   "titre": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+   "lien": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+   "source": "Embrace The Red",
+   "langue": "en",
+   "date": "2026-12-29T06:17:26+00:00",
+   "tags": [
+    "ia",
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-62895"
+   ],
+   "resume": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A…",
+   "archive_le": "2026-12-29T13:38:56+00:00"
+  },
+  {
    "titre": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
    "lien": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
    "source": "The Hacker News",
