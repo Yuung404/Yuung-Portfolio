@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-30T17:43:42+00:00",
+ "genere_le": "2026-12-30T23:42:59+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 222,
-  "ia": 66,
-  "kev": 64,
+  "ia": 67,
+  "kev": 72,
   "kev_ia": 2,
-  "syntheses": 286
+  "syntheses": 294
  },
  "sources": [
   {
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 64,
+   "nb": 72,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -131,6 +131,31 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2026-12-30T22:47:28+00:00",
+   "resume": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Risques pour la Cryptographie Éliptique et Algorithmes Traditionnels : Appel à l'Action",
+     "bref": "Le gouvernement américain confirme l'existence de faiblesses dans des algorithmes de chiffrement largement utilisés, notamment la cryptographie elliptique. Des laboratoires d'IA ont découvert ces vulnérabilités, nécessitant une transition accélérée vers la cryptographie post-quantique.",
+     "points": [
+      "Les algorithmes DSA, Diffie-Hellman et la cryptographie basée sur les courbes elliptiques sont considérés comme les plus vulnérables.",
+      "Ces algorithmes sont susceptibles d'être compromis par des attaques basées sur des découvertes faites par des laboratoires d'IA.",
+      "Une transition rapide vers la cryptographie post-quantique est recommandée par l'ODNI, l'ONCD, l'NSA, la CISA et le NIST."
+     ],
+     "enjeu": "La sécurité des communications et des données est compromise. Une vigilance accrue et une mise à jour rapide des systèmes sont nécessaires pour prévenir les attaques potentielles."
     }
    }
   },
@@ -1445,29 +1470,6 @@
       "La cause première de l'exploitation est un manque de vigilance et de suivi des correctifs de sécurité, malgré les alertes concernant les risques."
      ],
      "enjeu": "Il est crucial de mettre en œuvre des processus de gestion des correctifs robustes et de surveiller activement les vulnérabilités pour minimiser les risques d'exploitation."
-    }
-   }
-  },
-  {
-   "titre": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-29T09:16:32+00:00",
-   "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Exploitation Confirmée d'une Vulnérabilité SonicWall : CISA Demande une Action Immédiate",
-     "bref": "La CISA a confirmé que la vulnérabilité CVE-2026-152654, affectant les appliances SonicWall SMA1000 Series, est désormais activement exploitée. Elle permet à des attaquants sans privilèges de compromettre le système d'exploitation.",
-     "points": [
-      "La vulnérabilité CVE-2026-152654 touche les appliances SonicWall SMA1000 Series (6210, 7210, 8200v).",
-      "Elle permet un contournement de l'authentification, et potentiellement, l'accès non autorisé au système d'exploitation sous-jacent.",
-      "La CISA a ordonné aux agences fédérales de sécuriser leurs systèmes avant le 31 décembre et recommande aux équipes de sécurité privée de patcher leurs appliances."
-     ],
-     "enjeu": "Il est crucial de mettre à jour immédiatement les appliances SonicWall affectées pour réduire le risque de compromission et d'éviter une exploitation par des acteurs malveillants."
     }
    }
   },
@@ -5484,6 +5486,198 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-107105",
+   "editeur": "Trellix",
+   "produit": "Trellix HX Console",
+   "nom": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-02",
+   "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and…",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-107105 : Vulnérabilité de Contournement d'Authentification Trellix HX Console",
+     "bref": "Trellix HX Console présente une vulnérabilité de contournement d'authentification. Un attaquant non authentifié, ayant accès réseau, peut envoyer des données spécialement conçues pour contourner les contrôles d'autorisation et télécharger des fichiers arbitraires.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Trellix HX Console. Un attaquant peut contourner les mécanismes d'authentification.",
+      "L'exploitation de cette faille permet le téléchargement de fichiers arbitraires dans le répertoire de mise à jour du contenu de sécurité.",
+      "La CISA a classé cette vulnérabilité comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Trellix pour réduire le risque d'exploitation de cette vulnérabilité activement exploitée."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "editeur": "Broadcom",
+   "produit": "VMware vCenter",
+   "nom": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-02",
+   "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-149566 : Vulnérabilité d'Injection de Commande OS dans VMware vCenter",
+     "bref": "Une vulnérabilité d'injection de commande OS a été découverte dans VMware vCenter. Un attaquant ayant des privilèges administratifs et un accès réseau peut exécuter des commandes arbitraires sur le système.",
+     "points": [
+      "Cette vulnérabilité affecte VMware vCenter. Elle permet l’exécution de commandes arbitraires.",
+      "Les agences fédérales américaines ont une date limite de correction fixée au 2027-01-02.",
+      "L'ANSSI et la CISA ont classifié cette faille comme activement exploitée."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Broadcom pour atténuer le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "editeur": "Trellix",
+   "produit": "Trellix HX Console",
+   "nom": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-02",
+   "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-13403 : Vulnérabilité Server-Side Request Forgery dans Trellix HX Console",
+     "bref": "Trellix HX Console présente une vulnérabilité de type Server-Side Request Forgery (SSRF) accessible sans authentification. Un attaquant peut injecter un code paramètre arbitraire, provoquant des requêtes côté serveur et permettant l'exécution de commandes arbitraires.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes Trellix HX Console. Elle permet à un attaquant non authentifié d'exécuter des commandes arbitraires.",
+      "La vulnérabilité est susceptible d'être liée à CVE-2026-107101 et CVE-2026-107105, ouvrant la porte à des chaînes d'attaque.",
+      "CISA a ajouté cette vulnérabilité au catalogue des failles activement exploitées. La date limite de correction pour les agences fédérales américaines est fixée au 2027-01-02."
+     ],
+     "enjeu": "Il est impératif d'appliquer les correctifs fournis par Trellix immédiatement pour réduire le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "editeur": "Trellix",
+   "produit": "Trellix HX Console",
+   "nom": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-02",
+   "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-107101 : Failles d'Authentification par Spoofing dans Trellix HX Console",
+     "bref": "Trellix HX Console présente une vulnérabilité d'authentification par spoofing. Un attaquant non authentifié peut injecter une requête malveillante en modifiant l'en-tête Host pour contourner l'authentification et accéder à des informations protégées.",
+     "points": [
+      "Cette vulnérabilité affecte les utilisateurs de Trellix HX Console. Elle permet un accès non autorisé via l'injection d'en-têtes HTTP.",
+      "La vulnérabilité peut être combinée avec CVE-2026-107105 et CVE-2026-13403 pour amplifier l'impact.",
+      "L'ANSSI et la CISA ont classé cette faille comme activement exploitée et fixent une date limite de correction pour les agences fédérales américaines."
+     ],
+     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Trellix pour prévenir les accès non autorisés et protéger les données sensibles."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "editeur": "PaperCut",
+   "produit": "PaperCut NG/MF",
+   "nom": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-02",
+   "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-94182 : Vulnérabilité d'Authentification Faible dans PaperCut NG/MF",
+     "bref": "PaperCut NG/MF présente une faiblesse d'authentification dans sa fonctionnalité XML-RPC Release Station. Un attaquant non authentifié peut obtenir un jeton d'authentification valide et accéder à des fonctionnalités protégées.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes PaperCut NG/MF. Un attaquant peut exploiter cette faiblesse à distance.",
+      "La CISA a ajouté cette faille au catalogue des failles activement exploitées. Une date limite de correction est fixée.",
+      "Les agences fédérales américaines ont une date limite de 2027-01-02 pour appliquer le correctif."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement le correctif fourni par PaperCut pour limiter le risque d'accès non autorisé aux systèmes PaperCut NG/MF."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "editeur": "PaperCut",
+   "produit": "PaperCut NG/MF",
+   "nom": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-13",
+   "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-160616 : Vulnérabilité d'Accès Insuffisant dans PaperCut NG/MF",
+     "bref": "PaperCut NG/MF présente une faille de contrôle d'accès insuffisante via une API externe. Un attaquant authentifié, sans privilèges, peut modifier des paramètres de configuration et de sécurité restreints.",
+     "points": [
+      "Cette vulnérabilité affecte les systèmes PaperCut NG/MF. Un attaquant peut modifier des paramètres de configuration et de sécurité.",
+      "La CISA a classé cette faille comme activement exploitée au 30 décembre 2026. Une date limite de correction est fixée au 13 janvier 2027 pour les agences fédérales américaines.",
+      "Il est impératif d'appliquer les correctifs mis à disposition par PaperCut pour atténuer ce risque."
+     ],
+     "enjeu": "La correction rapide de cette vulnérabilité est essentielle pour prévenir des modifications non autorisées des paramètres de sécurité et limiter les risques potentiels pour les systèmes impactés."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "editeur": "PaperCut",
+   "produit": "NG/MF",
+   "nom": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-13",
+   "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-160618 : Vulnérabilité PaperCut NG/MF – Contrôle Externe de Nom de Fichier/Chemin",
+     "bref": "PaperCut NG/MF est affecté d'une vulnérabilité permettant à un attaquant privilégié d'écrire du contenu contrôlé par lui dans des emplacements accessibles par le compte Application Server. Cette faille a été identifiée par CISA.",
+     "points": [
+      "Les systèmes PaperCut NG/MF sont susceptibles d'être compromis.",
+      "Un attaquant peut manipuler les noms de fichiers et les chemins pour écrire des données.",
+      "La CISA recommande une correction urgente pour les agences fédérales américaines avant le 13 janvier 2027."
+     ],
+     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par PaperCut pour atténuer le risque d'exploitation de cette vulnérabilité critique."
+    }
+   }
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "editeur": "PaperCut",
+   "produit": "MF",
+   "nom": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "echeance": "2027-01-02",
+   "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+   "rancongiciel": false,
+   "ia": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "synthese": {
+    "fr": {
+     "titre": "CVE-2026-160619 : Vulnérabilité de Désérialisation dans PaperCut MF",
+     "bref": "PaperCut MF présente une vulnérabilité de désérialisation de données non fiables. Un attaquant peut exécuter du code arbitraire avec des privilèges Application Server en déposant un fichier spécialement conçu.",
+     "points": [
+      "Cette vulnérabilité affecte PaperCut MF. Elle permet à un attaquant d'exécuter du code avec des privilèges élevés.",
+      "La CISA a classé cette faille comme activement exploitée. Une date limite de correction est fixée par CISA pour les agences fédérales américaines.",
+      "Il est impératif d'appliquer les correctifs mis à disposition par PaperCut pour corriger cette vulnérabilité."
+     ],
+     "enjeu": "La correction rapide de cette vulnérabilité est essentielle pour prévenir l’exécution de code malveillant et garantir la sécurité des systèmes utilisant PaperCut MF."
+    }
+   }
+  },
   {
    "cve": "CVE-2026-161211",
    "editeur": "Validator",

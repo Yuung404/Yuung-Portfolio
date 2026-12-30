@@ -2,6 +2,19 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T22:47:28+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps…",
+   "archive_le": "2026-12-30T23:42:59+00:00"
+  },
+  {
    "titre": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
    "lien": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
    "source": "SecurityWeek",
@@ -11521,6 +11534,86 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-107105",
+   "editeur": "Trellix",
+   "produit": "Trellix HX Console",
+   "nom": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "editeur": "Broadcom",
+   "produit": "VMware vCenter",
+   "nom": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "editeur": "Trellix",
+   "produit": "Trellix HX Console",
+   "nom": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "editeur": "Trellix",
+   "produit": "Trellix HX Console",
+   "nom": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "editeur": "PaperCut",
+   "produit": "PaperCut NG/MF",
+   "nom": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "editeur": "PaperCut",
+   "produit": "PaperCut NG/MF",
+   "nom": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "editeur": "PaperCut",
+   "produit": "NG/MF",
+   "nom": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "editeur": "PaperCut",
+   "produit": "MF",
+   "nom": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "date": "2026-12-30T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+  },
   {
    "cve": "CVE-2026-161211",
    "editeur": "Validator",
