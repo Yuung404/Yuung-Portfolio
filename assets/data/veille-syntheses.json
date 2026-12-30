@@ -1,47 +1,5 @@
 {
  "fiches": {
-  "https://simonwillison.net/2026/Nov/29/lennys-podcast": {
-   "fr": {
-    "titre": "Simon Willison : L'évolution des compétences des ingénieurs face aux agents de codage",
-    "bref": "Simon Willison estime que l'adoption massive des agents de codage modifie le rôle des ingénieurs. Il souligne que les compétences liées à la compréhension des besoins, des choix techniques et de la sécurité restent essentielles, tandis que la simple capacité à écrire du code perd de son importance.",
-    "points": [
-     "Les ingénieurs restent nécessaires pour définir les objectifs, évaluer les idées et assurer la performance et la sécurité des projets logiciels.",
-     "L'automatisation du codage par les agents réduit la demande pour les compétences purement techniques de rédaction de code.",
-     "L'adaptation humaine, notamment l'agence et la capacité à réagir face aux évolutions technologiques, est présentée comme un facteur clé de confiance face aux avancées de l'IA."
-    ],
-    "enjeu": "Il est crucial de se préparer à l'évolution des compétences des ingénieurs et de se concentrer sur les aspects stratégiques et de conception du développement logiciel, face à l'essor des agents de codage."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-02T17:37:30+00:00"
-  },
-  "kev:CVE-2026-125160": {
-   "fr": {
-    "titre": "CVE-2026-125160 : Vulnérabilité de Divulgation d'Erreur dans TYPO3 CMS",
-    "bref": "TYPO3 CMS présente une vulnérabilité de génération de messages d'erreur contenant des informations sensibles. Un attaquant non authentifié pourrait divulguer les chemins de stockage des fichiers et l'URL publique des fichiers téléversés.",
-    "points": [
-     "Cette vulnérabilité affecte les installations de TYPO3 CMS. Elle permet à un attaquant non authentifié de révéler des informations sensibles.",
-     "Elle pourrait faciliter des attaques par scripting croisé dans des configurations spécifiques.",
-     "La CISA a ajouté cette faille au catalogue des vulnérabilités activement exploitées. La date limite de correction pour les agences fédérales américaines est fixée au 14 décembre 2026."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par TYPO3 pour atténuer le risque de divulgation d'informations et d'exploitation par des attaquants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:50:57+00:00"
-  },
-  "kev:CVE-2026-61500": {
-   "fr": {
-    "titre": "CVE-2026-61500 : Vulnérabilité dans Rejetto HTTP File Server (HFS) – Risque de Compromission",
-    "bref": "Le serveur Rejetto HTTP File Server (HFS) présente une vulnérabilité liée à un générateur de nombres pseudo-aléatoires cryptographiquement faible. Un attaquant non authentifié peut récupérer la clé de signature des cookies de session et exécuter du code arbitraire.",
-    "points": [
-     "Cette vulnérabilité affecte les systèmes utilisant Rejetto HTTP File Server (HFS).",
-     "Un attaquant peut dérober la clé de signature des cookies de session et en déduire une session d'administrateur.",
-     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Rejetto pour prévenir toute compromission des systèmes utilisant Rejetto HTTP File Server (HFS)."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-03T19:51:41+00:00"
-  },
   "kev:CVE-2026-87887": {
    "fr": {
     "titre": "CVE-2026-87887 : Vulnérabilité d'Autorisation Incorrecte dans Acronis Backup",

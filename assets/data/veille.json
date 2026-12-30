@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-29T21:17:06+00:00",
+ "genere_le": "2026-12-30T01:58:06+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 223,
-  "ia": 70,
-  "kev": 66,
+  "articles": 222,
+  "ia": 69,
+  "kev": 64,
   "kev_ia": 2,
-  "syntheses": 289
+  "syntheses": 286
  },
  "sources": [
   {
@@ -75,7 +75,7 @@
    "site": "https://simonwillison.net/tags/prompt-injection/",
    "cat": "ia",
    "ok": true,
-   "nb": 1,
+   "nb": 0,
    "erreur": "",
    "url": "https://simonwillison.net/tags/prompt-injection.atom"
   },
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 66,
+   "nb": 64,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -5489,31 +5489,6 @@
      "enjeu": "La rapidité d'application des correctifs est cruciale pour minimiser le risque de compromission des systèmes Mitel et protéger les données sensibles. La vigilance est de mise."
     }
    }
-  },
-  {
-   "titre": "Lenny's Podcast: Coding is solved—now what do we do?",
-   "lien": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "source": "Simon Willison (prompt injection)",
-   "source_id": "willison",
-   "langue": "en",
-   "date": "2026-11-29T23:58:09+00:00",
-   "resume": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point…",
-   "tags": [
-    "ia"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Simon Willison : L'évolution des compétences des ingénieurs face aux agents de codage",
-     "bref": "Simon Willison estime que l'adoption massive des agents de codage modifie le rôle des ingénieurs. Il souligne que les compétences liées à la compréhension des besoins, des choix techniques et de la sécurité restent essentielles, tandis que la simple capacité à écrire du code perd de son importance.",
-     "points": [
-      "Les ingénieurs restent nécessaires pour définir les objectifs, évaluer les idées et assurer la performance et la sécurité des projets logiciels.",
-      "L'automatisation du codage par les agents réduit la demande pour les compétences purement techniques de rédaction de code.",
-      "L'adaptation humaine, notamment l'agence et la capacité à réagir face aux évolutions technologiques, est présentée comme un facteur clé de confiance face aux avancées de l'IA."
-     ],
-     "enjeu": "Il est crucial de se préparer à l'évolution des compétences des ingénieurs et de se concentrer sur les aspects stratégiques et de conception du développement logiciel, face à l'essor des agents de codage."
-    }
-   }
   }
  ],
  "kev": [
@@ -7050,54 +7025,6 @@
       "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Acronis pour limiter le risque de divulgation d'informations sensibles."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "editeur": "TYPO3",
-   "produit": "TYPO3 CMS",
-   "nom": "TYPO3 CMS Information Disclosure Vulnerability",
-   "date": "2026-11-30T00:00:00+00:00",
-   "echeance": "2026-12-14",
-   "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-125160 : Vulnérabilité de Divulgation d'Erreur dans TYPO3 CMS",
-     "bref": "TYPO3 CMS présente une vulnérabilité de génération de messages d'erreur contenant des informations sensibles. Un attaquant non authentifié pourrait divulguer les chemins de stockage des fichiers et l'URL publique des fichiers téléversés.",
-     "points": [
-      "Cette vulnérabilité affecte les installations de TYPO3 CMS. Elle permet à un attaquant non authentifié de révéler des informations sensibles.",
-      "Elle pourrait faciliter des attaques par scripting croisé dans des configurations spécifiques.",
-      "La CISA a ajouté cette faille au catalogue des vulnérabilités activement exploitées. La date limite de correction pour les agences fédérales américaines est fixée au 14 décembre 2026."
-     ],
-     "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par TYPO3 pour atténuer le risque de divulgation d'informations et d'exploitation par des attaquants."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-61500",
-   "editeur": "Rejetto",
-   "produit": "HTTP File Server (HFS)",
-   "nom": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "date": "2026-11-30T00:00:00+00:00",
-   "echeance": "2026-12-03",
-   "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-61500 : Vulnérabilité dans Rejetto HTTP File Server (HFS) – Risque de Compromission",
-     "bref": "Le serveur Rejetto HTTP File Server (HFS) présente une vulnérabilité liée à un générateur de nombres pseudo-aléatoires cryptographiquement faible. Un attaquant non authentifié peut récupérer la clé de signature des cookies de session et exécuter du code arbitraire.",
-     "points": [
-      "Cette vulnérabilité affecte les systèmes utilisant Rejetto HTTP File Server (HFS).",
-      "Un attaquant peut dérober la clé de signature des cookies de session et en déduire une session d'administrateur.",
-      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Rejetto pour prévenir toute compromission des systèmes utilisant Rejetto HTTP File Server (HFS)."
     }
    }
   }
