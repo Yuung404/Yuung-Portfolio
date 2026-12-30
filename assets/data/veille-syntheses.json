@@ -196,20 +196,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-10T23:09:56+00:00"
   },
-  "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk": {
-   "fr": {
-    "titre": "Dépendance Opérationnelle : Impact des Chaînes d'Approvisionnement sur la Cybersécurité",
-    "bref": "La concentration des industries sur des systèmes et logiciels communs accroît la vulnérabilité face aux cyberattaques. Cette interdépendance amplifie les conséquences économiques des incidents.",
-    "points": [
-     "Les industries entières dépendent de chaînes d'approvisionnement opérationnelles et logicielles partagées.",
-     "Cette concentration augmente l'impact économique des attaques cybernétiques.",
-     "La vigilance accrue est nécessaire face à cette interdépendance critique."
-    ],
-    "enjeu": "La diversification des systèmes et des fournisseurs est essentielle pour réduire la surface d'attaque et limiter les effets d'une compromission."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T23:12:32+00:00"
-  },
   "kev:CVE-2026-136858": {
    "fr": {
     "titre": "CVE-2026-136858 : JetBrains TeamCity – Contournement d'Autorisation via Clé Utilisateur Contrôlée",
@@ -307,20 +293,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-11T12:30:33+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721": {
-   "fr": {
-    "titre": "Multiples Vulnérabilités dans Papercut – Avis de Sécurité",
-    "bref": "Des failles de sécurité ont été identifiées dans le logiciel Papercut. Ces vulnérabilités permettent une exécution de code à distance, une élévation de privilèges et une compromission de données.",
-    "points": [
-     "Les utilisateurs de Papercut sont affectés par ces failles. Un attaquant peut exploiter ces failles pour exécuter du code arbitraire et accéder à des ressources sensibles.",
-     "L'éditeur fournit des correctifs pour ces vulnérabilités. Il est impératif de les appliquer rapidement.",
-     "La confidentialité des données est compromise en cas d'exploitation réussie de ces failles."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par l'éditeur pour minimiser le risque d'exploitation de ces vulnérabilités critiques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-11T12:32:02+00:00"
   },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021": {
    "fr": {
@@ -2268,20 +2240,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T10:32:14+00:00"
   },
-  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
-   "fr": {
-    "titre": "Attaque Ciblant des Sites de Téléchargement : Un Attentateur Utilise l'IA pour Diffuser des Logiciels Malveillants",
-    "bref": "Un attaquant, d'origine russe, a compromis cinq sites de jeux et de téléchargement de logiciels en utilisant une IA pour remplacer les fichiers légitimes par des logiciels malveillants. Ces logiciels malveillants permettent l'accès à distance des ordinateurs infectés.",
-    "points": [
-     "Les sites affectés sont Vimm's Lair, MyRealGames, Ziperto, Windows10Download et ETS2World. L'attaquant a modifié plus de 18 000 liens sur Ziperto et 13 000 sur Windows10Download.",
-     "L'attaquant a utilisé l'outil de test de pénétration PentestCode, basé sur une IA, pour substituer les liens de téléchargement des sites par ses propres exécutables.",
-     "La CISA et l'ANSSI sont susceptibles d'être alertées concernant cette activité et les mesures de vigilance doivent être renforcées face aux attaques utilisant l'IA."
-    ],
-    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux menaces informatiques, notamment celles exploitant l'IA, et d'une surveillance constante des sites de téléchargement pour prévenir la diffusion de logiciels malveillants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T17:58:22+00:00"
-  },
   "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations": {
    "fr": {
     "titre": "Sécurité des Identités : Prédictions pour 2024 et Recommandations",
@@ -2351,34 +2309,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-23T18:04:20+00:00"
-  },
-  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
-   "fr": {
-    "titre": "Vulnérabilité DNSSEC : Attaquants Manipulent la Validation des Réponses DNS",
-    "bref": "Une faille dans la validation DNSSEC a permis à trois résolveurs DNS majeurs (BIND, Knot Resolver, PowerDNS Recursor) de renvoyer des adresses incorrectes pour des noms inexistants, en les marquant comme authentifiées. Un attaquant pouvait exploiter cette vulnérabilité en utilisant un domaine DNSSEC signé.",
-    "points": [
-     "Les résolveurs BIND, Knot Resolver et PowerDNS Recursor sont affectés. L'attaque permet de renvoyer des adresses incorrectes.",
-     "La fonctionnalité d'agressive synthèse, activée par défaut, est à l'origine du problème. Elle permet au résolveur de réutiliser des preuves validées.",
-     "Des correctifs ont été déployés par les éditeurs des produits le 22 juillet. Unbound a arrêté l'attaque de base avec une erreur de réponse."
-    ],
-    "enjeu": "Cette vulnérabilité souligne l'importance de la vigilance et des mises à jour des résolveurs DNS pour garantir l'intégrité des données et prévenir les attaques potentielles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T18:05:51+00:00"
-  },
-  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
-   "fr": {
-    "titre": "548 CVEs Publiées pour le Noyau Linux : Une Vulnérabilité de Lecture de Mémoire de 14 Ans",
-    "bref": "Le projet noyau Linux a annoncé 548 CVEs en une seule journée, un nombre significativement supérieur aux deux semaines précédentes. Une vulnérabilité de lecture de mémoire de 14 ans dans le pilote TUN permet à un utilisateur local non authentifié de lire la mémoire du noyau.",
-    "points": [
-     "Les systèmes d'exploitation Debian n'ont pas encore intégré la correction pour la CVE-2026-146388. La correction est disponible dans les noyaux stables publiés la semaine dernière.",
-     "La vulnérabilité CVE-2026-146388 exploite un pilote TUN permettant la lecture de mémoire du noyau par un utilisateur local non authentifié.",
-     "L'attribution des CVEs est une pratique prudente, basée sur la publication des correctifs dans les branches stables, et non sur la date de découverte des bugs."
-    ],
-    "enjeu": "Il est crucial de maintenir à jour les noyaux Linux, en particulier les systèmes exposés à des attaques locales, afin de minimiser le risque d'exploitation de vulnérabilités connues."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T18:06:42+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751": {
    "fr": {
@@ -2940,34 +2870,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-28T11:49:54+00:00"
   },
-  "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack": {
-   "fr": {
-    "titre": "Attaque Cybernétique Affecte la Division Numérique de Vodafone au Royaume-Uni",
-    "bref": "Vodafone a signalé qu'une attaque cybernétique avait touché sa division numérique. L'incident souligne la nécessité de renforcer les défenses face aux cybermenaces, notamment en matière de ransomware.",
-    "points": [
-     "La division numérique de Vodafone est la cible d'une attaque cybernétique.",
-     "L'importance de la prévention des attaques est soulignée, ainsi que la nécessité de comprendre les conséquences des échecs des défenses.",
-     "Des facteurs tels que l'incomplete telemetry et les priorités orientées par le titre peuvent induire en erreur les équipes de sécurité."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue et de mettre en place des contrôles robustes pour minimiser les risques et assurer la continuité des opérations, malgré les failles de sécurité."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T11:50:38+00:00"
-  },
-  "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage": {
-   "fr": {
-    "titre": "Panne Mondiale de la Plateforme d'Apprentissage Blackboard Due à une Breach",
-    "bref": "Une violation de données a provoqué une panne majeure de la plateforme d'apprentissage Blackboard, affectant des utilisateurs à l'échelle mondiale. La difficulté croissante d'identification des vulnérabilités critiques est également soulignée.",
-    "points": [
-     "La panne a affecté les utilisateurs de la plateforme d'apprentissage Blackboard, sans spécifier le nombre exact.",
-     "La découverte de vulnérabilités est devenue plus accessible financièrement, mais l'identification des vulnérabilités prioritaires reste coûteuse.",
-     "La confiance des équipes de sécurité peut être faussée par des données incomplètes et des priorités mal définies."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces et de s'assurer que les mesures de sécurité sont complètes et régulièrement testées pour minimiser les risques de perturbations."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T11:51:25+00:00"
-  },
   "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": {
    "fr": {
     "titre": "Vulnérabilité Critique dans Cacti Permet la Création d'Accounts Administrateurs",
@@ -3080,20 +2982,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-28T22:41:48+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash": {
-   "fr": {
-    "titre": "Anthropic : Suppression d'un Scanner de Collecte de Données dans Claude Desktop",
-    "bref": "Anthropic a retiré un module de scan de systèmes, nommé Umber Finch, de Claude Desktop pour Windows et macOS suite à une découverte révélant une collecte massive de données. Cette fonctionnalité, présente dans la version 20.3155.1, analysait les systèmes pour plus de 120 points.",
-    "points": [
-     "Les utilisateurs de Claude Desktop pour Windows et macOS sont concernés. Le scanner collectait des identifiants de système, des informations sur les logiciels de sécurité et l'activité des sessions…",
-     "Le module Umber Finch, contrôlable à distance par Anthropic, activait la collecte de données après l'authentification de l'utilisateur. Il générait des rapports contenant 136 champs de données.",
-     "Bien que l'enregistrement des frappes et mouvements de la souris n'ait pas été détecté, le scanner envoyait des données chiffrées à Anthropic via l'API device_check_token."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la transparence et de la vérification des pratiques de collecte de données des applications, ainsi que la nécessité d'une vigilance accrue face aux fonctionnalités cachées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T22:42:30+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles": {
    "fr": {
     "titre": "Attaques Assistées par IA Exploitant des Failles dans PaperCut NG et MF",
@@ -3135,20 +3023,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-28T22:44:13+00:00"
-  },
-  "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users": {
-   "fr": {
-    "titre": "Mistral AI : Découverte d'une Brèche de Sécurité Affectant Vibe Utilisateurs",
-    "bref": "Mistral AI a révélé une brèche de sécurité affectant les utilisateurs de Vibe. La découverte de vulnérabilités est devenue plus accessible, mais l'identification des bugs critiques reste coûteuse.",
-    "points": [
-     "Les utilisateurs de Vibe sont concernés par cette brèche de sécurité.",
-     "La difficulté croissante d'identifier les vulnérabilités critiques représente un enjeu majeur.",
-     "La prévention des cyberattaques est essentielle, tout comme la gestion des risques en cas d'échec des défenses."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces et de s'assurer que les systèmes de sécurité sont correctement testés et mis à jour."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T22:44:42+00:00"
   },
   "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage": {
    "fr": {
@@ -3219,20 +3093,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-28T22:47:45+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january": {
-   "fr": {
-    "titre": "Microsoft Désactive l'Authentification de Base Exchange Online par Défaut",
-    "bref": "Microsoft prévoit de désactiver l'authentification de base pour Exchange Online par défaut à partir de fin janvier 2027. Cette mesure vise à renforcer la sécurité en réduisant les risques liés aux attaques par interception et aux attaques par bombes de mots de passe.",
-    "points": [
-     "Les clients Exchange Online sont concernés, notamment les utilisateurs de l'authentification de base (legacy authentication).",
-     "Cette désactivation est progressive : elle s'applique initialement aux anciens locataires, avec possibilité de réactiver pour un nombre limité de boîtes aux lettres jusqu'au 31 mars 2027.",
-     "Pour les nouveaux locataires, l'authentification OAuth est obligatoire, réduisant ainsi les vulnérabilités associées à l'authentification de base."
-    ],
-    "enjeu": "Il est crucial de se préparer à cette transition en migrant vers l'authentification OAuth pour minimiser les risques de sécurité et assurer la continuité des services."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T22:48:21+00:00"
   },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques": {
    "fr": {
@@ -3710,20 +3570,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-29T13:55:41+00:00"
   },
-  "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack": {
-   "fr": {
-    "titre": "Phoenix Contact : Cyberattaque Affectant l'Automatisation Industrielle",
-    "bref": "Phoenix Contact, un important acteur de l'automatisation industrielle, a été la cible d'une cyberattaque. L'incident souligne l'importance de la prévention des cyberattaques et la nécessité d'évaluer les risques liés à l'autonomie des systèmes.",
-    "points": [
-     "L'attaque cible une entreprise spécialisée dans l'automatisation industrielle, augmentant la surface d'attaque potentielle pour ce secteur.",
-     "La découverte de vulnérabilités est devenue plus accessible, mais l'identification des failles critiques reste coûteuse.",
-     "Il est crucial d'évaluer les risques liés à l'autonomie des systèmes et de mettre en place des mesures de sécurité appropriées pour garantir la continuité des opérations."
-    ],
-    "enjeu": "La vigilance accrue est nécessaire face à l'augmentation de la facilité de découverte de vulnérabilités et à la complexité croissante des systèmes d'automatisation industrielle. La mise en place de contrôles de sécurité robustes est essentielle pour minimiser…"
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:56:33+00:00"
-  },
   "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach": {
    "fr": {
     "titre": "Citrix : Breach de Données Affectant le Service Endpoint Management – Rotation des Identifiants Recommandée",
@@ -4003,6 +3849,160 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-29T21:33:50+00:00"
+  },
+  "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december": {
+   "fr": {
+    "titre": "Wyoming Déclare l'État en État d'Urgence Cyber",
+    "bref": "Wyoming est devenu le quatrième État américain à déclarer un état d'urgence cyber en décembre. Cette situation souligne la nécessité de se préparer aux cyberattaques et de mettre en place des mesures de protection robustes.",
+    "points": [
+     "Les États américains sont confrontés à une augmentation des cyberattaques, nécessitant une vigilance accrue.",
+     "La difficulté de déterminer les vulnérabilités critiques et de prioriser les correctifs est un enjeu majeur.",
+     "Les entreprises doivent évaluer les risques liés à l'autonomie des systèmes sans contrôles appropriés."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information et de mettre en place des stratégies de résilience face aux cybermenaces, en particulier en matière de gestion des risques et de protection des données."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:30:49+00:00"
+  },
+  "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks": {
+   "fr": {
+    "titre": "Exploitation d'une Vulnérabilité dans un Agent IA de ByteDance",
+    "bref": "Une vulnérabilité critique dans un agent d'intelligence artificielle de ByteDance a été exploitée dans des attaques. La découverte de failles de sécurité est devenue plus accessible, mais l'identification des failles importantes reste coûteuse.",
+    "points": [
+     "L'exploitation de cette vulnérabilité met en évidence la nécessité d'une vigilance accrue face aux failles de sécurité dans les systèmes d'IA.",
+     "La difficulté et le coût de la détection des vulnérabilités soulignent l'importance d'investissements dans l'analyse et l'évaluation des risques.",
+     "Les organisations doivent s'assurer de la robustesse de leurs systèmes et de la capacité de leurs équipes à identifier et à corriger rapidement les failles."
+    ],
+    "enjeu": "La reconnaissance des risques et la mise en place de mesures de sécurité adaptées sont cruciales pour minimiser l'impact des cyberattaques, notamment en matière d'IA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:31:42+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac": {
+   "fr": {
+    "titre": "Les Stratégies Générales d'IA Échouent en Asie-Pacifique : Nécessité d'une Gouvernance Localisée",
+    "bref": "Les approches globales en matière de gouvernance de l'IA ne sont pas toujours efficaces en Asie-Pacifique. Une approche adaptée aux spécificités locales est essentielle.",
+    "points": [
+     "Les stratégies d'IA globales ne tiennent pas compte des particularités de la région Asie-Pacifique.",
+     "La gouvernance locale, combinée à l'utilisation de l'IA au bord du réseau (edge AI), est recommandée.",
+     "La protection de la souveraineté des données est un élément crucial de toute stratégie d'IA."
+    ],
+    "enjeu": "Il est impératif d'adopter une approche de gouvernance de l'IA adaptée aux contextes locaux pour garantir une sécurité et une conformité optimales."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:32:22+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers": {
+   "fr": {
+    "titre": "Vol de 87,5 millions de dollars chez Coinbase : Pas de perte pour les clients",
+    "bref": "Un groupe d'attaquants a exploité une faille dans le traitement des dépôts Solana chez Coinbase, volant 87,5 millions de dollars de fonds corporatifs. Aucune somme n'a été dérobée aux fonds des clients.",
+    "points": [
+     "L'attaque a ciblé les fonds de l'entreprise, pas les avoirs des clients. Les actifs des clients sont conservés en 1:1.",
+     "Les attaquants ont exploité une vulnérabilité dans le processus de validation des dépôts Solana, créant des dépôts fictifs.",
+     "Coinbase a mis en œuvre un correctif et mis en place des mesures de sécurité pour empêcher de nouvelles transactions frauduleuses."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance et des contrôles de sécurité robustes, notamment dans le traitement des transactions complexes, pour protéger les actifs des entreprises et des utilisateurs."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:33:17+00:00"
+  },
+  "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people": {
+   "fr": {
+    "titre": "Violation de données chez Oscar Health : 8,1 millions de personnes concernées",
+    "bref": "Oscar Health a subi une violation de données affectant 8,1 millions de personnes. Cette situation souligne l'importance de la protection des données personnelles et des systèmes d'information.",
+    "points": [
+     "Les données de 8,1 millions de personnes ont été compromises, sans préciser la nature exacte des informations divulguées.",
+     "Cette violation met en lumière les risques liés à la sécurité des systèmes d'information, même pour les grandes organisations.",
+     "La vigilance accrue est nécessaire pour prévenir de futures attaques et assurer la protection des données sensibles."
+    ],
+    "enjeu": "Il est crucial de renforcer les mesures de sécurité et de la gouvernance des risques pour minimiser les conséquences potentielles de telles violations."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:34:03+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls": {
+   "fr": {
+    "titre": "Vulnérabilité Linux Kernel 'BunkerBuster' : Contournement des Pare-Feux IPv6",
+    "bref": "Une faille dans le noyau Linux, nommée 'BunkerBuster', permet à des attaquants de contourner les pare-feux IPv6 sur les systèmes hôtes et d'accéder à des services internes, même si l'accès externe est bloqué.",
+    "points": [
+     "Cette faille affecte les systèmes Linux utilisant le sous-système Netfilter du noyau. Elle est liée à la manière dont le noyau réassemble les paquets IPv6.",
+     "Un attaquant peut exploiter cette anomalie pour faire correspondre un paquet à un trafic autorisé par le pare-feu, contournant ainsi la restriction.",
+     "Une solution est disponible via un correctif (patch) soumis par Ikotas Labs, mais son application dépend de la mise à jour du noyau."
+    ],
+    "enjeu": "Il est crucial de mettre à jour rapidement les systèmes Linux pour corriger cette vulnérabilité et éviter une compromission potentielle des services internes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:35:01+00:00"
+  },
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html": {
+   "fr": {
+    "titre": "Campagne d'Infection d'iPhones via Logos Cachés : P7 Compromet des Données Personnelles",
+    "bref": "Une campagne active utilise des logos de marques célèbres pour dissimuler les serveurs de commande et contrôle (C2) d'un logiciel malveillant (P7). Ce logiciel vole des données sensibles sur des iPhones dans plus de 90 pays.",
+    "points": [
+     "Le logiciel malveillant P7 cible des iPhones dans des pays tels que le Mexique, la France, l'Allemagne et le Vietnam. Il vole des mots de passe, des données de portefeuilles cryptographiques et des…",
+     "Le logiciel utilise un exploit kit DarkSword et se cache dans les logos de marques comme Nike, Facebook et Telegram, stockés dans des buckets cloud sur AWS, Alibaba et Tencent.",
+     "Le système est conçu pour changer dynamiquement les serveurs C2 en remplaçant simplement l'image du logo, offrant une flexibilité à l'attaquant."
+    ],
+    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux logiciels malveillants et aux techniques de dissimulation sophistiquées, ainsi qu'une vérification rigoureuse des sources de téléchargement."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:36:04+00:00"
+  },
+  "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people": {
+   "fr": {
+    "titre": "Violation de données affectant 2,6 millions de personnes : ezTaxReturn",
+    "bref": "Une violation de données a touché la plateforme ezTaxReturn, exposant les informations personnelles de 2,6 millions de personnes. L'importance de la découverte de vulnérabilités et de la gestion des risques est soulignée.",
+    "points": [
+     "Les personnes affectées sont des utilisateurs de la plateforme ezTaxReturn.",
+     "La découverte de vulnérabilités est devenue plus accessible, mais l'identification des failles critiques reste coûteuse.",
+     "La vigilance est nécessaire pour éviter les fausses confiances et optimiser les ressources en matière de sécurité."
+    ],
+    "enjeu": "Il est crucial de mettre en place des mesures de sécurité robustes et de surveiller attentivement les systèmes pour minimiser les risques et assurer la continuité des activités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:36:51+00:00"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": {
+   "fr": {
+    "titre": "CISA Signale Quatre Vulnérabilités Actives dans GLPI, CAREL et Nu.Validator Suite à la Breach W3C",
+    "bref": "L’ANSSI (via CISA) a ajouté quatre vulnérabilités critiques dans GLPI, CAREL et Nu.Validator à son catalogue de vulnérabilités exploitées activement. Ces failles ont été utilisées lors de la récente attaque contre W3C.",
+    "points": [
+     "Les produits GLPI, CAREL boss supervisors et Nu.Validator sont concernés. Ces systèmes sont utilisés notamment dans les opérations de service desk et IT.",
+     "Une vulnérabilité (CVE-2026-52728) permet l’exécution de code à distance non authentifiée, combinée à une autre vulnérabilité XSS (CVE-2026-46422).",
+     "L’exploitation combinée de ces failles permet à un attaquant de prendre le contrôle du système cible, en accédant aux privilèges d’un administrateur super-utilisateur."
+    ],
+    "enjeu": "Il est impératif de mettre à jour immédiatement ces produits pour corriger ces failles et limiter le risque d'exploitation. Une vigilance accrue est nécessaire face aux attaques combinées."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:37:56+00:00"
+  },
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": {
+   "fr": {
+    "titre": "Compromission d'un Système via une Démonstration Syncope de l'ASF",
+    "bref": "Un intrus a accédé aux systèmes internes de l'Apache Software Foundation, aux sauvegardes et aux identifiants stockés, via une démonstration publique de Syncope. L'incident a été détecté le 8 décembre.",
+    "points": [
+     "La démonstration de Syncope, incluant un connecteur par défaut, a permis à un utilisateur d'exécuter des commandes sur le serveur, créant une vulnérabilité CVE-2026-149407.",
+     "L'ASF a mis hors ligne la démonstration, fermé les accès et remplacé les identifiants potentiellement compromis. Aucun code source ou publication n'a été affecté.",
+     "Le projet Syncope recommande d'évaluer les risques liés aux menaces quantiques, d'adopter la cryptographie post-quantique et de maintenir une visibilité sur le trafic chiffré."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des démonstrations de logiciels et de mettre en œuvre des mesures de protection robustes contre les accès non autorisés, notamment en adoptant des pratiques de cryptographie avancées."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:38:55+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans les Produits Systancia – Avis de Sécurité CERT-FR",
+    "bref": "Le CERT-FR signale la découverte de plusieurs vulnérabilités critiques dans les produits Systancia. Ces failles permettent une exécution de code à distance et une élévation de privilèges.",
+    "points": [
+     "Les produits Systancia sont affectés. Un attaquant peut exploiter ces vulnérabilités.",
+     "L'exploitation permet une exécution de code arbitraire et une élévation de privilèges.",
+     "L'éditeur Systancia fournit des correctifs. Consulter le bulletin de sécurité pour les détails."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par l'éditeur Systancia pour atténuer ces risques critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T09:39:28+00:00"
   }
  },
  "echecs": {},

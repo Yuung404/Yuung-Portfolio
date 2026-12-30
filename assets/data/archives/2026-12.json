@@ -2,6 +2,135 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "lien": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T09:16:32+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "lien": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-30T09:06:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "lien": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-30T09:03:21+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "lien": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-30T08:22:42+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T08:14:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "lien": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-30T07:57:59+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "lien": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-30T07:23:20+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-30T05:18:45+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "lien": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-30T02:38:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "lien": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-30T02:00:00+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter,…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-30T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une…",
+   "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
    "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
    "source": "BleepingComputer",
