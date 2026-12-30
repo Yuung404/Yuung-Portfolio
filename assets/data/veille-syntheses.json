@@ -98,20 +98,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-10T23:01:12+00:00"
   },
-  "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage": {
-   "fr": {
-    "titre": "ADN : Une Nouvelle Solution de Stockage de Données Émergente",
-    "bref": "Une technologie innovante utilise des blocs d'ADN pour remplacer les disques durs et les bandes magnétiques. Cette approche répond à la croissance des données et aux préoccupations liées à la sécurité.",
-    "points": [
-     "Cette technologie cible les entreprises et les organisations confrontées à des besoins croissants de stockage de données.",
-     "Elle repose sur l’utilisation de l’ADN pour encoder et stocker l’information, offrant une sécurité accrue.",
-     "Le recours à l’ADN est présenté comme une alternative aux supports de stockage traditionnels, notamment face aux défis posés par l’IA."
-    ],
-    "enjeu": "Il est crucial de surveiller ces avancées technologiques et d'évaluer leur potentiel pour améliorer la sécurité et l'efficacité du stockage de données."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T23:01:38+00:00"
-  },
   "kev:CVE-2026-23871": {
    "fr": {
     "titre": "CVE-2026-23871 : Vulnérabilité WhatsApp – Révélation d'informations IP",
@@ -252,20 +238,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-11T12:11:46+00:00"
   },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans Microsoft Windows – CVE-2026-105519",
-    "bref": "Une vulnérabilité activement exploitée a été identifiée dans Microsoft Windows. Elle permet à un attaquant d'exécuter du code arbitraire à distance.",
-    "points": [
-     "Cette vulnérabilité touche les systèmes Microsoft Windows. Elle permet une exécution de code à distance.",
-     "Microsoft a publié un bulletin de sécurité (CVE-2026-105519) pour signaler et corriger cette faille.",
-     "Il est impératif d'appliquer les correctifs mis à disposition par Microsoft via son bulletin de sécurité."
-    ],
-    "enjeu": "La vigilance est de mise. L'exploitation de cette vulnérabilité pourrait entraîner des conséquences graves pour la sécurité des systèmes Windows."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-11T12:24:13+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022": {
    "fr": {
     "titre": "Vulnérabilité Critique dans Cisco Secure Email Gateway – CVE-2026-131530",
@@ -349,48 +321,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-12T06:01:01+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise": {
-   "fr": {
-    "titre": "Transposition du NIS 2 : Accord Parlementaire Débloque la Législation Française",
-    "bref": "Un accord entre députés et sénateurs a permis de débloquer la transposition en France des directives européennes NIS 2, DORA et REC. Cette avancée marque une étape cruciale pour renforcer la cybersécurité et la résilience numérique.",
-    "points": [
-     "La transposition de la directive NIS 2 élargit significativement le nombre d'organisations soumises à des obligations de cybersécurité en France, potentiellement plus de 15 000.",
-     "Le compromis parlementaire intègre des orientations défendues par le Sénat, notamment en évitant une surtransposition des exigences européennes.",
-     "Le texte définit la distinction entre entités essentielles et importantes, ainsi que les secteurs considérés comme hautement critiques ou critiques."
-    ],
-    "enjeu": "La mise en œuvre de ces directives est essentielle pour améliorer la cybersécurité et la résilience numérique des infrastructures critiques en France, nécessitant une vigilance accrue des entreprises concernées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T06:05:34+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis": {
-   "fr": {
-    "titre": "Microsoft : Correctif d'Urgence pour une Vulnérabilité IIS - CVE-2026-105519",
-    "bref": "Microsoft a publié un correctif d'urgence pour une faille de sécurité dans IIS. Cette vulnérabilité, CVE-2026-105519, est activement exploitée et permet à un attaquant d'accéder à des informations sensibles.",
-    "points": [
-     "La faille affecte Internet Information Services (IIS) et est notée 8,1 selon la notation CVSS. Elle est liée à une mauvaise résolution de l'équivalence des chemins.",
-     "L'exploitation nécessite l'utilisation de l'authentification Forms d'ASP.NET et des restrictions d'accès configurées au niveau des points de terminaison.",
-     "Le correctif est publié suite à l'investigation de Microsoft sur une autre vulnérabilité, NemesIIS (CVE-2026-142748)."
-    ],
-    "enjeu": "Il est crucial d'appliquer rapidement ce correctif, compte tenu de l'exploitation active de la vulnérabilité, afin de limiter les risques d'accès non autorisé et de déni de service."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T06:06:48+00:00"
-  },
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723": {
-   "fr": {
-    "titre": "Vulnérabilités Multiples dans Siemens Desigo CC – Avis de Sécurité CERT-FR",
-    "bref": "Des failles de sécurité ont été identifiées dans le système Siemens Desigo CC. Ces vulnérabilités permettent à un attaquant d'exécuter du code à distance et de compromettre la confidentialité des données.",
-    "points": [
-     "Les systèmes Siemens Desigo CC sont affectés. L'exploitation des vulnérabilités permet une exécution de code arbitraire.",
-     "La confidentialité des données est compromise. Un attaquant peut accéder à des informations sensibles.",
-     "L'éditeur fournit des correctifs. Se référer au bulletin de sécurité pour obtenir les correctifs nécessaires."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs publiés par l'éditeur pour atténuer les risques liés à ces vulnérabilités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T06:09:25+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724": {
    "fr": {
@@ -630,34 +560,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-14T17:40:30+00:00"
   },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite": {
-   "fr": {
-    "titre": "EY France Lance un Pôle Défense et Sécurité de 600 Experts",
-    "bref": "EY France crée un pôle regroupant plus de 600 professionnels spécialisés dans la cybersécurité et la sécurité des infrastructures. Cette initiative vise à renforcer l'accompagnement des acteurs publics et privés face aux enjeux de souveraineté numérique.",
-    "points": [
-     "Le pôle concerne les acteurs publics et privés confrontés à des enjeux de souveraineté technologique et de sécurité des infrastructures.",
-     "Il intervient sur des domaines clés comme la protection des infrastructures critiques, la gestion des risques numériques et la sécurité des chaînes d'approvisionnement.",
-     "Le dispositif intègre des expertises variées : cloud, intelligence artificielle, analyse de données, technologies quantiques, investigations numériques et gestion des risques liés aux tiers."
-    ],
-    "enjeu": "La création de ce pôle souligne l'importance de la consolidation des compétences en cybersécurité et de la maîtrise des risques numériques pour les organisations confrontées à des enjeux de souveraineté."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:41:56+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures": {
-   "fr": {
-    "titre": "Cybersécurité : Faible Capacité de Correction des Failles Critiques",
-    "bref": "Une étude Capgemini révèle que seulement 26 % des organisations capables d'utiliser des IA de pointe peuvent corriger une faille critique en moins de 24 heures. La complexité croissante des menaces et les contraintes opérationnelles freinent la réaction.",
-    "points": [
-     "Les organisations utilisant des modèles d'IA de pointe ont une capacité de correction limitée, ne dépassant que 26 % en moins de 24 heures.",
-     "La majorité des responsables (38 à 73 %) nécessitent des délais plus longs pour corriger les failles, allant jusqu'à une semaine.",
-     "L'augmentation du volume des vulnérabilités et la vitesse de découverte des failles posent des défis majeurs en matière de remédiation."
-    ],
-    "enjeu": "Il est crucial de renforcer les capacités de réponse aux incidents et d'améliorer la gestion des vulnérabilités, notamment en optimisant les processus de test et de mise à jour des systèmes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:42:46+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates": {
    "fr": {
     "titre": "Microsoft Corrige Urgemment une Vulnérabilité IIS Exploité par des Cybercriminels",
@@ -671,20 +573,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-14T17:44:48+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension": {
-   "fr": {
-    "titre": "Pannes Azure et Microsoft 365 : Cyberattaques et Perturbations Multiples",
-    "bref": "Un incident majeur sur l'infrastructure Azure a provoqué des perturbations dans les services Microsoft, entraînant des cyberattaques contre des ministères et une fuite de données chez Ryanair. Le week-end du 12 et 13 décembre 2026 a mis à rude épreuve les équipes informatiques.",
-    "points": [
-     "Des ministères (Trésor, Santé, Travail) et Ryanair ont subi des cyberattaques, ciblant des infrastructures d'hébergement et des systèmes d'information.",
-     "Une panne de l'infrastructure Azure Storage a rendu indisponibles des ressources de stockage, impactant des services comme les machines virtuelles et Azure Key Vault.",
-     "Microsoft a identifié et commencé à résoudre le problème, mais l'incident soulève des questions sur la sécurité et la dépendance aux fournisseurs."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance face aux incidents multiples et de réévaluer les stratégies de sécurité et de continuité des services informatiques, notamment en matière de dépendance aux fournisseurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:52:00+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737": {
    "fr": {
@@ -2268,48 +2156,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T18:01:16+00:00"
   },
-  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
-   "fr": {
-    "titre": "Nouvelle Campagne d'Attaque : Vol de Sessions WhatsApp et Données Utilisateur",
-    "bref": "Une nouvelle campagne d'attaque cible les entreprises en Asie-Pacifique, notamment en Asie du Sud-Est, en volant les sessions WhatsApp Web, les cookies de navigateur et les mots de passe enregistrés. Les attaquants utilisent un agent malveillant pour accéder aux comptes WhatsApp des entreprises et envoyer de fausses…",
-    "points": [
-     "Les petites et moyennes entreprises en Asie-Pacifique, en particulier en Asie du Sud-Est, sont ciblées par cette attaque.",
-     "L'agent malveillant, initialement un agent ManageEngine Endpoint Central, permet aux attaquants de voler les sessions WhatsApp Web et les données des navigateurs.",
-     "Des outils comme WA Extractor et WA Sync sont utilisés pour capturer les sessions et les données, sans nécessiter de mot de passe ou de scan QR."
-    ],
-    "enjeu": "Il est crucial d'accroître la vigilance et de mettre en œuvre des mesures de sécurité renforcées pour protéger les comptes WhatsApp des entreprises et prévenir les accès non autorisés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T18:02:46+00:00"
-  },
-  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
-   "fr": {
-    "titre": "Vulnérabilité Critique dans MongoDB Ops Manager : Réinitialisation des Mots de Passe des Utilisateurs",
-    "bref": "Une faille de sécurité dans MongoDB Ops Manager permet à un attaquant non authentifié de réinitialiser les mots de passe d'autres comptes utilisateurs locaux, y compris le compte Global Owner, le plus privilégié. Cette vulnérabilité affecte les installations où de nouveaux utilisateurs peuvent s'enregistrer.",
-    "points": [
-     "La vulnérabilité cible les comptes utilisateurs locaux de l'interface Ops Manager, distincts des identifiants des bases de données MongoDB.",
-     "L'attaque exploite une incohérence dans la gestion des caractères Unicode majuscules et minuscules lors de la réinitialisation des mots de passe.",
-     "Un accès non autorisé peut conduire à un contrôle administratif complet, avec la possibilité de lire et de modifier les données de l'organisation."
-    ],
-    "enjeu": "Il est impératif de vérifier l'état de votre installation MongoDB Ops Manager et d'appliquer les correctifs mis à disposition par l'éditeur, l'ANSSI par exemple, pour prévenir un risque de compromission totale."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T18:03:32+00:00"
-  },
-  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
-   "fr": {
-    "titre": "Grafana : Correction d'une Vulnérabilité Critique dans l'Expression SQL",
-    "bref": "Grafana Labs a publié un correctif pour une faille critique dans son logiciel de surveillance. Cette faille permettrait à un utilisateur avec les droits de visualisation d'exécuter du code arbitraire sur le serveur Grafana.",
-    "points": [
-     "La vulnérabilité CVE-2026-142621 affecte les utilisateurs ayant le rôle de 'Viewer', même sans compte sur l'installation. Elle est présente par défaut dans Grafana 13.1.0 et versions antérieures si…",
-     "La faille est due à une condition de course dans la fonctionnalité 'SQL Expressions', qui exécute des requêtes SQL sur le serveur Grafana. Elle permet des requêtes arbitraires contre les sources de…",
-     "Des correctifs ont été publiés pour six lignes de versions. L'ANSSI recommande une mise à jour immédiate pour limiter les risques."
-    ],
-    "enjeu": "Il est crucial de mettre à jour immédiatement Grafana pour corriger cette vulnérabilité et prévenir les attaques potentielles contre les sources de données. La vigilance est de mise concernant l'accès aux données."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T18:04:20+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751": {
    "fr": {
     "titre": "Vulnérabilité dans Evidian Web Access Manager – Avis de Sécurité CERT-FR",
@@ -2968,20 +2814,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-28T22:41:11+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": {
-   "fr": {
-    "titre": "Mistral AI : Breach de Sécurité Affectant les Sandboxes Vibe – Rotation des Identifiants Recommandée",
-    "bref": "Mistral AI a révélé une violation de sécurité après que des attaquants aient accédé à des sandboxes Vibe. L'entreprise demande aux utilisateurs de changer leurs identifiants et de vérifier leur activité.",
-    "points": [
-     "Les sandboxes Vibe de Mistral AI ont été compromises en novembre 2026. L'accès était limité aux sandboxes actives à cette date.",
-     "Les attaquants ont pu accéder à du code source (GitHub), des fichiers et l'historique des sessions Vibe. Ces données pourraient contenir des informations sensibles.",
-     "Mistral AI a contenu l'attaque en quelques heures, a revu et décommissionné les sandboxes compromises et a notifié les clients concernés."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la sécurité des environnements de développement et de la vigilance des utilisateurs face aux risques d'accès non autorisés, nécessitant une rotation régulière des identifiants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T22:41:48+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles": {
    "fr": {
     "titre": "Attaques Assistées par IA Exploitant des Failles dans PaperCut NG et MF",
@@ -3023,34 +2855,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-28T22:44:13+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage": {
-   "fr": {
-    "titre": "Blackboard : Incident de Sécurité Affecte le Système de Gestion Pédagogique",
-    "bref": "Blackboard a interrompu son système de gestion pédagogique (LMS) suite à une intrusion. L'accès non autorisé provenait d'un problème de configuration de l'authentification unique (SSO). La mesure a permis de limiter l'accès et d'améliorer la sécurité.",
-    "points": [
-     "Des établissements d'enseignement (un nombre limité) ont vu leurs données compromises et ont été informés directement par Blackboard.",
-     "Blackboard a procédé au changement des identifiants compromis et renforcé la sécurité du processus d'authentification.",
-     "Des mesures de surveillance renforcées et des contrôles d'accès améliorés ont été mis en place pour prévenir de futures attaques."
-    ],
-    "enjeu": "Il est crucial d'être vigilant face aux tentatives de phishing et de suivre les instructions de Blackboard pour restaurer l'accès au service et sécuriser les comptes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T22:45:14+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks": {
-   "fr": {
-    "titre": "Exploitation Critique de HaloPSA : Urgence de Désactivation des Instances Auto-Hébergées",
-    "bref": "Des attaquants exploitent une vulnérabilité critique dans HaloPSA auto-hébergé, rendue publique. L'exploitation permet l'exécution de code à distance avec des privilèges SYSTEM, menaçant les données des clients et des systèmes intégrés.",
-    "points": [
-     "Les MSP et les équipes IT utilisant HaloPSA auto-hébergé sont concernés. L'exploitation contourne l'authentification et permet l'élévation de privilèges.",
-     "Une attaque réussie peut compromettre les données clients, les identifiants et les clés API des plateformes intégrées (Microsoft 365, RMM).",
-     "Halo recommande de désactiver les instances auto-hébergées et d'appliquer le correctif, après avoir mis en place des mesures de protection contre les tentatives d'exploitation."
-    ],
-    "enjeu": "La vigilance est de mise : la désactivation immédiate des instances vulnérables est essentielle pour limiter l'impact potentiel d'une attaque et protéger les données sensibles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-28T22:45:50+00:00"
   },
   "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html": {
    "fr": {
@@ -3289,20 +3093,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-29T04:50:14+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach": {
-   "fr": {
-    "titre": "Suspension de services en ligne au Japon suite à une violation du portail My Number",
-    "bref": "Le portail My Number du gouvernement japonais a été compromis, exposant les données personnelles d'environ 300 000 personnes. En conséquence, plusieurs services en ligne ont été temporairement suspendus.",
-    "points": [
-     "L'incident a entraîné l'accès non autorisé à des systèmes liés au portail My Number, affectant potentiellement les données personnelles d'environ 300 000 personnes.",
-     "Les informations compromises incluent des noms, des adresses, des numéros de téléphone et, dans un nombre limité de cas, des numéros d'identification nationale et des numéros de compte bancaire.",
-     "Suite à la violation, le gouvernement japonais a suspendu des services en ligne tels que les demandes de passeports et les procédures de retraite."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces de sécurité informatique et de suivre attentivement les informations communiquées par les autorités concernant les incidents de sécurité et les mesures correctives mises en place."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T04:51:01+00:00"
   },
   "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states": {
    "fr": {
@@ -3555,34 +3345,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-29T13:54:55+00:00"
-  },
-  "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days": {
-   "fr": {
-    "titre": "PaperCut Déploie des Correctifs pour des Zeros Jours Exploités",
-    "bref": "PaperCut a publié des correctifs pour des vulnérabilités (zeros jours) exploitées. Cela souligne l'importance de la vigilance et de l'application rapide des correctifs de sécurité.",
-    "points": [
-     "Les vulnérabilités concernent PaperCut, une plateforme marketing d'entreprise. L'exploitation de ces failles est une menace pour les organisations utilisant ce produit.",
-     "La découverte de vulnérabilités est devenue plus accessible, mais l'identification des failles critiques reste coûteuse.",
-     "La mise en place de mesures de sécurité efficaces est cruciale, notamment pour prévenir les cyberattaques et gérer les risques en cas d'échec des défenses."
-    ],
-    "enjeu": "Il est impératif de maintenir les logiciels à jour avec les derniers correctifs pour minimiser les risques d'exploitation de vulnérabilités et assurer la continuité des activités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:55:41+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach": {
-   "fr": {
-    "titre": "Citrix : Breach de Données Affectant le Service Endpoint Management – Rotation des Identifiants Recommandée",
-    "bref": "Citrix a révélé qu'un attaquant avait compromis son service Endpoint Management, volant des données sensibles comme des identifiants et des clés API. L'entreprise a pris des mesures correctives et conseille une rotation des identifiants à ses clients.",
-    "points": [
-     "Les données volées incluaient des noms d'utilisateur, adresses e-mail, numéros de téléphone, détails d'appareils (y compris l'historique de localisation), paramètres de rédirecteurs et de…",
-     "L'attaque a exploité une vulnérabilité CVE-2026-90436 dans le serveur CEM cloud, puis une vulnérabilité zero-day dans N-able N-central.",
-     "Citrix a mis en œuvre des correctifs, reconstruit l'environnement CEM et recommandé la rotation des identifiants, le renouvellement des certificats et une vigilance accrue face aux attaques de…"
-    ],
-    "enjeu": "La situation souligne l'importance de la vigilance et de la mise en œuvre de mesures de sécurité robustes pour protéger les données sensibles et prévenir les accès non autorisés aux systèmes d'entreprise."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:57:34+00:00"
   },
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent": {
    "fr": {
@@ -4003,6 +3765,244 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-30T09:39:28+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee": {
+   "fr": {
+    "titre": "Microsoft Defender XDR : Amélioration du Suivi des Remédiations Automatisées",
+    "bref": "Microsoft a intégré SOCHealth à Defender XDR pour centraliser les données d'exécution des actions de remédiation. Cela permet aux équipes SOC de mieux comprendre et d'analyser les interventions automatisées, réduisant ainsi les risques liés à leur relance.",
+    "points": [
+     "Les équipes SOC peuvent désormais interroger une base de données centralisée (SOCHealth) sur les actions de remédiation automatisées via KQL.",
+     "Defender enregistre l'ensemble des étapes d'une intervention, de l'approbation initiale au résultat final, grâce à des identifiants uniques (OperationId, ResourceId).",
+     "Cette fonctionnalité améliore le diagnostic et la compréhension des actions de remédiation, notamment en cas d'échec initial et de relance."
+    ],
+    "enjeu": "La mise en place de ce système de suivi renforcé est essentielle pour optimiser l'efficacité des actions de remédiation et minimiser les risques associés à leur relance, contribuant ainsi à une meilleure posture de sécurité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:45:48+00:00"
+  },
+  "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities": {
+   "fr": {
+    "titre": "CISA Demande une Mise à Jour Immédiate des Sept Vulnérabilités Exploités",
+    "bref": "La CISA appelle à l'application immédiate de correctifs pour sept vulnérabilités exploitées. Ces failles représentent un risque pour les systèmes informatiques.",
+    "points": [
+     "Les vulnérabilités concernent plusieurs organisations. Elles sont exploitées par des attaquants.",
+     "La CISA recommande de déployer rapidement les correctifs disponibles. Cela permet de réduire la surface d'attaque.",
+     "La vigilance est nécessaire, notamment face à des problèmes de télémétrie incomplète et de priorités mal définies."
+    ],
+    "enjeu": "Il est crucial d'appliquer les correctifs rapidement pour limiter les risques d'attaques et protéger les systèmes critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:46:07+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner": {
+   "fr": {
+    "titre": "iPhone Compromis : Analyse des Journaux DNS et Proxys Révèle une Technique d'Exfiltration",
+    "bref": "Des chercheurs ont identifié une technique d'exfiltration de données via des iPhones infectés. L'analyse des journaux DNS et proxys révèle l'utilisation de serveurs de commande et de contrôle (C2) cachés dans des images.",
+    "points": [
+     "Les utilisateurs ont pu voir leurs mots de passe et jetons d'authentification compromis, potentiellement plusieurs semaines avant la découverte de l'attaque.",
+     "L'examen des journaux DNS et proxys, à partir du 19 juin, permet de retracer les transferts de données vers les serveurs de l'attaquant.",
+     "La technique consiste à masquer l'adresse du serveur d'exfiltration dans des images (PNG) utilisées par le logiciel malveillant, nécessitant un blocage de l'accès à ces serveurs."
+    ],
+    "enjeu": "La vigilance est de mise concernant l'analyse des journaux de connexion et des flux de données, ainsi que la détection de l'utilisation de techniques de stéganographie pour identifier et neutraliser les C2."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:46:35+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data": {
+   "fr": {
+    "titre": "Campagne de Phishing Ciblant Princess Cruises : Utilisation de Données Réserve Clients",
+    "bref": "Princess Cruises est la cible d'une campagne de phishing sophistiquée. Les attaquants utilisent des emails frauduleux contenant des données de réservation réelles pour inciter les clients à divulguer leurs informations bancaires.",
+    "points": [
+     "Les clients de Princess Cruises sont ciblés par des emails de phishing. Ces emails imitent les communications légitimes de la compagnie.",
+     "Les emails frauduleux contiennent des données personnelles précises des réservations des clients (nom, référence de réservation, dates de croisière, etc.).",
+     "Le clic sur le lien « Mettre à jour le mode de paiement » redirige l'utilisateur vers un site web frauduleux pour voler ses informations bancaires."
+    ],
+    "enjeu": "Il est crucial de rester vigilant face aux emails suspects et de ne jamais divulguer d'informations sensibles, même si l'email semble provenir d'une source légitime. La mise en place de l'authentification à deux facteurs est recommandée."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:46:59+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes": {
+   "fr": {
+    "titre": "Attaque de type 'Fake IT Support' : Exfiltration Massive de Données",
+    "bref": "Un attaquant utilisant le malware SynkLoader a volé plus de 43 Go de données d'une organisation en 80 minutes, en se faisant passer pour un support informatique. Cette attaque s'est déroulée via des chats et appels externes, incitant les victimes à exécuter des outils malveillants.",
+    "points": [
+     "Les employés ont été ciblés via des canaux de communication externes et induits à utiliser des outils de support informatique.",
+     "L'attaquant a utilisé le malware SynkLoader pour installer un backdoor et exfiltrer des données sensibles vers le cloud.",
+     "Des correctifs (patches) spécifiques à SynkLoader n'ont pas été mentionnés dans cet article, mais la vigilance est recommandée."
+    ],
+    "enjeu": "Il est crucial de renforcer la sensibilisation des employés aux tentatives de phishing et de contrôler strictement l'accès aux outils de support informatique, afin de prévenir de futures attaques de ce type."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:47:23+00:00"
+  },
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": {
+   "fr": {
+    "titre": "Exploitation Massive d'une Vulnérabilité Citrix NetScaler : Accès Non Autorisé",
+    "bref": "Une campagne d'exploitation massive a ciblé des systèmes Citrix NetScaler via une vulnérabilité d'authentification. L'attaque, détectée le 24 décembre 2026, a permis l'obtention de sessions non autorisées en 8 secondes.",
+    "points": [
+     "Les systèmes Citrix NetScaler, répartis dans 69 pays, ont été ciblés. La vulnérabilité CVE-2026-19490 (CVSS 9.3) a été exploitée.",
+     "L'attaquant a obtenu l'accès à 94 sessions sur 9337 endpoints testés. Des scripts d'exploitation et des logs ont été récupérés.",
+     "Des tentatives d'accès à des sites web externes via une configuration VPN clientless ont été observées sur deux gateways, présentant un risque élevé."
+    ],
+    "enjeu": "Cette attaque souligne l'importance de l'application rapide des correctifs de sécurité et de la surveillance continue des systèmes critiques, notamment face aux menaces actives."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:47:49+00:00"
+  },
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": {
+   "fr": {
+    "titre": "UniFi : Correction de Vulnérabilités Critiques d'Authentification dans les Routeurs et Pare-Feux UniFi",
+    "bref": "UniFi a publié des correctifs de sécurité pour 10 failles de sécurité dans UniFi OS. Ces failles pouvaient permettre l'accès non autorisé à des informations sensibles et contourner l'authentification.",
+    "points": [
+     "Les utilisateurs de routeurs, gateways et pare-feux UniFi sont concernés. L'application des correctifs est recommandée.",
+     "Des chercheurs de la Dague Offensive, @mrea-st, Le Nguyen Khang et bugbunny.ai ont signalé ces failles.",
+     "Bien qu'aucune exploitation n'ait été constatée, la vigilance et l'application des correctifs sont essentielles."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par UniFi pour minimiser le risque d'exploitation de ces vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:48:08+00:00"
+  },
+  "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation": {
+   "fr": {
+    "titre": "Afrique et Amérique Latine : Augmentation des Risques Cyber en Progression",
+    "bref": "L'Afrique et l'Amérique Latine sont confrontées à une augmentation significative des risques cyber. Plus de 3 400 attaques ciblent les organisations chaque semaine, ce qui les place parmi les régions les plus vulnérables.",
+    "points": [
+     "Les organisations africaines et latino-américaines sont des cibles fréquentes.",
+     "Le rythme des attaques est élevé, avec plus de 3 400 incidents hebdomadaires.",
+     "Cette situation est liée à l'accélération de la transformation numérique dans ces régions."
+    ],
+    "enjeu": "Il est crucial d'accroître la vigilance et de renforcer la sécurité informatique pour protéger les organisations contre ces menaces croissantes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:48:22+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials": {
+   "fr": {
+    "titre": "Violation de Sécurité chez Apache Software Foundation : Accès Non Autorisé et Modification de Credentials",
+    "bref": "La fondation Apache Software Foundation (ASF) a révélé une violation de sécurité suite à un accès non autorisé à ses systèmes internes et à ses sauvegardes. Un défaut de sécurité (CVE-2026-149407) a été exploité via une démonstration publique d'Apache Syncope.",
+    "points": [
+     "La violation a touché les systèmes internes et les sauvegardes de l'ASF, permettant l'accès à des identifiants. Les identifiants ont été remplacés.",
+     "L'attaque a exploité une vulnérabilité (CVE-2026-149407) dans la démonstration publique d'Apache Syncope, un système IAM.",
+     "La démonstration a été mise hors ligne et les accès utilisés ont été bloqués. Aucune preuve n'indique l'exposition du code source des projets ASF."
+    ],
+    "enjeu": "Cette situation souligne l'importance de sécuriser les démonstrations publiques et les systèmes de test, ainsi que de maintenir une vigilance accrue face aux vulnérabilités des systèmes IAM."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:48:49+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees": {
+   "fr": {
+    "titre": "Cyberattaques : Fuites de Données Affectant Canal+ et Monoprix",
+    "bref": "Canal+ et Monoprix ont subi des cyberattaques, entraînant la compromission de données personnelles de leurs clients. L'incident est lié à un prestataire, Isoskèle, et met en lumière les risques liés à la dépendance envers les tiers.",
+    "points": [
+     "Les clients de Canal+ et de Monoprix ont vu des données personnelles potentiellement compromises, notamment noms, adresses, emails et numéros de téléphone.",
+     "L'attaque a été revendiquée par le groupe de cybercriminels Brain Cipher et a débuté via un prestataire, Isoskèle, filiale de La Poste.",
+     "Cet incident souligne les risques liés à la délégation de traitement des données à des tiers et peut affecter d'autres organisations partenaires de Isoskèle (La Poste, Carrefour, etc.)."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et les mesures de sécurité auprès des prestataires IT pour prévenir de futures compromissions et protéger les données des clients."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:49:15+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough": {
+   "fr": {
+    "titre": "Vulnérabilités des Navigateurs : Au-Delà des Mots de Passe",
+    "bref": "Les attaquants ciblent désormais les navigateurs web et les flux d'authentification légitimes pour accéder aux comptes d'entreprise, sans forcément voler de mots de passe. La protection des sessions de navigateur est devenue essentielle.",
+    "points": [
+     "Les attaques visent les navigateurs web et les flux d'authentification, contournant la protection des mots de passe.",
+     "Les logiciels malveillants (infostealers) volent les cookies de session, permettant de détourner les sessions authentifiées.",
+     "Les solutions EDR et SSE peuvent manquer des activités critiques lors de ces attaques, nécessitant une approche plus large."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des sessions de navigateur, en complément des mesures traditionnelles, pour prévenir les accès non autorisés aux ressources d'entreprise."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:49:35+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros": {
+   "fr": {
+    "titre": "Vulnérabilité glibc : Accès Root Facile via la Configuration des Encodages Caractères",
+    "bref": "Une faille de privilege d'utilisateur local dans la Bibliothèque C GNU (glibc) permet à des attaquants non autorisés d'obtenir un accès root sur la plupart des distributions Linux. La vulnérabilité est exploitée via la configuration de l'encodage des caractères des messages d'erreur.",
+    "points": [
+     "La vulnérabilité CVE-2026-136270 affecte les systèmes Linux utilisant glibc (versions 2.32 ou plus récentes) et les traductions linguistiques.",
+     "Des distributions comme Debian, Ubuntu, Red Hat, Fedora, Amazon Linux et Arch Linux sont concernées. L'accès root est obtenu avant même la demande de mot de passe.",
+     "Alpine Linux, les images Ubuntu minimales et les conteneurs sans traductions linguistiques ne sont pas affectés. Un correctif est en cours de développement."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs disponibles et de renforcer la vigilance concernant la configuration des environnements de caractères dans les applications privilégiées pour prévenir les accès non autorisés."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:50:03+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat": {
+   "fr": {
+    "titre": "Cybersécurité : Priorités Renforcées pour l'État Face aux Cyberattaques",
+    "bref": "Le gouvernement revoit ses priorités en cybersécurité, plaçant la sécurisation des systèmes existants au premier plan. Un seuil minimal de 5% puis 10% des budgets numériques ministériels est fixé pour la sécurité informatique.",
+    "points": [
+     "L'État se concentre sur la sécurisation des systèmes informatiques existants, notamment suite à une récente faille critique exploitée sur un logiciel Microsoft.",
+     "Un investissement de 5% puis 10% des budgets numériques ministériels est prévu pour la sécurité informatique, en hausse progressive.",
+     "L'Anssi est renforcée et l'utilisation de l'intelligence artificielle est prise en compte, nécessitant une vigilance accrue face aux attaques industrialisées."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des systèmes d'information de l'État pour contrer les cyberattaques de plus en plus sophistiquées et protéger les données publiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:50:29+00:00"
+  },
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": {
+   "fr": {
+    "titre": "Nouveau Logiciel Espion macOS RPG Stealer se Présente comme Mise à Jour Chrome",
+    "bref": "Un nouveau logiciel espion macOS, RPG Stealer, se déguise en mise à jour Google Chrome. Il vole des mots de passe, des données de portefeuilles cryptographiques et des identifiants pour des outils de codage IA.",
+    "points": [
+     "Les utilisateurs macOS sont ciblés par une attaque via une mise à jour Chrome frauduleuse.",
+     "Le logiciel vole des mots de passe, des données de cryptomonnaie et des identifiants pour des outils d'IA comme Claude Code et GitHub Copilot.",
+     "Apple a révoqué l'identifiant développeur après une divulgation responsable. Le logiciel utilise un agent qui permet l'accès à distance et le vol de sessions de navigateur."
+    ],
+    "enjeu": "Il est crucial d'être vigilant face aux mises à jour logicielles et de vérifier leur source pour éviter d'être victime de ce type d'attaque. La vigilance est essentielle pour protéger les données sensibles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:50:53+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage": {
+   "fr": {
+    "titre": "Cyberattaque : Défaçage du site de l’Assemblée Nationale et du portail législatif",
+    "bref": "Le site de l’Assemblée Nationale et le portail des élections législatives ont été victimes d’un défaçage, une modification non autorisée de leur apparence. Les sites ont été rendus inaccessibles et affichés en maintenance.",
+    "points": [
+     "Les sites de l’Assemblée Nationale et du portail législatif ont subi un défaçage, une intrusion visant à modifier leur apparence.",
+     "L’attaque a été revendiquée par le pseudonyme 0xRuby, déjà impliqué dans un vol de données sur le site du cadastre.",
+     "L’incident souligne la nécessité de renforcer la sécurité des infrastructures publiques et de surveiller les activités des acteurs malveillants."
+    ],
+    "enjeu": "Cette attaque met en lumière la vulnérabilité des sites gouvernementaux et souligne l'importance d'une vigilance accrue et de mesures de sécurité renforcées."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:51:17+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758": {
+   "fr": {
+    "titre": "Vulnérabilités Multiples dans Meteor – Avis de Sécurité de l'ANSSI via CERT-FR",
+    "bref": "L'ANSSI, via CERT-FR, signale l'existence de plusieurs vulnérabilités dans Meteor. Ces failles permettent à un attaquant d'exécuter du code à distance et de contourner les mesures de sécurité.",
+    "points": [
+     "Les systèmes Meteor sont affectés par des failles de sécurité.",
+     "Un attaquant peut provoquer l'exécution de code arbitraire à distance.",
+     "L'éditeur fournit des correctifs pour ces vulnérabilités (voir bulletin de sécurité)."
+    ],
+    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs mis à disposition par l'éditeur pour pallier ces risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:51:32+00:00"
+  },
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759": {
+   "fr": {
+    "titre": "Vulnérabilité dans Apache Perl : Exécution de Code Arbitraire à Distance",
+    "bref": "Une faille de sécurité a été identifiée dans Apache Perl, permettant à un attaquant d'exécuter du code arbitraire à distance. Cette vulnérabilité nécessite l'application d'un correctif.",
+    "points": [
+     "Cette vulnérabilité affecte les systèmes utilisant Apache Perl. Elle permet une exécution de code à distance.",
+     "L'éditeur a publié un correctif dans son bulletin de sécurité. Il est impératif de consulter ce bulletin.",
+     "L'ANSSI recommande de mettre en œuvre rapidement le correctif fourni par l'éditeur."
+    ],
+    "enjeu": "La mise en œuvre rapide du correctif est essentielle pour prévenir les attaques et garantir la sécurité des systèmes Apache Perl."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-30T17:51:47+00:00"
   }
  },
  "echecs": {},

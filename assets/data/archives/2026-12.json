@@ -2,6 +2,177 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "lien": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "source": "SecurityWeek",
+   "langue": "en",
+   "date": "2026-12-30T17:34:33+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-30T16:51:11+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Selon iVerify, des milliers d'iPhone infectés dans plus de 90 pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants.…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Princess Cruises phishing emails use real customer booking data",
+   "lien": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T16:31:42+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T15:26:18+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "lien": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-30T15:18:58+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "lien": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-30T15:07:26+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [
+    "CVE-2026-162355"
+   ],
+   "resume": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-30T14:23:34+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "lien": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "source": "Dark Reading",
+   "langue": "en",
+   "date": "2026-12-30T14:00:00+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Apache Software Foundation discloses breach, resets credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T13:58:29+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-30T13:35:16+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Webinar: Why protecting passwords is no longer enough",
+   "lien": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T13:10:18+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "lien": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-30T12:51:52+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-30T11:53:13+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "lien": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-30T11:42:48+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+   "source": "Le Monde Informatique",
+   "langue": "fr",
+   "date": "2026-12-30T09:53:43+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
    "titre": "Coinbase says Christmas Day hack didn't affect customer funds",
    "lien": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
    "source": "BleepingComputer",
@@ -129,6 +300,32 @@
    "cve": [],
    "resume": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une…",
    "archive_le": "2026-12-30T09:28:06+00:00"
+  },
+  {
+   "titre": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-30T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la…",
+   "archive_le": "2026-12-30T17:43:42+00:00"
+  },
+  {
+   "titre": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+   "source": "CERT-FR — Avis de sécurité",
+   "langue": "fr",
+   "date": "2026-12-30T00:00:00+00:00",
+   "tags": [
+    "faille"
+   ],
+   "cve": [],
+   "resume": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "archive_le": "2026-12-30T17:43:42+00:00"
   },
   {
    "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
