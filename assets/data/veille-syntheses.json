@@ -2184,20 +2184,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-24T11:42:19+00:00"
   },
-  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
-   "fr": {
-    "titre": "Attaque Ciblé de Print Management NG/MF par l'IA – PaperCut Alerte",
-    "bref": "PaperCut signale une nouvelle menace : des attaquants utilisent l'IA pour orchestrer des attaques complexes ciblant les serveurs internet de son logiciel NG/MF. Des correctifs sont en cours de publication.",
-    "points": [
-     "Les serveurs internet de PaperCut NG/MF sont ciblés par des attaques multi-étapes générées par l'IA.",
-     "Des correctifs sont prévus pour les versions 26.0.8 et 25.0.15, à déployer avant le 28 décembre 2026.",
-     "Les utilisateurs sont invités à bloquer l'accès public aux serveurs affectés et à surveiller les activités suspectes (création/suppression de comptes, scans anormaux)."
-    ],
-    "enjeu": "La vigilance est de mise pour prévenir les intrusions. L'application rapide des correctifs est essentielle pour sécuriser les systèmes NG/MF et limiter les risques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T18:55:21+00:00"
-  },
   "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
    "fr": {
     "titre": "L'IA Augmente le Nombre de Vulnérabilités : Débats sur le Risque de Breach",
@@ -3108,34 +3094,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-29T21:22:56+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach": {
-   "fr": {
-    "titre": "Vol de code source du modèle d'IA Gemini 4 : Google victime d'une intrusion",
-    "bref": "Google a confirmé le vol de code source de deux modèles d'IA Gemini 4 suite à une intrusion dans un environnement de test cloud. L'attaque a été détectée le 24 et 25 décembre.",
-    "points": [
-     "L'attaque a ciblé un environnement de test cloud accessible via une vulnérabilité liée à un identifiant employé.",
-     "Le code des modèles Gemini 4 Hydrogen et Gemini 4 Carbon a été volé. Aucune altération des modèles ni accès aux données des utilisateurs n'a été constatée.",
-     "Google travaille avec les autorités et met en œuvre des mesures de sécurité renforcées, notamment via son Secure AI Framework (SAIF), pour contrer les tentatives de vol de code."
-    ],
-    "enjeu": "Cette intrusion souligne la nécessité d'une vigilance accrue et de mesures de sécurité robustes pour protéger les modèles d'IA, ainsi que la nécessité d'une collaboration entre les entreprises du secteur pour lutter contre les menaces."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T21:23:43+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users": {
-   "fr": {
-    "titre": "Collecte de Données par Claude Desktop : Correction et Suppression des Codes",
-    "bref": "Anthropic a révélé l'utilisation d'un module de collecte de données, nommé 'Umber Finch', dans Claude Desktop. Ce module, initialement destiné à prévenir la fraude, a affecté moins de 10% des utilisateurs. La société a pris des mesures correctives et supprime les données collectées.",
-    "points": [
-     "Les utilisateurs des plans Free, Pro, Max et Ultra de Claude Desktop ont été affectés par ce module de collecte de données. L'impact était limité à moins de 10% des utilisateurs.",
-     "Le module 'Umber Finch' collectait des informations sur les caractéristiques des appareils (device-fingerprinting) pour lutter contre l'abus de compte. Il ne permettait pas la lecture de…",
-     "Anthropic a mis à jour Claude Code pour supprimer le code inactif et supprime désormais toutes les données collectées, sauf si cela est légalement requis."
-    ],
-    "enjeu": "La vigilance est de mise pour tous les utilisateurs de Claude Desktop et des applications mobiles. Il est crucial de maintenir les logiciels à jour pour se protéger contre les fonctionnalités non intentionnelles et les risques potentiels liés à la collecte de…"
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T21:24:41+00:00"
-  },
   "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now": {
    "fr": {
     "titre": "Risques d'Adoption de l'IA : Actions Immédiates Recommandées",
@@ -3233,20 +3191,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-29T21:30:05+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks": {
-   "fr": {
-    "titre": "Wyoming Déclare l'État d'Urgence Suite d'Attaques Informatiques Multiples",
-    "bref": "L'État du Wyoming a déclaré l'état d'urgence après une série d'attaques informatiques ciblant ses systèmes gouvernementaux et des infrastructures publiques. Des données personnelles ont été compromises, entraînant des perturbations de services.",
-    "points": [
-     "Les attaques ont touché les systèmes gouvernementaux et des services publics, incluant les sites web de l'office du gouverneur et les portails d'enregistrement des entreprises.",
-     "Des vulnérabilités dans les serveurs et applications ont été exploitées pour voler des informations personnelles des employés et des citoyens.",
-     "Une évaluation complète de l'infrastructure technologique de l'État est ordonnée pour identifier et corriger les failles de sécurité. La vigilance est recommandée face aux tentatives de phishing."
-    ],
-    "enjeu": "La situation souligne l'importance d'une sécurité informatique robuste et d'une vigilance accrue face aux menaces cybernétiques, nécessitant une action rapide pour la protection des données et la restauration des services."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T21:30:54+00:00"
   },
   "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
    "fr": {
@@ -4115,6 +4059,76 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-31T15:39:59+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks": {
+   "fr": {
+    "titre": "Virginie : Déclaration d'état d'urgence face à des cyberattaques amplifiées par l'IA",
+    "bref": "La gouverneure de Virginie, Abigail Spanberger, a déclaré un état d'urgence suite à une augmentation des cyberattaques ciblant les administrations de l'État. Cette mesure mobilise des fonds et l'aide militaire pour renforcer les défenses.",
+    "points": [
+     "Les attaques ciblent des systèmes d'allocations chômage et des applications gouvernementales, notamment celles de la Sécurité Sociale et de la Gestion des Cas.",
+     "L'utilisation de l'intelligence artificielle augmente la vitesse et l'efficacité des attaques, rendant les réponses actuelles insuffisantes.",
+     "L'état d'urgence permet des procédures d'acquisition accélérées et une coordination renforcée entre les différents acteurs de la cybersécurité."
+    ],
+    "enjeu": "La situation souligne la nécessité d'une vigilance accrue et d'une adaptation rapide des stratégies de défense face à l'évolution des menaces cybernétiques, notamment celles amplifiées par l'IA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T21:56:58+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach": {
+   "fr": {
+    "titre": "Anthropic cible d'attaques cybernétiques suite à une brèche chez Google",
+    "bref": "Anthropic a confirmé avoir été la cible d'attaques cybernétiques simultanées à une brèche de sécurité chez Google. Cette situation souligne la nécessité d'accroître significativement les défenses de cybersécurité dans l'industrie de l'IA.",
+    "points": [
+     "Anthropic a évité d'être compromise, mais reconnaît la nécessité d'améliorer ses défenses de sécurité.",
+     "Les attaques visent à voler du code de modèles Gemini d'Anthropic, soulignant une menace pour la propriété intellectuelle.",
+     "Anthropic renforce ses équipes dédiées à la sécurité et plaide pour une législation reliant les ressources informatiques à des objectifs de sécurité."
+    ],
+    "enjeu": "La sécurité de l'IA est cruciale pour protéger les modèles et la propriété intellectuelle, nécessitant une action rapide et coordonnée de l'ensemble de l'industrie."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T21:57:22+00:00"
+  },
+  "kev:CVE-2026-160777": {
+   "fr": {
+    "titre": "CVE-2026-160777 : Bypass d'Authentification dans HaloPSA - Halo Service Solutions",
+    "bref": "HaloPSA, du fabricant Halo Service Solutions, présente une vulnérabilité de contournement d'authentification. Un attaquant non authentifié peut accéder à des fonctionnalités d'import de tickets et exécuter des commandes SQL.",
+    "points": [
+     "La vulnérabilité affecte l’application HaloPSA. Elle permet à un attaquant d'accéder à des fonctions d'import de tickets.",
+     "Un attaquant peut exécuter des commandes SQL en se faisant passer pour le compte d'administration de HaloPSA.",
+     "La CISA a ajouté cette faille au catalogue des failles activement exploitées. La date limite de correction est fixée au 2027-01-03."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par Halo Service Solutions pour éviter un accès non autorisé et des actions malveillantes sur le système HaloPSA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T21:57:42+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests": {
+   "fr": {
+    "titre": "Violation de données chez Vail Resorts : Informations personnelles de 8,9 millions de clients compromises",
+    "bref": "Un groupe d'extorsion, Inception, a publié des données volées contenant les adresses email de 8,9 millions de clients de Vail Resorts. Les données incluaient également des noms, des coordonnées, des dates de naissance et des informations financières.",
+    "points": [
+     "Les clients de Vail Resorts, dont plus de 15 millions de visiteurs annuels, ont vu leurs informations personnelles compromises, notamment des adresses email et des données de contact.",
+     "L'attaque a ciblé des identifiants SSO de multiples entreprises, et a été détectée par les systèmes de sécurité de Vail Resorts, qui ont mis en place des mesures de confinement.",
+     "Bien que l'incident n'ait pas affecté les systèmes critiques ni perturbé les opérations, l'ANSSI et les autorités fédérales ont été notifiées."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité robustes pour prévenir de futures attaques ciblant les données personnelles des clients et des employés."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T21:58:09+00:00"
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+   "fr": {
+    "titre": "Violation de Sécurité chez ZeroTier : Exploitation d'une Vulnérabilité Zero-Jour",
+    "bref": "ZeroTier a révélé une violation de sécurité due à un accès non autorisé à ses systèmes via une vulnérabilité zero-jour dans sa plateforme Legacy Central. L'incident, survenu entre le 18 et le 22 décembre 2026, a ciblé des données internes et limitées.",
+    "points": [
+     "L'attaque a visé les réseaux internes, les bases de données et des données de facturation. Les attaquants pouvaient potentiellement accéder aux clés de contrôleur ZeroTier.",
+     "ZeroTier a mis en œuvre des mesures correctives : rotation des identifiants, correction de la vulnérabilité, déploiement de nouveaux serveurs et renforcement de la surveillance.",
+     "La nature exacte de la vulnérabilité n'a pas été divulguée. L'entreprise recommande aux utilisateurs de recréer leurs réseaux par mesure de précaution."
+    ],
+    "enjeu": "Cette violation souligne l'importance de la vigilance et de la mise en œuvre rapide de correctifs face aux vulnérabilités zero-jour, ainsi que la nécessité de sécuriser les clés de contrôle."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T21:58:34+00:00"
   }
  },
  "echecs": {},

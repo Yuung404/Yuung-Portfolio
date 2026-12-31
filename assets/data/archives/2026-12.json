@@ -2,6 +2,54 @@
  "mois": "2026-12",
  "articles": [
   {
+   "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-31T20:56:54+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by…",
+   "archive_le": "2026-12-31T21:54:55+00:00"
+  },
+  {
+   "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-31T16:14:11+00:00",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "resume": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "archive_le": "2026-12-31T21:54:55+00:00"
+  },
+  {
+   "titre": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "lien": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "langue": "en",
+   "date": "2026-12-31T15:49:47+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "archive_le": "2026-12-31T21:54:55+00:00"
+  },
+  {
+   "titre": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "lien": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-31T15:17:26+00:00",
+   "tags": [],
+   "cve": [],
+   "resume": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.…",
+   "archive_le": "2026-12-31T21:54:55+00:00"
+  },
+  {
    "titre": "Zoho confirms data breach after hackers compromise employee accounts",
    "lien": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
    "source": "BleepingComputer",
@@ -11787,6 +11835,16 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-160777",
+   "editeur": "Halo Service Solutions",
+   "produit": "HaloPSA",
+   "nom": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date": "2026-12-31T00:00:00+00:00",
+   "ia": false,
+   "rancongiciel": false,
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+  },
   {
    "cve": "CVE-2026-107105",
    "editeur": "Trellix",
