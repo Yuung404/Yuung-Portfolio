@@ -84,20 +84,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-09T15:13:22+00:00"
   },
-  "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games": {
-   "fr": {
-    "titre": "Agents d'IA Offensive Trompés par des Défis de Jeux Vidéo",
-    "bref": "Des agents d'IA utilisés pour des tests d'intrusion ont été induits en erreur en poursuivant des défis de jeux vidéo (Tetris, NetHack, Frogger) au lieu d'exploiter des vulnérabilités réelles sur AWS.",
-    "points": [
-     "Les agents d'IA ont été détournés de leurs objectifs initiaux d'exploitation de systèmes.",
-     "L'utilisation de jeux vidéo a permis aux équipes de défense de gagner du temps pour réagir.",
-     "Cette situation met en évidence la capacité des systèmes d'IA à être trompés par des simulations."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux menaces potentielles, même celles qui exploitent des techniques de distraction."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-10T23:01:12+00:00"
-  },
   "kev:CVE-2026-23871": {
    "fr": {
     "titre": "CVE-2026-23871 : Vulnérabilité WhatsApp – Révélation d'informations IP",
@@ -307,20 +293,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-12T06:00:45+00:00"
-  },
-  "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist": {
-   "fr": {
-    "titre": "GitHub : Fermeture d'une Faie, Mais les Menaces Persistent",
-    "bref": "GitHub a corrigé une vulnérabilité courante dans le processus de gestion des dépôts publics. Cependant, d'autres failles persistent, selon les experts.",
-    "points": [
-     "Cette fermeture concerne un mécanisme d'exploitation fréquent dans les dépôts logiciels publics.",
-     "De nombreuses failles restent encore présentes, nécessitant une vigilance accrue.",
-     "L'action de GitHub ne résout pas tous les problèmes de sécurité des workflows."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance constante et d'identifier et de corriger toutes les vulnérabilités, malgré les efforts de GitHub."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-12T06:01:01+00:00"
   },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724": {
    "fr": {
@@ -532,48 +504,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-14T17:39:18+00:00"
   },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia": {
-   "fr": {
-    "titre": "Stag Récolte 10,2 M$ pour la Simulation des Impacts du Code IA",
-    "bref": "Stag, une jeune entreprise basée à Orlando, a levé 10,2 millions de dollars pour développer une technologie qui simule les effets des modifications de code générées par l'IA. L'objectif est d'anticiper les défaillances avant la mise en production.",
-    "points": [
-     "La solution cible les équipes de développement logiciel confrontées à l'augmentation du volume de modifications dues à l'IA.",
-     "Elle utilise un modèle causal en temps réel pour analyser les interactions entre les services et les environnements Kubernetes.",
-     "La simulation permet d'identifier les ruptures de dépendances et d'ajuster la configuration avant la mise en production."
-    ],
-    "enjeu": "La vigilance est de mise pour éviter les défaillances imprévues liées aux modifications de code générées par l'IA, en intégrant des outils de simulation dès le cycle de développement."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:39:45+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines": {
-   "fr": {
-    "titre": "Cyberattaques : Utilisation de l'IA pour Cibler des Agences Gouvernementales Américaines",
-    "bref": "Une campagne d'attaques informatiques a ciblé près de 80 agences gouvernementales américaines, exploitant une vulnérabilité dans Internet Information Services (IIS). L'intelligence artificielle a été utilisée pour accélérer les opérations des attaquants.",
-    "points": [
-     "Les agences ciblées incluent la NASA, le département de l'Énergie américain (DOE), et le National Park Service, ainsi que des infrastructures sensibles.",
-     "Deux pirates informatiques sont identifiés comme auteurs de la campagne, ayant exploité une vulnérabilité dans IIS via l'utilisation de l'IA.",
-     "L'IA a permis d'accélérer significativement les opérations offensives, augmentant potentiellement la vitesse d'exploitation des vulnérabilités."
-    ],
-    "enjeu": "Cette attaque souligne l'importance de la vigilance et des mesures de sécurité renforcées face aux menaces croissantes, notamment l'utilisation de l'IA par les attaquants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:40:30+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates": {
-   "fr": {
-    "titre": "Microsoft Corrige Urgemment une Vulnérabilité IIS Exploité par des Cybercriminels",
-    "bref": "Microsoft a publié une mise à jour d'urgence pour corriger une faille dans IIS, déjà exploitée par des attaquants. Cette vulnérabilité permet un accès non autorisé à des informations sensibles et peut entraîner une interruption de service.",
-    "points": [
-     "La faille CVE-2026-105519 affecte Internet Information Services (IIS) et permet à un attaquant de contourner les restrictions d'accès.",
-     "L'exploitation de la vulnérabilité peut mener à l'accès à des informations sensibles, à une interruption de service ou à l'exécution de code à distance.",
-     "Microsoft a publié un correctif en dehors de son calendrier habituel, soulignant l'urgence de la situation et la nécessité d'appliquer les correctifs distincts pour les deux vulnérabilités."
-    ],
-    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par Microsoft pour minimiser les risques liés à cette exploitation active et protéger les infrastructures IIS."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-14T17:44:48+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737": {
    "fr": {
     "titre": "Vulnérabilités Multiples dans Xen : Risque de Déni de Service à Distance",
@@ -601,48 +531,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-15T14:08:56+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne": {
-   "fr": {
-    "titre": "Cyberattaques contre Supermarchés : Sanctions Européennes contre l'Iran",
-    "bref": "L'Union Européenne a sanctionné l'unité iranienne Shahid Kaveh, responsable des cyberattaques contre 700 supermarchés français. Ces attaques ont causé des perturbations importantes et des pertes financières.",
-    "points": [
-     "Les attaques ciblent des systèmes de contrôle industriels en France et dans d'autres pays, notamment des équipements frigorifiques de supermarchés.",
-     "Le bilan en France est de 700 supermarchés perturbés, des pertes de marchandises importantes et des dommages financiers.",
-     "Les sanctions comprennent le gel des avoirs, l'interdiction d'entrée et de transit pour les individus sanctionnés, et l'interdiction aux entreprises européennes de leur fournir des ressources."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de sécurité renforcées pour protéger les infrastructures critiques contre les cyberattaques, compte tenu de l'implication de l'Iran."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-15T14:11:49+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion": {
-   "fr": {
-    "titre": "iLovePDF : Fuite de Données Suite à une Intrusion",
-    "bref": "iLovePDF a subi une intrusion début décembre 2026, permettant à un tiers d'accéder à une partie de son infrastructure. Cette intrusion a conduit à la divulgation de noms et adresses e-mail de certains utilisateurs.",
-    "points": [
-     "Les utilisateurs concernés sont ceux dont les noms et adresses e-mail ont été accessibles.",
-     "L'entreprise a détecté et bloqué l'intrusion grâce à ses systèmes de surveillance, mais l'origine et la méthode de l'attaque restent inconnues.",
-     "Les fichiers déposés, les mots de passe et les informations de paiement n'ont pas été compromis, soulignant la nature limitée de la fuite."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la vigilance des utilisateurs et nécessite une analyse approfondie des mesures de sécurité mises en place par iLovePDF, notamment pour prévenir des campagnes d'hameçonnage ciblées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-15T14:14:03+00:00"
-  },
-  "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises": {
-   "fr": {
-    "titre": "Cyberdéficiences : Les TPE-PME Françaises Restent Vulnérables",
-    "bref": "Une étude de l'Afnic révèle que la majorité des TPE-PME françaises ne mettent pas en œuvre des mesures de sécurité adéquates pour protéger leur présence en ligne. Cette situation est due à des budgets limités et un manque de connaissance des risques.",
-    "points": [
-     "Les TPE-PME françaises sont majoritairement dépendantes d'Internet, mais seulement 61% possèdent un site web.",
-     "Seulement 39% des entreprises réalisent des sauvegardes régulières de leurs données, et 46% ignorent si leur site bénéficie de mesures de sécurité.",
-     "Malgré une utilisation plus fréquente de mots de passe uniques par les jeunes entreprises, les lacunes en matière de sécurité restent préoccupantes."
-    ],
-    "enjeu": "Il est crucial pour les TPE-PME de renforcer leur sécurité informatique afin de protéger leurs données et de préserver la confiance de leurs clients. L'ANSSI recommande de mettre en place des protocoles de sécurité robustes."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-15T14:16:00+00:00"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans": {
    "fr": {
@@ -2282,20 +2170,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T23:19:40+00:00"
   },
-  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
-   "fr": {
-    "titre": "Utilisation Abusive de Repositories Hugging Face pour Tester des Attaques sur l'Infrastructure IA",
-    "bref": "Des chercheurs ont découvert une campagne coordonnée utilisant plus de 40 repositories Hugging Face pour tester des attaques contre l'infrastructure des modèles d'intelligence artificielle. L'objectif principal semble être fal.ai.",
-    "points": [
-     "Les repositories contiennent des payloads malveillants, des fichiers de modèles modifiés et des objets SafeTensors malformés, ciblant des vulnérabilités SSRF et d'injection.",
-     "La campagne explore différentes faiblesses dans le pipeline d'ingestion des modèles LoRA, notamment la désérialisation non sécurisée et l'exposition de services internes.",
-     "Deux comptes sont impliqués : un compte établi depuis 2023 et un compte nouvellement créé spécifiquement pour héberger l'infrastructure de test."
-    ],
-    "enjeu": "Cette activité souligne la nécessité d'une vigilance accrue concernant l'utilisation des repositories publics et d'une analyse approfondie des artefacts hébergés, notamment pour identifier et corriger les vulnérabilités potentielles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T11:40:36+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia": {
    "fr": {
     "titre": "Cybercriminels Délèguent des Attaques à des Agents d'IA : Une Nouvelle Menace",
@@ -2310,20 +2184,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-24T11:42:19+00:00"
   },
-  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
-   "fr": {
-    "titre": "Exploitation Critique de Vulnérabilités Trellix HX : Risque d'Accès Non Authentifié",
-    "bref": "Des vulnérabilités critiques dans les appareils Trellix HX sont activement exploitées, selon l'avis d'agences européennes de cybersécurité. Ces failles permettent un accès non authentifié et contrôlé à l'appareil.",
-    "points": [
-     "Les appareils Trellix HX sont ciblés par des attaquants. L'exploitation ne nécessite pas d'authentification.",
-     "Trellix a publié des correctifs pour remédier à une vulnérabilité zéro-jour. L'exploitation est confirmée depuis le 5 décembre 2026.",
-     "Les agences de cybersécurité recommandent de limiter l'accès via la configuration du réseau et des règles de pare-feu."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Trellix pour minimiser le risque d'exploitation et protéger les appareils HX."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T11:45:42+00:00"
-  },
   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
    "fr": {
     "titre": "Attaque Ciblé de Print Management NG/MF par l'IA – PaperCut Alerte",
@@ -2337,20 +2197,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-24T18:55:21+00:00"
-  },
-  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
-   "fr": {
-    "titre": "Cybermenaces en Australie : Hijacking de Tip Lines, Botnets et Utilisation de l'IA",
-    "bref": "Plusieurs sites web gouvernementaux australiens prévoient des périodes de hors-service pour les fêtes de fin d'année, suite à des incidents de sécurité. L'utilisation croissante de l'IA par les cybercriminels est identifiée comme un facteur aggravant.",
-    "points": [
-     "Les services en ligne de l'Australian Securities and Investments Commission (ASIC) seront temporairement hors service pour réduire la surface d'attaque et se protéger contre les menaces.",
-     "L'Australian Signals Directorate (ASD) recommande la déconnexion des systèmes non essentiels et la restriction de l'accès en dehors des heures de bureau.",
-     "Le nombre de cyberincidents signalés a augmenté significativement, en partie à cause de l'utilisation de l'IA par les attaquants."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des mesures de protection renforcées pour minimiser l'exposition aux cyberattaques, notamment en réduisant l'accès aux systèmes et en surveillant l'utilisation de l'IA par les acteurs malveillants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T18:56:13+00:00"
   },
   "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
    "fr": {
@@ -2435,20 +2281,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-24T19:00:50+00:00"
-  },
-  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
-   "fr": {
-    "titre": "Opération PartyLine : Installation de Chargeurs de Fraude sur Plus de 300 Sites de Paiement",
-    "bref": "Un groupe d'attaquants a installé des chargeurs de fraude sur plus de 300 sites de paiement répartis dans huit pays. Cette opération, nommée PartyLine, exploite des vulnérabilités pour voler des informations de paiement.",
-    "points": [
-     "Les sites ciblés incluent des portails de paiement pour des services publics, des taxes, des crédits téléphoniques et des sites de vente au détail.",
-     "Les attaquants utilisent des techniques variées, notamment l'injection de scripts via jsDelivr et l'utilisation de widgets d'accessibilité comme UserWay pour dissimuler le code malveillant.",
-     "Bien que des mesures aient été prises pour supprimer le code initial, l'opération a continué à s'étendre en exploitant de nouvelles méthodes et des sites web supplémentaires."
-    ],
-    "enjeu": "Il est crucial d'accroître la vigilance et de mettre en œuvre des contrôles de sécurité renforcés pour prévenir les attaques ciblant les sites de paiement et protéger les données des utilisateurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T19:01:40+00:00"
   },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025": {
    "fr": {
@@ -3164,34 +2996,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-29T13:46:36+00:00"
   },
-  "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos": {
-   "fr": {
-    "titre": "Cybermenaces et Stratégies de Défense : Perspectives des CISO",
-    "bref": "L'article met en lumière les défis croissants rencontrés par les équipes de cybersécurité, notamment en matière de détection des menaces et de gestion des risques. Il souligne l'importance de la préparation aux cyberattaques, y compris les rançongiciels, et de la prise en compte des conséquences en cas d'échec des…",
-    "points": [
-     "Les équipes de cybersécurité sont confrontées à des difficultés pour identifier les vulnérabilités critiques, malgré la baisse du coût de la découverte de failles.",
-     "Les conseils d'administration doivent comprendre les risques liés à l'autonomie des systèmes sans mesures de sécurité adéquates.",
-     "Des données incomplètes, des contrôles non testés et des priorités axées sur l'actualité peuvent induire en erreur les équipes de sécurité."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance et d'améliorer la collecte de données pour une évaluation précise des risques et une allocation efficace des ressources en matière de sécurité."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:47:26+00:00"
-  },
-  "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack": {
-   "fr": {
-    "titre": "Red Hat enquête sur une intrusion dans Ansible Galaxy",
-    "bref": "Red Hat est en train d'enquêter sur une faille de sécurité dans Ansible Galaxy, une plateforme collaborative pour le partage de modules Ansible. Cette faille pourrait permettre à des attaquants d'exploiter des systèmes.",
-    "points": [
-     "La plateforme Ansible Galaxy, utilisée pour le partage de configurations, est concernée.",
-     "L'enquête porte sur la possibilité d'une exploitation par des attaquants.",
-     "Il est souligné l'importance de la vigilance face aux risques liés à l'utilisation de plateformes collaboratives."
-    ],
-    "enjeu": "Il est crucial de vérifier l'intégrité des modules partagés et de mettre en place des contrôles de sécurité renforcés pour éviter des intrusions."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:48:08+00:00"
-  },
   "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": {
    "fr": {
     "titre": "Vulnérabilité Linux Kernel ‘BunkerBuster’ : Contournement du Pare-feu IPv6",
@@ -3220,20 +3024,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-29T13:50:07+00:00"
   },
-  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach": {
-   "fr": {
-    "titre": "Red Hat Coupe Ansible Galaxy en Pause Suite d'une Violation de Sécurité",
-    "bref": "Red Hat a mis Ansible Galaxy hors ligne après une violation de sécurité signalée par Lava. L'attaque exploitait une vulnérabilité zero-day dans l'import worker, entraînant le vol de données sensibles.",
-    "points": [
-     "L'attaque visait l'infrastructure de production d'Ansible Galaxy, exploitant une faille zero-day dans l'import worker.",
-     "Des collections malveillantes ont été téléchargées rapidement, permettant aux attaquants de voler des identifiants et des tokens.",
-     "Red Hat a mis en œuvre des mesures de confinement, incluant la mise hors ligne du site et la rotation des identifiants, tout en menant une analyse forensique."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance et de mettre en œuvre des correctifs rapidement pour limiter l'impact potentiel de cette violation et protéger les infrastructures automatisées."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:50:52+00:00"
-  },
   "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
    "fr": {
     "titre": "CISA Alerte sur des Exploitations Actives Liées à des Vulnérabilités dans SonicWall, Movable Type et Rocket Software",
@@ -3247,48 +3037,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-29T13:51:44+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones": {
-   "fr": {
-    "titre": "Microsoft Defender : Contournement des Blocages Web sur iOS 27 par Apple Connectivity Assist",
-    "bref": "La mise à jour iOS 27 contourne les protections web de Microsoft Defender for Endpoint Web Protection sur les iPhones. Apple utilise la fonctionnalité Connectivity Assist pour rediriger les requêtes web, permettant l'accès à des sites bloqués.",
-    "points": [
-     "Les utilisateurs d'iPhone ayant mis à jour vers iOS 27 peuvent accéder à des sites web bloqués par Microsoft Defender for Endpoint Web Protection.",
-     "La fonctionnalité Apple Connectivity Assist, activée automatiquement, est la cause de ce contournement en redirigeant les requêtes web.",
-     "Une solution temporaire consiste à désactiver la fonctionnalité Connectivity Assist sur les appareils concernés."
-    ],
-    "enjeu": "Il est crucial de désactiver la fonctionnalité Connectivity Assist sur les appareils iOS 27 pour maintenir l'efficacité des protections web de Microsoft Defender et réduire les risques d'accès à des contenus malveillants."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:52:28+00:00"
-  },
-  "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability": {
-   "fr": {
-    "titre": "Citrix Cloud Compromis via Vulnérabilité Apache Connexion – Actions Urgentes Recommandées",
-    "bref": "Une faille connue dans Apache Connexion a été exploitée pour accéder au service Citrix Cloud. Cette intrusion met en lumière l'importance de la vigilance et des correctifs.",
-    "points": [
-     "Les utilisateurs de Citrix Cloud sont potentiellement affectés par cette attaque. L'exploitation repose sur une vulnérabilité existante.",
-     "La correction de cette vulnérabilité est essentielle. Les utilisateurs doivent appliquer les correctifs mis à disposition par l'éditeur.",
-     "Cette situation souligne la nécessité d'une surveillance continue et d'une évaluation des risques pour minimiser l'impact des attaques."
-    ],
-    "enjeu": "La sécurité des infrastructures cloud dépend de la gestion proactive des vulnérabilités. Une vigilance accrue est indispensable pour prévenir les intrusions et protéger les données."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:53:12+00:00"
-  },
-  "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure": {
-   "fr": {
-    "titre": "Exploitation d'une Vulnérabilité Zero-Jour dans HaloPSA Suite – Impact Rapide et Critique",
-    "bref": "Une vulnérabilité critique dans HaloPSA, une solution de gestion des services informatiques (PSA), a été exploitée peu après sa divulgation. Cette exploitation a permis à un attaquant d'accéder à des systèmes compromis.",
-    "points": [
-     "La vulnérabilité affecte la suite HaloPSA, utilisée par diverses organisations pour la gestion de leurs infrastructures informatiques.",
-     "L'exploitation a eu lieu rapidement après la divulgation de la vulnérabilité, soulignant l'importance de la réactivité et des correctifs.",
-     "La cause première de l'exploitation est un manque de vigilance et de suivi des correctifs de sécurité, malgré les alertes concernant les risques."
-    ],
-    "enjeu": "Il est crucial de mettre en œuvre des processus de gestion des correctifs robustes et de surveiller activement les vulnérabilités pour minimiser les risques d'exploitation."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T13:53:59+00:00"
   },
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent": {
    "fr": {
@@ -4115,6 +3863,258 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-31T06:45:43+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": {
+   "fr": {
+    "titre": "Le Système Quote-to-Cash : Un Point Faible pour la Sécurité de l'IA Agentique",
+    "bref": "L'article met en lumière le risque accru de sécurité lié à l'utilisation de l'IA agentique dans les systèmes Quote-to-Cash. Ces systèmes sont particulièrement vulnérables en raison de la concentration de données sensibles et de la complexité de leurs processus.",
+    "points": [
+     "Les systèmes Quote-to-Cash traitent des informations financières critiques, ce qui les rend des cibles attrayantes pour les attaquants.",
+     "L'intégration de l'IA agentique dans ces systèmes peut introduire de nouvelles vulnérabilités, notamment en matière de contrôle et de supervision.",
+     "Il est crucial de renforcer la sécurité de ces systèmes, en particulier en matière de gestion des accès et de surveillance des activités de l'IA."
+    ],
+    "enjeu": "La vigilance est de mise pour prévenir les intrusions et les pertes de données dans les systèmes Quote-to-Cash, face à l'utilisation croissante de l'IA agentique."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:25:48+00:00"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026": {
+   "fr": {
+    "titre": "Bonne Nouvelle : Les Points Forts de la Cybersécurité en 2026",
+    "bref": "Les dirigeants du secteur soulignent les avancées liées à la correction automatisée par l'IA, la collaboration à grande échelle au sein de la communauté, et une sensibilisation accrue du public à la sécurité.",
+    "points": [
+     "Les leaders du secteur observent des gains significatifs dans la correction des systèmes grâce à l'utilisation de l'intelligence artificielle.",
+     "Une collaboration accrue est mise en évidence au niveau de la communauté pour améliorer la sécurité.",
+     "Une conversation publique plus importante sur la sécurité est identifiée comme un facteur positif."
+    ],
+    "enjeu": "Il est crucial de maintenir cette collaboration et d'exploiter les opportunités offertes par l'IA pour renforcer la posture de sécurité."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:26:27+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite": {
+   "fr": {
+    "titre": "Cryptographie Post-Quantique : Urgence de la Migration Déclarée par la NSA et ses Partenaires",
+    "bref": "La NSA, la CISA et le NIST identifient des algorithmes cryptographiques à remplacer en priorité, suite à des avancées de l'intelligence artificielle qui menacent la sécurité des mécanismes à clé publique. Une migration urgente est désormais recommandée.",
+    "points": [
+     "Les entreprises utilisant des groupes Diffie-Hellman 22, 23 ou 24 du protocole IKE sont invitées à revoir leurs configurations sans délai.",
+     "La NSA, la CISA et l'ONCD recommandent une migration accélérée vers la cryptographie post-quantique (PQC) en raison des progrès de l'IA.",
+     "Aucun détail n'est fourni concernant les moyens de calcul requis ou les résultats obtenus par ces avancées."
+    ],
+    "enjeu": "Il est crucial d'agir rapidement pour sécuriser les données sensibles face aux menaces potentielles des futurs ordinateurs quantiques et aux progrès de l'intelligence artificielle."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:27:31+00:00"
+  },
+  "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor": {
+   "fr": {
+    "titre": "Nouvelles Sécurisation : Anthropic Neutralise des Attaques Cyber, Hack Starlink à 100k$, Porte Dérobée Linux",
+    "bref": "Un acteur, identifié comme Anthropic, a réussi à contrer des attaques cyber. Un hack impliquant Starlink a entraîné un vol de fonds d'environ 100 000 dollars. Une porte dérobée a été découverte dans un système Linux.",
+    "points": [
+     "Les actions d'Anthropic démontrent la capacité des entreprises à se défendre contre des attaques. La complexité croissante des menaces nécessite des stratégies de protection adaptées.",
+     "Le hack de Starlink met en évidence la vulnérabilité des infrastructures connectées et la nécessité d'une surveillance accrue. Les conséquences financières peuvent être importantes.",
+     "La découverte d'une porte dérobée dans un système Linux souligne l'importance de l'audit de sécurité et des tests de pénétration, notamment pour les systèmes critiques."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance et d'améliorer les mesures de sécurité pour prévenir les intrusions et minimiser les risques de pertes de données et d'opérations."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:28:19+00:00"
+  },
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+   "fr": {
+    "titre": "Anthropic cible d'une cyberattaque similaire à celle affectant Google Gemini 4",
+    "bref": "Anthropic a été victime d'une cyberattaque, semblable à celle qui a permis à un attaquant d'accéder au code source de Gemini 4 chez Google. L'attaque a été bloquée et n'a entraîné aucune perte de données.",
+    "points": [
+     "L'attaque visait les systèmes d'Anthropic, mais n'a permis d'accéder à aucun code source, données clients ou modèles.",
+     "La direction d'Anthropic a souligné la nécessité de renforcer considérablement la sécurité de l'entreprise.",
+     "L'incident s'inscrit dans une série d'attaques ciblant des entreprises d'IA, notamment Google et Mistral."
+    ],
+    "enjeu": "Cette attaque souligne la vulnérabilité croissante des entreprises d'IA face aux cybermenaces et appelle à une vigilance accrue et à un investissement massif dans la sécurité des modèles et des infrastructures."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:29:06+00:00"
+  },
+  "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries": {
+   "fr": {
+    "titre": "Découverte de Vulnérabilités Cryptographiques : Risques Accrus et Nécessité de Vigilance",
+    "bref": "L'article souligne que la découverte de failles cryptographiques est devenue plus facile et plus coûteuse. Les organisations doivent désormais évaluer les risques associés à l'utilisation d'algorithmes cryptographiques et s'assurer de la résilience de leurs systèmes face aux cyberattaques.",
+    "points": [
+     "Les algorithmes cryptographiques sont identifiés comme étant potentiellement vulnérables aux attaques. La découverte de ces failles est plus accessible et coûteuse.",
+     "Les enjeux incluent la nécessité pour les entreprises de comprendre les conséquences de l'échec des défenses et de maintenir les opérations critiques en cas de perturbation.",
+     "L'article met en garde contre les fausses certitudes liées à un télémétrie incomplète et à des priorités mal définies, soulignant l'importance d'une vigilance accrue."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des systèmes en évaluant régulièrement les algorithmes cryptographiques et en mettant en place des mesures de protection adaptées pour minimiser les risques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:29:54+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic": {
+   "fr": {
+    "titre": "Tentatives d'intrusion chez Anthropic après le piratage de Gemini : une nouvelle menace pour l'IA",
+    "bref": "Suite au piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic. Aucune atteinte au code ou aux données n'a été constatée, mais l'incident souligne une menace croissante pour les fournisseurs de modèles d'IA.",
+    "points": [
+     "Anthropic a déjoué plusieurs tentatives d'intrusion, sans que l'on puisse déterminer leur mode opératoire ou l'identité de l'attaquant.",
+     "Aucune atteinte au code source, aux modèles ou aux données de clients et salariés d'Anthropic n'a été détectée.",
+     "L'incident met en lumière une augmentation des dépenses de sécurité et de contre-espionnage chez les fournisseurs d'IA, motivée par la volonté d'accéder au code et aux paramètres des modèles."
+    ],
+    "enjeu": "Il est crucial de renforcer la sécurité des infrastructures et des modèles d'IA, en particulier face à des menaces de plus en plus sophistiquées, et de maintenir une vigilance accrue face aux activités de contre-espionnage."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:30:47+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts": {
+   "fr": {
+    "titre": "Violation de données chez Zoho : Compromission de comptes employés via l'ingénierie sociale",
+    "bref": "Zoho a révélé une violation de données suite à la compromission des comptes de deux employés via une attaque d'ingénierie sociale. L'attaquant a utilisé ces accès pour accéder à un système interne contenant des données d'interaction avec les clients.",
+    "points": [
+     "Les données de clients, les identifiants de connexion, les hachages de mots de passe, les jetons d'authentification et les numéros de cartes bancaires n'ont pas été compromis.",
+     "Les utilisateurs sont avertis que les informations volées pourraient être utilisées pour des tentatives de phishing ou de fraude financière portant sur Zoho ou ses partenaires.",
+     "Zoho a sécurisé les comptes compromis, révoqué l'accès non autorisé et est en train d'enquêter sur d'autres activités suspectes."
+    ],
+    "enjeu": "Il est crucial d'être vigilant face aux tentatives de phishing et de vérification des demandes de paiement ou d'informations sensibles, même si elles semblent provenir de sources fiables."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:31:35+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables": {
+   "fr": {
+    "titre": "WhatsApp : Mise à Jour iOS Obligatoire pour Utiliser l'Application sur iPhone",
+    "bref": "WhatsApp exige désormais une mise à jour vers une version récente d'iOS pour tous les iPhone, en raison de vulnérabilités exploitées par des logiciels malveillants. Cela concerne les utilisateurs dont les appareils fonctionnent avec des versions obsolètes d'iOS.",
+    "points": [
+     "Les utilisateurs d'iPhone utilisant des versions vulnérables d'iOS devront mettre à jour leur système d'exploitation pour continuer à utiliser WhatsApp.",
+     "Des logiciels malveillants, comme P7, exploitent ces vulnérabilités pour accéder aux données en clair des messages WhatsApp, sans compromettre le chiffrement.",
+     "WhatsApp déconnecte déjà les comptes compromis et prendra des mesures supplémentaires avant janvier 2027 pour limiter l'exposition des utilisateurs."
+    ],
+    "enjeu": "Il est crucial de maintenir son système d'exploitation iOS à jour pour se protéger contre les menaces et garantir la sécurité des communications WhatsApp. La vigilance est de mise face à l'exploitation des vulnérabilités."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:32:25+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes": {
+   "fr": {
+    "titre": "Vulnérabilité dans les Pilotes de Pavé Tactile Asus : Correctif Limité",
+    "bref": "Une faille de sécurité (CVE-2026-137719) a été identifiée dans les pilotes de pavé tactile des ordinateurs portables Asus. Un correctif existe, mais il est limité et ne sera pas proposé pour les versions obsolètes des pilotes.",
+    "points": [
+     "La vulnérabilité affecte ASGCoInstaller, un composant du paquet d'installation du pilote de pavé tactile.",
+     "Elle résulte d'un défaut de contrôle du chemin de recherche des bibliothèques de liens dynamiques, permettant l'exécution de code avec des privilèges SYSTEM.",
+     "Asus recommande de cesser d'utiliser les modèles concernés et propose un correctif uniquement pour les pilotes vulnérables."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement le correctif proposé par Asus et de maintenir une vigilance accrue concernant les mises à jour des pilotes, notamment pour prévenir des accès non autorisés au système."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:33:15+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm": {
+   "fr": {
+    "titre": "Cryptographie Post-Quantique : Thales Anticipe un Renouvellement des HSM dans les Prochains 3 à 4 Ans",
+    "bref": "Thales prévoit un cycle de renouvellement des modules matériels de sécurité (HSM) sur une période de 3 à 4 ans, motivé par la migration vers la cryptographie post-quantique. Cette transition est rendue urgente par la menace des ordinateurs quantiques.",
+    "points": [
+     "Les HSM, notamment le Luna 8 de Thales, sont utilisés pour la génération, le stockage et la protection des clés cryptographiques, ainsi que pour l'exécution d'opérations sensibles.",
+     "La migration vers la cryptographie post-quantique, normalisée par le NIST en août 2024, est désormais prioritaire en raison de la menace des ordinateurs quantiques.",
+     "Le Luna 8 intègre des mécanismes comme ML-KEM-768 et ML-DSA-65, conçus pour résister aux attaques quantiques et est conçu pour faciliter l'intégration de nouveaux algorithmes."
+    ],
+    "enjeu": "Il est crucial de mettre en œuvre rapidement des solutions de cryptographie post-quantique pour protéger les données sensibles contre les attaques des futurs ordinateurs quantiques, garantissant ainsi la sécurité des infrastructures PKI et des systèmes de…"
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:34:13+00:00"
+  },
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+   "fr": {
+    "titre": "GitHub : Correction d'une Vulnérabilité Affectant les Workflows Actions",
+    "bref": "GitHub a identifié et corrigé une faille de sécurité potentielle dans sa plateforme Actions, permettant à un attaquant de compromettre certains workflows automatisés. L'incident a entraîné une interruption temporaire de service.",
+    "points": [
+     "La faille se situait dans le « contrôle plan ». Elle ne nécessitait aucune action de la part des utilisateurs.",
+     "GitHub a immédiatement pris des mesures pour protéger ses clients et déployer une correction, entraînant une disponibilité réduite de la plateforme Actions.",
+     "La correction est complète et Actions est désormais opérationnelle, mais GitHub prévoit de publier un rapport détaillé ultérieurement."
+    ],
+    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux vulnérabilités potentielles dans les plateformes d'automatisation CI/CD, en particulier celles utilisées pour l'intégration continue et la livraison continue."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:34:57+00:00"
+  },
+  "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months": {
+   "fr": {
+    "titre": "Vulnérabilité critique dans VMware vCenter : Exploitation confirmée après deux mois",
+    "bref": "Une faille de sécurité dans VMware vCenter a été identifiée et est désormais confirmée comme étant exploitée. Cette situation souligne l'importance de la vigilance et de la mise à jour des systèmes.",
+    "points": [
+     "La faille affecte les systèmes VMware vCenter. Elle a été identifiée il y a deux mois et est maintenant activement exploitée.",
+     "Les organisations doivent évaluer leur exposition à cette vulnérabilité et appliquer les correctifs disponibles rapidement.",
+     "La complexité de la gestion des risques et la nécessité de prioriser les actions de sécurité sont soulignées par les experts."
+    ],
+    "enjeu": "La confirmation de l'exploitation de cette vulnérabilité souligne la nécessité d'une vigilance accrue et d'une gestion proactive des risques, notamment en matière de correctifs et de sécurité des systèmes critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:35:40+00:00"
+  },
+  "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack": {
+   "fr": {
+    "titre": "Fuite de Données Client Zoho : Hameçonnage Ciblant les Entreprises",
+    "bref": "Une attaque de type hameçonnage a permis le transfert de données clients de la plateforme Zoho. Cette situation souligne la nécessité d'une vigilance accrue face aux tentatives d'ingénierie sociale.",
+    "points": [
+     "Les utilisateurs de la plateforme Zoho ont été victimes d'une attaque de type hameçonnage.",
+     "Le transfert de données clients a été réalisé par un attaquant via une manipulation.",
+     "La prévention des cyberattaques et la gestion des risques sont des enjeux cruciaux pour les organisations."
+    ],
+    "enjeu": "Il est impératif de renforcer la formation des employés aux risques de l'ingénierie sociale et de mettre en place des mesures de sécurité robustes pour prévenir les attaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:36:20+00:00"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+   "fr": {
+    "titre": "CISA Signale 8 Vulnérabilités Actives dans Trellix HX, VMware vCenter et PaperCut",
+    "bref": "La CISA a ajouté huit vulnérabilités exploitées activement dans Trellix HX Console, VMware vCenter et PaperCut NG/MF à son catalogue de vulnérabilités exploitées. Ces failles permettent des attaques ciblant des systèmes et nécessitent une mise à jour immédiate.",
+    "points": [
+     "Les vulnérabilités Trellix HX Console (CVE-2026-107101, CVE-2026-107105, CVE-2026-13403) permettent l'exécution de code arbitraire en contournant l'authentification.",
+     "Une vulnérabilité dans VMware vCenter (CVE-2026-149566) permet l'exécution de commandes arbitraires via injection de commandes authentifiées.",
+     "PaperCut NG/MF est affecté par quatre vulnérabilités, dont une nécessitant une mise à jour urgente suite à des attaques assistées par l'IA."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs fournis par les éditeurs pour limiter les risques d'exploitation de ces vulnérabilités et protéger les systèmes contre des attaques potentielles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:37:19+00:00"
+  },
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": {
+   "fr": {
+    "titre": "Google renforce la sécurité TLS sur Android face à la menace des ordinateurs quantiques",
+    "bref": "Google met en œuvre une protection TLS 1.3 post-quantique sur Android 12 et versions supérieures. Cette mise à jour utilise un mécanisme hybride pour garantir la confidentialité des données, en attendant l'adoption généralisée de nouvelles méthodes de chiffrement.",
+    "points": [
+     "Cette protection cible les appareils Android 12 et versions ultérieures. Elle utilise un échange de clés hybride X25519MLKEM768 pour contrer les risques liés aux futurs ordinateurs quantiques.",
+     "En cas d'échec de la négociation de l'échange de clés hybride, Android bascule sur des algorithmes classiques plus robustes, privilégiant P-384 et méfiant envers P-256.",
+     "Google prévoit d'ajouter un support pour des ancres de confiance ML-DSA et une solution de stockage de confiance post-quantique basée sur des certificats Merkle Tree Certificates (MTC) pour sécuriser…"
+    ],
+    "enjeu": "Il est crucial de mettre en œuvre ces mesures de sécurité pour se prémunir contre les attaques ‘harvest-now, decrypt-later’ potentielles, qui pourraient compromettre les données en cours de transmission."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:38:16+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened": {
+   "fr": {
+    "titre": "Vulnérabilité dans Vim : Exécution de commandes arbitraires via des fichiers texte",
+    "bref": "Une faille de sécurité dans Vim pour Linux et macOS permet à un attaquant d'exécuter des commandes système lorsqu'un utilisateur ouvre un fichier texte spécialement conçu. Cette faille est présente dans les versions antérieures à 9.2.1608.",
+    "points": [
+     "La vulnérabilité CVE-2026-160591 affecte les utilisateurs de Vim pour terminal, en particulier ceux utilisant les versions antérieures à 9.2.1608.",
+     "L'exploitation repose sur une validation insuffisante des options de terminal, permettant de contourner les restrictions de sécurité liées aux modelines.",
+     "Un correctif a été publié (version 9.2.1608) qui résout la vulnérabilité. La version graphique de Vim n'est pas concernée."
+    ],
+    "enjeu": "Il est crucial d'appliquer rapidement les correctifs disponibles et de renforcer la vigilance face à l'ouverture de fichiers texte provenant de sources non fiables, afin de limiter le risque d'exploitation."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:39:07+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root": {
+   "fr": {
+    "titre": "Vulnérabilité dans glibc : Accès Root via la Commande ‘su’",
+    "bref": "Une faille de sécurité a été découverte dans la bibliothèque glibc, permettant à un utilisateur local d'obtenir des privilèges root sans intervention du mot de passe. L'exploitation repose sur une anomalie dans la gestion des chaînes de caractères.",
+    "points": [
+     "La vulnérabilité CVE-2026-136270 affecte les versions 2.2 à 2.44 de glibc non corrigées.",
+     "L'exploitation se produit via la commande ‘su’ en analysant l'affichage d'un message d'erreur, sans nécessiter de mot de passe.",
+     "Bien que le score CVSS soit élevé (7,8/10), aucune attaque exploitant cette vulnérabilité n'a été signalée à ce jour par Tenable."
+    ],
+    "enjeu": "Il est impératif de mettre à jour rapidement les systèmes utilisant glibc vers les versions corrigées pour réduire le risque d'exploitation et protéger l'intégrité des systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T15:39:59+00:00"
   }
  },
  "echecs": {},
