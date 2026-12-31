@@ -2212,20 +2212,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-23T23:12:10+00:00"
   },
-  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
-   "fr": {
-    "titre": "Anthropic : Les mainteneurs open source corrigent 21 337 failles détectées par l'OSS Scanner",
-    "bref": "Anthropic a publié une version mise à jour de son outil OSS Scanner. Ce dernier a permis de corriger 21 337 failles signalées par l'outil, suite à son lancement en octobre 2026. L'outil a généré un total de 85 077 rapports de failles.",
-    "points": [
-     "Les mainteneurs open source ont corrigé 25% des failles signalées, dont 36% des failles de criticité élevée ou critique.",
-     "Le temps moyen de correction des failles était de 6,6 jours, avec un délai moyen de 4,7 jours pour les failles de criticité élevée ou critique.",
-     "Plus de 1 800 projets open source ont rejoint le programme, et l'outil OSS Scanner a détecté une augmentation significative du nombre de failles par rapport aux mois précédents."
-    ],
-    "enjeu": "Il est crucial de maintenir une vigilance accrue face aux vulnérabilités dans les logiciels open source, et de collaborer étroitement avec les éditeurs comme Anthropic pour accélérer les corrections."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-23T23:13:23+00:00"
-  },
   "kev:CVE-2026-156442": {
    "fr": {
     "titre": "CVE-2026-156442 : Vulnérabilité dans CatDV Server de Quantum",
@@ -2337,34 +2323,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-24T11:45:42+00:00"
-  },
-  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
-   "fr": {
-    "titre": "Vulnérabilité SMB Non Corrigee dans Windows 11 et Windows Server : Risque de Spoofing",
-    "bref": "Microsoft a alerté sur une faille de sécurité dans SMB signing des versions Windows 11 et Windows Server. Un attaquant peut falsifier le trafic de partage de fichiers et accéder aux données des utilisateurs sans avoir de compte sur le serveur.",
-    "points": [
-     "Les systèmes Windows 11 (versions 23H2 à 26H2) et Windows Server 2022 et 2025 sont affectés.",
-     "La faille, CVE-2026-126983, est classée spoofing et a un score CVSS de 7.4.",
-     "Microsoft recommande d'utiliser l'encryption SMB ou de désactiver SMB Multichannel pour atténuer le risque, des correctifs sont en cours de développement."
-    ],
-    "enjeu": "Il est crucial d'appliquer les correctifs proposés par Microsoft et de maintenir une vigilance accrue face aux attaques de type spoofing, notamment sur les réseaux utilisant SMB sur RDMA."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T11:46:35+00:00"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
-   "fr": {
-    "titre": "Exploitation de Vulnérabilités Zero-Jour dans CatDV Server : Création de Comptes Admin et Écriture de Fichiers",
-    "bref": "Des attaquants ont exploité deux vulnérabilités zero-jour dans CatDV Server, permettant la création de comptes administrateur et l'écriture de fichiers. CISA a ajouté ces vulnérabilités à son catalogue de vulnérabilités exploitées activement.",
-    "points": [
-     "Les vulnérabilités CVE-2026-156441 et CVE-2026-156442 affectent CatDV Server 10.8.0. Les attaquants ont utilisé ces failles pour créer des comptes d'administrateur et accéder à l'application.",
-     "L'exploitation a permis l'utilisation de la fonctionnalité de reporting de CatDV pour écrire des fichiers sur le serveur. Aucune preuve de suppression ou de corruption de données n'a été constatée.",
-     "Six Apart recommande de mettre le serveur hors service jusqu'à l'application des correctifs. Des correctifs ont été publiés pour CVE-2026-125615 et CVE-2026-144980."
-    ],
-    "enjeu": "Cette situation souligne l'importance de la vigilance et de l'application rapide des correctifs de sécurité, ainsi que la nécessité de surveiller l'activité des systèmes pour détecter toute exploitation de vulnérabilités."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-24T11:47:35+00:00"
   },
   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
    "fr": {
@@ -4115,6 +4073,48 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-30T23:49:02+00:00"
+  },
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html": {
+   "fr": {
+    "titre": "NIST Déprécie P-256 et Ed25519 : Action Immédiate Recommandée",
+    "bref": "NIST a annoncé la déprécision des algorithmes de signature et d'échange de clés P-256 et Ed25519. Cette décision, prise avec l'appui de l'ANSSI et de CISA, prendra effet le 31 décembre 2027.",
+    "points": [
+     "Les systèmes utilisant P-256 et Ed25519 sont affectés. L'utilisation de ces algorithmes est interdite pour les nouvelles signatures et l'établissement de nouvelles clés.",
+     "Des courbes elliptiques plus importantes (P-384, P-521) bénéficient d'un délai supplémentaire. Elles restent acceptables jusqu'en 2028, puis sont dépréciées.",
+     "Les systèmes concernés doivent être migrés vers des algorithmes approuvés par NIST, avec l'ajout de contrôles complémentaires pour atténuer les risques."
+    ],
+    "enjeu": "Il est crucial de mettre en œuvre rapidement les correctifs nécessaires pour assurer la sécurité des systèmes et des données, en conformité avec les directives de NIST et CISA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T06:43:48+00:00"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": {
+   "fr": {
+    "titre": "Exploitation d'API HaloPSA par une IA : Préalablement à la divulgation de Halo2Shell",
+    "bref": "Une opération assistée par l'IA a utilisé l'API de création de tickets anonymes de HaloPSA 24 jours avant la publication des détails de Halo2Shell. L'attaque, menée par un agent Numa, visait à compromettre des sites web.",
+    "points": [
+     "L'attaque cible les systèmes HaloPSA et utilise l'agent Numa, associé à un opérateur parlant russe.",
+     "Les tickets créés portaient des titres spécifiques et un justificatif commun, indiquant une 'évaluation autorisée'.",
+     "Une vulnérabilité critique (CVE-2026-160778) dans l'endpoint '/api/kbarticle/vote' permettait d'obtenir un accès administrateur sans authentification."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance face aux menaces sophistiquées, notamment celles exploitant l'IA, et nécessite une vérification rigoureuse des accès et des activités sur les systèmes HaloPSA."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T06:44:50+00:00"
+  },
+  "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": {
+   "fr": {
+    "titre": "Compromission de Comptes Zoho : Vol de Données Clients",
+    "bref": "Des attaquants ont compromis deux comptes d'employés Zoho via de l'ingénierie sociale. Ils ont copié des données clients, incluant des informations personnelles et contractuelles, suite à cette intrusion.",
+    "points": [
+     "Les données compromises concernent des noms, titres de poste, adresses e-mail, numéros de téléphone et informations sur les abonnements des clients.",
+     "Aucune information financière (cartes bancaires, comptes bancaires) ou données commerciales sensibles n'a été divulguée.",
+     "Zoho a sécurisé les comptes compromis et contacte directement les clients affectés, conseillant de vérifier les demandes de paiement."
+    ],
+    "enjeu": "La vigilance est de mise pour éviter les tentatives de fraude bancaire facilitées par l'utilisation de données clients compromises. Il est crucial de vérifier les demandes de paiement et de signaler toute activité suspecte."
+   },
+   "modele": "gemma3:4b",
+   "le": "2026-12-31T06:45:43+00:00"
   }
  },
  "echecs": {},
