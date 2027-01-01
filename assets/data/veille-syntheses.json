@@ -2282,62 +2282,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-24T19:05:41+00:00"
   },
-  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
-   "fr": {
-    "titre": "Groupe Lazarus Déploie BLINDINGCAN Réécrit avec Capacités de Déchiffrement de Mots de Passe Chrome et Edge",
-    "bref": "Le groupe Lazarus, lié à la Corée du Nord, a déployé une nouvelle version de son outil de rétrogradation BLINDINGCAN. Cette version utilise des techniques de chiffrement avancées et cible les mots de passe Chrome et Edge. Une intrusion a été détectée au Japon en novembre 2026.",
-    "points": [
-     "Le groupe Lazarus cible des machines via des attaques de phishing, notamment par des documents se présentant comme des offres d'emploi.",
-     "BLINDINGCAN, également connu sous les noms AIRDRY et ZetaNile, est un cheval de Troie distant offrant un accès complet au système, y compris le vol de mots de passe.",
-     "Le groupe utilise des techniques d'exécution de code arbitraire et des connexions HTTPS POST pour communiquer avec son serveur de commande et contrôle (C2)."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance face aux attaques de phishing et d'appliquer les correctifs de sécurité pour prévenir l'installation de logiciels malveillants, notamment ceux utilisés par des groupes cybercriminels comme Lazarus."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-25T14:53:47+00:00"
-  },
-  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
-   "fr": {
-    "titre": "Trois Failles d'Authentification par Certificat Client WolfSSL Découvertes",
-    "bref": "Un chercheur a identifié trois méthodes permettant de contourner l'authentification par certificat client dans la bibliothèque WolfSSL. Ces failles ont été corrigées par des mises à jour de la bibliothèque, mais n'ont pas reçu d'identifiants CVE.",
-    "points": [
-     "Les failles affectent les serveurs et appareils embarqués utilisant WolfSSL pour l'authentification mutuelle TLS (mTLS).",
-     "L'un des contournements concernait la persistance de la confiance dans une autorité de certification après une tentative d'authentification infructueuse.",
-     "Deux correctifs ont été publiés (versions 5.9.4 et 5.9.6) corrigeant les comportements erronés, mais sans identification CVE."
-    ],
-    "enjeu": "Il est crucial de maintenir à jour les versions de WolfSSL et de vérifier la configuration des paramètres d'authentification TLS, notamment `ssl_verify_client`, pour prévenir les accès non autorisés."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-25T14:54:22+00:00"
-  },
-  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
-   "fr": {
-    "titre": "Vulnérabilité iOS AirDrop : Possibilité d'ouverture automatique de fichiers PDF par un attaquant voisin",
-    "bref": "Une faille de certificat dans iOS permet à un attaquant voisin de se faire passer pour le propriétaire d'un iPhone via AirDrop et d'ouvrir des fichiers PDF sans interaction de l'utilisateur, même avec les paramètres de réception restreints.",
-    "points": [
-     "Cette vulnérabilité affecte les iPhones utilisant AirDrop et permet à un attaquant de contourner les protections habituelles.",
-     "L'exploitation nécessite une proximité physique, l'activation d'AirDrop sur l'iPhone cible et la possession de deux enregistrements liés au compte Apple de l'utilisateur.",
-     "La correction de la faille réside dans une modification de la bibliothèque BoringSSL, sans impact sur la version upstream de la bibliothèque."
-    ],
-    "enjeu": "Il est crucial de maintenir les systèmes iOS à jour avec les derniers correctifs pour minimiser le risque d'exploitation de cette vulnérabilité et protéger les données des utilisateurs."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-25T14:54:55+00:00"
-  },
-  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
-   "fr": {
-    "titre": "Manipulation de l'URL de Téléchargement Temurin 17 via l'Account Adoptium-Bot",
-    "bref": "Un compte bot Adoptium a temporairement redirigé l'URL de téléchargement d'une version Linux de Temurin 17 sur le marketplace vers un hébergeur externe. Cette manipulation a été rapidement annulée, mais a mis en lumière des secrets compromis.",
-    "points": [
-     "L'incident a concerné l'account Adoptium-Bot, utilisé pour modifier l'URL de téléchargement de Temurin 17 sur le marketplace.",
-     "La manipulation a permis de falsifier les signatures numériques associées au marketplace, révélant des secrets CI précédemment divulgués sur GitHub.",
-     "L'Adoptium a mis hors service son API de téléchargement pour vérifier ses systèmes de build et les versions de Temurin, entraînant des interruptions temporaires."
-    ],
-    "enjeu": "Cet événement souligne l'importance de la vigilance et des contrôles d'accès aux systèmes de build et aux API, ainsi que la nécessité d'une gestion rigoureuse des secrets."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-25T14:55:29+00:00"
-  },
   "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
    "fr": {
     "titre": "Attaque Ciblant des Sites WordPress via un Pare-feu Universitaire Indonésien",
@@ -4115,6 +4059,76 @@
    },
    "modele": "gemma3:4b",
    "le": "2027-01-01T02:50:57+00:00"
+  },
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": {
+   "fr": {
+    "titre": "Anthropic Partage Accidentellement des Données de Conversation avec Sift",
+    "bref": "Anthropic a admis avoir partagé, pendant plus de deux ans, des titres de conversations et des données de projet avec la plateforme de détection de fraude Sift. Cette divulgation découle de l'utilisation d'un module de reconnaissance préalable.",
+    "points": [
+     "Les données partagées comprenaient des titres de conversations, des données de localisation mobile et des identifiants de compte Claude. Ces informations n'étaient pas nécessaires pour les opérations…",
+     "La divulgation a été découverte par David Bellamy, un chercheur en IA, qui avait identifié un traqueur de fraude tiers installé par Claude.",
+     "Anthropic travaille avec Sift pour supprimer les données concernées et audite ses pratiques de partage de données avec d'autres fournisseurs."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la protection des données personnelles et des conversations des utilisateurs, ainsi que la nécessité pour les entreprises d'auditer rigoureusement les partenariats et les pratiques de partage de données."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-01T11:20:57+00:00"
+  },
+  "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier": {
+   "fr": {
+    "titre": "Premiers Pas du Red Teaming : Exploitation d'un Login NetWare dans les Années 90",
+    "bref": "Un chercheur en sécurité relate ses débuts en hacking, remontant à ses années 90, avec une exploitation d'un login NetWare via un écran de phishing et un redémarrage contrôlé. Cette technique, précurseur du red teaming moderne, illustre l'utilisation de printf et scanf pour manipuler le système.",
+    "points": [
+     "La technique décrite est une forme primitive de phishing, exploitant une vulnérabilité dans le système Novell NetWare pour récupérer des identifiants. L'attaquant utilisait un écran de login simulé.",
+     "L'exploitation reposait sur l'utilisation de printf et scanf pour intercepter les données saisies par l'utilisateur, combinée à un redémarrage programmé pour simuler une erreur système.",
+     "Cette approche, développée dans les années 90, est un ancêtre des techniques de red teaming modernes, notamment dans le cadre de l'équipe Menace! au sein de Microsoft."
+    ],
+    "enjeu": "Cette expérience souligne l'importance de la vigilance et de la formation continue en matière de sécurité, ainsi que l'évolution des techniques d'attaque et de défense au fil du temps. Il est crucial de comprendre les fondements des vulnérabilités pour…"
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-01T11:21:57+00:00"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+   "fr": {
+    "titre": "Compromission de l'Admin Console Foxit : Revocation des Secrets Microsoft Entra Recommandée",
+    "bref": "Foxit a confirmé une attaque coordonnée ciblant ses systèmes, incluant l'Admin Console. Des attaquants ont exploité une vulnérabilité d'autorisation inter-tenant pour accéder à des paramètres d'intégration client et à des identifiants. Une mise à jour d'urgence a été publiée.",
+    "points": [
+     "Les utilisateurs de Microsoft Entra sont affectés, notamment via l'exploitation d'une vulnérabilité dans l'Admin Console Foxit.",
+     "Les attaquants ont utilisé des secrets d'application pour effectuer des sign-ins massifs, testant ainsi différents tenants.",
+     "Foxit recommande de supprimer les secrets d'application et de revoir les autorisations d'accès, les rôles Entra et les affectations de rôles Azure."
+    ],
+    "enjeu": "Il est crucial de révoquer immédiatement les secrets d'application et de surveiller les activités suspectes dans les journaux d'audit Microsoft Entra afin de limiter les dommages potentiels."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-01T11:22:49+00:00"
+  },
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+   "fr": {
+    "titre": "Violation de Sécurité chez Zapier : Exfiltration de Données Clients et Compromission de Clés API",
+    "bref": "Zapier a subi une violation de sécurité due à l'utilisation abusive d'un compte utilisateur. Un tiers a accédé à des données clients et à des configurations, nécessitant des mesures correctives immédiates.",
+    "points": [
+     "Les données clients et les configurations de Zapier ont été compromises, incluant des clés API et des tokens d'accès.",
+     "L'accès illégitime a été possible grâce à l'utilisation d'un compte membre de l'équipe Zapier, sans information sur la méthode de compromission.",
+     "Zapier a renforcé l'authentification (SSO et MFA) et mis à disposition un outil de nettoyage de données pour les utilisateurs concernés."
+    ],
+    "enjeu": "Cette situation souligne l'importance de l'utilisation sécurisée des clés API et des informations d'identification, ainsi que la nécessité pour les utilisateurs de privilégier les mécanismes de stockage sécurisés fournis par le fournisseur."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-01T11:23:35+00:00"
+  },
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+   "fr": {
+    "titre": "CISA Ordonne les Agences Fédérales de Corriger une Vulnérabilité Critique dans HaloPSA",
+    "bref": "CISA a ajouté une vulnérabilité critique (CVE-2026-160777) dans HaloPSA à son catalogue de vulnérabilités exploitées activement. Les agences fédérales doivent appliquer les correctifs avant le 3 janvier 2027.",
+    "points": [
+     "La vulnérabilité, nommée Halo2Shell, permet à un attaquant non authentifié d'accéder à des fonctionnalités d'importation de tickets et d'exécuter des requêtes SQL. Cela peut mener à la création…",
+     "Halo Service Solutions a reconnu l'exploitation de cette vulnérabilité sur des instances auto-hébergées et recommande de les mettre hors ligne et de passer à la version 2.250.115 ou 2.264.9.",
+     "Une attaque a été observée avant la publication des détails de la vulnérabilité, mais aucune preuve d'accès aux données ou de compromission des comptes n'a été trouvée."
+    ],
+    "enjeu": "Il est crucial d'appliquer immédiatement les correctifs publiés par CISA et d'évaluer la sécurité des instances auto-hébergées de HaloPSA pour prévenir toute compromission des données et des systèmes."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-01T11:24:35+00:00"
   }
  },
  "echecs": {},
