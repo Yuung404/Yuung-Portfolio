@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-31T21:54:55+00:00",
+ "genere_le": "2027-01-01T02:48:40+00:00",
  "fenetre_jours": 30,
  "compteurs": {
-  "articles": 222,
-  "ia": 69,
+  "articles": 221,
+  "ia": 70,
   "kev": 73,
   "kev_ia": 2,
-  "syntheses": 295
+  "syntheses": 294
  },
  "sources": [
   {
@@ -85,7 +85,7 @@
    "site": "https://cert.cyber.gouv.fr/alerte/",
    "cat": "alerte",
    "ok": true,
-   "nb": 8,
+   "nb": 7,
    "erreur": "",
    "url": "https://cert.cyber.gouv.fr/alerte/feed/"
   },
@@ -131,6 +131,31 @@
       "Des outils d'analyse de la surface d'attaque, combinés à une approche proactive, sont nécessaires pour une meilleure protection."
      ],
      "enjeu": "Une connaissance exhaustive de la surface d'attaque est essentielle pour une posture de sécurité efficace et une meilleure adaptation aux menaces en constante évolution."
+    }
+   }
+  },
+  {
+   "titre": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "lien": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2027-01-01T02:03:26+00:00",
+   "resume": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Incident de Sécurité Bittensor : Exploitation d'une Vulnérabilité et Impact sur les DeFi",
+     "bref": "Une attaque a exploité une faille dans la bibliothèque RISC Zero pour prendre le contrôle de comptes Bittensor et voler des actifs numériques. Cette situation est liée à plusieurs attaques DeFi récentes.",
+     "points": [
+      "La faille concernait une fonctionnalité de migration de portefeuilles vers des clés post-quantiques, introduite le 10 décembre.",
+      "Le correctif a été publié par RISC Zero le 15 décembre, mais n'avait pas été appliqué à Bittensor au moment de l'attaque du 30 décembre.",
+      "L'incident a été lié à au moins six attaques DeFi, notamment Neptune Finance, Kai Finance et SynFutures, et a déclenché un flux de fonds via un réseau de portefeuilles associé à 19 incidents…"
+     ],
+     "enjeu": "Cette situation souligne l'importance de l'application rapide des correctifs de sécurité et de la vigilance face aux vulnérabilités dans les bibliothèques tierces, notamment celles utilisées pour la migration de portefeuilles."
     }
    }
   },
@@ -2872,29 +2897,6 @@
    }
   },
   {
-   "titre": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "lien": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-25T05:46:28+00:00",
-   "resume": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Backdoor Cachée dans Anacron : Menace pour Debian et Ubuntu",
-     "bref": "Des chercheurs en cybersécurité ont découvert une porte dérobée insérée dans le paquet Anacron de Debian, permettant l'exécution d'un payload avec des privilèges root. Cette modification, détectée en décembre 2025, affecte des versions spécifiques du logiciel.",
-     "points": [
-      "La porte dérobée cible les versions 2.3-46 à 2.3-53 de l'Anacron, un planificateur de tâches Linux.",
-      "Elle permet l'exécution d'un payload de 4 Ko, dont l'objectif précis est inconnu, mais pourrait servir de point d'entrée pour un logiciel malveillant.",
-      "La correction de bug initiale, ajoutée en décembre 2025, a involontairement introduit la porte dérobée via des modifications dans les fichiers readtab.c et main.c."
-     ],
-     "enjeu": "Cette découverte souligne l'importance d'audits de sécurité réguliers des logiciels open source et nécessite une vigilance accrue concernant les modifications apportées aux composants critiques du système."
-    }
-   }
-  },
-  {
    "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
    "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
    "source": "Le Monde Informatique",
@@ -5456,31 +5458,6 @@
       "Un correctif est en cours de préparation et sera publié prochainement. Le CERT-FR recommande de suivre les annonces de Microsoft."
      ],
      "enjeu": "Il est impératif de suivre attentivement les communications de Microsoft et d'appliquer le correctif dès sa publication pour minimiser l'impact de cette exploitation active."
-    }
-   }
-  },
-  {
-   "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-   "source": "CERT-FR — Alertes",
-   "source_id": "certfr-alerte",
-   "langue": "fr",
-   "date": "2026-12-02T00:00:00+00:00",
-   "resume": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
-   "tags": [
-    "faille"
-   ],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Vulnérabilités Critiques dans Mitel MiCollab et MiVoice Business Solution Virtual Instance – Intervention Urgente",
-     "bref": "Mitel a identifié et publié un avis de sécurité concernant plusieurs vulnérabilités critiques dans MiCollab et MiVoice Business Solution Virtual Instance. Ces failles sont activement exploitées et nécessitent une action immédiate.",
-     "points": [
-      "Les systèmes Mitel MiCollab (versions 10.3.x) et MiVoice Business Solution Virtual Instance (versions R2.1.0.9-2 et antérieures) sont affectés.",
-      "Les vulnérabilités CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323 et CVE-2026-133324 permettent des attaques de téléversement, d'injection XML, de contournement d'authentification…",
-      "Le CERT-FR détecte des compromissions et recommande de surveiller les indicateurs de compromission. Une mise à jour corrective est en attente."
-     ],
-     "enjeu": "La rapidité d'application des correctifs est cruciale pour minimiser le risque de compromission des systèmes Mitel et protéger les données sensibles. La vigilance est de mise."
     }
    }
   }

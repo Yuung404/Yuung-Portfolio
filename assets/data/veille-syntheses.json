@@ -28,20 +28,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-05T02:31:54+00:00"
   },
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018": {
-   "fr": {
-    "titre": "Vulnérabilités Critiques dans Mitel MiCollab et MiVoice Business Solution Virtual Instance – Intervention Urgente",
-    "bref": "Mitel a identifié et publié un avis de sécurité concernant plusieurs vulnérabilités critiques dans MiCollab et MiVoice Business Solution Virtual Instance. Ces failles sont activement exploitées et nécessitent une action immédiate.",
-    "points": [
-     "Les systèmes Mitel MiCollab (versions 10.3.x) et MiVoice Business Solution Virtual Instance (versions R2.1.0.9-2 et antérieures) sont affectés.",
-     "Les vulnérabilités CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323 et CVE-2026-133324 permettent des attaques de téléversement, d'injection XML, de contournement d'authentification…",
-     "Le CERT-FR détecte des compromissions et recommande de surveiller les indicateurs de compromission. Une mise à jour corrective est en attente."
-    ],
-    "enjeu": "La rapidité d'application des correctifs est cruciale pour minimiser le risque de compromission des systèmes Mitel et protéger les données sensibles. La vigilance est de mise."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-05T02:47:07+00:00"
-  },
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019": {
    "fr": {
     "titre": "Vulnérabilité Critique dans Microsoft Exchange Server Subscription Edition – CVE-2026-145693",
@@ -2352,20 +2338,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-25T14:55:29+00:00"
   },
-  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
-   "fr": {
-    "titre": "Backdoor Cachée dans Anacron : Menace pour Debian et Ubuntu",
-    "bref": "Des chercheurs en cybersécurité ont découvert une porte dérobée insérée dans le paquet Anacron de Debian, permettant l'exécution d'un payload avec des privilèges root. Cette modification, détectée en décembre 2025, affecte des versions spécifiques du logiciel.",
-    "points": [
-     "La porte dérobée cible les versions 2.3-46 à 2.3-53 de l'Anacron, un planificateur de tâches Linux.",
-     "Elle permet l'exécution d'un payload de 4 Ko, dont l'objectif précis est inconnu, mais pourrait servir de point d'entrée pour un logiciel malveillant.",
-     "La correction de bug initiale, ajoutée en décembre 2025, a involontairement introduit la porte dérobée via des modifications dans les fichiers readtab.c et main.c."
-    ],
-    "enjeu": "Cette découverte souligne l'importance d'audits de sécurité réguliers des logiciels open source et nécessite une vigilance accrue concernant les modifications apportées aux composants critiques du système."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-25T14:56:05+00:00"
-  },
   "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
    "fr": {
     "titre": "Attaque Ciblant des Sites WordPress via un Pare-feu Universitaire Indonésien",
@@ -4129,6 +4101,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-31T21:58:34+00:00"
+  },
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+   "fr": {
+    "titre": "Incident de Sécurité Bittensor : Exploitation d'une Vulnérabilité et Impact sur les DeFi",
+    "bref": "Une attaque a exploité une faille dans la bibliothèque RISC Zero pour prendre le contrôle de comptes Bittensor et voler des actifs numériques. Cette situation est liée à plusieurs attaques DeFi récentes.",
+    "points": [
+     "La faille concernait une fonctionnalité de migration de portefeuilles vers des clés post-quantiques, introduite le 10 décembre.",
+     "Le correctif a été publié par RISC Zero le 15 décembre, mais n'avait pas été appliqué à Bittensor au moment de l'attaque du 30 décembre.",
+     "L'incident a été lié à au moins six attaques DeFi, notamment Neptune Finance, Kai Finance et SynFutures, et a déclenché un flux de fonds via un réseau de portefeuilles associé à 19 incidents…"
+    ],
+    "enjeu": "Cette situation souligne l'importance de l'application rapide des correctifs de sécurité et de la vigilance face aux vulnérabilités dans les bibliothèques tierces, notamment celles utilisées pour la migration de portefeuilles."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-01T02:50:57+00:00"
   }
  },
  "echecs": {},
