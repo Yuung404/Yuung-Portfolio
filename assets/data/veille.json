@@ -1,9 +1,9 @@
 {
- "genere_le": "2027-01-02T07:52:17+00:00",
+ "genere_le": "2027-01-02T15:26:21+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 222,
-  "ia": 73,
+  "ia": 74,
   "kev": 72,
   "kev_ia": 2,
   "syntheses": 294
@@ -135,6 +135,100 @@
    }
   },
   {
+   "titre": "The biggest cybersecurity and cyberattack stories of 2026",
+   "lien": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "source": "BleepingComputer",
+   "source_id": "bleeping",
+   "langue": "en",
+   "date": "2027-01-02T15:11:21+00:00",
+   "resume": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the…",
+   "tags": [
+    "ia"
+   ],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Cybermenaces 2026 : Évolution et Actions de Contre-Attaque",
+     "bref": "L'année 2026 a vu une accélération des cyberattaques automatisées par l'IA, des compromissions massives de chaînes logicielles et des violations de données importantes. Les forces de l'ordre ont intensifié leurs actions pour contrer ces menaces.",
+     "points": [
+      "Les attaques sont désormais largement automatisées grâce à l'intelligence artificielle, augmentant leur volume et leur sophistication.",
+      "Des plateformes de service de phishing comme EvilTokens ont été démantelées, impactant des milliers d'organisations.",
+      "Des opérations de saisie de données et d'arrestations ont permis de neutraliser des rançongiciels et des réseaux de distribution de logiciels malveillants."
+     ],
+     "enjeu": "La vigilance accrue et la collaboration internationale sont essentielles pour faire face à l'évolution rapide des menaces cybernétiques et protéger les infrastructures critiques."
+    }
+   }
+  },
+  {
+   "titre": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "lien": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2027-01-02T12:30:52+00:00",
+   "resume": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de Bitcoin dans les Wallets Cloud d'Alby : Mesures de Sécurité Urgentes",
+     "bref": "Des attaquants ont compromis les systèmes d'Alby, la société derrière Alby Hub, et ont détourné des fonds de clients utilisant son service d'hébergement cloud. Alby a mis ses services hors ligne et recommande de désactiver les Hubs hébergés sur du matériel personnel.",
+     "points": [
+      "Les clients d'Alby Cloud ont subi des pertes financières suite à un accès non autorisé aux systèmes de l'entreprise.",
+      "Alby a ordonné la fermeture temporaire de tous les Hubs hébergés sur du matériel personnel liés à un compte Alby.",
+      "La société n'a pas encore communiqué sur les méthodes d'attaque, le montant des pertes ou l'impact sur les wallets hors cloud."
+     ],
+     "enjeu": "Il est crucial d'adopter une vigilance accrue concernant la sécurité des wallets Bitcoin auto-gérés et de vérifier la configuration des connexions avec les services tiers, notamment via le protocole Nostr Wallet Connect."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "lien": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2027-01-02T12:25:16+00:00",
+   "resume": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Vol de Tokens WhatsApp Business : Risque d'Imitations de Messages d'Entreprises",
+     "bref": "Des attaquants ont récupéré plus de 23 900 tokens WhatsApp Business et utilisé des identifiants volés pour envoyer des messages se faisant passer pour des entreprises légitimes. Cette opération exploite la confiance des utilisateurs en imitant les communications habituelles.",
+     "points": [
+      "Les tokens WhatsApp Business volés permettent d'envoyer des messages depuis les numéros de téléphone des entreprises ciblées, trompant ainsi les destinataires.",
+      "La campagne ne compromet pas WhatsApp lui-même, mais exploite des failles de sécurité chez les fournisseurs de services de messagerie WhatsApp Business.",
+      "Les vérifications habituelles (nom de l'expéditeur, badge, historique de conversation) ne détectent pas ces imitations, augmentant le risque de fraude."
+     ],
+     "enjeu": "Il est crucial de renforcer la vigilance des utilisateurs et de mettre en place des mesures de sécurité auprès des fournisseurs de services de messagerie WhatsApp Business pour prévenir ces types d'attaques."
+    }
+   }
+  },
+  {
+   "titre": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "lien": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "source": "The Hacker News",
+   "source_id": "thn",
+   "langue": "en",
+   "date": "2027-01-02T12:00:38+00:00",
+   "resume": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new…",
+   "tags": [],
+   "cve": [],
+   "synthese": {
+    "fr": {
+     "titre": "Compromission du Tracker AlmaLinux : Réinitialisation des Mots de Passe et Exploitation d'une Vulnérabilité Zero-Jour dans MantisBT",
+     "bref": "Le tracker public d'AlmaLinux a été compromis par des attaquants exploitant une vulnérabilité inconnue dans le logiciel MantisBT. Les comptes des utilisateurs ont été réinitialisés, et l'AlmaLinux a temporairement bloqué l'accès à certains systèmes pour évaluer la situation.",
+     "points": [
+      "Les utilisateurs du tracker AlmaLinux ont vu leurs mots de passe réinitialisés, impactant l'accès à leur compte central.",
+      "L'attaque a exploité une vulnérabilité zero-jour dans MantisBT, sans que le correctif ne soit connu des mainteneurs.",
+      "L'AlmaLinux a pris des mesures temporaires pour sécuriser ses systèmes et a signalé la vulnérabilité à MantisBT."
+     ],
+     "enjeu": "Cette situation souligne l'importance de la vigilance et des mises à jour de sécurité pour les logiciels open source, ainsi que la nécessité d'une réponse rapide en cas de compromission."
+    }
+   }
+  },
+  {
    "titre": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
    "lien": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "source": "The Hacker News",
@@ -262,7 +356,7 @@
    "source_id": "thn",
    "langue": "en",
    "date": "2027-01-01T07:02:29+00:00",
-   "resume": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and…",
+   "resume": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and…",
    "tags": [],
    "cve": [],
    "synthese": {
@@ -1201,7 +1295,7 @@
    "source_id": "bleeping",
    "langue": "en",
    "date": "2026-12-30T13:58:29+00:00",
-   "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
    "tags": [],
    "cve": [],
    "synthese": {
@@ -1663,29 +1757,6 @@
       "L'ANSSI recommande de mettre en œuvre rapidement le correctif fourni par l'éditeur."
      ],
      "enjeu": "La mise en œuvre rapide du correctif est essentielle pour prévenir les attaques et garantir la sécurité des systèmes Apache Perl."
-    }
-   }
-  },
-  {
-   "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleeping",
-   "langue": "en",
-   "date": "2026-12-29T20:36:45+00:00",
-   "resume": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "PaperCut : Correctifs Urgents pour Sept Vulnérabilités Exploités en Attaques Zéro-Jour",
-     "bref": "PaperCut a publié des correctifs de sécurité d'urgence pour ses logiciels NG et MF de gestion d'impression, corrigeant sept failles de sécurité. Ces failles ont été exploitées dans des attaques contre des serveurs exposés à Internet.",
-     "points": [
-      "Les attaques ont consisté à chaîner jusqu'à quatre failles en plusieurs étapes pour obtenir l'exécution de code à distance sur les systèmes cibles.",
-      "Les versions 24.x et antérieures des produits PaperCut NG et MF sont affectées et doivent être mises à niveau vers une version prise en charge de la branche 25.x ou 26.x.",
-      "PaperCut recommande de bloquer l'accès Internet entrant jusqu'à l'installation des mises à jour, de prioriser les installations orientées Internet et de vérifier les serveurs pour détecter les signes…"
-     ],
-     "enjeu": "Il est crucial de mettre en œuvre ces correctifs immédiatement pour limiter les risques d'exploitation des failles de sécurité et protéger les systèmes PaperCut contre les attaques."
     }
    }
   },
@@ -2827,75 +2898,6 @@
       "Il est impératif de maintenir Forgejo à jour pour éviter l'exploitation de cette vulnérabilité."
      ],
      "enjeu": "La correction rapide de cette vulnérabilité est cruciale pour garantir la sécurité des systèmes utilisant Forgejo et prévenir des dommages potentiels."
-    }
-   }
-  },
-  {
-   "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "lien": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-26T08:47:44+00:00",
-   "resume": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Violation de Nexi : Données de Paiement Volées à Partir de 42 000 Transactions",
-     "bref": "Nexi a détecté une intrusion dans ses systèmes, permettant à des attaquants de voler des données de transactions bancaires. Certains clients ont également vu leurs CVV volés.",
-     "points": [
-      "L'incident a concerné environ 42 000 transactions, représentant 0,0001% des transactions annuelles de Nexi.",
-      "Les données volées incluaient des détails de cartes bancaires et, dans un nombre limité de cas, les codes CVV et les coordonnées des clients.",
-      "Nexi a mis en place des mesures de confinement, notifié les autorités italiennes et les réseaux de paiement, et demandé aux clients de surveiller les transactions suspectes."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance et de signaler immédiatement toute transaction suspecte afin de minimiser les risques liés à cette violation de données."
-    }
-   }
-  },
-  {
-   "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-26T06:46:11+00:00",
-   "resume": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Attaque de type « Skimmer » WebRTC : Données Bancaires de Clients Supré Compromises",
-     "bref": "Le détaillant australien Supré a révélé que plus de 32 000 clients ont pu voir leurs informations bancaires volées suite à une attaque de type « skimmer » WebRTC. L'attaque a eu lieu sur son site web entre novembre 2026 et décembre 2026.",
-     "points": [
-      "Les clients Supré ont vu leurs données bancaires compromises par un logiciel malveillant via une attaque de type « skimmer » WebRTC.",
-      "L'attaque s'est déroulée sur le site web de Supré en exploitant des CDN open source, notamment jsDelivr, pour diffuser le logiciel malveillant.",
-      "Le logiciel malveillant a utilisé le protocole WebRTC pour établir une connexion chiffrée et voler les informations bancaires des clients, sans laisser de trace dans les logs web classiques."
-     ],
-     "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux vulnérabilités des CDN et des widgets d'accessibilité, ainsi qu'une surveillance constante des scripts tiers pour prévenir de futures intrusions."
-    }
-   }
-  },
-  {
-   "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "lien": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "source": "The Hacker News",
-   "source_id": "thn",
-   "langue": "en",
-   "date": "2026-12-25T22:10:54+00:00",
-   "resume": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026…",
-   "tags": [],
-   "cve": [],
-   "synthese": {
-    "fr": {
-     "titre": "Opération HAECHI-VII : Blocage de 163 000 Comptes Bancaires et Seizure de 142 Millions de Dollars",
-     "bref": "Une opération mondiale menée par l'INTERPOL a permis d'identifier plus de 5 760 suspects et de saisir environ 142 millions de dollars dans le cadre de la lutte contre la cybercriminalité financière. L'opération, nommée HAECHI-VII, a ciblé diverses formes de fraudes.",
-     "points": [
-      "L'opération a ciblé des fraudes telles que le phishing vocal, les arnaques romantique, l'extorsion en ligne, les fraudes d'investissement et le blanchiment d'argent lié au jeu en ligne.",
-      "Des mesures ont été prises pour bloquer 163 000 comptes bancaires et geler 50 portefeuilles virtuels. Les actifs saisis comprennent des devises et des biens immobiliers.",
-      "Des centaines de victimes ont subi des pertes financières importantes, estimées à plusieurs dizaines de millions de dollars."
-     ],
-     "enjeu": "Il est crucial de renforcer la vigilance face aux techniques de manipulation sociale et de surveillance des activités financières suspectes pour prévenir les pertes financières et protéger les individus."
     }
    }
   },

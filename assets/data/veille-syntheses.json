@@ -2282,48 +2282,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-25T20:41:16+00:00"
   },
-  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
-   "fr": {
-    "titre": "Opération HAECHI-VII : Blocage de 163 000 Comptes Bancaires et Seizure de 142 Millions de Dollars",
-    "bref": "Une opération mondiale menée par l'INTERPOL a permis d'identifier plus de 5 760 suspects et de saisir environ 142 millions de dollars dans le cadre de la lutte contre la cybercriminalité financière. L'opération, nommée HAECHI-VII, a ciblé diverses formes de fraudes.",
-    "points": [
-     "L'opération a ciblé des fraudes telles que le phishing vocal, les arnaques romantique, l'extorsion en ligne, les fraudes d'investissement et le blanchiment d'argent lié au jeu en ligne.",
-     "Des mesures ont été prises pour bloquer 163 000 comptes bancaires et geler 50 portefeuilles virtuels. Les actifs saisis comprennent des devises et des biens immobiliers.",
-     "Des centaines de victimes ont subi des pertes financières importantes, estimées à plusieurs dizaines de millions de dollars."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance face aux techniques de manipulation sociale et de surveillance des activités financières suspectes pour prévenir les pertes financières et protéger les individus."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-26T01:18:55+00:00"
-  },
-  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": {
-   "fr": {
-    "titre": "Attaque de type « Skimmer » WebRTC : Données Bancaires de Clients Supré Compromises",
-    "bref": "Le détaillant australien Supré a révélé que plus de 32 000 clients ont pu voir leurs informations bancaires volées suite à une attaque de type « skimmer » WebRTC. L'attaque a eu lieu sur son site web entre novembre 2026 et décembre 2026.",
-    "points": [
-     "Les clients Supré ont vu leurs données bancaires compromises par un logiciel malveillant via une attaque de type « skimmer » WebRTC.",
-     "L'attaque s'est déroulée sur le site web de Supré en exploitant des CDN open source, notamment jsDelivr, pour diffuser le logiciel malveillant.",
-     "Le logiciel malveillant a utilisé le protocole WebRTC pour établir une connexion chiffrée et voler les informations bancaires des clients, sans laisser de trace dans les logs web classiques."
-    ],
-    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue face aux vulnérabilités des CDN et des widgets d'accessibilité, ainsi qu'une surveillance constante des scripts tiers pour prévenir de futures intrusions."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-26T07:28:12+00:00"
-  },
-  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
-   "fr": {
-    "titre": "Violation de Nexi : Données de Paiement Volées à Partir de 42 000 Transactions",
-    "bref": "Nexi a détecté une intrusion dans ses systèmes, permettant à des attaquants de voler des données de transactions bancaires. Certains clients ont également vu leurs CVV volés.",
-    "points": [
-     "L'incident a concerné environ 42 000 transactions, représentant 0,0001% des transactions annuelles de Nexi.",
-     "Les données volées incluaient des détails de cartes bancaires et, dans un nombre limité de cas, les codes CVV et les coordonnées des clients.",
-     "Nexi a mis en place des mesures de confinement, notifié les autorités italiennes et les réseaux de paiement, et demandé aux clients de surveiller les transactions suspectes."
-    ],
-    "enjeu": "Il est crucial de renforcer la vigilance et de signaler immédiatement toute transaction suspecte afin de minimiser les risques liés à cette violation de données."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-26T14:59:57+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine": {
    "fr": {
     "titre": "États-Unis : Renforcement des Restrictions d'Exportation de Semi-conducteurs vers la Chine",
@@ -3023,20 +2981,6 @@
    },
    "modele": "gemma3:4b",
    "le": "2026-12-29T21:29:10+00:00"
-  },
-  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks": {
-   "fr": {
-    "titre": "PaperCut : Correctifs Urgents pour Sept Vulnérabilités Exploités en Attaques Zéro-Jour",
-    "bref": "PaperCut a publié des correctifs de sécurité d'urgence pour ses logiciels NG et MF de gestion d'impression, corrigeant sept failles de sécurité. Ces failles ont été exploitées dans des attaques contre des serveurs exposés à Internet.",
-    "points": [
-     "Les attaques ont consisté à chaîner jusqu'à quatre failles en plusieurs étapes pour obtenir l'exécution de code à distance sur les systèmes cibles.",
-     "Les versions 24.x et antérieures des produits PaperCut NG et MF sont affectées et doivent être mises à niveau vers une version prise en charge de la branche 25.x ou 26.x.",
-     "PaperCut recommande de bloquer l'accès Internet entrant jusqu'à l'installation des mises à jour, de prioriser les installations orientées Internet et de vérifier les serveurs pour détecter les signes…"
-    ],
-    "enjeu": "Il est crucial de mettre en œuvre ces correctifs immédiatement pour limiter les risques d'exploitation des failles de sécurité et protéger les systèmes PaperCut contre les attaques."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-29T21:30:05+00:00"
   },
   "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
    "fr": {
@@ -4115,6 +4059,62 @@
    },
    "modele": "gemma3:4b",
    "le": "2027-01-02T07:54:26+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026": {
+   "fr": {
+    "titre": "Cybermenaces 2026 : Évolution et Actions de Contre-Attaque",
+    "bref": "L'année 2026 a vu une accélération des cyberattaques automatisées par l'IA, des compromissions massives de chaînes logicielles et des violations de données importantes. Les forces de l'ordre ont intensifié leurs actions pour contrer ces menaces.",
+    "points": [
+     "Les attaques sont désormais largement automatisées grâce à l'intelligence artificielle, augmentant leur volume et leur sophistication.",
+     "Des plateformes de service de phishing comme EvilTokens ont été démantelées, impactant des milliers d'organisations.",
+     "Des opérations de saisie de données et d'arrestations ont permis de neutraliser des rançongiciels et des réseaux de distribution de logiciels malveillants."
+    ],
+    "enjeu": "La vigilance accrue et la collaboration internationale sont essentielles pour faire face à l'évolution rapide des menaces cybernétiques et protéger les infrastructures critiques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-02T15:28:42+00:00"
+  },
+  "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html": {
+   "fr": {
+    "titre": "Vol de Bitcoin dans les Wallets Cloud d'Alby : Mesures de Sécurité Urgentes",
+    "bref": "Des attaquants ont compromis les systèmes d'Alby, la société derrière Alby Hub, et ont détourné des fonds de clients utilisant son service d'hébergement cloud. Alby a mis ses services hors ligne et recommande de désactiver les Hubs hébergés sur du matériel personnel.",
+    "points": [
+     "Les clients d'Alby Cloud ont subi des pertes financières suite à un accès non autorisé aux systèmes de l'entreprise.",
+     "Alby a ordonné la fermeture temporaire de tous les Hubs hébergés sur du matériel personnel liés à un compte Alby.",
+     "La société n'a pas encore communiqué sur les méthodes d'attaque, le montant des pertes ou l'impact sur les wallets hors cloud."
+    ],
+    "enjeu": "Il est crucial d'adopter une vigilance accrue concernant la sécurité des wallets Bitcoin auto-gérés et de vérifier la configuration des connexions avec les services tiers, notamment via le protocole Nostr Wallet Connect."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-02T15:29:40+00:00"
+  },
+  "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html": {
+   "fr": {
+    "titre": "Vol de Tokens WhatsApp Business : Risque d'Imitations de Messages d'Entreprises",
+    "bref": "Des attaquants ont récupéré plus de 23 900 tokens WhatsApp Business et utilisé des identifiants volés pour envoyer des messages se faisant passer pour des entreprises légitimes. Cette opération exploite la confiance des utilisateurs en imitant les communications habituelles.",
+    "points": [
+     "Les tokens WhatsApp Business volés permettent d'envoyer des messages depuis les numéros de téléphone des entreprises ciblées, trompant ainsi les destinataires.",
+     "La campagne ne compromet pas WhatsApp lui-même, mais exploite des failles de sécurité chez les fournisseurs de services de messagerie WhatsApp Business.",
+     "Les vérifications habituelles (nom de l'expéditeur, badge, historique de conversation) ne détectent pas ces imitations, augmentant le risque de fraude."
+    ],
+    "enjeu": "Il est crucial de renforcer la vigilance des utilisateurs et de mettre en place des mesures de sécurité auprès des fournisseurs de services de messagerie WhatsApp Business pour prévenir ces types d'attaques."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-02T15:30:34+00:00"
+  },
+  "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html": {
+   "fr": {
+    "titre": "Compromission du Tracker AlmaLinux : Réinitialisation des Mots de Passe et Exploitation d'une Vulnérabilité Zero-Jour dans MantisBT",
+    "bref": "Le tracker public d'AlmaLinux a été compromis par des attaquants exploitant une vulnérabilité inconnue dans le logiciel MantisBT. Les comptes des utilisateurs ont été réinitialisés, et l'AlmaLinux a temporairement bloqué l'accès à certains systèmes pour évaluer la situation.",
+    "points": [
+     "Les utilisateurs du tracker AlmaLinux ont vu leurs mots de passe réinitialisés, impactant l'accès à leur compte central.",
+     "L'attaque a exploité une vulnérabilité zero-jour dans MantisBT, sans que le correctif ne soit connu des mainteneurs.",
+     "L'AlmaLinux a pris des mesures temporaires pour sécuriser ses systèmes et a signalé la vulnérabilité à MantisBT."
+    ],
+    "enjeu": "Cette situation souligne l'importance de la vigilance et des mises à jour de sécurité pour les logiciels open source, ainsi que la nécessité d'une réponse rapide en cas de compromission."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-02T15:31:30+00:00"
   }
  },
  "echecs": {},
