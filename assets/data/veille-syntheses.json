@@ -1,19 +1,5 @@
 {
  "fiches": {
-  "kev:CVE-2026-87887": {
-   "fr": {
-    "titre": "CVE-2026-87887 : Vulnérabilité d'Autorisation Incorrecte dans Acronis Backup",
-    "bref": "Acronis Backup et ses extensions pour cPanel/WHM et Plesk présentent une faille d'autorisation. Cette faille permet la divulgation d'informations sensibles.",
-    "points": [
-     "Les produits Acronis Backup, Acronis Backup plugin for cPanel & WHM et Acronis Backup extension for Plesk sont concernés.",
-     "Cette vulnérabilité permet la divulgation d'informations sensibles.",
-     "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-    ],
-    "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Acronis pour limiter le risque de divulgation d'informations sensibles."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-04T10:22:49+00:00"
-  },
   "kev:CVE-2026-139934": {
    "fr": {
     "titre": "CVE-2026-139934 : Vulnérabilité d'Autorisation Incorrecte dans Azure API Management",

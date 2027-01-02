@@ -1,12 +1,12 @@
 {
- "genere_le": "2027-01-01T19:58:12+00:00",
+ "genere_le": "2027-01-02T01:15:02+00:00",
  "fenetre_jours": 30,
  "compteurs": {
   "articles": 222,
   "ia": 73,
-  "kev": 73,
+  "kev": 72,
   "kev_ia": 2,
-  "syntheses": 295
+  "syntheses": 294
  },
  "sources": [
   {
@@ -105,7 +105,7 @@
    "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cat": "kev",
    "ok": true,
-   "nb": 73,
+   "nb": 72,
    "erreur": "",
    "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
   }
@@ -7214,30 +7214,6 @@
       "La correction est nécessaire pour empêcher l’accès non autorisé aux secrets gérés par le service."
      ],
      "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Microsoft pour atténuer le risque d'exploitation de cette vulnérabilité critique."
-    }
-   }
-  },
-  {
-   "cve": "CVE-2026-87887",
-   "editeur": "Acronis",
-   "produit": "Acronis Backup",
-   "nom": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "date": "2026-12-03T00:00:00+00:00",
-   "echeance": "2026-12-17",
-   "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-   "rancongiciel": false,
-   "ia": false,
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-   "synthese": {
-    "fr": {
-     "titre": "CVE-2026-87887 : Vulnérabilité d'Autorisation Incorrecte dans Acronis Backup",
-     "bref": "Acronis Backup et ses extensions pour cPanel/WHM et Plesk présentent une faille d'autorisation. Cette faille permet la divulgation d'informations sensibles.",
-     "points": [
-      "Les produits Acronis Backup, Acronis Backup plugin for cPanel & WHM et Acronis Backup extension for Plesk sont concernés.",
-      "Cette vulnérabilité permet la divulgation d'informations sensibles.",
-      "La CISA a classé cette faille comme activement exploitée et a fixé une date limite de correction pour les agences fédérales américaines."
-     ],
-     "enjeu": "Il est impératif d'appliquer immédiatement les correctifs fournis par Acronis pour limiter le risque de divulgation d'informations sensibles."
     }
    }
   }
