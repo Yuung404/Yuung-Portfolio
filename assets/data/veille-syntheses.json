@@ -2268,20 +2268,6 @@
    "modele": "gemma3:4b",
    "le": "2026-12-24T19:05:41+00:00"
   },
-  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
-   "fr": {
-    "titre": "Attaque Ciblant des Sites WordPress via un Pare-feu Universitaire Indonésien",
-    "bref": "Un attaquant a utilisé le pare-feu d'une université indonésienne comme infrastructure d'attaque pour scanner et compromettre des sites WordPress. L'attaque visait des vulnérabilités dans des plugins populaires.",
-    "points": [
-     "L'attaque cible des sites WordPress utilisant le plugin Drag and Drop Multiple File Upload for Contact Form 7, ainsi que les plugins Forminator et File Manager.",
-     "L'attaquant a installé un web shell nommé Alfa Team pour obtenir un accès persistant et a exploité 14 vulnérabilités connues de 2026.",
-     "Six sites ont été compromis, appartenant à cinq organisations différentes, incluant une entreprise de tests ADN et une société de conseil."
-    ],
-    "enjeu": "Cette attaque souligne la nécessité d'une vigilance accrue concernant la sécurité des plugins WordPress et l'importance de maintenir les systèmes de pare-feu à jour."
-   },
-   "modele": "gemma3:4b",
-   "le": "2026-12-25T20:39:26+00:00"
-  },
   "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies": {
    "fr": {
     "titre": "Cyberattaques Multiples : Impact sur l'État et Entreprises",
@@ -4115,6 +4101,20 @@
    },
    "modele": "gemma3:4b",
    "le": "2027-01-01T20:02:26+00:00"
+  },
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": {
+   "fr": {
+    "titre": "Nouvelle chaîne d'exploitation d0wnp0ur cible iOS 27 via des sites web compromis sans interaction utilisateur",
+    "bref": "Une nouvelle chaîne d'exploitation, nommée d0wnp0ur, est utilisée pour infecter des appareils iOS 27 via le navigateur Safari. Cette exploitation se produit à travers des sites web compromis, sans nécessiter d'action de l'utilisateur.",
+    "points": [
+     "L'attaque cible les appareils iOS 27 utilisant le navigateur Safari.",
+     "Les attaquants exploitent des sites web compromis pour distribuer le logiciel malveillant.",
+     "Aucune interaction de l'utilisateur n'est requise pour l'infection."
+    ],
+    "enjeu": "Cette découverte souligne la nécessité d'une vigilance accrue concernant les sites web visités et l'installation de correctifs pour iOS 27."
+   },
+   "modele": "gemma3:4b",
+   "le": "2027-01-02T07:54:26+00:00"
   }
  },
  "echecs": {},
